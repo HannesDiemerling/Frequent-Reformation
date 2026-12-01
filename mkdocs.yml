@@ -261,7 +261,7 @@ extra:
         - { num: 4, title: "Die Likelihood",               time: "10 min", file: "chap4.html" }
         - { num: 5, title: "Der Posterior",                time: "10 min", file: "chap5.html" }
         - { num: 6, title: "Vorhersagen",                  time: "10 min", file: "chap6.html" }
-        - { num: 7, title: "Numerische Berechnung",        time: "10 min", file: "chap7.html" }
+        - { num: 7, title: "Numerische Berechnung (MCMC)", time: "10 min", file: "chap7.html" }
 
     power:
       key: power
@@ -460,7 +460,7 @@ extra:
 
     - id: bayesianisch
       term: "bayesianisch"
-      forms: ["Bayesianische", "bayesianische", "bayesianischer", "bayesianischen", "Bayesianischen", "Bayesianisch"]
+      forms: ["Bayesianische", "bayesianische", "bayesianischer", "bayesianischen", "Bayesianischen"]
       text: "Bezogen auf den Bayesianismus: Wahrscheinlichkeit als aktualisierbare Überzeugung verstanden."
 
     - id: bayesianismus
@@ -481,7 +481,7 @@ extra:
 
     - id: codebook
       term: "Codebook"
-      text: "Dokument, das alle Variablen eines Datensatzes mit Bedeutung, Wertebereich und Kodierung beschreibt, Voraussetzung für Nachvollziehbarkeit und Reanalyse."
+      text: "Dokument, das alle Variablen eines Datensatzes mit Bedeutung, Wertebereich und Kodierung beschreibt. Ohne Codebook lassen sich Daten kaum nachvollziehen oder neu auswerten."
 
     - id: cohens-d
       term: "Cohen's d"
@@ -497,7 +497,7 @@ extra:
     - id: drop-out
       term: "Drop-out"
       forms: ["Drop-outs", "Dropouts", "Dropout"]
-      text: "Vorzeitiges Ausscheiden von Studienteilnehmenden, kann die Stichprobe systematisch verzerren, wenn das Ausscheiden nicht zufällig geschieht."
+      text: "Teilnehmende scheiden vorzeitig aus einer Studie aus. Geschieht das nicht zufällig, verzerrt es die Stichprobe."
 
     - id: dsgvo
       term: "DSGVO"
@@ -535,7 +535,7 @@ extra:
     - id: faktenbox
       term: "Faktenbox"
       forms: ["Faktenboxen"]
-      text: "Standardisiertes, evidenzbasiertes Informationsformat, etabliert vom Harding-Zentrum für Risikokompetenz, das Nutzen und Schaden medizinischer Maßnahmen in absoluten Zahlen darstellt."
+      text: "Einheitliches Informationsformat des Harding-Zentrums für Risikokompetenz. Es stellt Nutzen und Schaden medizinischer Maßnahmen in absoluten Zahlen dar."
 
     - id: falsch-negativ
       term: "Falsch-negativ"
@@ -571,7 +571,7 @@ extra:
 
     - id: hedges-g
       term: "Hedges' g"
-      text: "Cohen's d mit Korrektur für kleine Stichproben, in Meta-Analysen oft bevorzugt."
+      text: "Cohen's d mit einer Korrektur für kleine Stichproben. In Meta-Analysen wird es oft bevorzugt."
 
     - id: hierarchisches-modell
       term: "Hierarchisches Modell"
@@ -610,16 +610,16 @@ extra:
 
     - id: mcmc-konvergenz
       term: "MCMC-Konvergenz"
-      text: "Zustand, in dem die MCMC-Ketten die Posterior-Verteilung stabil approximieren, geprüft mit R̂, ESS und Trace-Plots."
+      text: "Zustand, in dem die MCMC-Ketten die Posterior-Verteilung stabil annähern. Geprüft wird das mit R̂, ESS und Trace-Plots."
 
     - id: meta-analyse
       term: "Meta-Analyse"
       forms: ["Meta-Analysen"]
-      text: "Statistische Synthese mehrerer Einzelstudien zu einem gemeinsamen Effektschätzer, quantifiziert Evidenz über Studien hinweg."
+      text: "Statistische Zusammenfassung mehrerer Einzelstudien zu einer gemeinsamen Schätzung des Effekts. Sie bündelt die Evidenz über Studien hinweg."
 
     - id: missings
       term: "Missings"
-      text: "Fehlende Werte in einem Datensatz, können je nach Mechanismus zu erheblichen Verzerrungen führen."
+      text: "Fehlende Werte in einem Datensatz. Je nachdem, warum sie fehlen, können sie das Ergebnis erheblich verzerren."
 
     - id: nullhypothese
       term: "Nullhypothese"
@@ -635,11 +635,11 @@ extra:
 
     - id: open-science
       term: "Open Science"
-      text: "Bewegung für transparente, nachvollziehbare und offen geteilte Forschungspraxis (Daten, Code, Materialien, Preregistration)."
+      text: "Bewegung für transparente, nachvollziehbare und offen geteilte Forschungspraxis (Daten, Code, Materialien, Präregistrierung)."
 
     - id: osf
       term: "OSF"
-      text: "Open Science Framework: Plattform für Preregistration, Datenarchivierung und offenes Forschungsmanagement."
+      text: "Open Science Framework: Plattform für Präregistrierung, Datenarchivierung und offenes Forschungsmanagement."
 
     - id: p-hacking
       term: "p-Hacking"
@@ -658,7 +658,7 @@ extra:
 
     - id: pioniervorhaben
       term: "Pioniervorhaben"
-      text: "Förderlinie der VolkswagenStiftung für transformative Grundlagenforschung mit Pilot-Charakter, adressiert ungelöste Probleme des Wissenschaftssystems."
+      text: "Förderlinie der VolkswagenStiftung für Vorhaben mit Pilot-Charakter. Sie richtet sich auf ungelöste Probleme des Wissenschaftssystems."
 
     - id: population
       term: "Population"
@@ -673,7 +673,7 @@ extra:
 
     - id: posterior-predictive
       term: "Posterior-Predictive"
-      text: "Bayesianische Vorhersageverteilung für neue, noch unbeobachtete Datenpunkte, berücksichtigt sowohl Parameterunsicherheit als auch natürliches Rauschen."
+      text: "Bayesianische Vorhersageverteilung für neue, noch nicht beobachtete Daten. Sie berücksichtigt die Unsicherheit über die Parameter und das natürliche Rauschen."
 
     - id: power
       term: "Power"
@@ -741,7 +741,7 @@ extra:
     - id: replikation
       term: "Replikation"
       forms: ["Replikationen"]
-      text: "Unabhängige Wiederholung einer Studie zur Überprüfung der Befunde, entscheidend für die Verlässlichkeit wissenschaftlicher Erkenntnisse."
+      text: "Unabhängige Wiederholung einer Studie, um ihre Befunde zu überprüfen. Erst Replikationen zeigen, wie verlässlich ein Ergebnis ist."
 
     - id: replikationsstudie
       term: "Replikationsstudie"
@@ -758,7 +758,7 @@ extra:
 
     - id: reproduzierbarkeitskrise
       term: "Reproduzierbarkeitskrise"
-      text: "Beobachtung, dass viele publizierte Befunde sich in Replikationsstudien nicht bestätigen, wesentlicher Treiber methodischer Reformen."
+      text: "Beobachtung, dass sich viele veröffentlichte Befunde in Replikationsstudien nicht bestätigen. Genauer wäre das Wort Replikationskrise. Sie ist ein wesentlicher Antrieb der methodischen Reformen."
 
     - id: risk-ratio
       term: "Risk Ratio"
@@ -779,7 +779,7 @@ extra:
 
     - id: shinylive
       term: "Shinylive"
-      text: "Technologie, mit der Python-Anwendungen direkt im Browser laufen, keine Installation nötig."
+      text: "Technologie, mit der Python-Anwendungen direkt im Browser laufen. Eine Installation ist nicht nötig."
 
     - id: signifikanz
       term: "Signifikanz"
@@ -821,7 +821,7 @@ extra:
     - id: trace-plot
       term: "Trace-Plot"
       forms: ["Trace-Plots"]
-      text: "Verlaufs-Diagramm einer MCMC-Kette, zeigt, ob die Ketten sich gut durchmischen oder hängenbleiben."
+      text: "Verlaufsdiagramm einer MCMC-Kette. Es zeigt, ob sich die Ketten gut durchmischen oder hängen bleiben."
 
     - id: variational-inference
       term: "Variational Inference"

@@ -56,29 +56,29 @@ flächendeckende Anwendung.**
 
 ## Wirkungslogik
 
-Die vier Stufen beschreiben den Plan des Vorhabens. Umgesetzt sind bisher die Workshops im
-eigenen Tempo und die offenen Materialien dieser Website.
+Die vier Stufen beschreiben den Plan des Vorhabens. Umgesetzt ist bisher ein Teil der ersten
+Stufe: die Workshops im eigenen Tempo und die offenen Materialien dieser Website.
 
 <div class="bp-timeline">
   <div class="bp-timeline__item">
     <div class="bp-timeline__date">Stufe 01</div>
     <h3 class="bp-timeline__title">Aufklärung & Training</h3>
-    <p>Konkretes Methodenwissen vermitteln wir über Workshops, Train-the-Trainer-Programme und offene Materialien, niederschwellig und während der Förderphase kostenfrei.</p>
+    <p>Die Workshops im eigenen Tempo und die offenen Materialien vermitteln konkretes Methodenwissen, kostenfrei. Geplant sind geführte Workshops und ein Train-the-Trainer-Programm.</p>
   </div>
   <div class="bp-timeline__item">
     <div class="bp-timeline__date">Stufe 02</div>
     <h3 class="bp-timeline__title">Strukturelle Reform</h3>
-    <p>Mit Verlagen, Journals und Fachgesellschaften entwickeln wir Richtlinien für Studienberichte ohne p-Werte, mit transparenter Effekt- und Bayes-Berichterstattung.</p>
+    <p>Geplant ist, mit Verlagen, Journals und Fachgesellschaften Richtlinien für Studienberichte ohne p-Werte zu entwickeln, mit transparenter Effekt- und Bayes-Berichterstattung.</p>
   </div>
   <div class="bp-timeline__item">
     <div class="bp-timeline__date">Stufe 03</div>
     <h3 class="bp-timeline__title">Öffentlichkeitsarbeit</h3>
-    <p>Fact-Sheets nach Vorbild der Faktenboxen des Harding-Zentrums, verständlich für Behandelte, Therapierende und Gesundheitsverantwortliche.</p>
+    <p>Geplant sind Fact-Sheets nach dem Vorbild der Faktenboxen des Harding-Zentrums, verständlich für Behandelte, Therapierende und Gesundheitsverantwortliche.</p>
   </div>
   <div class="bp-timeline__item">
     <div class="bp-timeline__date">Stufe 04</div>
     <h3 class="bp-timeline__title">Netzwerk & Verstetigung</h3>
-    <p>Eine Online-Plattform und ein Kooperationsnetz halten die Bewegung über das Förderende hinaus aktiv und skalieren auf weitere Disziplinen sowie in den englischsprachigen Raum.</p>
+    <p>Geplant ist ein Kooperationsnetz, das das Vorhaben zusammen mit dieser Website über das Förderende hinaus trägt und auf weitere Disziplinen sowie den englischsprachigen Raum ausweitet.</p>
   </div>
 </div>
 

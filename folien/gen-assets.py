@@ -93,7 +93,6 @@ def build_data(extra: dict) -> dict:
                 "num": ch["num"],
                 "title": ch["title"],
                 "time": ch.get("time", ""),
-                "level": ch.get("level", ""),
                 "url": f"{base}/{ch['file']}",
                 "workshop": ws.get("title", ""),
                 "qr": f"assets/qr/ch-{key}{ch['num']}.svg",

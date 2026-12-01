@@ -65,8 +65,9 @@ ist noch nichts angefragt, alle genannten Partner sind **geplant**.
 
 ## Wirkungs-Berichte
 
-Über die Laufzeit dokumentieren wir, welche konkreten Veränderungen wir mit welchem Partner
-erreicht haben, von ersten p-freien Pilotartikeln bis zu dauerhaften Richtlinien-Anpassungen.
+Geplant ist, über die Laufzeit zu dokumentieren, welche Veränderungen mit welchem Partner
+erreicht wurden, von ersten p-freien Pilotartikeln bis zu dauerhaft angepassten Richtlinien.
+Bisher gibt es noch keine Berichte.
 
 | Partner / Stakeholder            | Geplante Wirkung                                              | Status                                              |
 |----------------------------------|---------------------------------------------------------------|-----------------------------------------------------|
