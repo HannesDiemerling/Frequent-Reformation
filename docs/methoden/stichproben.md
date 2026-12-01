@@ -16,14 +16,14 @@ Eine größere Stichprobe ist nicht automatisch eine bessere. Drei Eigenschaften
 
   <div class="bp-pillar">
     <div class="bp-pillar__num">QUALITÄT 01</div>
-    <h3>Repräsentativität</h3>
-    <p>Spiegelt die Stichprobe die Zielpopulation? Auswahlmechanismus dokumentieren, nicht erst im Diskussions-Teil.</p>
+    <h3>Repräsen&shy;tativität</h3>
+    <p>Spiegelt die Stichprobe die Zielpopulation? Auswahl&shy;mechanismus dokumentieren, nicht erst im Diskussions-Teil.</p>
   </div>
 
   <div class="bp-pillar">
     <div class="bp-pillar__num">QUALITÄT 02</div>
     <h3>Daten-Integrität</h3>
-    <p>Drop-outs, fehlende Werte, Antwortverhalten: alles, was die effektive Stichprobe verzerrt.</p>
+    <p>Drop-outs, fehlende Werte, Antwort&shy;verhalten: alles, was die effektive Stichprobe verzerrt.</p>
   </div>
 
   <div class="bp-pillar">
@@ -126,7 +126,7 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">{{ ws.title }}</span>
+        <span class="bp-card__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
         <h3 class="bp-card__title">{{ ch.title }}</h3>
         <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
         <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span></div>

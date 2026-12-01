@@ -11,7 +11,7 @@ selbst nutzen oder mit gutem Gewissen weiterempfehlen.
 
 <div class="bp-bento">
 
-  <a class="bp-bento__cell x3 y2 tone-teal" href="tools/">
+  <a class="bp-bento__cell x3 tone-teal" href="tools/">
     <span class="icon">⚙</span>
     <div>
       <h3>Tools & Software</h3>

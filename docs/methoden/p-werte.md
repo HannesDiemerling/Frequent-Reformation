@@ -111,7 +111,7 @@ klein sind.
   <a class="bp-pillar" href="../effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ ALTERNATIVE 01</div>
     <h3>Effektgrößen berichten</h3>
-    <p>Standardisiert und unstandardisiert, immer mit Glaubwürdigkeitsintervall.</p>
+    <p>Standardisiert und unstandardisiert, immer mit einem Intervall für die Unsicherheit.</p>
   </a>
 
   <a class="bp-pillar" href="../stichproben/" style="text-decoration:none;color:inherit;display:block;">
@@ -123,7 +123,7 @@ klein sind.
   <a class="bp-pillar" href="../bayesian/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ ALTERNATIVE 03</div>
     <h3>Bayesianisch denken</h3>
-    <p>Wahrscheinlichkeiten für Hypothesen, die Frage, die du eigentlich stellst.</p>
+    <p>Wahrscheinlich&shy;keiten für Hypothesen, die Frage, die du eigentlich stellst.</p>
   </a>
 
 </div>
@@ -144,7 +144,7 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">{{ ws.title }}</span>
+        <span class="bp-card__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
         <h3 class="bp-card__title">{{ ch.title }}</h3>
         <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
         <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span></div>

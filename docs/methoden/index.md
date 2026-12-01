@@ -63,7 +63,7 @@ klassische Signifikanztest beantwortet keine davon vollständig.
   <a class="bp-pillar" href="stichproben/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">FRAGE 02</div>
     <h3>Wie verlässlich ist die Schätzung?</h3>
-    <p>Antwort: <strong>Stichprobenqualität.</strong> → Mehr lesen</p>
+    <p>Antwort: <strong>Stichproben&shy;qualität.</strong> → Mehr lesen</p>
   </a>
 
   <a class="bp-pillar" href="bayesian/" style="text-decoration:none;color:inherit;display:block;">
@@ -81,7 +81,7 @@ klassische Signifikanztest beantwortet keine davon vollständig.
 <div class="bp-pillars">
   <a class="bp-pillar" href="../fragen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ FRAGEN</div>
-    <h3>Themenzentriert starten</h3>
+    <h3>Mit einer Frage starten</h3>
     <p>Wähle eine konkrete Frage und springe direkt ins passende Workshop-Kapitel, ohne Umweg über die Methoden-Theorie.</p>
   </a>
   <a class="bp-pillar" href="../workshops/" style="text-decoration:none;color:inherit;display:block;">

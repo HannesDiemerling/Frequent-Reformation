@@ -177,8 +177,8 @@ title: Besser forschen
     {% for q in questions[:6] %}
     <a class="bp-card" href="fragen/#{{ q.key }}">
       <span class="bp-card__tag">{{ q.icon }} &nbsp; Frage</span>
-      <h3 class="bp-card__title">{{ q.title }}</h3>
-      <p class="bp-card__desc">{{ q.lead }}</p>
+      <h3 class="bp-card__title">{{ q.title | replace("p-Wert", "p&#8209;Wert") }}</h3>
+      <p class="bp-card__desc">{{ q.lead | replace("Glaubwürdigkeitsintervalle", "Glaubwürdigkeits&shy;intervalle") }}</p>
       <div class="bp-card__meta">
         <span>🔗 {{ q.links | length }} Verweise</span>
       </div>
@@ -206,7 +206,7 @@ title: Besser forschen
     <h3>Gibt es einen Effekt, und wie groß?</h3>
     <p>
       Antwort: <strong>Effekte und Effektgrößen.</strong> Cohen's d, Hedges' g oder schlicht
-      Mittelwertsdifferenzen liefern die Größe direkt. Der p-Wert kann das prinzipbedingt nicht.
+      Mittelwerts&shy;differenzen liefern die Größe direkt. Der p-Wert kann das prinzipbedingt nicht.
     </p>
   </a>
 
@@ -214,7 +214,7 @@ title: Besser forschen
     <div class="bp-pillar__num">FRAGE 02</div>
     <h3>Wie verlässlich ist die Schätzung?</h3>
     <p>
-      Antwort: <strong>Stichprobenqualität und Stichprobengröße.</strong> Repräsentativität,
+      Antwort: <strong>Stichproben&shy;qualität und Stichproben&shy;größe.</strong> Repräsentativität,
       Drop-outs und Präzisions-Simulationen sagen mehr aus als jede pauschale Power-Tabelle.
     </p>
   </a>
@@ -223,7 +223,7 @@ title: Besser forschen
     <div class="bp-pillar__num">FRAGE 03</div>
     <h3>Was sagen die Daten über die Hypothese?</h3>
     <p>
-      Antwort: <strong>Bayesianische Datenanalyse.</strong> Wahrscheinlichkeiten für Hypothesen,
+      Antwort: <strong>Bayesianische Datenanalyse.</strong> Wahrscheinlich&shy;keiten für Hypothesen,
       Bayes-Faktoren und sequenzielles Lernen, statt binärem Sieger-Verlierer-Schema.
     </p>
   </a>

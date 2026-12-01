@@ -56,7 +56,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
     <a class="bp-card" href="{{ w.base }}/{{ ch.file }}" target="_blank" rel="noopener">
       <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
       <span class="bp-card__tag">Kapitel {{ ch.num }}</span>
-      <h3 class="bp-card__title">{{ ch.title }}</h3>
+      <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrscheinlichkeits&shy;begriffe") }}</h3>
       <p class="bp-card__desc">Theorie + interaktives Beispiel im Browser.</p>
       <div class="bp-card__meta">
         <span>⏱ {{ ch.time }}</span>
@@ -103,13 +103,13 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
   {% set o = workshops[key] %}
   <a class="bp-pillar" href="../{{ o.slug }}/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ Workshop {{ o.number }}</div>
-    <h3>{{ o.title }}</h3>
+    <h3>{{ o.title | replace("Repräsentativität", "Repräsen&shy;tativität") | replace("Stichprobengröße", "Stichproben&shy;größe") }}</h3>
     <p>{{ o.subtitle }}{% if o.subtitle[-1] != "?" %}.{% endif %}</p>
   </a>
   {% endfor %}
   <a class="bp-pillar" href="../../fragen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ FRAGEN</div>
-    <h3>Themenzentrierter Einstieg</h3>
+    <h3>Einstieg über Fragen</h3>
     <p>Konkrete Fragen → passende Kapitel und Methoden.</p>
   </a>
 </div>
