@@ -103,7 +103,7 @@ Kapitel 1 und 2: die harte Grenze und was sie wirklich misst.
 | Strecke | Ersparnis | p | Urteil |
 |---|---|---|---|
 | München–Frankfurt | ~ 2,1 min | **0.047** | signifikant, Erfolg |
-| Hamburg–Berlin | ~ 2,1 min | **0.053** | nicht signifikant, Misserfolg |
+| Hamburg–Berlin | ~ 2,1 min | **0.052** | nicht signifikant, Misserfolg |
 
 ::: {.bp-warn}
 Zwei faktisch gleich starke Effekte. Zwei konträre Entscheidungen.
@@ -122,14 +122,14 @@ zeigen und fragen, ob das dasselbe Ergebnis ist. Der Raum sagt ja, und er hat
 recht: 2,1 Minuten gegen 2,1 Minuten, bei gleicher Fallzahl.
 
 Dann die p-Werte und das Urteil einblenden. Hier laut mitsprechen, was passiert:
-vier Tausendstel Unterschied, und daraus wird Erfolg gegen Misserfolg, Ausrollen
+fünf Tausendstel Unterschied, und daraus wird Erfolg gegen Misserfolg, Ausrollen
 gegen Einstellen, Publikation gegen Schublade. Der Bruch steckt nicht in den
 Daten, er entsteht in diesem Moment.
 
 Die Anschlussfrage stellen und wirklich beantworten lassen: was unterscheidet die
 beiden Strecken denn tatsächlich? Die Antwort ist die Streuung, nicht der Effekt.
-Auf der unruhigeren Strecke rauscht dasselbe Signal stärker. Genau daran dreht die
-App im nächsten Kapitel.
+Auf der unruhigeren Strecke rauscht dasselbe Signal stärker. Genau daran dreht der
+Regler „Streuung der Verspätung“ in der App dieses Kapitels.
 
 Der Einwand „irgendwo muss man doch eine Grenze ziehen" kommt oft, und er ist
 berechtigt. Zustimmen und die Frage verschieben: das Problem ist nicht die Zahl
@@ -243,7 +243,7 @@ Jetzt du. Am eigenen Gerät, im interaktiven Kapitel 2.
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe}
-**Kapitel 2, Schieber „Anzahl Testfahrten".**
+**Kapitel 2, Regler „Gemessene ICE-Fahrten je Gruppe“.**
 
 1. Stelle **n = 20** ein. Notiere den p-Wert und die Breite des Intervalls.
 2. Schiebe hoch, bis p erstmals unter **.05** fällt. Bei welchem n passiert das?
@@ -280,8 +280,9 @@ zusätzlich fragen: welche Information bräuchtest du, um das zu entscheiden? An
 ist immer Kosten und Nutzen, also unstandardisierte Effekte. Das ist die Brücke zu
 Block B.
 
-Auflösung: zwei oder drei Paare berichten, welches n sie gefunden haben. Die Zahlen
-werden auseinanderliegen, das ist selbst schon ein Befund.
+Auflösung: zwei oder drei Paare berichten, welches n sie gefunden haben. Alle landen
+bei 1.740 Fahrten je Gruppe, und genau dort erreicht das untere Ende des Intervalls
+die Null. Beides ist dieselbe Aussage in zwei Formen.
 :::
 
 {{< include ../_demo/power2.qmd >}}
@@ -315,16 +316,16 @@ Zusammenhangs zwischen zwei oder mehr Variablen.
 ::: {.bp-zwei}
 
 ::: {}
-**0,5 Minuten oder 12 Minuten?** Dieselbe Analyse, völlig verschiedene
+**12 Sekunden oder 10 Minuten?** Dieselbe Analyse, völlig verschiedene
 Konsequenz. Der p-Wert unterscheidet sie nicht zuverlässig, die Zahl schon.
 :::
 
 ::: {}
 **Zwei Perspektiven, die das Kapitel anbietet:**
 
-- **Alltagsrechner:** Minuten pro Fahrt, hochgerechnet auf 230 Arbeitstage. Aus
-  Sekunden werden Stunden pro Jahr.
-- **Einzelfahrt:** wie viel Prozent der Fahrten sind tatsächlich pünktlicher?
+- **Hochrechnung:** Minuten pro Fahrt, hochgerechnet auf 230 Arbeitstage. Aus
+  Minuten werden Stunden pro Jahr.
+- **Direktvergleich:** in wie vielen von 100 Fällen ist SmartRail pünktlicher?
 :::
 
 :::
@@ -342,19 +343,20 @@ Unterschied zwischen Gruppen und Stärke eines Zusammenhangs. Danach den Satz
 darunter betonen, er ist der Kern der Folie. Alles, was über den Effekt
 hinausgeht, ist Rechnung. Der Effekt selbst ist die Sache.
 
-Den Kontrast 0,5 gegen 12 Minuten laut ausspielen. Bei einer halben Minute
-diskutiert niemand über eine Milliardeninvestition, bei zwölf Minuten diskutiert
-niemand mehr darüber, ob man sie macht. Dieselbe Analyse, dasselbe p, zwei völlig
+Den Kontrast 12 Sekunden gegen 10 Minuten laut ausspielen. Bei zwölf Sekunden
+diskutiert niemand über eine Milliardeninvestition, bei zehn Minuten diskutiert
+niemand mehr darüber, ob man sie macht. Dazwischen liegen die 2 Minuten, die das
+Kapitel als Ergebnis der Bahn nennt. Dieselbe Analyse, dasselbe p, zwei völlig
 verschiedene Welten.
 
-Der Alltagsrechner ist der Moment, in dem Anwesende ohne Statistik-Hintergrund
-andocken. Die Hochrechnung auf 230 Arbeitstage macht aus einer abstrakten Zahl
+Die Hochrechnung aufs Jahr (aus 2 Minuten werden 7,7 Stunden) ist der Moment, in
+dem Anwesende ohne Statistik-Hintergrund andocken. Die Hochrechnung auf 230 Arbeitstage macht aus einer abstrakten Zahl
 eine Größe, über die man entscheiden kann. Wer pendelt, rechnet im Kopf mit.
 
-Die Einzelfahrt-Perspektive ist die ehrlichere Variante und die, die am meisten
-überrascht. Nicht „im Mittel besser", sondern „in wie viel Prozent der Fahrten
-tatsächlich besser". Dieser Anteil liegt fast immer viel näher an 50 Prozent, als
-der Raum erwartet. Das ist keine Spielerei, es ist die Zahl, die eine einzelne
+Der Direktvergleich zweier Fahrten ist die ehrlichere Variante und die, die am
+meisten überrascht. Nicht „im Mittel besser“, sondern „in wie vielen von 100
+Vergleichen tatsächlich besser“. Dieser Anteil liegt fast immer viel näher an 50,
+als der Raum erwartet: beim Ergebnis der Bahn sind es 64 von 100. Das ist keine Spielerei, es ist die Zahl, die eine einzelne
 reisende Person betrifft. Sie kommt in Vertiefung B als CLES wieder.
 
 Übergang als Frage: wenn die unstandardisierte Zahl so viel nützlicher ist, warum
@@ -374,8 +376,8 @@ $$d = \frac{|M_1 - M_2|}{SD}$$
 
 ### Entdeckbarkeit
 
-Eine Ersparnis von 5 Minuten bei **SD = 2** ist ein klares Signal. Dieselben
-5 Minuten bei **SD = 20** verschwinden im Rauschen.
+Eine Ersparnis von 2 Minuten bei **SD = 2** ist ein klares Signal. Dieselben
+2 Minuten bei **SD = 8** gehen im Rauschen fast unter.
 
 d ist ein Signal-Rausch-Verhältnis.
 :::
@@ -385,8 +387,8 @@ d ist ein Signal-Rausch-Verhältnis.
 
 ### Vergleichbarkeit
 
-**Team Nord** misst auf einer 5-Punkt-Skala, **+0,5** Punkte.
-**Team Süd** misst auf einer 100-Punkt-Skala, **+10** Punkte.
+**Team Nord** misst auf einer Skala von 1 bis 5, **+0,3** Punkte.
+**Team Süd** misst auf einer Skala von 0 bis 100, **+6** Punkte.
 
 Verschiedene Skalen, identisches d. Erst das macht sie vergleichbar.
 :::
@@ -406,8 +408,8 @@ Einheit, und damit die Entscheidungsgrundlage.
 Zuerst die Formel entschärfen. Sie ist eine Division: Unterschied geteilt durch
 Streuung. Das laut sagen, es nimmt spürbar Druck aus dem Raum, und es ist wahr.
 
-Aspekt 1 als Signal-Rausch-Verhältnis erklären. Die 5 Minuten bleiben in beiden
-Fällen gleich, nur die Umgebung wird unruhiger. Deshalb sinkt d, obwohl der Effekt
+Aspekt 1 als Signal-Rausch-Verhältnis erklären, d = 1.00 gegen d = 0.25. Die
+2 Minuten bleiben in beiden Fällen gleich, nur die Umgebung wird unruhiger. Deshalb sinkt d, obwohl der Effekt
 konstant ist. Die Analogie, die gut funktioniert: dieselbe Ansage, einmal im
 leeren Bahnhof und einmal im Feierabendverkehr. Gleich laut gesprochen, nicht
 gleich gut zu hören.
@@ -417,8 +419,8 @@ Studien mit verschiedenen Skalen zusammenrechnen, und dafür brauchen sie eine
 gemeinsame Einheit. Team Nord und Team Süd haben identisches d und lassen sich
 deshalb überhaupt erst vergleichen.
 
-Direkt danach den Preis nennen, sonst bleibt d als Königsweg im Raum stehen. 0,5
-Punkte auf einer 5er-Skala und 10 Punkte auf einer 100er-Skala haben dasselbe d
+Direkt danach den Preis nennen, sonst bleibt d als Königsweg im Raum stehen. 0,3
+Punkte auf einer 5er-Skala und 6 Punkte auf einer 100er-Skala haben dasselbe d
 und möglicherweise völlig verschiedene praktische Bedeutung. Wer nur d berichtet,
 hat die Entscheidungsgrundlage weggerechnet. Deshalb immer beides.
 
@@ -513,7 +515,7 @@ Zwei Skalen, ein d.
 1. Stelle ein d ein, das dir plausibel erscheint. Lies ab, welche
    **Rohwert-Differenz** das bei Team Nord und bei Team Süd bedeutet.
 2. Wechsle auf „Entdeckbarkeit" und schiebe die **Streuung** hoch. Der Effekt
-   bleibt bei 5 Minuten. Was passiert mit d?
+   bleibt bei 2 Minuten. Was passiert mit d?
 3. **Formuliere zu zweit einen Ergebnissatz** für Team Süd, der beides enthält:
    Rohwert und d, plus eine Einordnung.
 4. Diskutiert: **Welche der beiden Zahlen würdet ihr dem Vorstand nennen?** Und
@@ -645,8 +647,8 @@ Die 40 Teams sind der Trick der Darstellung, und er ist es wert, erklärt zu
 werden: man sieht hier alle 40, auch die, die es in der Realität nie in ein
 Journal geschafft hätten. Diesen Blick hat in der echten Literatur niemand.
 
-Den wahren Effekt von 2,0 Minuten vorher gut sichtbar festhalten. Dann die
-Einreichungslücke aufziehen und beobachten, wie der Mittelwert der sichtbaren
+Den wahren Effekt von 2,0 Minuten vorher gut sichtbar festhalten. Dann den Regler
+„Nicht signifikante Studien in der Schublade“ aufziehen und beobachten, wie der Mittelwert der sichtbaren
 Studien wegwandert. Die Zahl dabei laut mitlesen, dieses Wegwandern ist die ganze
 Aussage der Folie.
 
