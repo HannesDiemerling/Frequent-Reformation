@@ -1,0 +1,13 @@
+{#
+  Einzige Anpassung am Material-Theme: Die Glossar-Daten aus mkdocs.yml
+  (extra.glossary) stehen als JSON in jeder Seite. docs/javascripts/extra.js
+  liest sie und baut daraus die Tooltips. So gibt es für Tooltips und
+  Glossar-Seite eine einzige Quelle, ohne zusätzliche Anfrage an einen Server.
+  type="application/json" wird vom Browser nicht ausgeführt.
+#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <script id="bp-glossary-data" type="application/json">{{ config.extra.glossary | tojson }}</script>
+{% endblock %}

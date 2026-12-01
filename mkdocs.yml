@@ -3,7 +3,7 @@ site_description: Workshops, Methoden und Wissen für eine bessere Forschungspra
 site_url: https://hannesdiemerling.github.io/Frequent-Reformation/
 site_author: HMU Health and Medical University Erfurt
 
-# Snippets (z. B. das Glossar) sind keine eigenen Seiten.
+# Snippets sind keine eigenen Seiten.
 exclude_docs: |
   _includes/
   _data/
@@ -16,6 +16,8 @@ not_in_nav: |
 
 theme:
   name: material
+  # overrides/main.html reicht die Glossar-Daten (extra.glossary) an die Tooltips weiter.
+  custom_dir: overrides
   language: de
   logo: assets/p_icon.png
   favicon: assets/p_icon.png
@@ -185,6 +187,8 @@ extra:
     hub_effektgroessen:  "https://hannesdiemerling.github.io/Frequent-Reformation/methoden/effektgroessen/"
     hub_stichproben:     "https://hannesdiemerling.github.io/Frequent-Reformation/methoden/stichproben/"
     hub_bayesian:        "https://hannesdiemerling.github.io/Frequent-Reformation/methoden/bayesian/"
+    # Glossar: einzelne Begriffe per Anker, z. B. .../glossar/#p-wert (ids in extra.glossary)
+    hub_glossar:         "https://hannesdiemerling.github.io/Frequent-Reformation/glossar/"
     hub_ressourcen:      "https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/"
     hub_tools:           "https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/tools/"
     hub_literatur:       "https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/literatur/"
@@ -406,6 +410,435 @@ extra:
         - { type: "chapter", workshop: "thinking",    chapter: 7, label: "Numerische Berechnung (MCMC)" }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
+  # ============================================================
+  # GLOSSAR: eine Quelle für die Tooltips im Fließtext UND für die
+  # Seite /glossar/. Nur HIER pflegen.
+  #   id     stabiler Anker der Glossar-Seite (…/glossar/#p-wert). Die
+  #          Workshops verlinken darauf: bestehende ids nicht ändern.
+  #   term   Grundform, so steht der Begriff im Glossar
+  #   forms  weitere Schreibweisen im Fließtext (Plural, Genitiv). Der
+  #          Tooltip-Scanner achtet auf Groß- und Kleinschreibung und auf
+  #          Wortgrenzen, jede Form braucht deshalb einen eigenen Eintrag.
+  #   auch   Synonyme: bekommen denselben Tooltip und stehen im Glossar
+  #          als "auch: …"
+  #   seite  optional, Hub-Seite mit mehr dazu (relativ zur Startseite)
+  #   text   ein bis zwei einfache Sätze, ohne Daumenregeln
+  # Weitergabe an die Tooltips: overrides/main.html schreibt die Liste als
+  # JSON in jede Seite, docs/javascripts/extra.js liest sie dort.
+  # ============================================================
+  glossary:
+    - id: alpha-fehler
+      term: "Alpha-Fehler"
+      text: "Typ-I-Fehler: fälschliche Ablehnung der Nullhypothese, obwohl sie wahr ist. Konventionell auf 5 % begrenzt."
+
+    - id: alternativhypothese
+      term: "Alternativhypothese"
+      text: "Die zu prüfende Hypothese, meist „es gibt einen Effekt“, in Abgrenzung zur Nullhypothese."
+
+    - id: anova
+      term: "ANOVA"
+      text: "Varianzanalyse: testet Mittelwerts-Unterschiede zwischen mehreren Gruppen, indem sie die Gesamtvarianz in erklärte und nicht erklärte Anteile zerlegt."
+
+    - id: asa
+      term: "ASA"
+      text: "American Statistical Association: Berufsverband; veröffentlichte 2016 das einflussreiche Statement zu p-Werten."
+
+    - id: basp
+      term: "BASP"
+      text: "Basic and Applied Social Psychology: Journal, das seit 2015 keine p-Werte mehr in Artikeln zulässt."
+
+    - id: bayes-faktor
+      term: "Bayes-Faktor"
+      forms: ["Bayes-Faktoren", "Bayes-Faktors"]
+      seite: "methoden/bayesian/"
+      text: "Verhältnis der Wahrscheinlichkeit der Daten unter zwei konkurrierenden Hypothesen. Er ist das bayesianische Maß für die Stärke der Evidenz."
+
+    - id: bayes-theorem
+      term: "Bayes-Theorem"
+      seite: "methoden/bayesian/"
+      text: "Mathematische Regel, mit der Vorwissen (Prior) und neue Daten (Likelihood) zur aktualisierten Überzeugung (Posterior) kombiniert werden."
+
+    - id: bayesianisch
+      term: "bayesianisch"
+      forms: ["Bayesianische", "bayesianische", "bayesianischer", "bayesianischen", "Bayesianischen", "Bayesianisch"]
+      text: "Bezogen auf den Bayesianismus: Wahrscheinlichkeit als aktualisierbare Überzeugung verstanden."
+
+    - id: bayesianismus
+      term: "Bayesianismus"
+      text: "Statistik-Schule, die Wahrscheinlichkeit als Grad der Überzeugung versteht, der durch Daten aktualisiert wird."
+
+    - id: beta-fehler
+      term: "Beta-Fehler"
+      text: "Typ-II-Fehler: fälschliche Beibehaltung der Nullhypothese, obwohl sie falsch ist."
+
+    - id: bfda
+      term: "BFDA"
+      text: "Bayes Factor Design Analysis: Methode zur Stichprobenplanung mit Ziel-Bayes-Faktor und Simulation."
+
+    - id: brms
+      term: "brms"
+      text: "R-Paket für bayesianische Regression auf Stan-Basis: Formel-Syntax wie lme4, deutlich flexibler."
+
+    - id: codebook
+      term: "Codebook"
+      text: "Dokument, das alle Variablen eines Datensatzes mit Bedeutung, Wertebereich und Kodierung beschreibt, Voraussetzung für Nachvollziehbarkeit und Reanalyse."
+
+    - id: cohens-d
+      term: "Cohen's d"
+      auch: ["Cohens d"]
+      seite: "methoden/effektgroessen/"
+      text: "Standardisierte Effektgröße für den Unterschied zweier Mittelwerte: Differenz geteilt durch die gepoolte Standardabweichung. Ob ein Wert viel oder wenig ist, zeigt erst der Vergleich mit ähnlichen Effekten im selben Feld."
+
+    - id: convenience-sample
+      term: "Convenience-Sample"
+      auch: ["Convenience-Stichprobe"]
+      text: "Anfallstichprobe: Teilnehmende werden nach Verfügbarkeit ausgewählt (z. B. Studierende einer Vorlesung). Selten repräsentativ für die Zielpopulation."
+
+    - id: drop-out
+      term: "Drop-out"
+      forms: ["Drop-outs", "Dropouts", "Dropout"]
+      text: "Vorzeitiges Ausscheiden von Studienteilnehmenden, kann die Stichprobe systematisch verzerren, wenn das Ausscheiden nicht zufällig geschieht."
+
+    - id: dsgvo
+      term: "DSGVO"
+      text: "EU-Datenschutz-Grundverordnung: regelt seit 2018 die Verarbeitung personenbezogener Daten in der Europäischen Union."
+
+    - id: effekt
+      term: "Effekt"
+      forms: ["Effekte", "Effekts", "Effekten"]
+      text: "Tatsächlich messbare Veränderung: ein Unterschied zwischen Gruppen oder ein Zusammenhang zwischen Variablen."
+
+    - id: effektgroesse
+      term: "Effektgröße"
+      forms: ["Effektgrößen"]
+      seite: "methoden/effektgroessen/"
+      text: "Maß dafür, wie groß ein Unterschied oder Zusammenhang tatsächlich ist. Es gibt sie unstandardisiert (in den Einheiten der Messung) und standardisiert (vergleichbar über Studien hinweg)."
+
+    - id: effektstaerke
+      term: "Effektstärke"
+      forms: ["Effektstärken"]
+      text: "Anderes Wort für Effektgröße: Maß dafür, wie groß ein Effekt tatsächlich ist."
+
+    - id: ess
+      term: "ESS"
+      text: "Effective Sample Size: Anzahl effektiv unabhängiger Stichproben aus einer MCMC-Kette. Niedrige Werte signalisieren autokorrelierte oder ineffiziente Inferenz."
+
+    - id: eta-quadrat
+      term: "η²"
+      auch: ["Eta-Quadrat"]
+      text: "Eta-Quadrat: Anteil der Gesamtvarianz, der durch einen Faktor in einer ANOVA aufgeklärt wird."
+
+    - id: evidenz
+      term: "Evidenz"
+      text: "Das, was Daten für oder gegen eine Hypothese aussagen. Im Bayes-Theorem heißt außerdem der Nenner P(D) Evidenz: die Wahrscheinlichkeit der Daten über alle betrachteten Hypothesen hinweg."
+
+    - id: faktenbox
+      term: "Faktenbox"
+      forms: ["Faktenboxen"]
+      text: "Standardisiertes, evidenzbasiertes Informationsformat, etabliert vom Harding-Zentrum für Risikokompetenz, das Nutzen und Schaden medizinischer Maßnahmen in absoluten Zahlen darstellt."
+
+    - id: falsch-negativ
+      term: "Falsch-negativ"
+      text: "Übersehen eines tatsächlichen Effekts. Auch: Beta-Fehler oder Typ-II-Fehler."
+
+    - id: falsch-positiv
+      term: "Falsch-positiv"
+      forms: ["falsch-positiv"]
+      text: "Fälschliche Annahme eines Effekts (Ablehnung der Nullhypothese), obwohl in Wahrheit kein Effekt existiert. Auch: Alpha-Fehler oder Typ-I-Fehler."
+
+    - id: frequentismus
+      term: "Frequentismus"
+      text: "Statistik-Schule, die Wahrscheinlichkeit als langfristige relative Häufigkeit über unendlich viele Wiederholungen interpretiert."
+
+    - id: frequentistisch
+      term: "frequentistisch"
+      forms: ["frequentistische", "frequentistischer", "frequentistischen"]
+      text: "Bezogen auf den Frequentismus: Wahrscheinlichkeit als langfristige Häufigkeit verstanden."
+
+    - id: glaubwuerdigkeitsintervall
+      term: "Glaubwürdigkeitsintervall"
+      forms: ["Glaubwürdigkeitsintervalle", "Glaubwürdigkeitsintervalls", "Glaubwürdigkeitsintervallen"]
+      auch: ["Credible Interval"]
+      text: "Bayesianisches Pendant zum Konfidenzintervall. Hier IST die Aussage „der wahre Wert liegt mit X % Wahrscheinlichkeit im Intervall“ korrekt."
+
+    - id: harking
+      term: "HARKing"
+      text: "„Hypothesizing After the Results are Known“: Hypothesen erst nach Sicht der Daten formulieren und sie als a-priori präsentieren."
+
+    - id: hdi
+      term: "HDI"
+      text: "Highest Density Interval: der schmalste Bereich der Posterior-Verteilung, der eine bestimmte Wahrscheinlichkeitsmasse (z. B. 95 %) enthält."
+
+    - id: hedges-g
+      term: "Hedges' g"
+      text: "Cohen's d mit Korrektur für kleine Stichproben, in Meta-Analysen oft bevorzugt."
+
+    - id: hierarchisches-modell
+      term: "Hierarchisches Modell"
+      forms: ["Hierarchische Modelle", "hierarchisches Modell", "hierarchische Modelle"]
+      text: "Statistisches Modell mit mehreren Ebenen (z. B. Lernende in Klassen). Erlaubt partielles Pooling: Schätzungen pro Gruppe profitieren von der Information aller Gruppen."
+
+    - id: inferenz
+      term: "Inferenz"
+      text: "Schluss von den Daten einer Stichprobe auf etwas Allgemeineres, etwa auf die Population oder auf eine Hypothese."
+
+    - id: inferenzstatistik
+      term: "Inferenzstatistik"
+      forms: ["inferenzstatistisch", "inferenzstatistische", "inferenzstatistischen", "inferenzstatistischer"]
+      text: "Teil der Statistik, der von einer Stichprobe auf die Population schließt und dabei angibt, wie unsicher dieser Schluss ist."
+
+    - id: jamovi
+      term: "Jamovi"
+      text: "Open-Source-Statistik-Plattform auf R-Basis, modular, mit GUI und Bayes-Modulen."
+
+    - id: jasp
+      term: "JASP"
+      text: "Open-Source-Statistiksoftware (Universität Amsterdam) mit erstklassiger Bayes-Implementierung und klassischer GUI."
+
+    - id: konfidenzintervall
+      term: "Konfidenzintervall"
+      forms: ["Konfidenzintervalle", "Konfidenzintervalls", "Konfidenzintervallen"]
+      text: "Wertebereich aus einer frequentistischen Schätzung. Er bedeutet NICHT „der wahre Wert liegt mit X % Wahrscheinlichkeit darin“. Das ist die häufige Fehlinterpretation."
+
+    - id: likelihood
+      term: "Likelihood"
+      text: "Wahrscheinlichkeit, die beobachteten Daten unter einer bestimmten Annahme (Parameterwert) zu sehen. Verbindet Daten und Hypothese."
+
+    - id: mcmc
+      term: "MCMC"
+      text: "Markov Chain Monte Carlo: numerischer Algorithmus, der die Posterior-Verteilung durch intelligentes Sampling approximiert, wenn analytische Lösungen nicht möglich sind."
+
+    - id: mcmc-konvergenz
+      term: "MCMC-Konvergenz"
+      text: "Zustand, in dem die MCMC-Ketten die Posterior-Verteilung stabil approximieren, geprüft mit R̂, ESS und Trace-Plots."
+
+    - id: meta-analyse
+      term: "Meta-Analyse"
+      forms: ["Meta-Analysen"]
+      text: "Statistische Synthese mehrerer Einzelstudien zu einem gemeinsamen Effektschätzer, quantifiziert Evidenz über Studien hinweg."
+
+    - id: missings
+      term: "Missings"
+      text: "Fehlende Werte in einem Datensatz, können je nach Mechanismus zu erheblichen Verzerrungen führen."
+
+    - id: nullhypothese
+      term: "Nullhypothese"
+      text: "Annahme „kein Effekt / kein Unterschied / kein Zusammenhang“, gegen die der Signifikanztest argumentiert."
+
+    - id: odds-ratio
+      term: "Odds Ratio"
+      text: "Quotenverhältnis: Standard-Effektmaß für 2×2-Tabellen, häufig in Medizin und Epidemiologie."
+
+    - id: omega-quadrat
+      term: "ω²"
+      text: "Omega-Quadrat: wenig verzerrte Variante von η² für ANOVA-Effekte."
+
+    - id: open-science
+      term: "Open Science"
+      text: "Bewegung für transparente, nachvollziehbare und offen geteilte Forschungspraxis (Daten, Code, Materialien, Preregistration)."
+
+    - id: osf
+      term: "OSF"
+      text: "Open Science Framework: Plattform für Preregistration, Datenarchivierung und offenes Forschungsmanagement."
+
+    - id: p-hacking
+      term: "p-Hacking"
+      seite: "methoden/p-werte/"
+      text: "Wiederholtes Variieren von Datenanalyse-Schritten mit dem Ziel, einen p-Wert unter 0.05 zu erreichen. Treibt die Falsch-positiv-Rate massiv nach oben."
+
+    - id: p-wert
+      term: "p-Wert"
+      forms: ["p-Werts", "p-Werte", "p-Werten"]
+      seite: "methoden/p-werte/"
+      text: "Wahrscheinlichkeit, ein mindestens so extremes Ergebnis wie das beobachtete zu sehen, wenn die Nullhypothese wahr wäre. Er sagt nichts darüber, wie wahrscheinlich die Hypothese selbst ist."
+
+    - id: pearsons-r
+      term: "Pearson's r"
+      text: "Korrelationskoeffizient: Stärke und Richtung eines linearen Zusammenhangs zweier Variablen, im Bereich [-1, 1]."
+
+    - id: pioniervorhaben
+      term: "Pioniervorhaben"
+      text: "Förderlinie der VolkswagenStiftung für transformative Grundlagenforschung mit Pilot-Charakter, adressiert ungelöste Probleme des Wissenschaftssystems."
+
+    - id: population
+      term: "Population"
+      forms: ["Populationen"]
+      auch: ["Grundgesamtheit", "Zielpopulation"]
+      text: "Alle Personen oder Einheiten, über die eine Studie etwas aussagen will. Untersucht wird meist nur eine Stichprobe daraus."
+
+    - id: posterior
+      term: "Posterior"
+      seite: "methoden/bayesian/"
+      text: "Aktualisierte Wahrscheinlichkeitsverteilung über einen Parameter NACH Berücksichtigung der beobachteten Daten. Sie ist das Hauptergebnis bayesianischer Analysen."
+
+    - id: posterior-predictive
+      term: "Posterior-Predictive"
+      text: "Bayesianische Vorhersageverteilung für neue, noch unbeobachtete Datenpunkte, berücksichtigt sowohl Parameterunsicherheit als auch natürliches Rauschen."
+
+    - id: power
+      term: "Power"
+      text: "Wahrscheinlichkeit, einen tatsächlich vorhandenen Effekt mit dem Test auch zu finden. Hängt von Effektgröße, Stichprobengröße und Alpha ab."
+
+    - id: power-analyse
+      term: "Power-Analyse"
+      text: "Berechnung der nötigen Stichprobengröße, um einen angenommenen Effekt mit gewünschter Wahrscheinlichkeit signifikant zu finden."
+
+    - id: praeregistrierung
+      term: "Präregistrierung"
+      forms: ["Präregistrierungen"]
+      auch: ["Preregistration"]
+      text: "Analyseplan, der vor der Datenerhebung festgelegt und öffentlich hinterlegt wird. Schützt vor p-Hacking und HARKing."
+
+    - id: praezision
+      term: "Präzision"
+      auch: ["Schätzgenauigkeit"]
+      seite: "methoden/stichproben/"
+      text: "Wie genau eine Schätzung ist. Je schmaler das Intervall um den Schätzwert, desto höher die Präzision."
+
+    - id: prior
+      term: "Prior"
+      forms: ["Priors"]
+      seite: "methoden/bayesian/"
+      text: "Wahrscheinlichkeitsverteilung, die deine Annahmen über einen Parameter VOR der Datenbeobachtung formalisiert."
+
+    - id: publikationsbias
+      term: "Publikationsbias"
+      auch: ["Publication Bias"]
+      seite: "methoden/p-werte/"
+      text: "Verzerrung der Literatur dadurch, dass signifikante Ergebnisse häufiger publiziert werden als nicht-signifikante. Folge: Effekte werden im Mittel überschätzt."
+
+    - id: punktschaetzer
+      term: "Punktschätzer"
+      forms: ["Punktschätzers", "Punktschätzern"]
+      text: "Ein einzelner Wert als beste Schätzung für eine unbekannte Größe, zum Beispiel der Mittelwert der Stichprobe für den Mittelwert der Population. Allein sagt er nichts über die Unsicherheit."
+
+    - id: pymc
+      term: "PyMC"
+      text: "Bibliothek für probabilistisches Programmieren in Python: saubere API mit ArviZ-Visualisierungen."
+
+    - id: qrp
+      term: "QRP"
+      forms: ["QRPs"]
+      text: "Questionable Research Practices: methodisch fragwürdige Vorgehensweisen wie p-Hacking, HARKing oder selektives Reporting."
+
+    - id: quarto
+      term: "Quarto"
+      text: "System für reproduzierbares wissenschaftliches Publizieren: Markdown + R/Python/Julia, Nachfolger von R Markdown."
+
+    - id: r-hat
+      term: "R̂"
+      text: "R-Hat: Konvergenz-Diagnostik für MCMC-Verfahren. Werte nahe 1.00 zeigen, dass mehrere Sampling-Ketten dieselbe Verteilung erreicht haben."
+
+    - id: rct
+      term: "RCT"
+      text: "Randomisierte kontrollierte Studie: Goldstandard für kausale Wirksamkeitsnachweise; Teilnehmende werden zufällig auf Interventions- und Kontrollgruppe verteilt."
+
+    - id: registered-report
+      term: "Registered Report"
+      forms: ["Registered Reports"]
+      text: "Publikationsformat, bei dem Studiendesign und Hypothesen vor Datenerhebung begutachtet und akzeptiert werden, unabhängig vom Ergebnis."
+
+    - id: replikation
+      term: "Replikation"
+      forms: ["Replikationen"]
+      text: "Unabhängige Wiederholung einer Studie zur Überprüfung der Befunde, entscheidend für die Verlässlichkeit wissenschaftlicher Erkenntnisse."
+
+    - id: replikationsstudie
+      term: "Replikationsstudie"
+      text: "Studie, die einen früheren Befund unter möglichst gleichen Bedingungen erneut prüft."
+
+    - id: repraesentativitaet
+      term: "Repräsentativität"
+      seite: "methoden/stichproben/"
+      text: "Eigenschaft einer Stichprobe, die Zielpopulation in den relevanten Merkmalen unverzerrt abzubilden."
+
+    - id: reproduzierbarkeit
+      term: "Reproduzierbarkeit"
+      text: "Ein Ergebnis ist reproduzierbar, wenn dieselben Daten mit derselben Auswertung wieder dasselbe Ergebnis liefern. Bestätigt sich ein Befund in einer neuen, unabhängigen Studie, spricht man genauer von Replizierbarkeit."
+
+    - id: reproduzierbarkeitskrise
+      term: "Reproduzierbarkeitskrise"
+      text: "Beobachtung, dass viele publizierte Befunde sich in Replikationsstudien nicht bestätigen, wesentlicher Treiber methodischer Reformen."
+
+    - id: risk-ratio
+      term: "Risk Ratio"
+      text: "Risikoverhältnis: relatives Risiko zwischen zwei Gruppen; intuitiver als Odds Ratio."
+
+    - id: rope
+      term: "ROPE"
+      text: "Region of Practical Equivalence: vorab festgelegter Wertebereich um null, innerhalb dessen ein Effekt als praktisch bedeutungslos gilt."
+
+    - id: self-selection
+      term: "Self-Selection"
+      text: "Selbstselektion: Personen entscheiden selbst, ob sie an einer Studie teilnehmen. Erzeugt systematische Verzerrungen, weil Motivation und Merkmale korrelieren."
+
+    - id: sensitivitaetsanalyse
+      term: "Sensitivitätsanalyse"
+      forms: ["Sensitivitätsanalysen"]
+      text: "Wiederholung der Analyse mit veränderten Annahmen, um zu prüfen, wie robust die Schlussfolgerung ist."
+
+    - id: shinylive
+      term: "Shinylive"
+      text: "Technologie, mit der Python-Anwendungen direkt im Browser laufen, keine Installation nötig."
+
+    - id: signifikanz
+      term: "Signifikanz"
+      text: "Aussage, dass ein Ergebnis unter der Nullhypothese unwahrscheinlich genug ist, um sie zu verwerfen. Sie sagt nichts über Effektgröße oder Bedeutsamkeit."
+
+    - id: signifikanztest
+      term: "Signifikanztest"
+      forms: ["Signifikanztests"]
+      text: "Klassisches Testverfahren, das prüft, ob ein Ergebnis unter Annahme der Nullhypothese „überraschend“ ist. Beantwortet nicht, ob ein Effekt real oder bedeutsam ist."
+
+    - id: smartrail
+      term: "SmartRail"
+      text: "Fiktives Pilot-System der Deutschen Bahn, das in den Workshops als durchgängiges Beispiel dient."
+
+    - id: stan
+      term: "Stan"
+      text: "Probabilistische Programmiersprache mit modernen MCMC-Samplern (HMC/NUTS): Standard für komplexe bayesianische Modelle."
+
+    - id: standardabweichung
+      term: "Standardabweichung"
+      forms: ["Standardabweichungen"]
+      text: "Maß dafür, wie stark die einzelnen Werte um ihren Mittelwert streuen."
+
+    - id: standardfehler
+      term: "Standardfehler"
+      text: "Maß dafür, wie stark eine Schätzung (zum Beispiel ein Mittelwert) von Stichprobe zu Stichprobe schwanken würde. Er wird kleiner, wenn die Stichprobe größer wird."
+
+    - id: stichprobe
+      term: "Stichprobe"
+      forms: ["Stichproben"]
+      text: "Der Teil einer Population, der in einer Studie tatsächlich untersucht wird."
+
+    - id: stichprobengroesse
+      term: "Stichprobengröße"
+      forms: ["Stichprobengrößen"]
+      seite: "methoden/stichproben/"
+      text: "Anzahl der Untersuchungseinheiten in einer Studie. Sie bestimmt, wie genau geschätzt werden kann."
+
+    - id: trace-plot
+      term: "Trace-Plot"
+      forms: ["Trace-Plots"]
+      text: "Verlaufs-Diagramm einer MCMC-Kette, zeigt, ob die Ketten sich gut durchmischen oder hängenbleiben."
+
+    - id: variational-inference
+      term: "Variational Inference"
+      text: "Approximative Bayes-Inferenz: ersetzt das Sampling durch Optimierung einer einfacheren Verteilung. Schneller als MCMC, aber weniger genau."
+
+    - id: weird
+      term: "WEIRD"
+      text: "Akronym für Western, Educated, Industrialized, Rich, Democratic: Stichproben, die in der psychologischen Forschung dominieren und nicht repräsentativ für die Weltbevölkerung sind."
+
+    - id: wurzelgesetz
+      term: "Wurzelgesetz"
+      text: "Die Genauigkeit einer Schätzung wächst nur mit der Wurzel der Stichprobengröße. Für die halbe Unsicherheit brauchst du also die vierfache Stichprobe."
+
+    - id: zpid
+      term: "ZPID"
+      text: "Leibniz-Institut für Psychologie (Trier): zentrale Open-Science-Infrastruktur für Psychologie im DACH-Raum."
+
   status:
     new: Neu hinzugefügt
     deprecated: In Überarbeitung
@@ -437,6 +870,7 @@ nav:
       - Effekte & Effektgrößen: methoden/effektgroessen.md
       - Stichproben & Präzision: methoden/stichproben.md
       - Bayesianische Datenanalyse: methoden/bayesian.md
+      - Glossar: glossar.md
   - Ressourcen:
       - Übersicht: ressourcen/index.md
       - Tools & Software: ressourcen/tools.md

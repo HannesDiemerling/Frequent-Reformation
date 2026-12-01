@@ -1120,6 +1120,62 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 @media (max-width: 480px) { .bp-formula { font-size: 1.05rem; } }
 
 /* =========================================================
+   GLOSSAR-SEITE (glossar.md)
+   Daten aus mkdocs.yml -> extra.glossary. Ohne JavaScript lesbar.
+   ========================================================= */
+
+.bp-glossary__letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1.5rem 0 0.5rem 0;
+}
+.md-typeset .bp-glossary__letters a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.2rem;
+  height: 2.2rem;
+  padding: 0 0.4rem;
+  border: 1px solid var(--bp-border);
+  border-radius: var(--bp-r-sm);
+  background: var(--bp-surface-strong);
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.25s var(--bp-ease), border-color 0.2s, color 0.2s;
+}
+.md-typeset .bp-glossary__letters a:hover {
+  transform: translateY(-2px);
+  border-color: var(--bp-teal);
+  color: var(--bp-teal);
+}
+.md-typeset .bp-glossary__letter { margin-top: 2.4rem; scroll-margin-top: 1rem; }
+.md-typeset .bp-glossary__list { margin: 0.8rem 0 0 0; }
+.bp-glossary__entry {
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 0.6rem;
+  border: 1px solid var(--bp-border);
+  border-left: 4px solid var(--bp-teal);
+  border-radius: var(--bp-r-sm);
+  background: var(--bp-surface-strong);
+  scroll-margin-top: 1rem;
+}
+.bp-glossary__entry:target {
+  border-color: var(--bp-coral);
+  box-shadow: var(--bp-shadow-md);
+}
+.md-typeset .bp-glossary__entry dt { font-weight: 700; font-size: 1.02rem; margin: 0; }
+.md-typeset .bp-glossary__entry dd { margin: 0.25rem 0 0 0; color: var(--md-default-fg-color--light); }
+.bp-glossary__auch {
+  margin-left: 0.4rem;
+  font-weight: 400;
+  font-size: 0.82rem;
+  color: var(--md-default-fg-color--light);
+}
+.bp-glossary__more { white-space: nowrap; font-weight: 600; }
+
+/* =========================================================
    SEPARATOR
    ========================================================= */
 

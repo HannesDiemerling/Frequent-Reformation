@@ -87,7 +87,12 @@ klassische Signifikanztest beantwortet keine davon vollständig.
   <a class="bp-pillar" href="../workshops/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ WORKSHOPS</div>
     <h3>Strukturiert lernen</h3>
-    <p>Drei Workshops mit interaktiven Beispielen. Im eigenen Tempo kostenfrei, geführte Variante in Planung.</p>
+    <p>Drei Workshops mit interaktiven Beispielen. Im eigenen Tempo kostenfrei, geführte Workshops in Planung.</p>
+  </a>
+  <a class="bp-pillar" href="../glossar/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="bp-pillar__num">→ GLOSSAR</div>
+    <h3>Begriffe nachschlagen</h3>
+    <p>Alle Fachbegriffe der Website und der Workshops, kurz und einfach erklärt.</p>
   </a>
 </div>
 
