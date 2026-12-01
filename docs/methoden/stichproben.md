@@ -70,6 +70,8 @@ schmaler wird als z. B. ± 0.15?"*
 - funktioniert auch ohne starke Vorannahmen über den Effekt,
 - lässt sich transparent kommunizieren.
 
+→ Mehr dazu in [Workshop {{ workshops.reliability.number }} · {{ workshops.reliability.title }}](../workshops/reliability.md), Kapitel 4 „{{ workshops.reliability.chapters[3].title }}“.
+
 ### Weg 3: Bayes-Faktor-Design (für Hypothesentests)
 
 Fragt: *„Wie viele Probanden brauche ich, damit der Bayes-Faktor mit hoher Wahrscheinlichkeit
@@ -79,7 +81,7 @@ Fragt: *„Wie viele Probanden brauche ich, damit der Bayes-Faktor mit hoher Wah
 - vermeidet Ressourcen-Verschwendung,
 - funktioniert symmetrisch für H₀ und H₁.
 
-→ Tiefere Behandlung in [Workshop 02 · Beyond Significance](../workshops/power.md).
+→ Ein Werkzeug dafür ist das R-Paket BFDA, siehe [Tools & Software](../ressourcen/tools.md).
 
 ## Simulation statt Faustregel
 

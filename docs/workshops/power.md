@@ -1,5 +1,5 @@
 ---
-title: Beyond Significance · Workshop 02
+title: Beyond Significance
 ---
 
 {% set w = workshops.power %}
@@ -100,16 +100,14 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 ## Verwandte Themen
 
 <div class="bp-pillars">
-  <a class="bp-pillar" href="../thinking/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ Workshop 01</div>
-    <h3>Denke Bayesianisch</h3>
-    <p>Bayesianische Intuition aufbauen.</p>
+  {% for key in ["power", "reliability", "thinking"] if key != w.key %}
+  {% set o = workshops[key] %}
+  <a class="bp-pillar" href="../{{ o.slug }}/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="bp-pillar__num">→ Workshop {{ o.number }}</div>
+    <h3>{{ o.title }}</h3>
+    <p>{{ o.subtitle }}{% if o.subtitle[-1] != "?" %}.{% endif %}</p>
   </a>
-  <a class="bp-pillar" href="../reliability/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ Workshop 03</div>
-    <h3>Repräsentativität &amp; Stichprobengröße</h3>
-    <p>Wie verlässlich verallgemeinert deine Studie?</p>
-  </a>
+  {% endfor %}
   <a class="bp-pillar" href="../../fragen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ FRAGEN</div>
     <h3>Themenzentrierter Einstieg</h3>
