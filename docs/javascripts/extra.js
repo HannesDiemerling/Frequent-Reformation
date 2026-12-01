@@ -271,7 +271,14 @@
     ".bp-pill",
     ".bp-bento__cell .icon",
     ".bp-question__icon", ".bp-question__chev",
-    ".bp-workshop__num", ".bp-workshop__eyebrow",
+    ".bp-question__text strong",          // Frage-Titel
+    ".bp-qlink__tag", ".bp-qlink__title", ".bp-qlink__meta",
+    ".bp-faq summary",                    // FAQ-Fragen sind Überschriften
+    ".tabbed-labels",                     // Beschriftungen der Inhalts-Tabs
+    "th",                                 // Tabellenköpfe
+    ".bp-partner", ".bp-person .role",
+    ".bp-formula",
+    ".bp-workshop__num", ".bp-workshop__eyebrow", ".bp-workshop__subtitle",
     ".bp-mode__head",
     ".bp-timeline__date",
     "h1, h2, h3, h4, h5, h6",

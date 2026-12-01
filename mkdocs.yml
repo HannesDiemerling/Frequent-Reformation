@@ -238,7 +238,7 @@ extra:
       slug: thinking
       title: "Denke Bayesianisch"
       subtitle: "Bayesianische Intuition aufbauen"
-      tagline: "Vom Wahrscheinlichkeitsbegriff bis zur Posterior-Verteilung. Schritt für Schritt, mit interaktiven Beispielen aus dem SmartRail-Szenario."
+      tagline: "Von der Frage, was Wahrscheinlichkeit bedeutet, bis zur Posterior-Verteilung. Schritt für Schritt, mit interaktiven Beispielen aus dem SmartRail-Szenario."
       number: "03"
       duration_self: "ca. 70 Minuten"   # Summe der Kapitelzeiten: 7 × 10 min
       duration_guided: "1 Tag (ca. 6 h)"

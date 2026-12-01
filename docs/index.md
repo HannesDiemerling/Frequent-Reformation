@@ -9,7 +9,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
   <div class="bp-hero__inner">
     <div>
       <span class="bp-hero__eyebrow"><span class="dot"></span> Workshops · Methoden · Werkzeuge</span>
-      <h1>Jenseits des <span class="grad">p-Werts</span>.<br>Besser forschen.</h1>
+      <h1>Jenseits des <span class="grad">p&#8209;Werts</span>.<br>Besser forschen.</h1>
       <p class="bp-hero__lead">
         Bessere Antworten als „signifikant oder nicht": Effektgrößen, repräsentative
         Stichproben und bayesianische Inferenz, verständlich erklärt und direkt im
