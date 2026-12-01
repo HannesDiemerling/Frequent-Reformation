@@ -285,9 +285,9 @@ Die Rechnung sagt: **deutlich unter 30 %.**
 Ein System mit vielen Fehlalarmen entwertet jeden einzelnen Alarm.
 :::
 
-**Warum:** von 1000 Fahrten haben 30 eine Störung, davon werden 28 erkannt. Von
-den 970 ohne Störung schlagen 78 falsch Alarm. Also 28 echte gegen 78 falsche
-Alarme.
+**Warum:** an 300 von 10.000 Betriebstagen gibt es eine Störung, 285 davon werden
+erkannt. An den 9.700 Tagen ohne Störung gibt es 776 Fehlalarme. Also 285 echte
+gegen 776 falsche Alarme.
 
 ::: notes
 Die Basisraten-Vernachlässigung ist der wirksamste Einzeleffekt, den man in einem
@@ -298,7 +298,7 @@ Ablauf, der am besten funktioniert: erst die drei Zahlen zeigen, dann den Raum
 schätzen lassen, per Handzeichen in Bändern (über 90, 50 bis 90, unter 50). Die
 Mehrheit landet zu hoch. Erst dann die Auflösung.
 
-Die 1000-Fahrten-Rechnung in absoluten Häufigkeiten ist entscheidend. In
+Die Rechnung mit 10.000 Betriebstagen in absoluten Häufigkeiten ist entscheidend. In
 Prozentangaben versteht sie fast niemand, in absoluten Zahlen fast jeder. Genau das
 ist das Prinzip der Faktenboxen des Harding-Zentrums, das im Projekt in Stufe 03
 aufgegriffen wird. Diesen Bezug kann man hier herstellen.
@@ -318,11 +318,12 @@ Drei Schieber, eine Intuition, die kippt.
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe}
-**Kapitel 2, drei Schieber: Basisrate, Erkennungsrate, Fehlalarmrate.**
+**Kapitel 2, alle drei Regler.**
 
 1. Stelle die Ausgangswerte ein: **3 %**, **95 %**, **8 %**. Notiere den Posterior.
-2. Verdopple die **Basisrate** auf 6 %. Wie ändert sich der Posterior?
-3. Setze die Basisrate zurück und halbiere stattdessen die **Fehlalarmrate** auf
+2. Verdopple die **Tage mit Störung** (Basisrate) auf 6 %. Wie ändert sich der
+   Posterior?
+3. Setze sie zurück und halbiere stattdessen die **Fehlalarmrate** auf
    4 %. Was ist stärker?
 4. **Welcher der drei Regler ist der wichtigste?** Und was heißt das für ein
    Screening auf eine seltene Erkrankung?
@@ -411,7 +412,7 @@ genauso plausibel wie eine um 2 Minuten. Auf einer Strecke, auf der es keine 30
 Minuten Verspätung gibt. Das ist keine Neutralität, das ist eine Behauptung, und
 zwar eine offensichtlich falsche.
 
-Der rote Bereich links der Null in der App eignet sich gut zum Zeigen: der Prior
+Die korallrote Fläche links der Null in der App eignet sich gut zum Zeigen: der Prior
 sagt auch etwas darüber, für wie plausibel wir es halten, dass SmartRail alles
 schlimmer macht. Beim flachen Prior ist das genauso plausibel wie eine
 Verbesserung. Auch das würde niemand unterschreiben, der das System kennt.
@@ -446,7 +447,7 @@ spezifische Hypothese wahr wäre?*
 | θ = 0 min | praktisch null |
 | θ = 3 min | gering |
 | θ = 6 min | **Maximum** |
-| θ = 12 min | gering |
+| θ = 12 min | praktisch null |
 :::
 
 ::: {}
@@ -536,8 +537,8 @@ Die bayesianische Antwort ist nicht wem, sondern wie viel. Der Posterior landet
 dazwischen, und wo genau, hängt daran, wie sicher der Prior formuliert war. Das ist
 keine Ausrede, das ist die Rechnung.
 
-In der App liegen drei Kurven übereinander: Prior grau, Likelihood rot, Posterior
-violett. Dieses Bild ist der Höhepunkt des Workshops. Hier Zeit lassen und nicht
+In der App liegen drei Kurven übereinander: Prior grau gepunktet, Likelihood
+türkis gestrichelt, Posterior dunkelblau durchgezogen. Dieses Bild ist der Höhepunkt des Workshops. Hier Zeit lassen und nicht
 weiterklicken, während man redet.
 
 Die drei Regeln zum Zusammenspiel wörtlich sagen, sie beantworten den
@@ -726,11 +727,11 @@ Wann gewinnen die Daten?
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe}
-**Kapitel 5, Schieber für Prior-Mittelwert und Prior-Streuung.**
+**Kapitel 5, Regler „Mitte“ und „Unsicherheit (SD)“ des Priors.**
 
 1. Setze den Prior auf **8 Minuten** mit großer Streuung. Wo liegt der Posterior?
-2. Verkleinere die Streuung schrittweise. Ab wann **gewinnt der Prior** gegen die
-   Daten?
+2. Verkleinere die Streuung schrittweise. Ab wann **zieht der Prior so stark** wie
+   die Daten?
 3. Setze einen bewusst **falschen** Prior, etwa 20 Minuten. Wie schmal muss er
    sein, damit der Posterior unsinnig wird?
 4. Formuliere einen Ergebnissatz mit **Glaubwürdigkeitsintervall**, so wie du ihn
@@ -752,9 +753,9 @@ Sensitivitätsanalyse ohne weitere Argumente. Das ist besser als jede Warnung vo
 mir.
 
 Schritt 4 einsammeln und laut vergleichen. Häufiger Fehler: die Leute schreiben
-wieder eine Signifikanzaussage. Dann gemeinsam umformulieren. Zielsatz etwa: "Die
-Reduktion beträgt 6,4 Minuten, 95 % HDI [4,1; 8,6]. Mit 96 % Wahrscheinlichkeit
-liegt sie über der Relevanzschwelle von 3 Minuten."
+wieder eine Signifikanzaussage. Dann gemeinsam umformulieren. Zielsatz etwa: „Die
+Reduktion beträgt 6,4 Minuten, 95 % HDI [4,6; 8,2]. Mit mehr als 99,9 %
+Wahrscheinlichkeit liegt sie über der Relevanzschwelle von 3 Minuten.“
 
 Dieser Satz ist das Endprodukt aller drei Workshops. Ihn ausdrücklich so benennen.
 :::
@@ -771,7 +772,7 @@ Kapitel 6 und 7, dann der Weg in die eigene Analyse.
 
 [Kapitel 6 · 10 min]{.bp-zeit}
 
-**Die Prognose für morgen.** Der Posterior sagt: θ liegt bei etwa **6 Minuten**.
+**Die Prognose für morgen.** Der Posterior sagt: θ liegt bei etwa **6,4 Minuten**.
 Aber was macht die **nächste einzelne Fahrt**?
 
 ::: {.bp-zwei}
@@ -818,9 +819,9 @@ Epistemisch ist die Unsicherheit über den Parameter, sie schrumpft mit jeder
 Beobachtung. Aleatorisch ist das Rauschen der Welt, es bleibt. Wer beides
 zusammenwirft, verspricht zu viel.
 
-In der App liegen zwei Kurven übereinander, Posterior violett und
-Posterior-Predictive orange. Die orange ist immer breiter, und dieses Bild reicht
-als Begründung. Zeigen, nicht erklären.
+In der App liegen zwei Kurven übereinander, der Posterior dunkelblau mit gefüllter
+Fläche und die Vorhersage für die einzelne Fahrt korallrot. Die korallrote ist
+immer breiter, und dieses Bild reicht als Begründung. Zeigen, nicht erklären.
 
 Die praktische Konsequenz ausdrücklich nennen, denn hier liegt der Nutzen: bei
 Prognosen für Einzelfälle, etwa dem Behandlungserfolg einer konkreten Person, ist
@@ -843,13 +844,13 @@ ist dieses Integral **nicht analytisch lösbar**.
 ::: {.bp-zwei}
 
 ::: {}
-**Der blinde Optimierer.** MCMC ist ein Verfahren, das die Verteilung abläuft,
-statt sie zu berechnen:
+**Spaziergang im Nebel.** MCMC ist ein Verfahren, das Stichproben aus dem
+Posterior zieht, statt ihn zu berechnen:
 
-- Start bei θ = 0, Vorschlag θ = 3, annehmen.
-- Immer wieder vorschlagen, meist bergauf annehmen.
-- Gelegentlich **bergab** gehen, um lokale Maxima zu verlassen.
-- Nach 10.000 Schritten ist die Verteilung abgebildet.
+- Start bei θ = 0, zufälliger Vorschlag in der Nähe.
+- Liegt der Vorschlag höher: immer hingehen.
+- Liegt er tiefer: nur manchmal **bergab** gehen, je tiefer, desto seltener.
+- Nach 5.000 Schritten bilden die besuchten Orte den Posterior ab.
 :::
 
 ::: {.bp-callout}
@@ -876,17 +877,21 @@ schwierig, sondern nicht lösbar. Deshalb blieb bayesianische Statistik über
 Jahrzehnte auf Lehrbuchbeispiele beschränkt, obwohl die Theorie aus dem 18.
 Jahrhundert stammt.
 
-Das Bild des blinden Wanderers trägt weit, also ausspielen: jemand läuft im Dunkeln
-über ein Gelände und will wissen, wie die Landschaft aussieht. Überblicken kann er
-sie nicht. Aber er kann sie ablaufen und mitschreiben, wo er gewesen ist. Nach
-10.000 Schritten hat er eine Karte.
+Das Bild vom Spaziergang im Nebel trägt weit, also ausspielen: jemand läuft im
+dichten Nebel über einen Hügel und will wissen, wie er aussieht. Überblicken kann
+er ihn nicht. Aber er kann ihn ablaufen und mitschreiben, wo er gewesen ist. Wo es
+hoch ist, hält er sich lange auf, wo es tief ist, selten. Nach 5.000 Schritten
+sind seine Notizen eine Stichprobe aus dem Posterior.
 
 Der Punkt mit dem gelegentlichen Bergabgehen ist der wichtigste und wird gern
-übersprungen. Ohne ihn bliebe die Kette im ersten lokalen Maximum hängen und würde
-eine falsche Karte liefern, die vollständig aussieht.
+übersprungen. Ohne ihn bliebe der Spaziergang am Gipfel stehen: man wüsste den
+plausibelsten Wert, aber nichts über die Unsicherheit. MCMC sucht nicht das
+Maximum, es bildet die ganze Kurve mit ihrer Breite ab.
 
-In der App gibt es Trace-Plot und Histogramm. Der Trace-Plot ist die Diagnostik,
-auf die es ankommt: eine gesunde Kette sieht aus wie Rauschen um einen Wert, eine
+In der App gibt es den Weg der ersten 100 Schritte, also den Trace-Plot, und das
+Histogramm der besuchten Orte mit der exakten Kurve aus Kapitel 5. Kurze
+waagerechte Stücke im Weg sind abgelehnte Vorschläge und normal. Der Trace-Plot
+ist die Diagnostik, auf die es ankommt: eine gesunde Kette sieht aus wie Rauschen um einen Wert, eine
 kranke sieht aus wie ein Trend oder wie Stufen. Beides einmal zeigen, das Auge
 lernt das schnell.
 
