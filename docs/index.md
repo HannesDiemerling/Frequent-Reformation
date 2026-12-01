@@ -140,7 +140,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
       <p class="bp-card__desc">{{ w.tagline }}</p>
       <div class="bp-card__meta">
         <span>📂 {{ w.chapters_count }} Kapitel</span>
-        <span>⏱ {{ w.duration_self }} im eigenen Tempo</span>
+        <span>⏱ {{ w.duration_self }}</span>
       </div>
     </a>
     {% endfor %}

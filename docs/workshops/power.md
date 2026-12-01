@@ -10,8 +10,7 @@ title: Beyond Significance
 
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
   <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-  <span>· {{ w.level }}</span>
-  <span>· Eigenes Tempo: {{ w.duration_self }}</span>
+  <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
   <span>· Geführt: {{ w.duration_guided }}</span>
 </div>
 
@@ -60,7 +59,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
       <h3 class="bp-card__title">{{ ch.title }}</h3>
       <p class="bp-card__desc">Theorie + interaktives Beispiel im Browser.</p>
       <div class="bp-card__meta">
-        <span>⏱ {{ ch.time }}</span><span>🎚 {{ ch.level }}</span>
+        <span>⏱ {{ ch.time }}</span>
       </div>
     </a>
     {% endfor %}
@@ -69,7 +68,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 
 ## Was du danach kannst
 
-- [x] Den **p-Wert** sauber lesen und sieben verbreitete Fehlannahmen vermeiden.
+- [x] Den **p-Wert** sauber lesen und binäres Denken vermeiden.
 - [x] Erkennen, wann Signifikanz vor allem **Stichprobengröße** widerspiegelt.
 - [x] Effekte in **unstandardisierter** und **standardisierter** Form berichten.
 - [x] Praktische Bedeutsamkeit von „statistisch signifikant" abgrenzen.

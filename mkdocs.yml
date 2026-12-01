@@ -83,9 +83,9 @@ extra_javascript:
   - javascripts/extra.js
 
 # ============================================================
-# ZENTRALE DATEN — werden via mkdocs-macros-plugin in alle
+# ZENTRALE DATEN: werden via mkdocs-macros-plugin in alle
 # Markdown-Seiten als Variablen zur Verfügung gestellt.
-# Nur HIER bearbeiten — alle Pages konsumieren diese Werte.
+# Nur HIER bearbeiten, alle Pages konsumieren diese Werte.
 # ============================================================
 extra:
   generator: false
@@ -101,7 +101,7 @@ extra:
     subject: "Anfrage Beyond p-values"
 
   # ============================================================
-  # EXTERNE LINKS — alle ausgehenden URLs zentral hier pflegen.
+  # EXTERNE LINKS: alle ausgehenden URLs zentral hier pflegen.
   # In Seiten verwenden: {{ links.jasp }}, {{ links.osf }} etc.
   # ============================================================
   links:
@@ -217,8 +217,12 @@ extra:
       title: "Denke Bayesianisch"
       note: "Workshop 03"
 
-  # Drei Workshops als GitHub-Pages-Sites (Quarto). Self-paced
-  # Bedienung direkt im Browser; geführt = Buchung über Kontakt.
+  # Drei Workshops als GitHub-Pages-Sites (Quarto), im eigenen Tempo direkt
+  # im Browser. Geführte Workshops sind in Planung, nicht buchbar.
+  # Quelle für Kapiteltitel und Kapitelzeiten sind die Workshop-Repos
+  # (Kopfzeile "Zeit: … min" jeder chapN.qmd). duration_self ist die Summe
+  # der Kapitelzeiten und wird bei jeder Änderung dort nachgezogen.
+  # Schwierigkeitsgrade gibt es bewusst nicht mehr.
   workshops:
 
     thinking:
@@ -228,8 +232,7 @@ extra:
       subtitle: "Bayesianische Intuition aufbauen"
       tagline: "Vom Wahrscheinlichkeitsbegriff bis zur Posterior-Verteilung. Schritt für Schritt, mit interaktiven Beispielen aus dem SmartRail-Szenario."
       number: "03"
-      level: "Einstieg & Fortgeschritten"
-      duration_self: "ca. 2 h"
+      duration_self: "ca. 70 Minuten"   # Summe der Kapitelzeiten: 7 × 10 min
       duration_guided: "1 Tag (ca. 6 h)"
       chapters_count: 7
       eyebrow: "Workshop 03 · Vertiefung"
@@ -240,13 +243,13 @@ extra:
       goal_guided: "Wir führen gemeinsam durch die Inhalte, beantworten Fragen live und passen Tempo und Tiefe an deine Gruppe an."
       audience: "Forschende, Studierende und alle, die bayesianisch denken lernen wollen."
       chapters:
-        - { num: 1, title: "Wahrscheinlichkeitsbegriffe",  time: "15 min", level: "Einfach",   file: "chap1.html" }
-        - { num: 2, title: "Das Bayes-Theorem",            time: "15 min", level: "Einfach",   file: "chap2.html" }
-        - { num: 3, title: "Der Prior",                    time: "15 min", level: "Einfach",   file: "chap3.html" }
-        - { num: 4, title: "Die Likelihood",               time: "15 min", level: "Einsteiger", file: "chap4.html" }
-        - { num: 5, title: "Der Posterior",                time: "15 min", level: "Einsteiger", file: "chap5.html" }
-        - { num: 6, title: "Vorhersagen",                  time: "15 min", level: "Einfach",   file: "chap6.html" }
-        - { num: 7, title: "Numerische Berechnung (MCMC)", time: "15 min", level: "Einsteiger", file: "chap7.html" }
+        - { num: 1, title: "Wahrscheinlichkeitsbegriffe",  time: "10 min", file: "chap1.html" }
+        - { num: 2, title: "Das Bayes-Theorem",            time: "10 min", file: "chap2.html" }
+        - { num: 3, title: "Der Prior",                    time: "10 min", file: "chap3.html" }
+        - { num: 4, title: "Die Likelihood",               time: "10 min", file: "chap4.html" }
+        - { num: 5, title: "Der Posterior",                time: "10 min", file: "chap5.html" }
+        - { num: 6, title: "Vorhersagen",                  time: "10 min", file: "chap6.html" }
+        - { num: 7, title: "Numerische Berechnung",        time: "10 min", file: "chap7.html" }
 
     power:
       key: power
@@ -255,8 +258,7 @@ extra:
       subtitle: "Effekte verstehen statt p-Werte ablesen"
       tagline: "Warum der p-Wert nichts über Bedeutsamkeit aussagt, und wie du Effektgrößen, Praxisrelevanz und Publikationsbias greifbar machst."
       number: "01"
-      level: "Einstieg & Fortgeschritten"
-      duration_self: "ca. 2 h"
+      duration_self: "ca. 95 Minuten"   # Summe der Kapitelzeiten: 5 × 15 + 20 min
       duration_guided: "1 Tag (ca. 5 h)"
       chapters_count: 6
       eyebrow: "Workshop 01 · Grundlagen"
@@ -267,12 +269,12 @@ extra:
       goal_guided: "Wir gehen die Inhalte gemeinsam durch, diskutieren Beispiele aus eurem Kontext und übersetzen die Methoden in eure Berichts-Praxis."
       audience: "Forschende und Lehrende, die p-Werte kritisch lesen und Effektgrößen souverän berichten wollen."
       chapters:
-        - { num: 1, title: "Fehlinterpretationen und binäres Denken", time: "15 min", level: "Einsteiger", file: "chap1.html" }
-        - { num: 2, title: "p-Wert und Stichprobengröße",             time: "15 min", level: "Einsteiger", file: "chap2.html" }
-        - { num: 3, title: "Unstandardisierte Effekte",               time: "15 min", level: "Einsteiger", file: "chap3.html" }
-        - { num: 4, title: "Standardisierte Effektgrößen",            time: "15 min", level: "Einsteiger", file: "chap4.html" }
-        - { num: 5, title: "Praktische Bedeutsamkeit",                time: "15 min", level: "Einsteiger", file: "chap5.html" }
-        - { num: 6, title: "Publikationsbias",                        time: "15 min", level: "Einsteiger", file: "chap6.html" }
+        - { num: 1, title: "Fehlinterpretationen und binäres Denken", time: "15 min", file: "chap1.html" }
+        - { num: 2, title: "p-Wert und Stichprobengröße",             time: "15 min", file: "chap2.html" }
+        - { num: 3, title: "Unstandardisierte Effekte",               time: "15 min", file: "chap3.html" }
+        - { num: 4, title: "Standardisierte Effektgrößen",            time: "20 min", file: "chap4.html" }
+        - { num: 5, title: "Praktische Bedeutsamkeit",                time: "15 min", file: "chap5.html" }
+        - { num: 6, title: "Publikationsbias",                        time: "15 min", file: "chap6.html" }
 
     reliability:
       key: reliability
@@ -281,8 +283,7 @@ extra:
       subtitle: "Wie verlässlich verallgemeinert deine Studie?"
       tagline: "Von der Stichprobe zur Population: Verzerrung, p-Hacking, Schätzgenauigkeit und Unsicherheit, anschaulich am SmartRail-Szenario."
       number: "02"
-      level: "Einstieg & Fortgeschritten"
-      duration_self: "ca. 1.5 h"
+      duration_self: "ca. 75 Minuten"   # Summe der Kapitelzeiten: 5 × 15 min
       duration_guided: "1 Tag (ca. 5 h)"
       chapters_count: 5
       eyebrow: "Workshop 02 · Methodik"
@@ -293,13 +294,13 @@ extra:
       goal_guided: "Wir nehmen euch durch die Inhalte mit und übersetzen jede Methode auf eure konkreten Studien-Designs."
       audience: "Studienplanende, Forschende und alle, die Entscheidungen zur Stichprobengröße fundiert treffen wollen."
       chapters:
-        - { num: 1, title: "Von der Stichprobe zur Population",          time: "15 min", level: "Einsteiger", file: "chap1.html" }
-        - { num: 2, title: "Verzerrung durch Dropouts und Missings",     time: "15 min", level: "Einsteiger", file: "chap2.html" }
-        - { num: 3, title: "p-Hacking und falsch-positive Ergebnisse",   time: "15 min", level: "Einsteiger", file: "chap3.html" }
-        - { num: 4, title: "Schätzgenauigkeit und tolerierbarer Fehler", time: "15 min", level: "Einsteiger", file: "chap4.html" }
-        - { num: 5, title: "Unsicherheit quantifizieren",                time: "15 min", level: "Einsteiger", file: "chap5.html" }
+        - { num: 1, title: "Von der Stichprobe zur Population",          time: "15 min", file: "chap1.html" }
+        - { num: 2, title: "Verzerrung durch Dropouts und Missings",     time: "15 min", file: "chap2.html" }
+        - { num: 3, title: "p-Hacking und falsch-positive Ergebnisse",   time: "15 min", file: "chap3.html" }
+        - { num: 4, title: "Schätzgenauigkeit und tolerierbarer Fehler", time: "15 min", file: "chap4.html" }
+        - { num: 5, title: "Unsicherheit quantifizieren",                time: "15 min", file: "chap5.html" }
 
-  # Themenfeld "Fragen" — typische Nutzerfragen, jeweils mit
+  # Themenfeld "Fragen": typische Nutzerfragen, jeweils mit
   # Verweisen auf konkrete Kapitel + Methoden-Seiten.
   questions:
     - key: q-pwert

@@ -23,7 +23,7 @@ mit Quellenangabe in Lehre und Schulung verwendet werden.
 ::: {.bp-liste}
 
 [**Jenseits des p-Werts. Besser forschen.**](ueber/){.bp-titel}
-[ca. 30 Minuten · für Kolloquien, Tagungen, Auftaktveranstaltungen]{.bp-meta}
+[ca. 45 Minuten · für Kolloquien, Tagungen, Auftaktveranstaltungen]{.bp-meta}
 Das Problem, die drei Antworten, das Projekt und das Angebot. Mit zwei
 Mitmach-Runden und einer Live-Demo.
 

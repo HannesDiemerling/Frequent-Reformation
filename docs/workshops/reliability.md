@@ -10,8 +10,7 @@ title: Repräsentativität & Stichprobengröße
 
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
   <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-  <span>· {{ w.level }}</span>
-  <span>· Eigenes Tempo: {{ w.duration_self }}</span>
+  <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
   <span>· Geführt: {{ w.duration_guided }}</span>
 </div>
 
@@ -60,7 +59,7 @@ Wurzelgesetz und das ehrliche Quantifizieren von Unsicherheit, wieder am SmartRa
       <h3 class="bp-card__title">{{ ch.title }}</h3>
       <p class="bp-card__desc">Theorie + interaktives Beispiel im Browser.</p>
       <div class="bp-card__meta">
-        <span>⏱ {{ ch.time }}</span><span>🎚 {{ ch.level }}</span>
+        <span>⏱ {{ ch.time }}</span>
       </div>
     </a>
     {% endfor %}

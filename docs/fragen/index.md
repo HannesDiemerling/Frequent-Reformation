@@ -41,7 +41,7 @@ hide:
             <a class="bp-qlink bp-qlink--chapter" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
               <span class="bp-qlink__tag">{{ ws.title }} · Kapitel {{ ch.num }}</span>
               <span class="bp-qlink__title">{{ l.label }}</span>
-              <span class="bp-qlink__meta">⏱ {{ ch.time }} · {{ ch.level }} · ↗ extern</span>
+              <span class="bp-qlink__meta">⏱ {{ ch.time }} · ↗ extern</span>
             </a>
           {% elif l.type == "method" %}
             <a class="bp-qlink bp-qlink--method" href="../{{ l.path }}">

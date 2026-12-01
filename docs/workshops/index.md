@@ -61,7 +61,7 @@ die über das Selbstlern-Material hinausgehen. Alles unter
     <div class="bp-pillar__num">→ FOLIEN</div>
     <h3>Alle Foliensätze ansehen</h3>
     <p>
-      Überblicks-Vortrag (ca. 30 min und ca. 15 min) sowie drei Workshop-Vorträge mit
+      Überblicks-Vortrag ({{ folien[0].note }} und {{ folien[1].note }}) sowie drei Workshop-Vorträge mit
       Ablaufplan, Übungen und Sprechernotizen.
     </p>
   </a>
@@ -98,8 +98,7 @@ die über das Selbstlern-Material hinausgehen. Alles unter
 
     <div class="bp-workshop__meta">
       <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-      <span>· {{ w.level }}</span>
-      <span>· Eigenes Tempo: {{ w.duration_self }}</span>
+      <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
       <span>· Geführt: {{ w.duration_guided }}</span>
     </div>
 

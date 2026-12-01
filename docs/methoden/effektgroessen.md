@@ -169,7 +169,7 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
         <span class="bp-card__tag">{{ ws.title }}</span>
         <h3 class="bp-card__title">{{ ch.title }}</h3>
         <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
-        <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span><span>🎚 {{ ch.level }}</span></div>
+        <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span></div>
       </a>
     {% endfor %}
   </div>
