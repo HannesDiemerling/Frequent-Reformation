@@ -19,7 +19,7 @@ title: Repräsentativität & Stichprobengröße
   <div class="bp-mode bp-mode--self">
     <div class="bp-mode__head">
       <span class="bp-pill bp-pill--live">Im eigenen Tempo</span>
-      <strong>kostenfrei · jederzeit</strong>
+      <strong>kostenfrei</strong>
     </div>
     <p>{{ w.goal_self }}</p>
     <a class="bp-btn bp-btn--primary" href="{{ w.base }}/" target="_blank" rel="noopener">
@@ -27,12 +27,12 @@ title: Repräsentativität & Stichprobengröße
     </a>
   </div>
 
-  <div class="bp-mode bp-mode--guided" id="booking">
+  <div class="bp-mode bp-mode--guided">
     <div class="bp-mode__head">
       <span class="bp-pill bp-pill--soon">In Planung</span>
       <strong>noch nicht buchbar</strong>
     </div>
-    <p>{{ w.goal_guided }} Geführte Workshops bieten wir derzeit noch nicht an, das Format ist in Vorbereitung.</p>
+    <p>{{ w.goal_guided }} Dieses Format ist in Planung.</p>
   </div>
 
 </div>
@@ -74,7 +74,7 @@ Wurzelgesetz und das ehrliche Quantifizieren von Unsicherheit, wieder am SmartRa
 - [x] Stichprobenpläne nach dem **Wurzelgesetz** und mit Simulationen erstellen.
 - [x] Unsicherheit ehrlich kommunizieren, über das binäre „signifikant" hinaus.
 
-## Format & Termine
+## Format
 
 | Aspekt      | Im eigenen Tempo                  | Geführt (in Planung)                   |
 |-------------|-----------------------------------|----------------------------------------|
@@ -90,10 +90,22 @@ Wurzelgesetz und das ehrliche Quantifizieren von Unsicherheit, wieder am SmartRa
 - **Quellcode &amp; Issues:** [{{ w.repo }}]({{ w.repo }})
 - **Foliensatz für Vortragende:** [Vortrag zu diesem Workshop]({{ links.hub_folien }}{{ w.key }}/), ca. 2 Stunden, mit Ablaufplan und Sprechernotizen
 
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">In Vorbereitung</span>
-  <h3>Sample-Size-Explorer (interaktiv)</h3>
-  <p>Wir bauen ein kleines Web-Tool, mit dem du für gängige Designs Präzisions- und Power-Pläne erkunden und gegen Simulationen abgleichen kannst.</p>
+### Passendes Werkzeug
+
+Für die eigene Studienplanung gibt es einen Rechner, der zu Kapitel 4 passt:
+
+<div class="bp-carousel">
+  <div class="bp-carousel__track">
+    <a class="bp-card" href="{{ links.stichprobenrechner }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">Werkzeug · im Browser</span>
+      <h3 class="bp-card__title">Mindeststichproben-Rechner</h3>
+      <p class="bp-card__desc">
+        Wie groß muss deine Stichprobe sein, damit du einen Kennwert so genau schätzt, wie du
+        es brauchst? Der Rechner plant die Stichprobengröße über die gewünschte Präzision.
+      </p>
+      <div class="bp-card__meta"><span>kostenfrei</span><span>↗ extern</span></div>
+    </a>
+  </div>
 </div>
 
 ## Verwandte Themen

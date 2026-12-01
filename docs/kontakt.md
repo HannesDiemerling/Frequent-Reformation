@@ -39,14 +39,14 @@ umgehen, steht in der [Datenschutzerklärung](rechtliches/datenschutz.md).
   </details>
   <details>
     <summary>Sind eure Materialien offen verfügbar?</summary>
-    <p>Ja. Folien, Datensätze und Beispiel-Code werden unter Creative-Commons-Lizenz veröffentlicht. Aufzeichnungen folgen sukzessive über das ZPID.</p>
+    <p>Ja. Die Inhalte dieser Website und die Foliensätze stehen unter CC BY 4.0, der Quellcode der Workshops liegt offen auf GitHub. Aufzeichnungen sind geplant.</p>
   </details>
   <details>
     <summary>Beratung zu eigenen Studien?</summary>
-    <p>Wir bieten <em>keine</em> Auftragsstatistik-Beratung, wir vermitteln aber Werkzeuge und schulen Personen, die eigene Studien sauber bayesianisch auswerten möchten.</p>
+    <p>Wir bieten <em>keine</em> Beratung zu einzelnen Studien. Die Workshops und Werkzeuge helfen dir aber, deine Studien selbst sauber auszuwerten.</p>
   </details>
   <details>
     <summary>Presse-Anfragen?</summary>
-    <p>Sehr gerne, bitte über die E-Mail oben. Wir antworten meist innerhalb eines Werktags.</p>
+    <p>Sehr gerne, bitte über die E-Mail oben.</p>
   </details>
 </div>

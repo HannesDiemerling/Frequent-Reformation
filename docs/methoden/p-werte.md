@@ -165,5 +165,5 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
 
 → Vollständige Liste in den [Ressourcen](../ressourcen/literatur.md).
 
-!!! tip "Tieferer Einstieg"
-    Der ausführliche Antragstext zum Pioniervorhaben steht im internen Bereich zur Verfügung. Bei Interesse [Kontakt](../kontakt.md) aufnehmen.
+!!! tip "Mehr zum Vorhaben"
+    Hintergrund und Ziele des Projekts stehen unter [Mission](../ueber/index.md). Bei Fragen zum Projektantrag nimm gern [Kontakt](../kontakt.md) auf.

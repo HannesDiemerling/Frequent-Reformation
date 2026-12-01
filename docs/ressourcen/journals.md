@@ -126,8 +126,9 @@ die Methodenreform einen relevanten Beitrag leisten.
   </div>
 </div>
 
-Im Rahmen des Projekts laden wir die großen deutschsprachigen Verlage zur Zusammenarbeit ein,
-um **Richtlinien für das Publizieren ohne p-Wert** zu entwickeln. Vorgesehen sind initial:
+Geplant ist, die großen deutschsprachigen Verlage zur Zusammenarbeit einzuladen, um
+**Richtlinien für das Publizieren ohne p-Wert** zu entwickeln. Angefragt ist bisher noch
+niemand. Vorgesehen sind zunächst:
 
 <div class="bp-partners">
   <div class="bp-partner">Hogrefe<small>geplant</small></div>
@@ -143,7 +144,7 @@ Geplante Outputs:
 - **Fortbildungen** für Redaktionen
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Im Entstehen</span>
-  <h3>Verlags-Roadmap</h3>
-  <p>Sobald konkrete Kooperationen unterschrieben sind, dokumentieren wir hier den Fortschritt, von Pilotartikeln bis zur dauerhaften Richtlinien-Anpassung.</p>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
+  <h3>Fortschritt der Verlagskooperationen</h3>
+  <p>Geplant ist, hier den Stand der Kooperationen zu dokumentieren, von Pilotartikeln bis zu angepassten Richtlinien.</p>
 </div>

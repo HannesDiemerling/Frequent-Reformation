@@ -19,7 +19,7 @@ title: Denke Bayesianisch
   <div class="bp-mode bp-mode--self">
     <div class="bp-mode__head">
       <span class="bp-pill bp-pill--live">Im eigenen Tempo</span>
-      <strong>kostenfrei · jederzeit</strong>
+      <strong>kostenfrei</strong>
     </div>
     <p>{{ w.goal_self }}</p>
     <a class="bp-btn bp-btn--primary" href="{{ w.base }}/" target="_blank" rel="noopener">
@@ -27,12 +27,12 @@ title: Denke Bayesianisch
     </a>
   </div>
 
-  <div class="bp-mode bp-mode--guided" id="booking">
+  <div class="bp-mode bp-mode--guided">
     <div class="bp-mode__head">
       <span class="bp-pill bp-pill--soon">In Planung</span>
       <strong>noch nicht buchbar</strong>
     </div>
-    <p>{{ w.goal_guided }} Geführte Workshops bieten wir derzeit noch nicht an, das Format ist in Vorbereitung.</p>
+    <p>{{ w.goal_guided }} Dieses Format ist in Planung.</p>
   </div>
 
 </div>
@@ -77,7 +77,7 @@ korrekt interpretierst und warum MCMC die Brücke von Theorie zur praktischen An
 - [x] Posterior-Predictive-Verteilungen für **Vorhersagen** nutzen.
 - [x] Die Rolle von **MCMC** verstehen, wenn analytische Lösungen versagen.
 
-## Format & Termine
+## Format
 
 | Aspekt      | Im eigenen Tempo                  | Geführt (in Planung)                   |
 |-------------|-----------------------------------|----------------------------------------|
@@ -94,9 +94,9 @@ korrekt interpretierst und warum MCMC die Brücke von Theorie zur praktischen An
 - **Foliensatz für Vortragende:** [Vortrag zu diesem Workshop]({{ links.hub_folien }}{{ w.key }}/), ca. 2 Stunden, mit Ablaufplan und Sprechernotizen
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">In Vorbereitung</span>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
   <h3>Aufzeichnungen &amp; Übungs-PDFs</h3>
-  <p>Wir bereiten zusätzlich kuratierte Aufzeichnungen, ein Quiz und Druck-Versionen für die Lehre vor. Veröffentlichung erfolgt sukzessive über das ZPID.</p>
+  <p>Geplant sind Aufzeichnungen, ein Quiz und Druckversionen für die Lehre.</p>
 </div>
 
 ## Verwandte Themen

@@ -37,7 +37,7 @@ hide:
     <p>
       Geplant: Wir kommen zu euch, online oder vor Ort, beantworten Fragen live und übersetzen
       die Inhalte auf eure Forschung. Dieses Format für Institute, Lehrstühle und Praxispartner
-      bereiten wir gerade vor.
+      ist in Planung.
     </p>
   </div>
 
@@ -120,7 +120,7 @@ die über das Selbstlern-Material hinausgehen. Alles unter
           <span class="bp-pill bp-pill--soon">In Planung</span>
           <strong>noch nicht buchbar</strong>
         </div>
-        <p>{{ w.goal_guided }} Dieses Format bereiten wir gerade vor.</p>
+        <p>{{ w.goal_guided }} Dieses Format ist in Planung.</p>
       </div>
 
     </div>
@@ -161,11 +161,11 @@ die über das Selbstlern-Material hinausgehen. Alles unter
   </details>
   <details>
     <summary>Erhalte ich ein Zertifikat?</summary>
-    <p>Für die geführten Workshops ist eine Teilnahmebescheinigung vorgesehen, sobald sie starten. Für ECTS-Anrechnung bitte mit deiner Hochschule abstimmen.</p>
+    <p>Für die Workshops im eigenen Tempo gibt es kein Zertifikat. Für die geführten Workshops ist eine Teilnahmebescheinigung geplant. Eine ECTS-Anrechnung klärst du mit deiner Hochschule.</p>
   </details>
   <details>
     <summary>In welcher Sprache sind die Workshops?</summary>
-    <p>Aktuell auf Deutsch. Eine englische Version ist in Arbeit.</p>
+    <p>Auf Deutsch. Eine englische Version ist geplant.</p>
   </details>
   <details>
     <summary>Kann ich die Inhalte wiederverwenden?</summary>

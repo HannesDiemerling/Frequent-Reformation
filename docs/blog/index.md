@@ -6,13 +6,13 @@ hide:
 
 # Blog & News
 
-Hier erscheinen kurze Beiträge zu Methoden, Tools, Workshop-Berichten und aktuellen Debatten
-rund um die Methodenwende, sobald das Projekt offiziell startet.
+Für diese Seite sind kurze Beiträge zu Methoden, Werkzeugen und aktuellen Debatten rund um
+die Methodenwende geplant.
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Bald</span>
-  <h3>Der Blog wird mit Förderbeginn aktiv</h3>
-  <p>Geplant sind monatlich ein bis zwei substanzielle Beiträge: konkrete Anwendungsbeispiele, Methodendebatten, Konferenz-Berichte und Hinweise auf neue Open-Source-Werkzeuge. Aktuell ist diese Seite ein Platzhalter: die ersten Artikel sind bereits in Vorbereitung.</p>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
+  <h3>Beiträge zu Methoden und Praxis</h3>
+  <p>Geplant sind Beiträge mit konkreten Anwendungsbeispielen, Methodendebatten, Konferenzberichten und Hinweisen auf neue Open-Source-Werkzeuge.</p>
 </div>
 
 ## Geplante Themen-Reihen
@@ -61,7 +61,7 @@ rund um die Methodenwende, sobald das Projekt offiziell startet.
         Erfahrungsberichte aus Kooperationen mit Verlagen und Editorials: was läuft gut,
         wo gibt es Reibung?
       </p>
-      <div class="bp-card__meta"><span class="bp-pill bp-pill--draft">Idee</span></div>
+      <div class="bp-card__meta"><span class="bp-pill bp-pill--soon">Geplant</span></div>
     </div>
 
   </div>
@@ -69,6 +69,6 @@ rund um die Methodenwende, sobald das Projekt offiziell startet.
 
 ## Kontakt
 
-Bis der Blog aktiv ist, erreichst du uns bei Fragen am besten direkt per E-Mail.
+Bei Fragen erreichst du uns direkt per E-Mail.
 
 [E-Mail an {{ contact.name }}](mailto:{{ contact.email }}){ .bp-btn .bp-btn--primary }

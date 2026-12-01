@@ -212,9 +212,9 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
 </div>
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">In Arbeit</span>
-  <h3>Interaktive Bayes-Demos</h3>
-  <p>Wir bauen kleine, im Browser laufende Visualisierungen für Prior + Likelihood = Posterior, sequenzielles Updating und Bayes-Faktor-Skala. Geplant für Q3 2026.</p>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
+  <h3>Weitere Bayes-Demos</h3>
+  <p>Geplant sind kleine Visualisierungen im Browser: wie aus Prior und Likelihood der Posterior entsteht, wie sich Überzeugungen schrittweise aktualisieren und wie man einen Bayes-Faktor liest.</p>
 </div>
 
 ## Schlüsselliteratur

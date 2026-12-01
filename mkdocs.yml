@@ -8,6 +8,12 @@ exclude_docs: |
   _includes/
   _data/
 
+# Der Blog hat noch keine Beiträge und steht deshalb nicht in der Navigation.
+# Die Seite bleibt im Repo und unter /blog/ erreichbar. Sobald es Beiträge
+# gibt: Eintrag hier streichen und unter nav wieder aufnehmen.
+not_in_nav: |
+  blog/index.md
+
 theme:
   name: material
   language: de
@@ -443,7 +449,6 @@ nav:
       - Team: ueber/team.md
       - Partner & Förderer: ueber/partner.md
       - Methodik & Dokumentation: ueber/methodik.md
-  - Blog: blog/index.md
   - Kontakt: kontakt.md
   - Rechtliches:
       - Impressum: rechtliches/impressum.md

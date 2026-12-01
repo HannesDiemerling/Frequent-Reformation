@@ -209,6 +209,28 @@ empfohlene Software ist **kostenlos und quelloffen**.
   </div>
 </div>
 
+<div class="bp-section-head">
+  <div>
+    <span class="bp-section-head__eyebrow">Studienplanung · im Browser</span>
+    <h2>Stichprobe planen</h2>
+    <p class="bp-section-head__lead">Ohne Installation: Stichprobengröße über die gewünschte Präzision bestimmen.</p>
+  </div>
+</div>
+
+<div class="bp-carousel">
+  <div class="bp-carousel__track">
+    <a class="bp-card" href="{{ links.stichprobenrechner }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">Werkzeug · im Browser</span>
+      <h3 class="bp-card__title">Mindeststichproben-Rechner</h3>
+      <p class="bp-card__desc">
+        Wie groß muss deine Stichprobe sein, damit du einen Kennwert so genau schätzt, wie du
+        es brauchst? Der Rechner plant die Stichprobengröße über die gewünschte Präzision.
+      </p>
+      <div class="bp-card__meta"><span>kostenfrei</span><span>↗ extern</span></div>
+    </a>
+  </div>
+</div>
+
 ## Welches Tool wann? Cheatsheet
 
 | Situation                                              | Empfehlung                |
@@ -218,13 +240,14 @@ empfohlene Software ist **kostenlos und quelloffen**.
 | Hierarchisches Modell ohne langen Code                 | **brms**                  |
 | Bayes-Faktor für Standard-Tests in R                   | **BayesFactor**           |
 | Studienplanung (BF-Design, Sequenz)                    | **BFDA**                  |
+| Stichprobengröße über die gewünschte Präzision planen  | **Mindeststichproben-Rechner** |
 | Postprocessing & Reporting in R                        | **bayestestR**            |
 | Eigenes komplexes Modell                               | **Stan**, **PyMC**        |
 | Python-Stack / GPU                                     | **PyMC** oder **NumPyro** |
 | Reproduzierbares Reporting                             | **Quarto**                |
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">In Arbeit</span>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
   <h3>Vergleichende Tutorials</h3>
-  <p>Wir bauen pro Tool eine kompakte 5-Minuten-Einführung mit identischem Beispieldatensatz, damit du Workflows direkt vergleichen kannst.</p>
+  <p>Geplant ist je Tool eine kurze Einführung mit demselben Beispieldatensatz, damit du die Arbeitsweisen direkt vergleichen kannst.</p>
 </div>

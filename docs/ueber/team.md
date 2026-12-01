@@ -35,7 +35,7 @@ getragen.
 <div class="bp-soon">
   <span class="bp-pill bp-pill--soon">Geplant</span>
   <h3>Train-the-Trainer-Netzwerk</h3>
-  <p>Ein geplantes Element des Vorhabens: über ein Train-the-Trainer-Programm soll ein Netzwerk von Lehrenden entstehen, die die Inhalte langfristig in ihre eigenen Veranstaltungen tragen. Hier erscheint später die offene Liste teilnehmender Lehrender.</p>
+  <p>Geplant ist ein Netzwerk von Lehrenden, die die Inhalte über ein Train-the-Trainer-Programm in ihre eigenen Veranstaltungen tragen. Die Liste der teilnehmenden Lehrenden erscheint dann hier.</p>
 </div>
 
 ## Mitwirken

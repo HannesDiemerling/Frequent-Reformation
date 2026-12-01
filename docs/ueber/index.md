@@ -17,44 +17,47 @@ wird allerdings von der Mehrheit der Forschenden in zentralen Punkten **systemat
 interpretiert** (Haller & Krauss, 2002; Schäfer, 2023).
 
 Die Konsequenzen sind weitreichend: Publikationsbias, Reproduzierbarkeitskrise, p-Hacking,
-falsche Therapie-Entscheidungen und ein in der Literatur bis zu **zwölffach erhöhter
-Falsch-positiv-Anteil** (Simmons et al., 2011).
+falsche Therapie-Entscheidungen und eine bis zu **zwölffach erhöhte Falsch-positiv-Rate**,
+wenn fragwürdige Forschungspraktiken zusammenkommen (Simmons et al., 2011).
 
 Bessere Alternativen existieren seit Jahrzehnten. Sie sind technisch ausgereift, didaktisch
 gut beschrieben und in moderner Software niederschwellig verfügbar. **Was fehlt, ist die
 flächendeckende Anwendung.**
 
-## Was wir tun
+## Was wir tun und vorhaben
 
 <div class="bp-bento">
 
   <a class="bp-bento__cell x3 tone-teal" href="../workshops/">
     <span class="icon">▶</span>
     <h3>Aufklärung & Training</h3>
-    <p>Workshops, Train-the-Trainer und eine Summer School, für Forschende, Lehrende und Anwendende.</p>
+    <p>Workshops im eigenen Tempo für Forschende, Lehrende und Anwendende. Geplant sind geführte Workshops, ein Train-the-Trainer-Programm und eine Summer School.</p>
   </a>
 
   <a class="bp-bento__cell x3 tone-coral" href="../ressourcen/journals/">
     <span class="icon">📰</span>
     <h3>Strukturelle Reform</h3>
-    <p>Kooperationen mit Verlagen und Redaktionen für Richtlinien jenseits des p-Werts.</p>
+    <p>Geplant sind Kooperationen mit Verlagen und Redaktionen für Richtlinien jenseits des p-Werts.</p>
   </a>
 
   <a class="bp-bento__cell x3" href="../ressourcen/">
     <span class="icon">📚</span>
     <h3>Öffentlichkeitsarbeit</h3>
-    <p>Fact-Sheets und Aufklärungs-Materialien für Praxis und Gesellschaft.</p>
+    <p>Geplant sind Fact-Sheets und Aufklärungsmaterialien für Praxis und Gesellschaft.</p>
   </a>
 
   <a class="bp-bento__cell x3" href="partner/">
     <span class="icon">🌐</span>
     <h3>Netzwerke</h3>
-    <p>Kooperation mit Hochschulen, Kliniken, Krankenkassen, Verlagen und Fachgesellschaften.</p>
+    <p>Geplant sind Kooperationen mit Hochschulen, Kliniken, Krankenkassen, Verlagen und Fachgesellschaften.</p>
   </a>
 
 </div>
 
 ## Wirkungslogik
+
+Die vier Stufen beschreiben den Plan des Vorhabens. Umgesetzt sind bisher die Workshops im
+eigenen Tempo und die offenen Materialien dieser Website.
 
 <div class="bp-timeline">
   <div class="bp-timeline__item">

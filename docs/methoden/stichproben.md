@@ -135,10 +135,22 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
   </div>
 </div>
 
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">In Arbeit</span>
-  <h3>Web-Tool: Sample Size Explorer</h3>
-  <p>Wir bauen ein interaktives Tool, mit dem du für gängige Designs (Mittelwertvergleich, Korrelation, lineares Modell) Präzisions- und Bayes-Faktor-basierte Stichprobenpläne erkunden kannst, inklusive Sensitivität und Visualisierung.</p>
+## Werkzeug: Stichprobe über die Präzision planen
+
+Für Weg 2 gibt es einen Rechner, der direkt im Browser läuft:
+
+<div class="bp-carousel">
+  <div class="bp-carousel__track">
+    <a class="bp-card" href="{{ links.stichprobenrechner }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">Werkzeug · im Browser</span>
+      <h3 class="bp-card__title">Mindeststichproben-Rechner</h3>
+      <p class="bp-card__desc">
+        Wie groß muss deine Stichprobe sein, damit du einen Kennwert so genau schätzt, wie du
+        es brauchst? Der Rechner plant die Stichprobengröße über die gewünschte Präzision.
+      </p>
+      <div class="bp-card__meta"><span>kostenfrei</span><span>↗ extern</span></div>
+    </a>
+  </div>
 </div>
 
 ## Schlüsselliteratur

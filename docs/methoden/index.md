@@ -91,7 +91,7 @@ klassische Signifikanztest beantwortet keine davon vollständig.
   </a>
 </div>
 
-!!! quote "Aus dem Vollantrag"
+!!! quote "Aus dem Projektantrag"
     *„Das übergeordnete Ziel ist, zu zeigen und zu erklären, dass der Signifikanztest für die
     Beurteilung der Evidenz von Forschungsergebnissen ungeeignet ist und dass wesentlich
     bessere Alternativen zur Verfügung stehen."*

@@ -149,7 +149,7 @@ nicht auf eine erschöpfende Bibliographie.
 </div>
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Erweitert</span>
-  <h3>Annotierte Reading-Lists pro Zielgruppe</h3>
-  <p>Wir kuratieren spezifische Lese-Pfade für Studierende, Lehrende, Redaktionen und die Praxis, jeweils mit Begründung und Reihenfolge. Erscheinen sukzessive.</p>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
+  <h3>Lesepfade je Zielgruppe</h3>
+  <p>Geplant sind Lesepfade für Studierende, Lehrende, Redaktionen und die Praxis, jeweils mit Begründung und Reihenfolge.</p>
 </div>

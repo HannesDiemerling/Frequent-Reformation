@@ -109,7 +109,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 | **TeaP · Tagung experimentell arbeitender Psychologen** | DACH-Konferenz, Methoden-Sektionen           | jährlich |
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Im Aufbau</span>
-  <h3>Eigene Aufzeichnungs-Reihe</h3>
-  <p>Aus den Workshops und Train-the-Trainer-Sessions entsteht eine fortlaufende Video-Reihe. Geplante Veröffentlichung über das Leibniz-Institut für Psychologie (ZPID).</p>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
+  <h3>Eigene Aufzeichnungen</h3>
+  <p>Geplant ist eine Video-Reihe mit Aufzeichnungen aus den Workshops.</p>
 </div>

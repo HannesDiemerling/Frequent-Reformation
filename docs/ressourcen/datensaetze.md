@@ -4,16 +4,12 @@ title: Datensätze für Lehre & Übung
 
 # Datensätze für Lehre & Übung
 
-Realistische, gut dokumentierte Datensätze für eigene bayesianische Analysen, Lehre und
-Workshops. Alle Datensätze sind **kostenlos und offen lizenziert**.
+Gut dokumentierte Datensätze für eigene Analysen, Lehre und Workshops. Vier externe Quellen
+empfehlen wir schon jetzt. Eigene Übungsdatensätze sind geplant.
 
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Im Aufbau</span>
-  <h3>Diese Sammlung wächst</h3>
-  <p>Wir kuratieren eine Reihe von Datensätzen, die zu unseren Workshops passen, mit Begleit-Notebooks und Musterlösungen für JASP, Jamovi und R/brms. Erste Sets erscheinen im Verlauf der Förderphase.</p>
-</div>
+## Empfohlene externe Quellen
 
-## Bereits empfehlbar · externe Quellen
+Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
 
 <div class="bp-carousel">
   <div class="bp-carousel__track">
@@ -61,25 +57,31 @@ Workshops. Alle Datensätze sind **kostenlos und offen lizenziert**.
   </div>
 </div>
 
-## Geplant · kuratierte Eigenproduktion
+## Geplant · eigene Übungsdatensätze
+
+<div class="bp-soon">
+  <span class="bp-pill bp-pill--soon">Geplant</span>
+  <h3>Übungsdatensätze zu den Workshops</h3>
+  <p>Geplant sind Datensätze, die zu unseren Workshops passen, mit Begleitmaterial und Musterlösungen für JASP, Jamovi und R/brms.</p>
+</div>
 
 | Set                                       | Disziplin            | Anwendung                             | Status                            |
 |-------------------------------------------|----------------------|---------------------------------------|-----------------------------------|
-| Stimmung & Schlafqualität (n ≈ 240)       | Klinische Psych.     | Bayes-t-Test, Effektgrößen            | <span class="bp-pill bp-pill--soon">In Aufbau</span> |
-| Lerneffekt einer Online-Intervention      | Pädagogische Psych.  | Bayes-ANOVA, hierarchisches Modell    | <span class="bp-pill bp-pill--soon">In Aufbau</span> |
+| Stimmung & Schlafqualität                 | Klinische Psych.     | Bayes-t-Test, Effektgrößen            | <span class="bp-pill bp-pill--draft">Geplant</span>  |
+| Lerneffekt einer Online-Intervention      | Pädagogische Psych.  | Bayes-ANOVA, hierarchisches Modell    | <span class="bp-pill bp-pill--draft">Geplant</span>  |
 | Reaktionszeiten Stroop                    | Kognitive Psych.     | Bayes-Regression, Mixed Models        | <span class="bp-pill bp-pill--draft">Geplant</span>  |
 | Patient-Reported Outcomes nach RCT        | Medizin              | Bayes-Meta-Analyse mit `brms`         | <span class="bp-pill bp-pill--draft">Geplant</span>  |
 | Schul-Mehrebenen-Daten (Schüler in Klassen) | Bildungsforschung    | Hierarchische Modelle, Pooling        | <span class="bp-pill bp-pill--draft">Geplant</span>  |
 
-Alle eigenen Datensätze werden inklusive **Codebook**, **Datenschutzhinweis** und **Worked
-Example** veröffentlicht. Lizenz: **CC BY 4.0**.
+Die eigenen Datensätze sollen mit **Codebook**, **Datenschutzhinweis** und einem
+durchgerechneten Beispiel erscheinen, unter der Lizenz **CC BY 4.0**.
 
 ## Lizenz und Nutzung
 
-Du darfst die kuratierten Datensätze für Lehre, Forschung und Schulung nutzen. Bitte zitiere
-das Projekt mit:
+Sobald eigene Datensätze erschienen sind, darfst du sie für Lehre, Forschung und Schulung
+nutzen. Zitiere das Projekt dann so:
 
 > Diemerling, H. (Jahr). *Beyond p-values: Übungsdatensatz „[Titel]"*.
 > Verfügbar unter: {{ links.hub_datensaetze }} Lizenz: CC BY 4.0.
 
-[Datensatz vorschlagen / einreichen](../kontakt.md){ .bp-btn .bp-btn--primary }
+[Datensatz vorschlagen](../kontakt.md){ .bp-btn .bp-btn--primary }

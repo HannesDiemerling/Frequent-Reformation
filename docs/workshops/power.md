@@ -19,7 +19,7 @@ title: Beyond Significance
   <div class="bp-mode bp-mode--self">
     <div class="bp-mode__head">
       <span class="bp-pill bp-pill--live">Im eigenen Tempo</span>
-      <strong>kostenfrei · jederzeit</strong>
+      <strong>kostenfrei</strong>
     </div>
     <p>{{ w.goal_self }}</p>
     <a class="bp-btn bp-btn--primary" href="{{ w.base }}/" target="_blank" rel="noopener">
@@ -27,12 +27,12 @@ title: Beyond Significance
     </a>
   </div>
 
-  <div class="bp-mode bp-mode--guided" id="booking">
+  <div class="bp-mode bp-mode--guided">
     <div class="bp-mode__head">
       <span class="bp-pill bp-pill--soon">In Planung</span>
       <strong>noch nicht buchbar</strong>
     </div>
-    <p>{{ w.goal_guided }} Geführte Workshops bieten wir derzeit noch nicht an, das Format ist in Vorbereitung.</p>
+    <p>{{ w.goal_guided }} Dieses Format ist in Planung.</p>
   </div>
 
 </div>
@@ -74,7 +74,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 - [x] Praktische Bedeutsamkeit von „statistisch signifikant" abgrenzen.
 - [x] **Publikationsbias** verstehen und seine Folgen für Reviews einschätzen.
 
-## Format & Termine
+## Format
 
 | Aspekt      | Im eigenen Tempo                  | Geführt (in Planung)                   |
 |-------------|-----------------------------------|----------------------------------------|
@@ -91,9 +91,9 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 - **Foliensatz für Vortragende:** [Vortrag zu diesem Workshop]({{ links.hub_folien }}{{ w.key }}/), ca. 2 Stunden, mit Ablaufplan und Sprechernotizen
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">In Vorbereitung</span>
+  <span class="bp-pill bp-pill--soon">Geplant</span>
   <h3>Cheatsheets &amp; Reporting-Templates</h3>
-  <p>Wir entwickeln druckbare Cheatsheets zu Effektgrößen sowie Vorlagen für sauberes Reporting in Manuskripten und Präsentationen.</p>
+  <p>Geplant sind druckbare Cheatsheets zu Effektgrößen und Vorlagen für sauberes Berichten in Manuskripten und Präsentationen.</p>
 </div>
 
 ## Verwandte Themen

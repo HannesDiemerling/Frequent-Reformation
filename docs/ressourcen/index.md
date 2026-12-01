@@ -41,7 +41,7 @@ selbst nutzen oder mit gutem Gewissen weiterempfehlen.
     <span class="icon">📦</span>
     <div>
       <h3>Datensätze für Lehre & Übung</h3>
-      <p>Realistische, kommentierte Datensätze aus Psychologie, Medizin und Pädagogik, bereit für JASP, Jamovi und R.</p>
+      <p>Empfohlene Quellen für offene Datensätze. Eigene Übungsdatensätze sind geplant.</p>
     </div>
   </a>
 
@@ -55,8 +55,8 @@ selbst nutzen oder mit gutem Gewissen weiterempfehlen.
 * Moderne Software wie **JASP** und **Jamovi** macht diese Analysen niederschwellig verfügbar. → [Mehr](tools.md)
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Vorschlag einreichen</span>
+  <span class="bp-pill bp-pill--live">Mitmachen</span>
   <h3>Du kennst eine Ressource, die hier fehlen sollte?</h3>
-  <p>Wir kuratieren laufend nach. Schick uns deinen Vorschlag, Buch, Paper, Tool oder Talk, und wir prüfen ihn für die nächste Aktualisierung.</p>
+  <p>Schick uns deinen Vorschlag: Buch, Paper, Tool oder Talk. Wir prüfen ihn für die nächste Aktualisierung.</p>
   <a class="bp-btn bp-btn--primary" href="../kontakt/" style="margin-top: 1rem;">Vorschlag senden</a>
 </div>

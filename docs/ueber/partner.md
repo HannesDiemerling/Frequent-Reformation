@@ -57,7 +57,7 @@ ist noch nichts angefragt, alle genannten Partner sind **geplant**.
 </div>
 
 <div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Wir suchen</span>
+  <span class="bp-pill bp-pill--live">Mitmachen</span>
   <h3>Werde Partner</h3>
   <p>Unsere Türen sind offen für Hochschulen, Forschungseinrichtungen, Fachverlage, Kliniken, Krankenkassen, Fachgesellschaften und einzelne Forschende, die die Methodenwende aktiv mittragen wollen. Schreib uns kurz, woran du interessiert bist.</p>
   <a class="bp-btn bp-btn--primary" href="../../kontakt/" style="margin-top: 1rem;">Kontakt aufnehmen</a>

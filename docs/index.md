@@ -145,16 +145,15 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
     </a>
     {% endfor %}
 
-    <a class="bp-card" href="workshops/">
-      <span class="bp-card__num">04</span>
-      <span class="bp-card__tag">Train-the-Trainer</span>
+    <a class="bp-card" href="ueber/team/">
+      <span class="bp-card__tag">Für Lehrende</span>
       <h3 class="bp-card__title">Train-the-Trainer-Programm</h3>
       <p class="bp-card__desc">
-        Bringe die Methodenwende an deine Hochschule oder Klinik. Mit Zertifizierung,
-        fertigem Curriculum und allen nötigen Materialien.
+        Geplant ist ein Programm für Lehrende, die die Methodenwende an ihre Hochschule
+        oder Klinik tragen wollen, mit Curriculum und Materialien.
       </p>
       <div class="bp-card__meta">
-        <span>👥 Lehrende</span><span class="bp-pill bp-pill--soon">In Planung</span>
+        <span>👥 Lehrende</span><span class="bp-pill bp-pill--soon">Geplant</span>
       </div>
     </a>
 
