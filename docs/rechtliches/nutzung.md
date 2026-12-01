@@ -46,7 +46,7 @@ den Projektbeteiligten verantwortet. Näheres unter
 Wenn du Inhalte in wissenschaftlichen Arbeiten oder in der Lehre verwendest:
 
 > Diemerling, H. (2026). *Beyond p-values: Workshops und Methoden für eine bessere
-> Forschungspraxis.* https://hannesdiemerling.github.io/Frequent-Reformation/
+> Forschungspraxis.* {{ links.hub }}
 
 ## Lizenz
 

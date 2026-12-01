@@ -71,7 +71,7 @@ die über das Selbstlern-Material hinausgehen. Alles unter
 <div class="bp-section-head">
   <div>
     <span class="bp-section-head__eyebrow">Inhalte</span>
-    <h2>Wähle deinen Workshop</h2>
+    <h2 id="waehle-deinen-workshop">Wähle deinen Workshop</h2>
     <p class="bp-section-head__lead">
       Jeder Workshop steht für sich. Wenn du neu einsteigst, empfehlen wir die gezeigte
       Reihenfolge.

@@ -88,7 +88,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
     <p>Bayes-Analysen mit JASP, Jamovi, brms und PyMC: von Klick-GUI bis Code.</p>
   </a>
 
-  <a class="bp-bento__cell x3 tone-sand">
+  <a class="bp-bento__cell x3 tone-sand" href="methoden/p-werte/">
     <span class="icon">✦</span>
     <div>
       <span class="quote">„The earth is round (p &lt; .05)."</span>

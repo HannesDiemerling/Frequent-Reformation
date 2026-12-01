@@ -4,7 +4,7 @@ title: Videos & Talks
 
 # Videos & Talks
 
-Vorlesungen, Konferenzbeiträge und Podcasts, alles kostenlos, ohne Lehrbuch-Pflicht.
+Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
 ## Vorlesungsreihen · komplett
 
@@ -21,12 +21,12 @@ Vorlesungen, Konferenzbeiträge und Podcasts, alles kostenlos, ohne Lehrbuch-Pfl
       <div class="bp-card__meta"><span>🎥 ~30 h</span><span>EN</span><span>2023</span></div>
     </a>
 
-    <a class="bp-card" href="{{ links.bayes_yt }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Workshop</span>
-      <h3 class="bp-card__title">JASP-Tutorials</h3>
+    <a class="bp-card" href="{{ links.jasp_yt }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">Tutorials</span>
+      <h3 class="bp-card__title">JASP Statistics · YouTube-Kanal</h3>
       <p class="bp-card__desc">
-        Eric-Jan Wagenmakers' Team aus Amsterdam. Kurze Tutorials für jede Bayes-Funktion
-        in JASP, ideal als Begleitung zu eigenen Analysen.
+        Der offizielle Kanal des JASP-Teams. Kurze Anleitungen zu den Analysen in JASP,
+        ideal als Begleitung zu eigenen Auswertungen.
       </p>
       <div class="bp-card__meta"><span>🎥 Modular</span><span>EN</span></div>
     </a>
@@ -43,36 +43,27 @@ Vorlesungen, Konferenzbeiträge und Podcasts, alles kostenlos, ohne Lehrbuch-Pfl
   </div>
 </div>
 
-## Einzelne Talks · Klassiker & Highlights
+## Kurse und Talks · zum Vertiefen
 
 <div class="bp-carousel">
   <div class="bp-carousel__track">
 
-    <a class="bp-card" href="{{ links.bayes_preview }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Talk</span>
-      <h3 class="bp-card__title">Why Most Published Research Findings Are False</h3>
+    <a class="bp-card" href="{{ links.lakens_mooc }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">MOOC</span>
+      <h3 class="bp-card__title">Daniel Lakens · Improving Your Statistical Inferences</h3>
       <p class="bp-card__desc">
-        John Ioannidis' berühmter Vortrag: die Reproduzierbarkeitskrise in 60 Minuten.
+        Online-Kurs der TU Eindhoven auf Coursera: p-Werte, Effektgrößen, Bayes und
+        Open Science. Klar, pragmatisch und für ein breites Publikum verständlich.
       </p>
-      <div class="bp-card__meta"><span>⏱ ~60 min</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>🎓 Online-Kurs</span><span>EN</span></div>
     </a>
 
-    <a class="bp-card" href="{{ links.lakens_yt }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Talk</span>
-      <h3 class="bp-card__title">Daniel Lakens · Methodenreform</h3>
-      <p class="bp-card__desc">
-        Mehrere Talks zu Power, Effektstärken und Open Science. Klar, pragmatisch und
-        für ein breites Publikum verständlich.
-      </p>
-      <div class="bp-card__meta"><span>⏱ Varia</span><span>EN</span></div>
-    </a>
-
-    <a class="bp-card" href="{{ links.gelman_yt }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Talk</span>
+    <a class="bp-card" href="{{ links.gelman_videos }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">Talks</span>
       <h3 class="bp-card__title">Andrew Gelman · Bayes & Reform</h3>
       <p class="bp-card__desc">
-        Gelmans Vorträge zu hierarchischen Modellen, Replikation und der Garden of Forking
-        Paths. Lohnt sich für jede Abend-Session.
+        Gelmans eigene Liste seiner aufgezeichneten Vorträge, unter anderem zu
+        hierarchischen Modellen, Replikation und dem „Garden of Forking Paths".
       </p>
       <div class="bp-card__meta"><span>⏱ Varia</span><span>EN</span></div>
     </a>
@@ -80,7 +71,7 @@ Vorlesungen, Konferenzbeiträge und Podcasts, alles kostenlos, ohne Lehrbuch-Pfl
   </div>
 </div>
 
-## Podcasts
+## Podcasts & Blogs
 
 <div class="bp-carousel">
   <div class="bp-carousel__track">
@@ -95,13 +86,13 @@ Vorlesungen, Konferenzbeiträge und Podcasts, alles kostenlos, ohne Lehrbuch-Pfl
       <div class="bp-card__meta"><span>🎧 Wöchentlich</span><span>EN</span></div>
     </a>
 
-    <a class="bp-card" href="{{ links.nicebrain }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Newsletter</span>
-      <h3 class="bp-card__title">Felix Schönbrodt · Newsletter</h3>
+    <a class="bp-card" href="{{ links.nicebread }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">Blog</span>
+      <h3 class="bp-card__title">Felix Schönbrodt · Website und Blog</h3>
       <p class="bp-card__desc">
-        Methodenreform und Open Science aus deutscher Perspektive. Empfehlenswert für DACH-Kontext.
+        Methodenreform und Open Science aus deutscher Perspektive. Empfehlenswert für den DACH-Kontext.
       </p>
-      <div class="bp-card__meta"><span>📧 Unregelmäßig</span><span>DE/EN</span></div>
+      <div class="bp-card__meta"><span>✍ Unregelmäßig</span><span>EN</span></div>
     </a>
 
   </div>

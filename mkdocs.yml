@@ -121,7 +121,7 @@ extra:
     jasp:            "https://jasp-stats.org/"
     jamovi:          "https://www.jamovi.org/"
     r_project:       "https://www.r-project.org/"
-    brms:            "https://paul-buerkner.github.io/brms/"
+    brms:            "https://paulbuerkner.com/brms/"
     bayesfactor_pkg: "https://cran.r-project.org/package=BayesFactor"
     easystats:       "https://easystats.github.io/easystats/"
     stan:            "https://mc-stan.org/"
@@ -132,7 +132,7 @@ extra:
 
     # Plattformen & Archive
     osf:             "https://osf.io/"
-    zpid:            "https://www.zpid.de/"
+    zpid:            "https://leibniz-psychology.org/"
     psycharchives:   "https://psycharchives.org/"
     aspredicted:     "https://aspredicted.org/"
     rdatasets:       "https://vincentarelbundock.github.io/Rdatasets/"
@@ -142,24 +142,23 @@ extra:
     basp:            "https://www.tandfonline.com/journals/hbas20"
     psych_methods:   "https://psycnet.apa.org/PsycARTICLES/journal/met/"
     brm_journal:     "https://link.springer.com/journal/13428"
-    cbb_journal:     "https://www.ejwagenmakers.com/journal.html"
+    cbb_journal:     "https://link.springer.com/journal/42113"
     rsos:            "https://royalsocietypublishing.org/journal/rsos"
     psychonomic_rr:  "https://www.psychonomic.org/page/registeredreports"
     cos_rr:          "https://www.cos.io/initiatives/registered-reports"
-    meta_psychology: "https://www.psychologie.uni-frankfurt.de/142220879/Meta_Psychology"
+    meta_psychology: "https://open.lnu.se/index.php/metapsychology"
 
     # Videos & Kurse
     mcelreath_yt:    "https://www.youtube.com/playlist?list=PLDcUM9US4XdPz-KxHM4XHt7uUVGWWVSus"
-    gelman_yt:       "https://www.youtube.com/results?search_query=Andrew+Gelman+lecture"
-    lakens_yt:       "https://www.youtube.com/results?search_query=Daniel+Lakens+TED"
-    bayes_yt:        "https://www.youtube.com/c/BayesianStatistics"
-    bayes_preview:   "https://www.youtube.com/watch?v=8FPNkyf6f7Y"
+    gelman_videos:   "https://sites.stat.columbia.edu/gelman/videos/"
+    lakens_mooc:     "https://www.coursera.org/learn/statistical-inferences"
+    jasp_yt:         "https://www.youtube.com/@JASPStatistics"
     coursera_bayes:  "https://www.coursera.org/learn/bayesian-statistics"
     learnbayes:      "https://learnbayesstats.com/"
-    nicebrain:       "https://nicebrain.substack.com/"
+    nicebread:       "https://www.nicebread.de/"
 
     # Rechtliches
-    github_privacy:  "https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement"
+    github_privacy:  "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
     cc_by:           "https://creativecommons.org/licenses/by/4.0/deed.de"
 
     # Hub-Seiten als absolute URLs. Die Website selbst verlinkt intern relativ,
