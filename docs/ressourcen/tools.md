@@ -5,7 +5,7 @@ title: Tools & Software
 # Tools & Software
 
 Praktische Werkzeuge für bayesianische Analysen, nach Einstiegshürde sortiert. Alle
-empfohlene Software ist **kostenlos und quelloffen**.
+empfohlene Software ist **kostenfrei und quelloffen**.
 
 <div class="bp-section-head">
   <div>
@@ -42,7 +42,7 @@ empfohlene Software ist **kostenlos und quelloffen**.
       <span class="bp-card__tag">Programmierung</span>
       <h3 class="bp-card__title">R + RStudio</h3>
       <p class="bp-card__desc">
-        Standard im Wissenschaftsbetrieb. Vollständig kostenlos. Brücke zu allen ernsthaften
+        Standard im Wissenschaftsbetrieb. Vollständig kostenfrei. Brücke zu allen ernsthaften
         Bayes-Workflows.
       </p>
       <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>Open Source</span></div>
@@ -150,7 +150,7 @@ empfohlene Software ist **kostenlos und quelloffen**.
       <span class="bp-card__tag">Julia</span>
       <h3 class="bp-card__title">Turing.jl</h3>
       <p class="bp-card__desc">
-        Bayesian Inference in Julia. Schnell, eleganz und stark in numerischen Anwendungen.
+        Bayesianische Inferenz in Julia. Schnell, elegant und stark in numerischen Anwendungen.
       </p>
       <div class="bp-card__meta"><span>Julia</span></div>
     </a>
@@ -172,26 +172,26 @@ empfohlene Software ist **kostenlos und quelloffen**.
       <span class="bp-card__tag">Plattform</span>
       <h3 class="bp-card__title">OSF · Open Science Framework</h3>
       <p class="bp-card__desc">
-        Preregistration, Datenarchivierung, Projekt-Hosting. Standard für Open-Science-Workflows.
+        Präregistrierung, Datenarchivierung, Projekt-Hosting. Standard für Open-Science-Workflows.
       </p>
-      <div class="bp-card__meta"><span>Cloud</span><span>kostenlos</span></div>
+      <div class="bp-card__meta"><span>Cloud</span><span>kostenfrei</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.zpid }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Plattform</span>
       <h3 class="bp-card__title">ZPID · Leibniz-Institut für Psychologie</h3>
       <p class="bp-card__desc">
-        Datenarchiv PsychArchives, PsychOpen, Preregistration-Service und Methodenkurse,
+        Datenarchiv PsychArchives, PsychOpen, Service für Präregistrierung und Methodenkurse,
         die zentrale Open-Science-Infrastruktur für Psychologie im DACH-Raum.
       </p>
-      <div class="bp-card__meta"><span>DACH</span><span>kostenlos</span></div>
+      <div class="bp-card__meta"><span>DACH</span><span>kostenfrei</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.aspredicted }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Preregistration</span>
+      <span class="bp-card__tag">Präregistrierung</span>
       <h3 class="bp-card__title">AsPredicted</h3>
       <p class="bp-card__desc">
-        Schlanke Preregistration in unter 10 Minuten. Standard-Template, kein Konto nötig.
+        Schlanke Präregistrierung mit einer festen Vorlage.
       </p>
       <div class="bp-card__meta"><span>Lean</span></div>
     </a>

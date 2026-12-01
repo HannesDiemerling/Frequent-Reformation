@@ -2,7 +2,7 @@
 hide:
   - navigation
   - toc
-title: Beyond p-values · Hub für bessere Forschungspraxis
+title: Besser forschen
 ---
 
 <section class="bp-hero">
@@ -11,7 +11,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
       <span class="bp-hero__eyebrow"><span class="dot"></span> Workshops · Methoden · Werkzeuge</span>
       <h1>Jenseits des <span class="grad">p&#8209;Werts</span>.<br>Besser forschen.</h1>
       <p class="bp-hero__lead">
-        Bessere Antworten als „signifikant oder nicht": Effektgrößen, repräsentative
+        Bessere Antworten als „signifikant oder nicht“: Effektgrößen, repräsentative
         Stichproben und bayesianische Inferenz, verständlich erklärt und direkt im
         Browser zum Mitmachen.
       </p>
@@ -79,7 +79,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
   <a class="bp-bento__cell x2" href="methoden/p-werte/">
     <span class="icon">⚠</span>
     <h3>Probleme des p-Werts</h3>
-    <p>Sieben verbreitete Fehlannahmen, kompakt erklärt.</p>
+    <p>Sieben verbreitete Fehlinterpretationen, kompakt erklärt.</p>
   </a>
 
   <a class="bp-bento__cell x3 tone-teal" href="ressourcen/tools/">
@@ -91,7 +91,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
   <a class="bp-bento__cell x3 tone-sand" href="methoden/p-werte/">
     <span class="icon">✦</span>
     <div>
-      <span class="quote">„The earth is round (p &lt; .05)."</span>
+      <span class="quote">„The earth is round (p &lt; .05).“</span>
       <div class="quote-author">Jacob Cohen, 1994</div>
     </div>
   </a>
@@ -105,7 +105,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
   <a class="bp-bento__cell x2" href="methoden/stichproben/">
     <span class="icon">N</span>
     <h3>Stichproben & Präzision</h3>
-    <p>Wie viele Probanden brauchst du wirklich? Simulation statt Daumenregel.</p>
+    <p>Wie viele Teilnehmende brauchst du wirklich? Simulation statt Daumenregel.</p>
   </a>
 
   <a class="bp-bento__cell x2" href="ressourcen/literatur/">
@@ -122,7 +122,7 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
     <h2>Drei Lernpfade im eigenen Tempo</h2>
     <p class="bp-section-head__lead">
       Jeder Workshop läuft vollständig im Browser (Python via Shinylive, keine Installation).
-      Alles ist kostenfrei zugänglich. Geführte Sessions für Teams sind in Planung.
+      Alles ist kostenfrei zugänglich. Geführte Workshops für Teams sind in Planung.
     </p>
   </div>
   <a class="bp-section-head__link" href="workshops/">Alle Workshops →</a>
@@ -282,14 +282,14 @@ title: Beyond p-values · Hub für bessere Forschungspraxis
         Wasserstein und Lazar (2016): der offizielle Konsens der American Statistical
         Association zur Auslegung des p-Werts.
       </p>
-      <div class="bp-card__meta"><span>📄 6 Seiten</span><span>🔗 DOI</span></div>
+      <div class="bp-card__meta"><span>📄 Paper</span><span>2016</span></div>
     </a>
 
     <a class="bp-card" href="ressourcen/videos/">
       <span class="bp-card__tag">Video</span>
       <h3 class="bp-card__title">Vorlesungsreihe McElreath</h3>
       <p class="bp-card__desc">
-        Komplette „Statistical Rethinking"-Vorlesung, frei auf YouTube. Ideal als
+        Komplette „Statistical Rethinking“-Vorlesung, frei auf YouTube. Ideal als
         Begleitung zum Buch oder als eigenständiger Lernpfad.
       </p>
       <div class="bp-card__meta"><span>🎥 20 Folgen</span><span>⏱ 30+ h</span></div>

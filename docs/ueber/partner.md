@@ -28,7 +28,7 @@ ist noch nichts angefragt, alle genannten Partner sind **geplant**.
 !!! info "Förderhinweis"
 
     Dieses Vorhaben wird von der **VolkswagenStiftung** im Rahmen der Förderlinie
-    „Pioniervorhaben" gefördert. Träger ist die HMU Health and Medical University
+    „Pioniervorhaben“ gefördert. Träger ist die HMU Health and Medical University
     Erfurt. Die Verantwortung für den Inhalt dieser Veröffentlichung liegt bei den
     Autorinnen und Autoren.
 

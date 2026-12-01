@@ -12,7 +12,7 @@ getragen.
   <div class="bp-person">
     <div class="bp-person__avatar">TS</div>
     <h3>Prof. Dr. Thomas Schäfer</h3>
-    <p class="role">Projektleitung · Antragsteller</p>
+    <p class="role">Projektleitung · Antragstellung</p>
     <p>Initiator des Vorhabens und wissenschaftliche Leitung. Verantwortlich für Konzeption und Antragstellung.</p>
   </div>
 
@@ -40,7 +40,7 @@ getragen.
 
 ## Mitwirken
 
-Du arbeitest in der Methodenausbildung, im Statistik-Beratung-Kontext, in einem Verlag, einer
+Du arbeitest in der Methodenausbildung, in der Statistikberatung, in einem Verlag, einer
 Klinik oder einer Krankenkasse und möchtest mitwirken? Wir freuen uns über Kontakt.
 
 [Kontakt aufnehmen](../kontakt.md){ .bp-btn .bp-btn--primary }

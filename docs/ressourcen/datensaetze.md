@@ -71,7 +71,7 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
 | Lerneffekt einer Online-Intervention      | Pädagogische Psych.  | Bayes-ANOVA, hierarchisches Modell    | <span class="bp-pill bp-pill--draft">Geplant</span>  |
 | Reaktionszeiten Stroop                    | Kognitive Psych.     | Bayes-Regression, Mixed Models        | <span class="bp-pill bp-pill--draft">Geplant</span>  |
 | Patient-Reported Outcomes nach RCT        | Medizin              | Bayes-Meta-Analyse mit `brms`         | <span class="bp-pill bp-pill--draft">Geplant</span>  |
-| Schul-Mehrebenen-Daten (Schüler in Klassen) | Bildungsforschung    | Hierarchische Modelle, Pooling        | <span class="bp-pill bp-pill--draft">Geplant</span>  |
+| Schul-Mehrebenen-Daten (Lernende in Klassen) | Bildungsforschung    | Hierarchische Modelle, Pooling        | <span class="bp-pill bp-pill--draft">Geplant</span>  |
 
 Die eigenen Datensätze sollen mit **Codebook**, **Datenschutzhinweis** und einem
 durchgerechneten Beispiel erscheinen, unter der Lizenz **CC BY 4.0**.
@@ -81,7 +81,7 @@ durchgerechneten Beispiel erscheinen, unter der Lizenz **CC BY 4.0**.
 Sobald eigene Datensätze erschienen sind, darfst du sie für Lehre, Forschung und Schulung
 nutzen. Zitiere das Projekt dann so:
 
-> Diemerling, H. (Jahr). *Beyond p-values: Übungsdatensatz „[Titel]"*.
+> Diemerling, H. (Jahr). *Beyond p-values: Übungsdatensatz „[Titel]“*.
 > Verfügbar unter: {{ links.hub_datensaetze }} Lizenz: CC BY 4.0.
 
 [Datensatz vorschlagen](../kontakt.md){ .bp-btn .bp-btn--primary }

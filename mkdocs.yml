@@ -319,7 +319,7 @@ extra:
       icon: "?"
       tone: "coral"
       title: "Was bedeutet ein p-Wert eigentlich genau?"
-      lead: "Sieben Fehlannahmen, und was der p-Wert tatsächlich aussagt."
+      lead: "Sieben Fehlinterpretationen, und was der p-Wert tatsächlich aussagt."
       links:
         - { type: "chapter", workshop: "power",       chapter: 1, label: "Fehlinterpretationen & binäres Denken" }
         - { type: "chapter", workshop: "power",       chapter: 2, label: "p-Wert und Stichprobengröße" }
@@ -329,7 +329,7 @@ extra:
       icon: "d"
       tone: "teal"
       title: "Wie groß ist mein Effekt, und ist er bedeutsam?"
-      lead: "Effektgrößen, kontextbezogen interpretiert. Die einzig sinnvolle Antwort."
+      lead: "Effektgrößen, im Kontext eingeordnet statt nach Daumenregel."
       links:
         - { type: "chapter", workshop: "power",       chapter: 3, label: "Unstandardisierte Effekte" }
         - { type: "chapter", workshop: "power",       chapter: 4, label: "Standardisierte Effektgrößen" }
@@ -339,7 +339,7 @@ extra:
     - key: q-stichprobe
       icon: "N"
       tone: "navy"
-      title: "Wie viele Probanden brauche ich wirklich?"
+      title: "Wie viele Teilnehmende brauche ich wirklich?"
       lead: "Schätzgenauigkeit, Wurzelgesetz und Simulation statt Daumenregel."
       links:
         - { type: "chapter", workshop: "reliability", chapter: 4, label: "Schätzgenauigkeit und tolerierbarer Fehler" }

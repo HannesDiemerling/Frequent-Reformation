@@ -62,7 +62,7 @@ Sämtliche Inhalte werden in öffentlichen Git-Repositorys versioniert. Jede Än
 die Commit-Historie nachvollziehbar. Die Quell-Repositorys:
 
 - Hub: [Frequent-Reformation]({{ links.repo }})
-- Workshop Beyond Significance: [Bayesian_Power]({{ links.repo_power }})
+- Workshop Beyond Significance: [Beyond_Significance]({{ links.repo_power }})
 - Workshop Repräsentativität & Stichprobengröße: [True_Reliability]({{ links.repo_reliability }})
 - Workshop Denke Bayesianisch: [Thinking_Bayesian]({{ links.repo_thinking }})
 
@@ -73,6 +73,7 @@ Commit-Historie der Repositorys.
 
 | Datum     | Änderung                                                              |
 |-----------|-----------------------------------------------------------------------|
+| 12/2026   | Glossar ergänzt, Schriften lokal eingebunden, Workshop-Angaben abgeglichen |
 | 09/2026   | Transparenzhinweis zum Einsatz KI-gestützter Werkzeuge ergänzt        |
 | 2026      | Projektstart, Aufbau der Hub-Seite und der drei Workshops             |
 

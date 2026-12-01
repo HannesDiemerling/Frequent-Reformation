@@ -63,7 +63,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
       <h3 class="bp-card__title">Andrew Gelman · Bayes & Reform</h3>
       <p class="bp-card__desc">
         Gelmans eigene Liste seiner aufgezeichneten Vorträge, unter anderem zu
-        hierarchischen Modellen, Replikation und dem „Garden of Forking Paths".
+        hierarchischen Modellen, Replikation und dem „Garden of Forking Paths“.
       </p>
       <div class="bp-card__meta"><span>⏱ Varia</span><span>EN</span></div>
     </a>

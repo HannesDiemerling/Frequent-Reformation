@@ -1,5 +1,5 @@
 ---
-title: Workshops · Beyond p-values
+title: Workshops
 hide:
   - toc
 ---
@@ -11,7 +11,7 @@ hide:
       <h1>Drei Workshops, <span class="grad">im eigenen Tempo</span>.</h1>
       <p class="bp-hero__lead">
         Alle Inhalte laufen vollständig im Browser. Keine Installation, keine Anmeldung.
-        Lerne jetzt <strong>im eigenen Tempo</strong>. Geführte Sessions für Teams sind
+        Lerne jetzt <strong>im eigenen Tempo</strong>. Geführte Workshops für Teams sind
         <strong>in Planung</strong>.
       </p>
     </div>

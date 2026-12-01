@@ -1,5 +1,5 @@
 ---
-title: Ressourcen · Beyond p-values
+title: Ressourcen
 hide:
   - toc
 ---

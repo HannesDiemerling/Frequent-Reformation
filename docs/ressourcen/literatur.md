@@ -17,7 +17,7 @@ nicht auf eine erschöpfende Bibliographie.
       <h3 class="bp-card__title">Statistical Rethinking</h3>
       <p class="bp-card__desc">
         Richard McElreath. CRC Press, 2nd ed. 2020. Wahrscheinlich das beste Bayes-Lehrbuch
-        überhaupt, konzeptuell tief, didaktisch brillant. Mit kostenloser Vorlesungsreihe
+        überhaupt, konzeptuell tief, didaktisch brillant. Mit kostenfreier Vorlesungsreihe
         auf YouTube.
       </p>
       <div class="bp-card__meta"><span>📘 612 Seiten</span><span>R · Stan · brms</span></div>
@@ -38,13 +38,13 @@ nicht auf eine erschöpfende Bibliographie.
       <h3 class="bp-card__title">Bayesian Data Analysis</h3>
       <p class="bp-card__desc">
         Andrew Gelman et al., 3rd ed. 2013. Das Standardwerk, anspruchsvoller, aber
-        umfassend. Kostenlos als PDF von Gelmans Webseite.
+        umfassend. Kostenfrei als PDF auf Gelmans Website.
       </p>
       <div class="bp-card__meta"><span>📘 675 Seiten</span><span>frei verfügbar</span></div>
     </div>
 
     <div class="bp-card">
-      <span class="bp-card__tag">Einsteiger</span>
+      <span class="bp-card__tag">Einstieg</span>
       <h3 class="bp-card__title">Bayesian Cognitive Modeling</h3>
       <p class="bp-card__desc">
         Lee & Wagenmakers, 2013. Bayes für die Psychologie, viele Beispiele aus der
@@ -67,7 +67,7 @@ nicht auf eine erschöpfende Bibliographie.
       <span class="bp-card__tag">★ Deutschsprachig</span>
       <h3 class="bp-card__title">Statistik (Thomas Schäfer)</h3>
       <p class="bp-card__desc">
-        Thomas Schäfer (Universität Leipzig). Modernes deutschsprachiges Lehrbuch der Statistik
+        Thomas Schäfer. Modernes deutschsprachiges Lehrbuch der Statistik
         mit Schwerpunkt auf Effektgrößen, Methodenkritik und reproduzierbarer Forschungspraxis.
         Hervorragende Brücke zwischen klassischer Statistik-Ausbildung und aktueller Methodenreform.
       </p>
@@ -95,7 +95,7 @@ nicht auf eine erschöpfende Bibliographie.
 |-------------------------------------------------------------|-------------------------------------------------------------------------|
 | **Cohen, J. (1994).** *The earth is round (p < .05).*       | Klassische Polemik gegen Schwellen-Logik                                |
 | **Wasserstein & Lazar (2016).** *ASA Statement on p-values.* | Offizieller Konsens der American Statistical Association                |
-| **Wasserstein, Schirm & Lazar (2019).** *Moving to a world beyond "p < 0.05".* | Folge-Editorial mit konkreteren Empfehlungen                            |
+| **Wasserstein, Schirm & Lazar (2019).** *Moving to a world beyond “p < 0.05”.* | Folge-Editorial mit konkreteren Empfehlungen                            |
 | **Simmons, Nelson & Simonsohn (2011).** *False-Positive Psychology.* | Wie QRPs die Falsch-positiv-Rate sprengen                               |
 | **Bakan, D. (1966).** *The test of significance in psychological research.* | Frühe, prophetische Kritik                                              |
 | **Meehl, P. E. (1978).** *Theoretical risks and tabular asterisks.* | Eine der prägnantesten Auseinandersetzungen mit der Signifikanz-Kultur  |
@@ -130,13 +130,13 @@ nicht auf eine erschöpfende Bibliographie.
       <h3 class="bp-card__title">Science Fictions</h3>
       <p class="bp-card__desc">
         Stuart Ritchie, 2020. Bestandsaufnahme der Reproduzierbarkeitskrise, zugänglich
-        geschrieben, gut für den Nicht-Statistiker.
+        geschrieben, auch ohne Statistik-Vorwissen gut lesbar.
       </p>
       <div class="bp-card__meta"><span>📘 368 Seiten</span><span>Penguin</span></div>
     </div>
 
     <div class="bp-card">
-      <span class="bp-card__tag">Pioneerwerk</span>
+      <span class="bp-card__tag">Pionierwerk</span>
       <h3 class="bp-card__title">Beyond Significance Testing</h3>
       <p class="bp-card__desc">
         Rex Kline, 2nd ed. 2013. Detaillierte Analyse plus Empfehlungen für eine andere

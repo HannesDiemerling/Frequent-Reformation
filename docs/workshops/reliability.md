@@ -72,7 +72,7 @@ Wurzelgesetz und das ehrliche Quantifizieren von Unsicherheit, wieder am SmartRa
 - [x] Drop-outs und Missings als **Auswahlmechanismus** lesen.
 - [x] **p-Hacking** identifizieren und seine Folgen für die Falsch-positiv-Rate einschätzen.
 - [x] Stichprobenpläne nach dem **Wurzelgesetz** und mit Simulationen erstellen.
-- [x] Unsicherheit ehrlich kommunizieren, über das binäre „signifikant" hinaus.
+- [x] Unsicherheit ehrlich kommunizieren, über das binäre „signifikant“ hinaus.
 
 ## Format
 

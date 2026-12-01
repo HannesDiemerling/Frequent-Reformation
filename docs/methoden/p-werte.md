@@ -22,7 +22,7 @@ title: Probleme des p-Werts
   </div>
   <div class="bp-stat">
     <span class="bp-stat__num">.05</span>
-    <span class="bp-stat__label">eine willkürliche Schwelle, die zur Trennung von „wahr" und „falsch" geworden ist.</span>
+    <span class="bp-stat__label">eine willkürliche Schwelle, die zur Trennung von „wahr“ und „falsch“ geworden ist.</span>
   </div>
 </div>
 
@@ -45,38 +45,38 @@ Er sagt **nichts** darüber,
 <div class="bp-faq">
 
   <details>
-    <summary>1. „Der p-Wert ist die Wahrscheinlichkeit, dass die Nullhypothese wahr ist."</summary>
+    <summary>1. „Der p-Wert ist die Wahrscheinlichkeit, dass die Nullhypothese wahr ist.“</summary>
     <p><strong>Falsch.</strong> Der p-Wert ist eine bedingte Wahrscheinlichkeit <em>der Daten</em> unter Annahme der Nullhypothese, nicht die Wahrscheinlichkeit der Hypothese selbst. Was du eigentlich wissen willst, also P(H | Daten), liefert nur die bayesianische Inferenz.</p>
   </details>
 
   <details>
-    <summary>2. „p &lt; .05 bedeutet, der Effekt ist real."</summary>
+    <summary>2. „p &lt; .05 bedeutet, der Effekt ist real.“</summary>
     <p><strong>Falsch.</strong> Selbst bei wahrer Nullhypothese produzieren per Konstruktion 5 % aller Studien einen p-Wert &lt; .05. Mit selektivem Reporting steigt diese Rate dramatisch.</p>
   </details>
 
   <details>
-    <summary>3. „p &lt; .05 bedeutet, der Effekt ist groß oder wichtig."</summary>
+    <summary>3. „p &lt; .05 bedeutet, der Effekt ist groß oder wichtig.“</summary>
     <p><strong>Falsch.</strong> Der p-Wert hängt von Effektgröße <em>und</em> Stichprobengröße ab. Mit ausreichend großer Stichprobe wird auch ein winziger, praktisch irrelevanter Effekt signifikant.</p>
   </details>
 
   <details>
-    <summary>4. „1 − p ist die Replikationswahrscheinlichkeit."</summary>
-    <p><strong>Falsch.</strong> Ob sich ein Befund replizieren lässt, hängt von wahrer Effektstärke und Stichprobenqualität ab, nicht vom p-Wert der Originalstudie. Diese Fehlannahme ist eine der schädlichsten Folgen der Signifikanz-Ritualisierung.</p>
+    <summary>4. „1 − p ist die Replikationswahrscheinlichkeit.“</summary>
+    <p><strong>Falsch.</strong> Ob sich ein Befund replizieren lässt, hängt von der wahren Effektgröße und der Qualität der Stichprobe ab, nicht vom p-Wert der Originalstudie. Diese Fehlinterpretation ist eine der schädlichsten Folgen der Signifikanz-Ritualisierung.</p>
   </details>
 
   <details>
-    <summary>5. „p ist die Wahrscheinlichkeit, dass das Ergebnis Zufall war."</summary>
+    <summary>5. „p ist die Wahrscheinlichkeit, dass das Ergebnis Zufall war.“</summary>
     <p><strong>Falsch.</strong> Der p-Wert beschreibt eine bedingte Häufigkeit unter unendlich vielen hypothetischen Wiederholungen, keine Aussage über dein konkretes Ergebnis.</p>
   </details>
 
   <details>
-    <summary>6. „Nicht-signifikant bedeutet kein Effekt."</summary>
-    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence." Nicht-signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Bayesianische Analysen liefern hier echte Evidenz <em>für</em> die Nullhypothese, der Signifikanztest nicht.</p>
+    <summary>6. „Nicht-signifikant bedeutet kein Effekt.“</summary>
+    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence.“ Nicht-signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Bayesianische Analysen liefern hier echte Evidenz <em>für</em> die Nullhypothese, der Signifikanztest nicht.</p>
   </details>
 
   <details>
-    <summary>7. „Konfidenzintervalle sind eine bessere Variante des p-Werts."</summary>
-    <p><strong>Halb richtig.</strong> Konfidenzintervalle zeigen wenigstens die Effektgröße. Aber die intuitive Lesart („der wahre Wert liegt mit 95 % Wahrscheinlichkeit im Intervall") ist ebenfalls falsch. Erst Glaubwürdigkeitsintervalle (HDI/CrI) aus der bayesianischen Inferenz erlauben genau diese Interpretation.</p>
+    <summary>7. „Konfidenzintervalle sind eine bessere Variante des p-Werts.“</summary>
+    <p><strong>Halb richtig.</strong> Konfidenzintervalle zeigen wenigstens die Effektgröße. Aber die intuitive Lesart („der wahre Wert liegt mit 95 % Wahrscheinlichkeit im Intervall“) ist ebenfalls falsch. Erst Glaubwürdigkeitsintervalle (HDI/CrI) aus der bayesianischen Inferenz erlauben genau diese Interpretation.</p>
   </details>
 
 </div>
@@ -92,15 +92,15 @@ Effekte werden im Mittel überschätzt; Replikationen scheitern, weil sie mit re
 ### Fragwürdige Forschungspraktiken (QRPs)
 
 Die Jagd nach p &lt; .05 fördert p-Hacking, optionale Tests, selektives Reporting und HARKing.
-Simmons et al. (2011) zeigen: durch übliche QRPs steigt die effektive Falsch-positiv-Rate
+Simmons et al. (2011) zeigen: Durch übliche QRPs steigt die effektive Falsch-positiv-Rate
 **von 5 % auf bis zu 61 %**.
 
 ### Praktische Konsequenzen
 
-> *„The Cult of Statistical Significance: How the Standard Error Costs Us Jobs, Justice, and Lives."*
+> *„The Cult of Statistical Significance: How the Standard Error Costs Us Jobs, Justice, and Lives.“*
 > Ziliak und McCloskey (2008)
 
-Therapien, Maßnahmen und politische Entscheidungen stützen sich auf „signifikante" Ergebnisse,
+Therapien, Maßnahmen und politische Entscheidungen stützen sich auf „signifikante“ Ergebnisse,
 die in Wahrheit Zufallsbefunde sind oder Effekte beschreiben, die für die Praxis irrelevant
 klein sind.
 
@@ -161,7 +161,7 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
 | Wasserstein & Lazar (2016)                          | Offizieller ASA-Konsens zu p-Werten                                          |
 | Simmons, Nelson & Simonsohn (2011)                  | Wie QRPs die Falsch-positiv-Rate sprengen                                    |
 | Haller & Krauss (2002)                              | Empirischer Beleg, dass selbst Methoden-Lehrende falsch interpretieren       |
-| Meehl, P. E. (1978)                                 | "...one of the worst things that ever happened in the history of psychology" |
+| Meehl, P. E. (1978)                                 | „… one of the worst things that ever happened in the history of psychology“ |
 
 → Vollständige Liste in den [Ressourcen](../ressourcen/literatur.md).
 

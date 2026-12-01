@@ -1,5 +1,5 @@
 ---
-title: Methoden · Beyond p-values
+title: Methoden
 hide:
   - toc
 ---
@@ -16,8 +16,8 @@ was schiefläuft, wenn diese Fragen mit dem falschen Werkzeug beantwortet werden
     <div>
       <h3>Probleme des p-Werts</h3>
       <p>
-        Sieben verbreitete Fehlannahmen, ihre praktischen Konsequenzen, und warum
-        „signifikant" nicht „bedeutsam" heißt.
+        Sieben verbreitete Fehlinterpretationen, ihre praktischen Folgen, und warum
+        „signifikant“ nicht „bedeutsam“ heißt.
       </p>
     </div>
   </a>
@@ -25,7 +25,7 @@ was schiefläuft, wenn diese Fragen mit dem falschen Werkzeug beantwortet werden
   <a class="bp-bento__cell x3" href="effektgroessen/">
     <span class="icon">d</span>
     <h3>Effekte & Effektgrößen</h3>
-    <p>Die direkte Antwort auf „Wie groß?": Cohen's d, Hedges' g, η² und Co.</p>
+    <p>Die direkte Antwort auf „Wie groß?“: Cohen's d, Hedges' g, η² und Co.</p>
   </a>
 
   <a class="bp-bento__cell x3 tone-teal" href="stichproben/">
@@ -99,4 +99,4 @@ klassische Signifikanztest beantwortet keine davon vollständig.
 !!! quote "Aus dem Projektantrag"
     *„Das übergeordnete Ziel ist, zu zeigen und zu erklären, dass der Signifikanztest für die
     Beurteilung der Evidenz von Forschungsergebnissen ungeeignet ist und dass wesentlich
-    bessere Alternativen zur Verfügung stehen."*
+    bessere Alternativen zur Verfügung stehen.“*

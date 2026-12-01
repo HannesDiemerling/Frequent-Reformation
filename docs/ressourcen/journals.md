@@ -44,7 +44,7 @@ die Methodenreform einen relevanten Beitrag leisten.
       <span class="bp-card__tag">Methoden</span>
       <h3 class="bp-card__title">Behavior Research Methods</h3>
       <p class="bp-card__desc">
-        Häufiger Publikationsort für neue Bayes-Tools, Tutorials und Prereg-Templates.
+        Häufiger Publikationsort für neue Bayes-Tools und Tutorials.
       </p>
       <div class="bp-card__meta"><span>Springer</span></div>
     </a>
@@ -81,8 +81,8 @@ die Methodenreform einen relevanten Beitrag leisten.
       <span class="bp-card__tag">Initiative</span>
       <h3 class="bp-card__title">Psychonomic Society</h3>
       <p class="bp-card__desc">
-        Mehrere Mitglieder-Journals (Cognition, Memory & Cognition, etc.) bieten Registered
-        Reports und sind sehr offen für Bayes.
+        Die Fachgesellschaft gibt mehrere Journals heraus, darunter Memory & Cognition.
+        Auf ihrer Website informiert sie über Registered Reports.
       </p>
       <div class="bp-card__meta"><span>Multi-Journal</span></div>
     </a>
@@ -115,7 +115,7 @@ die Methodenreform einen relevanten Beitrag leisten.
 |-----------------------------------------------------------------------|-----------------------------------------------------------------|
 | **Trafimow & Marks (2015), BASP-Editorial**                           | Begründung des p-Wert-Verbots in BASP                           |
 | **Wasserstein & Lazar (2016), ASA-Statement**                         | Konsens der American Statistical Association                    |
-| **Wasserstein, Schirm & Lazar (2019)**                                | „Moving to a world beyond p < 0.05": konkrete Empfehlungen     |
+| **Wasserstein, Schirm & Lazar (2019)**                                | „Moving to a world beyond p < 0.05“: konkrete Empfehlungen     |
 | **Benjamin et al. (2018), Nature Human Behaviour**                    | Vorschlag, die Schwelle auf .005 zu senken (kontrovers)         |
 | **McShane et al. (2019)**                                             | Vorschlag, Signifikanztests ganz abzuschaffen                   |
 
@@ -139,8 +139,8 @@ niemand. Vorgesehen sind zunächst:
 Geplante Outputs:
 
 - **Worked Examples** für prototypische Studientypen (Mittelwertvergleich, Korrelation, RCT)
-- **Autoren-Leitfaden** für bayesianische Methodenberichte
-- **Reviewer-Checkliste** zur Beurteilung bayesianischer Manuskripte
+- **Leitfaden** für bayesianische Methodenberichte
+- **Checkliste für Begutachtende** zur Beurteilung bayesianischer Manuskripte
 - **Fortbildungen** für Redaktionen
 
 <div class="bp-soon">

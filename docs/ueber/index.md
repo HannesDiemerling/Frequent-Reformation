@@ -1,5 +1,5 @@
 ---
-title: Über das Projekt
+title: Mission
 hide:
   - toc
 ---
@@ -92,7 +92,7 @@ Drei Faktoren machen den Moment richtig:
 
 ## Förderung
 
-Das Vorhaben wird von der **VolkswagenStiftung** im Rahmen der Förderlinie „Pioniervorhaben"
+Das Vorhaben wird von der **VolkswagenStiftung** im Rahmen der Förderlinie „Pioniervorhaben“
 gefördert. Träger ist die HMU Health and Medical University Erfurt. Details unter
 [Partner & Förderer](partner.md).
 

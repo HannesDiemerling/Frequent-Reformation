@@ -52,19 +52,19 @@ psychologische Forschung. Bevor du über Stichprobengröße nachdenkst, kläre v
 
 ### Weg 1: Klassische Power-Analyse (problematisch)
 
-Fragt: *„Wie viele Probanden brauche ich, um mit 80 % Wahrscheinlichkeit einen signifikanten
-p-Wert zu finden, wenn der wahre Effekt d = 0.5 ist?"*
+Fragt: *„Wie viele Teilnehmende brauche ich, um mit 80 % Wahrscheinlichkeit einen signifikanten
+p-Wert zu finden, wenn der wahre Effekt d = 0.5 ist?“*
 
 Probleme:
 
 - setzt eine konkrete Effektgröße voraus, die du meist nicht kennst,
-- plant auf „signifikant" und nicht auf „gut geschätzt",
+- plant auf „signifikant“ und nicht auf „gut geschätzt“,
 - suggeriert eine Sicherheit, die nicht da ist.
 
 ### Weg 2: Präzisionsplanung (empfohlen)
 
-Fragt: *„Wie viele Probanden brauche ich, damit mein Glaubwürdigkeitsintervall für den Effekt
-schmaler wird als z. B. ± 0.15?"*
+Fragt: *„Wie viele Teilnehmende brauche ich, damit mein Glaubwürdigkeitsintervall für den Effekt
+schmaler wird als z. B. ± 0.15?“*
 
 - direkt an die Aussagekraft gekoppelt und nicht an Schwellen,
 - funktioniert auch ohne starke Vorannahmen über den Effekt,
@@ -74,8 +74,8 @@ schmaler wird als z. B. ± 0.15?"*
 
 ### Weg 3: Bayes-Faktor-Design (für Hypothesentests)
 
-Fragt: *„Wie viele Probanden brauche ich, damit der Bayes-Faktor mit hoher Wahrscheinlichkeit
-≥ 10 wird, falls H₁ stimmt?"*
+Fragt: *„Wie viele Teilnehmende brauche ich, damit der Bayes-Faktor mit hoher Wahrscheinlichkeit
+eine vorab festgelegte Schwelle erreicht, falls H₁ stimmt?“*
 
 - erlaubt **sequenzielle Datenerhebung** mit klaren Stopp-Regeln,
 - vermeidet Ressourcen-Verschwendung,
@@ -106,11 +106,11 @@ Mit 10–20 Zeilen Code bekommst du eine ehrlichere Antwort als jede Tabelle.
 ## Was du immer berichten solltest
 
 - Geplante und tatsächlich erreichte **Stichprobengröße**
-- **Auswahlmechanismus** und Dropout-Rate
+- **Auswahlmechanismus** und Drop-out-Rate
 - **A-priori-Begründung** für die Größe (Präzision, Bayes-Faktor-Design oder Power)
 - **Sensitivitätsanalysen** für unterschiedliche Annahmen
 
-## Übungs-Kapitel zum direkten Anwenden
+## Übungs-Kapitel: direkt anwenden
 
 Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browser:
 

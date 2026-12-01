@@ -14,7 +14,7 @@ wie groß der Unterschied oder Zusammenhang tatsächlich ist. Genau das ist jedo
 die für Theoriebildung und Praxisentscheidungen zählt.
 
 !!! quote "Cohen, 1994"
-    *„The primary product of a research inquiry is one or more measures of effect size, not p values."*
+    *„The primary product of a research inquiry is one or more measures of effect size, not p values.“*
 
 ## Zwei Familien
 
@@ -25,7 +25,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
     <h3>Unstandardisierte Effekte</h3>
     <p>
       In den Einheiten deiner Messung. Z. B. „die Therapie reduziert Depressionswerte im
-      BDI-II um 4,2 Punkte". Direkt interpretierbar, wenn deine Skala gut bekannt ist.
+      BDI-II um 4,2 Punkte“. Direkt interpretierbar, wenn deine Skala gut bekannt ist.
     </p>
   </div>
 
@@ -46,13 +46,13 @@ die für Theoriebildung und Praxisentscheidungen zählt.
   <div class="bp-carousel__track">
 
     <div class="bp-card">
-      <span class="bp-card__tag">Mittelwertdifferenz</span>
+      <span class="bp-card__tag">Mittelwertsdifferenz</span>
       <h3 class="bp-card__title">Cohen's d</h3>
       <p class="bp-card__desc">
         Differenz zweier Mittelwerte, geteilt durch die gepoolte Standardabweichung. Klassiker
         für Vergleich zweier Gruppen.
       </p>
-      <div class="bp-card__meta"><span>Klein: 0.2</span><span>Mittel: 0.5</span><span>Groß: 0.8</span></div>
+      <div class="bp-card__meta"><span>zwei Gruppen</span><span>Einheit: Standardabweichungen</span></div>
     </div>
 
     <div class="bp-card">
@@ -72,7 +72,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
         Anteil aufgeklärter Varianz. ω² ist weniger verzerrt; partial η² wird in mehrfaktoriellen
         Designs berichtet.
       </p>
-      <div class="bp-card__meta"><span>Klein: .01</span><span>Mittel: .06</span><span>Groß: .14</span></div>
+      <div class="bp-card__meta"><span>mehrere Gruppen</span><span>Anteil von 0 bis 1</span></div>
     </div>
 
     <div class="bp-card">
@@ -81,7 +81,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
       <p class="bp-card__desc">
         Stärke und Richtung eines linearen Zusammenhangs zweier Variablen.
       </p>
-      <div class="bp-card__meta"><span>Klein: .10</span><span>Mittel: .30</span><span>Groß: .50</span></div>
+      <div class="bp-card__meta"><span>zwei Variablen</span><span>von −1 bis +1</span></div>
     </div>
 
     <div class="bp-card">
@@ -108,15 +108,16 @@ die für Theoriebildung und Praxisentscheidungen zählt.
 
 ## Cohens Klassifikation: mit Vorbehalt
 
-Jacob Cohen schlug 1988 die Einteilung klein/mittel/groß vor, als grobe Orientierung, **wenn
-keine fachspezifischen Vergleichswerte vorliegen**. In der Praxis wird sie häufig als Naturgesetz
-fehlinterpretiert.
+Jacob Cohen schlug 1988 die Einteilung klein/mittel/groß vor (für d etwa 0.2, 0.5 und 0.8),
+als grobe Orientierung, **wenn keine fachspezifischen Vergleichswerte vorliegen**. In der
+Praxis wird sie häufig wie ein Naturgesetz behandelt. Wir nennen die Zahlen hier nur, damit du
+sie wiedererkennst. Als Urteil über einen Effekt taugen sie nicht.
 
 !!! warning "Domänenwissen schlägt Faustregel"
-    Was als „klein" oder „groß" gilt, hängt vom Forschungsfeld ab. Ein d = 0.2 für eine
-    Suizidpräventions-Intervention ist riesig. Ein d = 0.5 für ein neues Lernformat in einem
-    etablierten Fachgebiet ist eher mittelmäßig. **Vergleiche immer mit publizierten Effekten in
-    deiner Subdisziplin.**
+    Was als „klein“ oder „groß“ gilt, hängt vom Forschungsfeld ab. Wo es um Leben und
+    Gesundheit geht, kann schon ein d = 0.2 viel bedeuten. Wo ein Feld üblicherweise größere
+    Effekte findet, ist ein d = 0.5 nichts Besonderes. **Vergleiche immer mit publizierten
+    Effekten in deiner Subdisziplin und frage nach dem praktischen Nutzen.**
 
 Empirische Verteilungen für viele Subdisziplinen findest du in:
 
@@ -135,7 +136,7 @@ Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 | Design                              | Empfohlene Effektgröße             |
 |-------------------------------------|------------------------------------|
 | Vergleich zweier Mittelwerte        | Cohen's d (oder Hedges' g)         |
-| Vergleich von Mittelwerten + Anova  | ω² oder partial η²                 |
+| Vergleich mehrerer Mittelwerte (ANOVA) | ω² oder partial η²                 |
 | Linearer Zusammenhang               | Pearson's r                        |
 | Nicht-linearer / Rang-Zusammenhang  | Spearman's ρ, Kendall's τ          |
 | 2×2-Tabelle                         | Odds Ratio, Phi                    |
@@ -146,7 +147,7 @@ Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 
 Auch im bayesianischen Workflow sind Effektgrößen zentral. Du erhältst sie als
 **Posterior-Verteilung über den Effekt** (nicht nur als Punktschätzer). Damit lassen sich
-direkt Aussagen formulieren wie: *„Mit 92 % Wahrscheinlichkeit ist der Effekt mindestens d = 0.3."*
+direkt Aussagen formulieren wie: *„Mit 92 % Wahrscheinlichkeit ist der Effekt mindestens d = 0.3.“*
 
 → Mehr dazu in der [Bayesianischen Datenanalyse](bayesian.md).
 

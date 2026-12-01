@@ -23,7 +23,7 @@ Verantwortung der Forschenden.
 
 Alle Rechen- und Simulationsbeispiele (etwa zu Stichprobengröße, Power oder Effektgrößen)
 beruhen auf explizit genannten Annahmen. Unter anderen Annahmen können sich abweichende
-Ergebnisse ergeben. Eine berechnete Stichprobengröße ist nicht „immer ausreichend": Sie
+Ergebnisse ergeben. Eine berechnete Stichprobengröße ist nicht „immer ausreichend“: Sie
 gilt unter den angegebenen Annahmen. Prüfe die Robustheit deiner Planung mit einer
 Sensitivitätsanalyse. Die Ergebnisse sind als Orientierung zu verstehen, nicht als Garantie
 für methodische Angemessenheit im Einzelfall.

@@ -23,7 +23,7 @@ die Methodenwende geplant.
     <div class="bp-card">
       <span class="bp-card__num">01</span>
       <span class="bp-card__tag">Reihe</span>
-      <h3 class="bp-card__title">„Bayes in 5 Minuten"</h3>
+      <h3 class="bp-card__title">„Bayes in 5 Minuten“</h3>
       <p class="bp-card__desc">
         Kurze, konkrete Tutorials für Standard-Tests, t-Test, ANOVA, Korrelation,
         Regression, mit JASP-Screenshots und Code-Snippets.
@@ -34,7 +34,7 @@ die Methodenwende geplant.
     <div class="bp-card">
       <span class="bp-card__num">02</span>
       <span class="bp-card__tag">Reihe</span>
-      <h3 class="bp-card__title">„Paper of the Month"</h3>
+      <h3 class="bp-card__title">„Paper of the Month“</h3>
       <p class="bp-card__desc">
         Wir kommentieren je ein methodisch interessantes Paper aus der Bayes- oder
         Reformszene: kurz, kritisch, fair.
@@ -45,7 +45,7 @@ die Methodenwende geplant.
     <div class="bp-card">
       <span class="bp-card__num">03</span>
       <span class="bp-card__tag">Reihe</span>
-      <h3 class="bp-card__title">„Aus dem Workshop"</h3>
+      <h3 class="bp-card__title">„Aus dem Workshop“</h3>
       <p class="bp-card__desc">
         Beobachtungen und FAQ aus den eigenen Workshops: was bewegt Forschende heute, was
         sind die häufigsten Verwirrungen?
@@ -56,7 +56,7 @@ die Methodenwende geplant.
     <div class="bp-card">
       <span class="bp-card__num">04</span>
       <span class="bp-card__tag">Reihe</span>
-      <h3 class="bp-card__title">„Editor's Notebook"</h3>
+      <h3 class="bp-card__title">„Editor's Notebook“</h3>
       <p class="bp-card__desc">
         Erfahrungsberichte aus Kooperationen mit Verlagen und Editorials: was läuft gut,
         wo gibt es Reibung?

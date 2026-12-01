@@ -46,12 +46,12 @@ Villa Marienhaus, Dalbergsweg 5, D-99084 Erfurt
 
 ## Projekt und redaktionelle Umsetzung
 
-Inhalte und technische Umsetzung des Projekts „Beyond p-values": Hannes Diemerling. Die
+Inhalte und technische Umsetzung des Projekts „Beyond p-values“: Hannes Diemerling. Die
 Website basiert auf MkDocs Material und wird statisch über GitHub Pages ausgeliefert.
 
 ## Förderung
 
-Dieses Vorhaben wird von der VolkswagenStiftung im Rahmen der Förderlinie „Pioniervorhaben"
+Dieses Vorhaben wird von der VolkswagenStiftung im Rahmen der Förderlinie „Pioniervorhaben“
 gefördert. Die Verantwortung für den Inhalt liegt bei den Autorinnen und Autoren.
 
 ## Streitschlichtung
@@ -80,6 +80,6 @@ Urheberrechtsverletzung auffällt, kontaktiere uns bitte unter den oben stehende
 
 ## Bildnachweise
 
-- **Logo „Beyond p-values":** Eigene Erstellung, alle Rechte vorbehalten.
+- **Logo „Beyond p-values“:** Eigene Erstellung, alle Rechte vorbehalten.
 - Weitere grafische Elemente: Eigenproduktion bzw. Open-Source-Bibliotheken
   (Material Icons, Twemoji unter CC BY 4.0).

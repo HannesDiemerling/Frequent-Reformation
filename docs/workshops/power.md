@@ -39,7 +39,7 @@ title: Beyond Significance
 
 ## Worum geht es?
 
-„Signifikant" heißt nicht „bedeutsam". Dieser Workshop löst die wichtigsten Missverständnisse
+„Signifikant“ heißt nicht „bedeutsam“. Dieser Workshop löst die wichtigsten Missverständnisse
 rund um den p-Wert auf und zeigt, wie du Effekte stattdessen sinnvoll **berichten, vergleichen
 und interpretieren** kannst: von Cohen's d bis zur ehrlichen Diskussion praktischer Relevanz.
 Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
@@ -71,7 +71,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 - [x] Den **p-Wert** sauber lesen und binäres Denken vermeiden.
 - [x] Erkennen, wann Signifikanz vor allem **Stichprobengröße** widerspiegelt.
 - [x] Effekte in **unstandardisierter** und **standardisierter** Form berichten.
-- [x] Praktische Bedeutsamkeit von „statistisch signifikant" abgrenzen.
+- [x] Praktische Bedeutsamkeit von „statistisch signifikant“ abgrenzen.
 - [x] **Publikationsbias** verstehen und seine Folgen für Reviews einschätzen.
 
 ## Format

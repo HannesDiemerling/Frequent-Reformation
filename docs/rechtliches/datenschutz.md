@@ -8,11 +8,11 @@ hide:
 
 Willkommen auf unserer Website und vielen Dank für dein Interesse. Der Schutz deiner
 personenbezogenen Daten und deiner Privatsphäre ist uns wichtig. Im Folgenden informieren
-wir dich über den Umgang mit deinen personenbezogenen Daten („Daten").
+wir dich über den Umgang mit deinen personenbezogenen Daten („Daten“).
 
 Diese Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung personenbezogener
 Daten eine TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennst du an der
-Zeichenfolge „https://" in deiner Browserzeile.
+Zeichenfolge „https://“ in deiner Browserzeile.
 
 ## 1. Verantwortlicher
 

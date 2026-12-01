@@ -36,7 +36,7 @@ In Worten: **Posterior = (Likelihood × Prior) / Evidenz**.
   <div class="bp-pillar">
     <div class="bp-pillar__num">BAUSTEIN 01</div>
     <h3>Prior</h3>
-    <p>Was glaubst du über die Hypothese, bevor du die Daten siehst? Kann von "uninformativ" bis "stark theoriegestützt" reichen.</p>
+    <p>Was glaubst du über die Hypothese, bevor du die Daten siehst? Kann von „uninformativ“ bis „stark theoriegestützt“ reichen.</p>
   </div>
 
   <div class="bp-pillar">
@@ -59,7 +59,7 @@ In Worten: **Posterior = (Likelihood × Prior) / Evidenz**.
 
 Statt eines Konfidenzintervalls (das viele falsch interpretieren) erhältst du ein
 **Glaubwürdigkeitsintervall (Credible Interval, HDI)**, und es bedeutet genau das, was die
-Intuition vermutet: *„Mit 95 % Wahrscheinlichkeit liegt der wahre Wert im Intervall."*
+Intuition vermutet: *„Mit 95 % Wahrscheinlichkeit liegt der wahre Wert im Intervall.“*
 
 ### 2. Bayes-Faktor
 
@@ -76,18 +76,21 @@ Das Verhältnis der Wahrscheinlichkeit deiner Daten unter zwei Hypothesen:
 
 | BF₁₀     | Lesart (Lee & Wagenmakers, 2013) |
 |----------|----------------------------------|
-| 1 – 3    | Anekdotische Evidenz für H₁      |
-| 3 – 10   | Moderate Evidenz                 |
-| 10 – 30  | Starke Evidenz                   |
-| 30 – 100 | Sehr starke Evidenz              |
+| 1–3      | Anekdotische Evidenz für H₁      |
+| 3–10     | Moderate Evidenz                 |
+| 10–30    | Starke Evidenz                   |
+| 30–100   | Sehr starke Evidenz              |
 | > 100    | Extreme Evidenz                  |
+
+Die Stufen sind eine sprachliche Konvention und keine festen Grenzen. Berichte immer den
+Bayes-Faktor selbst und ordne ihn im Kontext deiner Fragestellung ein.
 
 Symmetrisch funktionieren die gleichen Stufen für **BF₀₁**, also Evidenz **für** die
 Nullhypothese. Genau das ist eine Stärke, die der Signifikanztest nicht hat.
 
 ### 3. Posterior-Wahrscheinlichkeiten
 
-Direkte Aussagen wie *„Mit 87 % Wahrscheinlichkeit ist der Effekt mindestens d = 0.3."*,
+Direkte Aussagen wie *„Mit 87 % Wahrscheinlichkeit ist der Effekt mindestens d = 0.3.“*,
 formuliert in genau der Sprache, die Forschende, Anwendende und Öffentlichkeit
 verstehen.
 
@@ -163,22 +166,22 @@ verstehen.
 <div class="bp-faq">
 
   <details>
-    <summary>„Aber Priors sind doch subjektiv!"</summary>
+    <summary>„Aber Priors sind doch subjektiv!“</summary>
     <p>Jede statistische Analyse trifft Annahmen, Priors machen sie nur explizit. Sensitivitätsanalysen zeigen, wie stark die Schlüsse vom Prior abhängen. Bei genug Daten dominiert die Likelihood ohnehin.</p>
   </details>
 
   <details>
-    <summary>„Brauche ich einen Supercomputer?"</summary>
+    <summary>„Brauche ich einen Supercomputer?“</summary>
     <p>Nein. Standardmodelle laufen in Sekunden bis Minuten auf einem normalen Notebook. Auch komplexere Modelle sind heute alltagstauglich, die Hardware ist selten der Engpass.</p>
   </details>
 
   <details>
-    <summary>„Was sage ich Begutachtenden, die mit Bayes nicht vertraut sind?"</summary>
+    <summary>„Was sage ich Begutachtenden, die mit Bayes nicht vertraut sind?“</summary>
     <p>Berichte Effektgröße und HDI immer in der intuitiven Sprache, biete den Bayes-Faktor zusätzlich an und verweise auf das ASA-Statement sowie das Editorial von <em>Basic and Applied Social Psychology</em>. Die <a href="../../ressourcen/literatur/">Literaturseite</a> liefert die Referenzen.</p>
   </details>
 
   <details>
-    <summary>„Kann ich beides berichten, Bayes und p-Wert?"</summary>
+    <summary>„Kann ich beides berichten, Bayes und p-Wert?“</summary>
     <p>Ja, in vielen Journals ist das aktuell der pragmatische Weg. Wenn beide Ergebnisse einander widersprechen, liegt das meist daran, dass der p-Wert die Frage falsch beantwortet, nicht der Bayes-Faktor.</p>
   </details>
 
@@ -224,4 +227,4 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
 - **Lee, M. D. & Wagenmakers, E.-J. (2013).** *Bayesian Cognitive Modeling.*
 - **Gelman, A. et al. (2013).** *Bayesian Data Analysis* (3rd ed.).
 
-→ Vollständig in den [Ressourcen](../ressourcen/literatur.md).
+→ Vollständige Liste in den [Ressourcen](../ressourcen/literatur.md).
