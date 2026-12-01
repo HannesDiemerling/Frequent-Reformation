@@ -10,4 +10,6 @@
 {% block extrahead %}
   {{ super() }}
   <script id="bp-glossary-data" type="application/json">{{ config.extra.glossary | tojson }}</script>
+  {# Workshop-Titel: Eigennamen, in denen extra.js keine Tooltips setzt. #}
+  <script id="bp-names-data" type="application/json">{{ config.extra.workshops.values() | map(attribute="title") | list | tojson }}</script>
 {% endblock %}

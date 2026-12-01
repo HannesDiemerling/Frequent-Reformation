@@ -37,6 +37,30 @@
   }
   const BP_GLOSSARY = bpLoadGlossary();
 
+  // Eigennamen (Workshop-Titel aus mkdocs.yml): Begriffe innerhalb eines
+  // Eigennamens bekommen keinen Tooltip, z. B. "Denke Bayesianisch".
+  function bpLoadNames() {
+    const el = document.getElementById("bp-names-data");
+    if (!el) return [];
+    try {
+      return (JSON.parse(el.textContent) || []).filter(Boolean);
+    } catch (e) {
+      return [];
+    }
+  }
+  const BP_NAMES = bpLoadNames();
+  function bpNameRanges(text) {
+    const ranges = [];
+    BP_NAMES.forEach((name) => {
+      let i = text.indexOf(name);
+      while (i !== -1) {
+        ranges.push([i, i + name.length]);
+        i = text.indexOf(name, i + name.length);
+      }
+    });
+    return ranges;
+  }
+
   // ============================================================
   // GLOSSAR-SCANNER: wandelt Vorkommen in <abbr data-tip="…"> um
   // ============================================================
@@ -62,7 +86,11 @@
     ".bp-question__icon", ".bp-question__chev",
     ".bp-question__text strong",          // Frage-Titel
     ".bp-qlink__tag", ".bp-qlink__title", ".bp-qlink__meta",
-    ".bp-faq summary",                    // FAQ-Fragen sind Überschriften
+    "summary",                            // Antippen klappt auf: FAQ, Fragen-Karten
+    ".md-button",                         // Material-Buttons
+    ".admonition-title",                  // Kastentitel
+    ".md-typeset a:not([class])",         // Textlinks (Karten-Links tragen Klassen)
+    ".bp-no-tip",                         // von Hand ausgenommen
     ".tabbed-labels",                     // Beschriftungen der Inhalts-Tabs
     "th",                                 // Tabellenköpfe
     ".bp-partner", ".bp-person .role",
@@ -118,10 +146,13 @@
       let matched = false;
       regex.lastIndex = 0;
 
+      const nameRanges = bpNameRanges(text);
       let m;
       while ((m = regex.exec(text)) !== null) {
         const term = m[0];
         const start = m.index;
+        // Treffer liegt in einem Eigennamen: überspringen
+        if (nameRanges.some((r) => start >= r[0] && start < r[1])) continue;
         const prev = text.charAt(start - 1);
         const next = text.charAt(start + term.length);
         // Wortgrenzen-Check (umlaut-aware): beidseitig kein Wortzeichen
