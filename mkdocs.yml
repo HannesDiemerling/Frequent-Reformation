@@ -170,6 +170,7 @@ extra:
     # Rechtliches
     github_privacy:  "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
     cc_by:           "https://creativecommons.org/licenses/by/4.0/deed.de"
+    mit_license:     "https://opensource.org/license/mit"
 
     # Hub-Seiten als absolute URLs. Die Website selbst verlinkt intern relativ,
     # aber Folien und QR-Codes brauchen vollstaendige Adressen. Wer eine Seite
@@ -245,14 +246,14 @@ extra:
       tagline: "Von der Frage, was Wahrscheinlichkeit bedeutet, bis zur Posterior-Verteilung. Schritt für Schritt, mit interaktiven Beispielen aus dem SmartRail-Szenario."
       number: "03"
       duration_self: "ca. 70 Minuten"   # Summe der Kapitelzeiten: 7 × 10 min
-      duration_guided: "1 Tag (ca. 6 h)"
+      duration_guided: "noch offen"
       chapters_count: 7
       eyebrow: "Workshop 03 · Vertiefung"
       tone: "navy"
       repo: "https://github.com/hannesdiemerling/Thinking_Bayesian"
       base: "https://hannesdiemerling.github.io/Thinking_Bayesian"
       goal_self: "Arbeite die sieben Kapitel im eigenen Tempo durch und probiere die interaktiven Browser-Apps direkt aus. Keine Installation nötig."
-      goal_guided: "Wir führen gemeinsam durch die Inhalte, beantworten Fragen live und passen Tempo und Tiefe an deine Gruppe an."
+      goal_guided: "Geplant ist, dass wir gemeinsam durch die Inhalte führen, Fragen live beantworten und Tempo und Tiefe an deine Gruppe anpassen."
       audience: "Forschende, Studierende und alle, die bayesianisch denken lernen wollen."
       chapters:
         - { num: 1, title: "Wahrscheinlichkeitsbegriffe",  time: "10 min", file: "chap1.html" }
@@ -271,14 +272,14 @@ extra:
       tagline: "Warum der p-Wert nichts über Bedeutsamkeit aussagt, und wie du Effektgrößen, Praxisrelevanz und Publikationsbias greifbar machst."
       number: "01"
       duration_self: "ca. 95 Minuten"   # Summe der Kapitelzeiten: 5 × 15 + 20 min
-      duration_guided: "1 Tag (ca. 5 h)"
+      duration_guided: "noch offen"
       chapters_count: 6
       eyebrow: "Workshop 01 · Grundlagen"
       tone: "coral"
       repo: "https://github.com/hannesdiemerling/Beyond_Significance"
       base: "https://hannesdiemerling.github.io/Beyond_Significance"
       goal_self: "Arbeite die sechs Kapitel im eigenen Tempo durch und erkunde interaktive Beispiele zu Effekten, Signifikanz und Publikationsbias."
-      goal_guided: "Wir gehen die Inhalte gemeinsam durch, diskutieren Beispiele aus eurem Kontext und übersetzen die Methoden in eure Berichts-Praxis."
+      goal_guided: "Geplant ist, dass wir die Inhalte gemeinsam durchgehen, Beispiele aus eurem Kontext besprechen und die Methoden in eure Berichtspraxis übersetzen."
       audience: "Forschende und Lehrende, die p-Werte kritisch lesen und Effektgrößen souverän berichten wollen."
       chapters:
         - { num: 1, title: "Fehlinterpretationen und binäres Denken", time: "15 min", file: "chap1.html" }
@@ -296,14 +297,14 @@ extra:
       tagline: "Von der Stichprobe zur Population: Verzerrung, p-Hacking, Schätzgenauigkeit und Unsicherheit, anschaulich am SmartRail-Szenario."
       number: "02"
       duration_self: "ca. 75 Minuten"   # Summe der Kapitelzeiten: 5 × 15 min
-      duration_guided: "1 Tag (ca. 5 h)"
+      duration_guided: "noch offen"
       chapters_count: 5
       eyebrow: "Workshop 02 · Methodik"
       tone: "teal"
       repo: "https://github.com/hannesdiemerling/True_Reliability"
       base: "https://hannesdiemerling.github.io/True_Reliability"
       goal_self: "Arbeite die fünf Kapitel im eigenen Tempo durch und experimentiere mit Stichproben-Simulationen direkt im Browser."
-      goal_guided: "Wir nehmen euch durch die Inhalte mit und übersetzen jede Methode auf eure konkreten Studien-Designs."
+      goal_guided: "Geplant ist, dass wir euch durch die Inhalte führen und jede Methode auf eure Studiendesigns übertragen."
       audience: "Studienplanende, Forschende und alle, die Entscheidungen zur Stichprobengröße fundiert treffen wollen."
       chapters:
         - { num: 1, title: "Von der Stichprobe zur Population",          time: "15 min", file: "chap1.html" }
@@ -319,7 +320,7 @@ extra:
       icon: "?"
       tone: "coral"
       title: "Was bedeutet ein p-Wert eigentlich genau?"
-      lead: "Sieben Fehlinterpretationen, und was der p-Wert tatsächlich aussagt."
+      lead: "Was der p-Wert aussagt, was nicht, und warum die Grenze 0.05 trügt."
       links:
         - { type: "chapter", workshop: "power",       chapter: 1, label: "Fehlinterpretationen & binäres Denken" }
         - { type: "chapter", workshop: "power",       chapter: 2, label: "p-Wert und Stichprobengröße" }
@@ -340,7 +341,7 @@ extra:
       icon: "N"
       tone: "navy"
       title: "Wie viele Teilnehmende brauche ich wirklich?"
-      lead: "Schätzgenauigkeit, Wurzelgesetz und Simulation statt Daumenregel."
+      lead: "Erst festlegen, wie genau die Schätzung sein soll, dann die Stichprobe planen."
       links:
         - { type: "chapter", workshop: "reliability", chapter: 4, label: "Schätzgenauigkeit und tolerierbarer Fehler" }
         - { type: "chapter", workshop: "reliability", chapter: 1, label: "Von der Stichprobe zur Population" }
@@ -353,7 +354,7 @@ extra:
       lead: "Wie Vorwissen mathematisch transparent gemacht wird."
       links:
         - { type: "chapter", workshop: "thinking",    chapter: 3, label: "Der Prior" }
-        - { type: "chapter", workshop: "thinking",    chapter: 5, label: "Der Posterior als Synthese aus Prior und Daten" }
+        - { type: "chapter", workshop: "thinking",    chapter: 5, label: "Der Posterior: Vorwissen und Daten zusammen" }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
     - key: q-update
@@ -368,8 +369,9 @@ extra:
     - key: q-95
       icon: "%"
       title: 'Wie formuliere ich „mit 95 % Wahrscheinlichkeit liegt der Wert in …“?'
-      lead: "Glaubwürdigkeitsintervalle versus Konfidenzintervalle, endlich klar."
+      lead: "Glaubwürdigkeitsintervall und Konfidenzintervall: was welches aussagt."
       links:
+        - { type: "chapter", workshop: "thinking",    chapter: 1, label: "Zwei Lesarten von Wahrscheinlichkeit" }
         - { type: "chapter", workshop: "thinking",    chapter: 5, label: "Der Posterior & Glaubwürdigkeitsintervall" }
         - { type: "chapter", workshop: "reliability", chapter: 5, label: "Unsicherheit quantifizieren" }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
@@ -378,16 +380,16 @@ extra:
       icon: "✦"
       tone: "coral"
       title: "Was ist p-Hacking, und woran erkenne ich es?"
-      lead: "Verborgene Freiheitsgrade, falsch-positive Raten bis 61 %."
+      lead: "Entscheidungen nach dem Blick in die Daten: bis zu 61 % falsch-positive Ergebnisse."
       links:
         - { type: "chapter", workshop: "reliability", chapter: 3, label: "p-Hacking und falsch-positive Ergebnisse" }
-        - { type: "chapter", workshop: "power",       chapter: 6, label: "Publikationsbias" }
+        - { type: "chapter", workshop: "power",       chapter: 6, label: "Verwandt: Publikationsbias" }
         - { type: "method",  path: "methoden/p-werte/",        label: "Probleme des p-Werts" }
 
     - key: q-bias
       icon: "Δ"
       title: "Wann ist eine Stichprobe verzerrt, und was tun?"
-      lead: "Selektion, Drop-outs, Missings: was systematisch passiert."
+      lead: "Wer fehlt in den Daten, und warum? Fehlende Werte können ein Ergebnis schönen."
       links:
         - { type: "chapter", workshop: "reliability", chapter: 1, label: "Von der Stichprobe zur Population" }
         - { type: "chapter", workshop: "reliability", chapter: 2, label: "Dropouts und Missings" }
@@ -397,15 +399,15 @@ extra:
       icon: "→"
       tone: "teal"
       title: "Wie mache ich verlässliche Vorhersagen für neue Daten?"
-      lead: "Posterior-Predictive: Unsicherheit ehrlich ausgewiesen."
+      lead: "Warum die Vorhersage für den Einzelfall unsicherer ist als die Schätzung des Durchschnitts."
       links:
-        - { type: "chapter", workshop: "thinking",    chapter: 6, label: "Vorhersagen mit Posterior-Predictive" }
+        - { type: "chapter", workshop: "thinking",    chapter: 6, label: "Vorhersagen" }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
     - key: q-mcmc
       icon: "≈"
-      title: "Was tun, wenn das Bayes-Integral nicht lösbar ist?"
-      lead: "MCMC: numerisch approximieren statt analytisch lösen."
+      title: "Was tun, wenn sich der Posterior nicht mehr ausrechnen lässt?"
+      lead: "MCMC: Der Computer zieht Stichproben, wenn es keine Formel mehr gibt."
       links:
         - { type: "chapter", workshop: "thinking",    chapter: 7, label: "Numerische Berechnung (MCMC)" }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
@@ -433,7 +435,7 @@ extra:
 
     - id: alternativhypothese
       term: "Alternativhypothese"
-      text: "Die zu prüfende Hypothese, meist „es gibt einen Effekt“, in Abgrenzung zur Nullhypothese."
+      text: "Gegenstück zur Nullhypothese, meist „es gibt einen Effekt“. Der Signifikanztest prüft nicht sie, sondern die Nullhypothese."
 
     - id: anova
       term: "ANOVA"
@@ -521,7 +523,7 @@ extra:
 
     - id: ess
       term: "ESS"
-      text: "Effective Sample Size: Anzahl effektiv unabhängiger Stichproben aus einer MCMC-Kette. Niedrige Werte signalisieren autokorrelierte oder ineffiziente Inferenz."
+      text: "Effective Sample Size: Sie gibt an, wie vielen unabhängigen Ziehungen eine MCMC-Kette entspricht. Niedrige Werte zeigen, dass die Ziehungen stark voneinander abhängen."
 
     - id: eta-quadrat
       term: "η²"
@@ -559,11 +561,11 @@ extra:
       term: "Glaubwürdigkeitsintervall"
       forms: ["Glaubwürdigkeitsintervalle", "Glaubwürdigkeitsintervalls", "Glaubwürdigkeitsintervallen"]
       auch: ["Credible Interval"]
-      text: "Bayesianisches Pendant zum Konfidenzintervall. Hier IST die Aussage „der wahre Wert liegt mit X % Wahrscheinlichkeit im Intervall“ korrekt."
+      text: "Bayesianisches Gegenstück zum Konfidenzintervall. Hier IST die Aussage „der wahre Wert liegt mit X % Wahrscheinlichkeit im Intervall“ korrekt, gegeben Modell und Prior."
 
     - id: harking
       term: "HARKing"
-      text: "„Hypothesizing After the Results are Known“: Hypothesen erst nach Sicht der Daten formulieren und sie als a-priori präsentieren."
+      text: "„Hypothesizing After the Results are Known“: Hypothesen erst nach dem Blick in die Daten aufstellen und so darstellen, als hätten sie vorher festgestanden."
 
     - id: hdi
       term: "HDI"
@@ -588,8 +590,9 @@ extra:
       text: "Teil der Statistik, der von einer Stichprobe auf die Population schließt und dabei angibt, wie unsicher dieser Schluss ist."
 
     - id: jamovi
-      term: "Jamovi"
-      text: "Open-Source-Statistik-Plattform auf R-Basis, modular, mit GUI und Bayes-Modulen."
+      term: "jamovi"
+      forms: ["Jamovi"]
+      text: "Quelloffene Statistik-Software auf R-Basis mit grafischer Oberfläche. Module ergänzen bayesianische Tests."
 
     - id: jasp
       term: "JASP"
@@ -598,7 +601,7 @@ extra:
     - id: konfidenzintervall
       term: "Konfidenzintervall"
       forms: ["Konfidenzintervalle", "Konfidenzintervalls", "Konfidenzintervallen"]
-      text: "Wertebereich aus einer frequentistischen Schätzung. Er bedeutet NICHT „der wahre Wert liegt mit X % Wahrscheinlichkeit darin“. Das ist die häufige Fehlinterpretation."
+      text: "Wertebereich aus einer frequentistischen Schätzung: Würde man die Studie sehr oft wiederholen, enthielten etwa X % der so berechneten Intervalle den wahren Wert. Es bedeutet NICHT, dass der wahre Wert mit X % Wahrscheinlichkeit in diesem einen Intervall liegt."
 
     - id: likelihood
       term: "Likelihood"
@@ -623,7 +626,7 @@ extra:
 
     - id: nullhypothese
       term: "Nullhypothese"
-      text: "Annahme „kein Effekt / kein Unterschied / kein Zusammenhang“, gegen die der Signifikanztest argumentiert."
+      text: "Annahme „kein Effekt“, „kein Unterschied“ oder „kein Zusammenhang“. Sie ist die Hypothese, die der Signifikanztest prüft."
 
     - id: odds-ratio
       term: "Odds Ratio"
@@ -644,7 +647,7 @@ extra:
     - id: p-hacking
       term: "p-Hacking"
       seite: "methoden/p-werte/"
-      text: "Wiederholtes Variieren von Datenanalyse-Schritten mit dem Ziel, einen p-Wert unter 0.05 zu erreichen. Treibt die Falsch-positiv-Rate massiv nach oben."
+      text: "Auswertungsschritte so lange variieren, bis ein p-Wert unter 0.05 herauskommt. Das geschieht oft ohne Betrugsabsicht und treibt die Falsch-positiv-Rate stark nach oben."
 
     - id: p-wert
       term: "p-Wert"
@@ -762,7 +765,7 @@ extra:
 
     - id: risk-ratio
       term: "Risk Ratio"
-      text: "Risikoverhältnis: relatives Risiko zwischen zwei Gruppen; intuitiver als Odds Ratio."
+      text: "Risikoverhältnis: das Risiko in einer Gruppe geteilt durch das Risiko in der anderen."
 
     - id: rope
       term: "ROPE"
@@ -770,7 +773,7 @@ extra:
 
     - id: self-selection
       term: "Self-Selection"
-      text: "Selbstselektion: Personen entscheiden selbst, ob sie an einer Studie teilnehmen. Erzeugt systematische Verzerrungen, weil Motivation und Merkmale korrelieren."
+      text: "Selbstselektion: Personen entscheiden selbst, ob sie an einer Studie teilnehmen. Das kann die Stichprobe verzerren, weil sich Teilnehmende und Nicht-Teilnehmende systematisch unterscheiden können."
 
     - id: sensitivitaetsanalyse
       term: "Sensitivitätsanalyse"
@@ -825,7 +828,7 @@ extra:
 
     - id: variational-inference
       term: "Variational Inference"
-      text: "Approximative Bayes-Inferenz: ersetzt das Sampling durch Optimierung einer einfacheren Verteilung. Schneller als MCMC, aber weniger genau."
+      text: "Approximative Bayes-Inferenz: ersetzt das Sampling durch Optimierung einer einfacheren Verteilung. Meist schneller als MCMC, aber oft weniger genau."
 
     - id: weird
       term: "WEIRD"
