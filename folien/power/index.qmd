@@ -242,14 +242,14 @@ Jetzt du. Am eigenen Gerät, im interaktiven Kapitel 2.
 
 ::: {.bp-zwei}
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 2, Regler „Gemessene ICE-Fahrten je Gruppe“.**
 
 1. Stelle **n = 20** ein. Notiere den p-Wert und die Breite des Intervalls.
 2. Schiebe hoch, bis p erstmals unter **.05** fällt. Bei welchem n passiert das?
 3. Gehe auf **n = 5000**. Was ist mit dem Effekt passiert? Was mit dem Intervall?
 4. Diskutiere mit der Person neben dir: **Ab welcher Ersparnis würdest du
-   SmartRail ausrollen?** Und braucht du dafür den p-Wert?
+   SmartRail ausrollen?** Und brauchst du dafür den p-Wert?
 :::
 
 ::: {.bp-qr .bp-qr--gross}
@@ -315,17 +315,24 @@ Zusammenhangs zwischen zwei oder mehr Variablen.
 
 ::: {.bp-zwei}
 
-::: {}
-**12 Sekunden oder 10 Minuten?** Dieselbe Analyse, völlig verschiedene
-Konsequenz. Der p-Wert unterscheidet sie nicht zuverlässig, die Zahl schon.
+::: {.bp-pillar .tone-coral}
+[Die Zahl]{.bp-pillar__num}
+
+### 12 Sekunden oder 10 Minuten?
+
+Dieselbe Analyse, völlig verschiedene Konsequenz. Der p-Wert unterscheidet sie
+nicht zuverlässig, die Zahl schon.
 :::
 
-::: {}
-**Zwei Perspektiven, die das Kapitel anbietet:**
+::: {.bp-pillar .tone-teal}
+[Die App]{.bp-pillar__num}
 
-- **Hochrechnung:** Minuten pro Fahrt, hochgerechnet auf 230 Arbeitstage. Aus
-  Minuten werden Stunden pro Jahr.
-- **Direktvergleich:** in wie vielen von 100 Fällen ist SmartRail pünktlicher?
+### Zwei Perspektiven, die das Kapitel anbietet
+
+**Hochrechnung:** Minuten pro Fahrt, hochgerechnet auf 230 Arbeitstage. Aus
+Minuten werden Stunden pro Jahr.
+
+**Direktvergleich:** in wie vielen von 100 Fällen ist SmartRail pünktlicher?
 :::
 
 :::
@@ -377,9 +384,8 @@ $$d = \frac{|M_1 - M_2|}{SD}$$
 ### Entdeckbarkeit
 
 Eine Ersparnis von 2 Minuten bei **SD = 2** ist ein klares Signal. Dieselben
-2 Minuten bei **SD = 8** gehen im Rauschen fast unter.
-
-d ist ein Signal-Rausch-Verhältnis.
+2 Minuten bei **SD = 8** gehen im Rauschen fast unter. d ist ein
+Signal-Rausch-Verhältnis.
 :::
 
 ::: {.bp-pillar .tone-teal}
@@ -387,18 +393,16 @@ d ist ein Signal-Rausch-Verhältnis.
 
 ### Vergleichbarkeit
 
-**Team Nord** misst auf einer Skala von 1 bis 5, **+0,3** Punkte.
-**Team Süd** misst auf einer Skala von 0 bis 100, **+6** Punkte.
-
-Verschiedene Skalen, identisches d. Erst das macht sie vergleichbar.
+**Team Nord**: Skala von 1 bis 5, **+0,3** Punkte.
+**Team Süd**: Skala von 0 bis 100, **+6** Punkte. Verschiedene Skalen, identisches
+d. Erst das macht sie vergleichbar.
 :::
 
 :::
 
 ::: {.bp-warn}
-**Wichtiger Vorbehalt.** Die Richtwerte von Cohen (0.2, 0.5, 0.8) sind grobe
-Orientierungen, keine inhaltlichen Kriterien. Ein d = 0.3 kann in einem Kontext
-wichtig und in einem anderen trivial sein.
+**Vorbehalt.** Cohens Richtwerte (0.2, 0.5, 0.8) sind grobe Orientierungen, keine
+Kriterien. Ein d = 0.3 kann hier wichtig und dort trivial sein.
 :::
 
 ::: notes
@@ -434,22 +438,30 @@ nie gedacht. Wer sie wie eine Schwelle benutzt, hat das Ritual nur umbenannt.
 
 Die Kapitel zeigen d. In Manuskripten begegnen dir mehr Maße.
 
-| Maß | Wofür | Orientierung |
+| Maß | Wofür | Cohens Konvention (1988) |
 |---|---|---|
 | **Cohen's d** | Mittelwertsvergleich zweier Gruppen | 0.2 · 0.5 · 0.8 |
-| **Hedges' g** | wie d, korrigiert für kleine Stichproben | ≈ d ab n > 50 |
+| **Hedges' g** | wie d, korrigiert für kleine Stichproben (≈ d ab n > 50) | wie d |
 | **η² / ω²** | Varianzaufklärung, ANOVA | .01 · .06 · .14 |
 | **Pearson's r** | Zusammenhang zweier stetiger Variablen | .10 · .30 · .50 |
-| **CLES** | Wahrscheinlichkeit, dass ein zufälliger Fall besser ist | 0.50 = Zufall, 0.71 ≈ d 0.8 |
-| **Odds / Risk Ratio** | binäre Ergebnisse, Medizin und Epidemiologie | 1 = kein Unterschied |
+| **CLES** | Wahrscheinlichkeit, dass ein zufälliger Fall besser ist (0.50 = Zufall) | keine |
+| **Odds / Risk Ratio** | binäre Ergebnisse, Medizin und Epidemiologie (1 = kein Unterschied) | keine |
+
+::: {.bp-quelle}
+Die rechte Spalte ist eine historische Konvention, kein Maßstab. Wie man einordnet,
+zeigt die nächste Folie.
+:::
 
 ::: {.bp-callout}
 **CLES ist der Kommunikations-Tipp.** „In 71 % der Vergleiche geht es der
-behandelten Person besser" versteht jede Person sofort. „d = 0.8" nicht.
+behandelten Person besser“ versteht jede Person sofort. „d = 0.8“ nicht.
 :::
 
 ::: notes
 Vertiefung, nicht im Selbstlern-Kapitel enthalten.
+
+Die rechte Spalte ausdrücklich als historische Konvention von Cohen (1988)
+benennen, nicht als Empfehlung. Die Kritik daran kommt auf der nächsten Folie.
 
 Nicht die ganze Tabelle durchgehen, das wird zäh. Statt dessen: fragen, welche
 Maße die Anwesenden in ihren Feldern tatsächlich berichten, und nur die
@@ -509,12 +521,12 @@ Zwei Skalen, ein d.
 
 ::: {.bp-zwei}
 
-::: {.bp-aufgabe}
-**Kapitel 4, Ansicht „Vergleichbarkeit".**
+::: {.bp-aufgabe .bp-aufgabe--dicht}
+**Kapitel 4, Ansicht „Vergleichbarkeit“.**
 
 1. Stelle ein d ein, das dir plausibel erscheint. Lies ab, welche
    **Rohwert-Differenz** das bei Team Nord und bei Team Süd bedeutet.
-2. Wechsle auf „Entdeckbarkeit" und schiebe die **Streuung** hoch. Der Effekt
+2. Wechsle auf „Entdeckbarkeit“ und schiebe die **Streuung** hoch. Der Effekt
    bleibt bei 2 Minuten. Was passiert mit d?
 3. **Formuliere zu zweit einen Ergebnissatz** für Team Süd, der beides enthält:
    Rohwert und d, plus eine Einordnung.
@@ -624,7 +636,7 @@ Publiziert wird nur, was signifikant wurde.
 
 ::: {}
 - Die Literatur zeigt einen **größeren** Effekt als die Realität.
-- Meta-Analysen erben die Verzerrung.
+- Metaanalysen erben die Verzerrung.
 - Replikationen scheitern, weil sie mit realistischeren Effekten arbeiten.
 :::
 
