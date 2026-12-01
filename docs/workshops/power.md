@@ -11,7 +11,7 @@ title: Beyond Significance
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
   <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
   <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-  <span>· Geführt: {{ w.duration_guided }}</span>
+  <span>· Geführt: in Planung</span>
 </div>
 
 <div class="bp-workshop__modes" style="margin-bottom: 2rem;">
@@ -32,7 +32,7 @@ title: Beyond Significance
       <span class="bp-pill bp-pill--soon">In Planung</span>
       <strong>noch nicht buchbar</strong>
     </div>
-    <p>{{ w.goal_guided }} Dieses Format ist in Planung.</p>
+    <p>{{ w.goal_guided }}</p>
   </div>
 
 </div>
@@ -56,7 +56,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
     <a class="bp-card" href="{{ w.base }}/{{ ch.file }}" target="_blank" rel="noopener">
       <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
       <span class="bp-card__tag">Kapitel {{ ch.num }}</span>
-      <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrscheinlichkeits&shy;begriffe") }}</h3>
+      <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
       <p class="bp-card__desc">Theorie + interaktives Beispiel im Browser.</p>
       <div class="bp-card__meta">
         <span>⏱ {{ ch.time }}</span>
@@ -68,11 +68,12 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 
 ## Was du danach kannst
 
-- [x] Den **p-Wert** sauber lesen und binäres Denken vermeiden.
-- [x] Erkennen, wann Signifikanz vor allem **Stichprobengröße** widerspiegelt.
-- [x] Effekte in **unstandardisierter** und **standardisierter** Form berichten.
-- [x] Praktische Bedeutsamkeit von „statistisch signifikant“ abgrenzen.
-- [x] **Publikationsbias** verstehen und seine Folgen für Reviews einschätzen.
+- [x] Sagen, was ein **p-Wert** ist und was er nicht ist.
+- [x] Erklären, warum mit genug Daten auch winzige Effekte signifikant werden.
+- [x] Einen Effekt in **echten Einheiten** angeben und in den Alltag übersetzen.
+- [x] **Cohens d** berechnen und durch Vergleiche einordnen.
+- [x] „Signifikant“ von „relevant“ unterscheiden und dafür eine begründete Schwelle setzen.
+- [x] Erklären, warum veröffentlichte Effekte oft zu groß ausfallen (**Publikationsbias**).
 
 ## Format
 
@@ -86,8 +87,8 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 
 ## Begleitmaterial
 
-- **Workshop-Seite (Quarto):** [{{ w.base }}/]({{ w.base }}/)
-- **Quellcode &amp; Issues:** [{{ w.repo }}]({{ w.repo }})
+- **Workshop-Seite:** [„{{ w.title }}“ öffnen]({{ w.base }}/)
+- **Quellcode &amp; Issues:** [Repository auf GitHub]({{ w.repo }})
 - **Foliensatz für Vortragende:** [Vortrag zu diesem Workshop]({{ links.hub_folien }}{{ w.key }}/), ca. 2 Stunden, mit Ablaufplan und Sprechernotizen
 
 <div class="bp-soon">
@@ -110,6 +111,6 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
   <a class="bp-pillar" href="../../fragen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ FRAGEN</div>
     <h3>Einstieg über Fragen</h3>
-    <p>Konkrete Fragen → passende Kapitel und Methoden.</p>
+    <p>Von deiner Frage direkt zum passenden Kapitel.</p>
   </a>
 </div>

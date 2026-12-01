@@ -44,4 +44,4 @@ Du arbeitest in der Methodenausbildung, in der Statistikberatung, in einem Verla
 Klinik oder einer Krankenkasse und möchtest mitwirken? Wir freuen uns über Kontakt.
 
 [Kontakt aufnehmen](../kontakt.md){ .bp-btn .bp-btn--primary }
-[Partner werden](partner.md){ .bp-btn .bp-btn--ghost }
+[Kooperieren](partner.md){ .bp-btn .bp-btn--ghost }

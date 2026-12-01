@@ -30,7 +30,7 @@ Registergericht: Amtsgericht Jena<br>
 Registernummer: HRB 521122<br>
 Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: DE366443401
 
-## Angaben zur Berufshaftpflichtversicherung
+## Angaben zur Berufshaftpflicht&shy;versicherung
 
 Name und Sitz des Versicherers:<br>
 Öffentliche Versicherungen Oldenburg<br>
@@ -72,14 +72,14 @@ unangemessen sein, teile uns dies bitte mit.
 
 ## Urheberrecht und Lizenz
 
-Die von uns erstellten Inhalte (Texte, Workshop-Materialien, Grafiken) stehen, soweit nicht
-anders gekennzeichnet, unter der Lizenz **Creative Commons CC BY 4.0**: Teilen und Bearbeiten
-sind mit Namensnennung erlaubt. Das Logo ist urheberrechtlich geschützt (alle Rechte
-vorbehalten). Inhalte Dritter unterliegen deren Rechten. Falls dir eine
+Die von uns erstellten Texte und Abbildungen stehen, soweit nicht anders gekennzeichnet,
+unter der Lizenz **Creative Commons CC BY 4.0**: Teilen und Bearbeiten sind mit Namensnennung
+erlaubt. Der Quellcode steht unter der **MIT-Lizenz**. Das Logo ist urheberrechtlich geschützt
+(alle Rechte vorbehalten). Inhalte Dritter unterliegen deren Rechten. Falls dir eine
 Urheberrechtsverletzung auffällt, kontaktiere uns bitte unter den oben stehenden Angaben.
 
 ## Bildnachweise
 
 - **Logo „Beyond p-values“:** Eigene Erstellung, alle Rechte vorbehalten.
 - Weitere grafische Elemente: Eigenproduktion bzw. Open-Source-Bibliotheken
-  (Material Icons, Twemoji unter CC BY 4.0).
+  (Material Design Icons unter Apache-Lizenz 2.0, Twemoji unter CC BY 4.0).

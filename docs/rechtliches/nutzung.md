@@ -50,13 +50,14 @@ Wenn du Inhalte in wissenschaftlichen Arbeiten oder in der Lehre verwendest:
 
 ## Lizenz
 
-Die Inhalte dieser Website stehen, soweit nicht anders gekennzeichnet, unter
-[Creative Commons CC BY 4.0]({{ links.cc_by }}): Teilen
-und Bearbeiten sind erlaubt, mit Namensnennung. Das Logo ist urheberrechtlich geschützt
-(alle Rechte vorbehalten).
+Texte und Abbildungen dieser Website, der Workshops und der Foliensätze stehen, soweit nicht
+anders gekennzeichnet, unter [Creative Commons CC BY 4.0]({{ links.cc_by }}): Teilen und
+Bearbeiten sind erlaubt, mit Namensnennung.
 
-Der Quellcode der Workshops liegt in den jeweiligen GitHub-Repositorys und steht unter der
-dort angegebenen Lizenz.
+Der Quellcode (Website, Workshops und interaktive Apps) steht unter der
+[MIT-Lizenz]({{ links.mit_license }}). Er liegt in den jeweiligen GitHub-Repositorys.
+
+Das Logo ist urheberrechtlich geschützt (alle Rechte vorbehalten).
 
 ## Fehler melden
 

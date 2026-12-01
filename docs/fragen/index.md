@@ -39,7 +39,7 @@ hide:
             {% set ws = workshops[l.workshop] %}
             {% set ch = ws.chapters[l.chapter - 1] %}
             <a class="bp-qlink bp-qlink--chapter" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
-              <span class="bp-qlink__tag">{{ ws.title }} · Kapitel {{ ch.num }}</span>
+              <span class="bp-qlink__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
               <span class="bp-qlink__title">{{ l.label }}</span>
               <span class="bp-qlink__meta">⏱ {{ ch.time }} · ↗ extern</span>
             </a>
@@ -64,7 +64,7 @@ hide:
   <div>
     <span class="bp-section-head__eyebrow">Weiterführend</span>
     <h2>Wenn keine Frage passt</h2>
-    <p class="bp-section-head__lead">Hier die zwei klassischen Wege ins Material: entweder über Workshops oder direkt über die Methoden-Seiten.</p>
+    <p class="bp-section-head__lead">Drei weitere Wege ins Material: über die Workshops, über die Methoden-Seiten oder mit einer Nachricht an uns.</p>
   </div>
 </div>
 

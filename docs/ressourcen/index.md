@@ -15,7 +15,7 @@ selbst nutzen oder mit gutem Gewissen weiterempfehlen.
     <span class="icon">⚙</span>
     <div>
       <h3>Tools & Software</h3>
-      <p>JASP, Jamovi, brms, PyMC, Stan und mehr, mit Empfehlung, wann man was wählt.</p>
+      <p>JASP, jamovi, brms, PyMC, Stan und mehr, mit Empfehlung, wann man was wählt.</p>
     </div>
   </a>
 
@@ -52,7 +52,7 @@ selbst nutzen oder mit gutem Gewissen weiterempfehlen.
 * **Effekte und Effektgrößen** sind die Grundlage für die Interpretation. → [Mehr](../methoden/effektgroessen.md)
 * **Repräsentativität und Größe** der Stichprobe bestimmen die Verlässlichkeit. → [Mehr](../methoden/stichproben.md)
 * **Bayesianische Methoden** beantworten die Frage nach der Stärke der Evidenz. → [Mehr](../methoden/bayesian.md)
-* Moderne Software wie **JASP** und **Jamovi** macht diese Analysen niederschwellig verfügbar. → [Mehr](tools.md)
+* Moderne Software wie **JASP** und **jamovi** macht diese Analysen niederschwellig verfügbar. → [Mehr](tools.md)
 
 <div class="bp-soon">
   <span class="bp-pill bp-pill--live">Mitmachen</span>

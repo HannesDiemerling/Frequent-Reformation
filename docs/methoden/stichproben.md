@@ -36,7 +36,7 @@ Eine größere Stichprobe ist nicht automatisch eine bessere. Drei Eigenschaften
 
 ## Repräsentativität, meist das größere Problem
 
-WEIRD-Stichproben (Western, Educated, Industrialised, Rich, Democratic) dominieren die
+WEIRD-Stichproben (Western, Educated, Industrialized, Rich, Democratic) dominieren die
 psychologische Forschung. Bevor du über Stichprobengröße nachdenkst, kläre vier Fragen:
 
 - Wer ist deine **Zielpopulation**?
@@ -75,11 +75,11 @@ schmaler wird als z. B. ± 0.15?“*
 ### Weg 3: Bayes-Faktor-Design (für Hypothesentests)
 
 Fragt: *„Wie viele Teilnehmende brauche ich, damit der Bayes-Faktor mit hoher Wahrscheinlichkeit
-eine vorab festgelegte Schwelle erreicht, falls H₁ stimmt?“*
+eine vorab festgelegte Schwelle erreicht, falls H<sub>1</sub> stimmt?“*
 
 - erlaubt **sequenzielle Datenerhebung** mit klaren Stopp-Regeln,
 - vermeidet Ressourcen-Verschwendung,
-- funktioniert symmetrisch für H₀ und H₁.
+- funktioniert symmetrisch für H<sub>0</sub> und H<sub>1</sub>.
 
 → Ein Werkzeug dafür ist das R-Paket BFDA, siehe [Tools & Software](../ressourcen/tools.md).
 
@@ -90,18 +90,25 @@ Datensätze unter realistischen Annahmen, ziehe sie immer wieder, schau, wie sic
 Punktschätzer und Intervalle verhalten.
 
 ```r
-# Beispiel-Skizze (R)
-sim_one <- function(n, d) {
-  x <- rnorm(n, 0, 1)
-  y <- rnorm(n, d, 1)
-  ci <- t.test(y, x)$conf.int
-  diff(ci)  # Breite des KI
+# Skizze in R: Wie genau wird der Unterschied zweier Gruppen geschätzt?
+halbbreite <- function(n) {
+  x <- rnorm(n, 0.0, 1)        # Kontrollgruppe
+  y <- rnorm(n, 0.4, 1)        # Gruppe mit Effekt d = 0.4
+  ki <- t.test(y, x)$conf.int  # 95-%-Intervall für den Unterschied
+  diff(ki) / 2                 # halbe Breite: das "±" hinter der Schätzung
 }
-widths <- replicate(1000, sim_one(n = 60, d = 0.4))
-mean(widths)  # erwartete Intervallbreite
+mean(replicate(1000, halbbreite(n = 60)))   # etwa 0.36: zu ungenau
+mean(replicate(1000, halbbreite(n = 340)))  # etwa 0.15: Ziel erreicht
 ```
 
-Mit 10–20 Zeilen Code bekommst du eine ehrlichere Antwort als jede Tabelle.
+Für das Ziel ± 0.15 aus Weg 2 reichen 60 Personen je Gruppe also nicht, es braucht rund 340.
+Als Faustformel für diesen einfachen Fall: n je Gruppe ≈ 2 · (1,96 / gewünschte Halbbreite)².
+Wie groß der Effekt selbst ist, ändert an der Breite des Intervalls nichts.
+
+Die Skizze nutzt der Einfachheit halber das Konfidenzintervall aus `t.test`. Mit einem
+schwachen Prior ist das Glaubwürdigkeitsintervall in diesem Fall praktisch gleich breit.
+
+Mit 10–20 Zeilen Code bekommst du eine Antwort, die zu deiner eigenen Studie passt.
 
 ## Was du immer berichten solltest
 
@@ -126,10 +133,10 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
-        <h3 class="bp-card__title">{{ ch.title }}</h3>
+        <span class="bp-card__tag">Workshop {{ ws.number }}</span>
+        <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
         <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
-        <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span></div>
+        <div class="bp-card__meta"><span>Kapitel {{ ch.num }}</span><span>⏱ {{ ch.time }}</span></div>
       </a>
     {% endfor %}
   </div>

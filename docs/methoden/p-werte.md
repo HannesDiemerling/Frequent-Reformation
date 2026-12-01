@@ -10,7 +10,7 @@ title: Probleme des p-Werts
 <div class="bp-stats">
   <div class="bp-stat">
     <span class="bp-stat__num">7</span>
-    <span class="bp-stat__label">verbreitete Fehlinterpretationen, alle systematisch falsch.</span>
+    <span class="bp-stat__label">verbreitete Fehlinterpretationen, hier einzeln richtiggestellt.</span>
   </div>
   <div class="bp-stat">
     <span class="bp-stat__num">61&nbsp;%</span>
@@ -76,7 +76,7 @@ Er sagt **nichts** darüber,
 
   <details>
     <summary>7. „Konfidenzintervalle sind eine bessere Variante des p-Werts.“</summary>
-    <p><strong>Halb richtig.</strong> Konfidenzintervalle zeigen wenigstens die Effektgröße. Aber die intuitive Lesart („der wahre Wert liegt mit 95 % Wahrscheinlichkeit im Intervall“) ist ebenfalls falsch. Erst Glaubwürdigkeitsintervalle (HDI/CrI) aus der bayesianischen Inferenz erlauben genau diese Interpretation.</p>
+    <p><strong>Halb richtig.</strong> Richtig ist: Ein Konfidenzintervall zeigt, wie groß der Effekt geschätzt wird und wie genau diese Schätzung ist. Das ist mehr, als ein p-Wert verrät. Falsch ist die naheliegende Lesart „der wahre Wert liegt mit 95 % Wahrscheinlichkeit in diesem Intervall“. Die 95 % beschreiben das Verfahren über viele Wiederholungen, nicht das eine berechnete Intervall. Erst Glaubwürdigkeitsintervalle (HDI/CrI) aus der bayesianischen Inferenz erlauben diese Lesart.</p>
   </details>
 
 </div>
@@ -144,10 +144,10 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
-        <h3 class="bp-card__title">{{ ch.title }}</h3>
+        <span class="bp-card__tag">Workshop {{ ws.number }}</span>
+        <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
         <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
-        <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span></div>
+        <div class="bp-card__meta"><span>Kapitel {{ ch.num }}</span><span>⏱ {{ ch.time }}</span></div>
       </a>
     {% endfor %}
   </div>

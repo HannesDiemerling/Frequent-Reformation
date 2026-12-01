@@ -19,7 +19,7 @@ die Methodenreform einen relevanten Beitrag leisten.
         Das Journal akzeptiert seit Februar 2015 keine Beiträge mit Null-Hypothesis-Significance-Testing
         mehr, keine p-Werte, keine Konfidenzintervalle. Die Editorial-Begründung gilt als Blaupause.
       </p>
-      <div class="bp-card__meta"><span>📰 Quarterly</span><span>Editorial: Trafimow & Marks (2015)</span></div>
+      <div class="bp-card__meta"><span>📰 Journal</span><span>Trafimow & Marks (2015)</span></div>
     </a>
 
   </div>
@@ -117,7 +117,7 @@ die Methodenreform einen relevanten Beitrag leisten.
 | **Wasserstein & Lazar (2016), ASA-Statement**                         | Konsens der American Statistical Association                    |
 | **Wasserstein, Schirm & Lazar (2019)**                                | „Moving to a world beyond p < 0.05“: konkrete Empfehlungen     |
 | **Benjamin et al. (2018), Nature Human Behaviour**                    | Vorschlag, die Schwelle auf .005 zu senken (kontrovers)         |
-| **McShane et al. (2019)**                                             | Vorschlag, Signifikanztests ganz abzuschaffen                   |
+| **McShane et al. (2019), „Abandon Statistical Significance“**         | Vorschlag, die Signifikanzschwelle aufzugeben                   |
 
 <div class="bp-section-head">
   <div>

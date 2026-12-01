@@ -39,7 +39,7 @@ Eine kuratierte Quellenauswahl findest du unter [Literatur](../ressourcen/litera
 - Die Hub-Seite basiert auf **MkDocs Material**.
 - Die Workshops sind in **Quarto** geschrieben und laufen als interaktive Browser-Apps über
   **Shinylive** (Python im Browser), ohne Installation.
-- Statistische Beispiele werden mit offener Software (JASP, Jamovi, R/brms, PyMC) gerechnet
+- Statistische Beispiele werden mit offener Software (JASP, jamovi, R/brms, PyMC) gerechnet
   und sind dadurch reproduzierbar.
 
 ## Einsatz von KI-Werkzeugen

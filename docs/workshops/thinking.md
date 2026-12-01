@@ -11,7 +11,7 @@ title: Denke Bayesianisch
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
   <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
   <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-  <span>· Geführt: {{ w.duration_guided }}</span>
+  <span>· Geführt: in Planung</span>
 </div>
 
 <div class="bp-workshop__modes" style="margin-bottom: 2rem;">
@@ -32,7 +32,7 @@ title: Denke Bayesianisch
       <span class="bp-pill bp-pill--soon">In Planung</span>
       <strong>noch nicht buchbar</strong>
     </div>
-    <p>{{ w.goal_guided }} Dieses Format ist in Planung.</p>
+    <p>{{ w.goal_guided }}</p>
   </div>
 
 </div>
@@ -43,8 +43,8 @@ Bayesianische Statistik beginnt mit einer einfachen Idee: **Wahrscheinlichkeit i
 Überzeugung**, das sich durch Daten aktualisieren lässt. Dieser Workshop baut die Intuition
 dafür von Grund auf, anschaulich am laufenden SmartRail-Szenario der Deutschen Bahn.
 
-Du lernst, wie Prior, Likelihood und Posterior zusammenspielen, wie du Glaubwürdigkeitsintervalle
-korrekt interpretierst und warum MCMC die Brücke von Theorie zur praktischen Anwendung ist.
+Du lernst, wie Prior, Likelihood und Posterior zusammenspielen, wie du ein
+Glaubwürdigkeitsintervall deutest und wozu MCMC dient, wenn es keine Formel mehr gibt.
 
 ## Für wen ist der Workshop?
 
@@ -58,7 +58,7 @@ korrekt interpretierst und warum MCMC die Brücke von Theorie zur praktischen An
     <a class="bp-card" href="{{ w.base }}/{{ ch.file }}" target="_blank" rel="noopener">
       <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
       <span class="bp-card__tag">Kapitel {{ ch.num }}</span>
-      <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrscheinlichkeits&shy;begriffe") }}</h3>
+      <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
       <p class="bp-card__desc">Theorie + interaktives Beispiel im Browser.</p>
       <div class="bp-card__meta">
         <span>⏱ {{ ch.time }}</span>
@@ -70,12 +70,13 @@ korrekt interpretierst und warum MCMC die Brücke von Theorie zur praktischen An
 
 ## Was du danach kannst
 
-- [x] Den Unterschied zwischen frequentistischer und bayesianischer Wahrscheinlichkeit erklären.
-- [x] Das **Bayes-Theorem** Schritt für Schritt anwenden: Prior, Likelihood, Posterior.
-- [x] Die Wahl eines Priors begründen und seine Wirkung einschätzen.
-- [x] Glaubwürdigkeitsintervalle richtig **lesen, berichten und kommunizieren**.
-- [x] Posterior-Predictive-Verteilungen für **Vorhersagen** nutzen.
-- [x] Die Rolle von **MCMC** verstehen, wenn analytische Lösungen versagen.
+- [x] An einem Beispiel erklären, was Wahrscheinlichkeit frequentistisch bedeutet und was bayesianisch.
+- [x] Die vier Bausteine des **Bayes-Theorems** benennen.
+- [x] Vorwissen als Kurve beschreiben: was ein breiter und was ein schmaler **Prior** behauptet.
+- [x] Erklären, was die **Likelihood** misst und was nicht.
+- [x] Vorhersagen, wohin der **Posterior** rückt, und sein Intervall in einem Satz deuten.
+- [x] Begründen, warum die **Vorhersage** für den Einzelfall breiter streut als die Schätzung des Durchschnitts.
+- [x] In zwei Sätzen sagen, wozu **MCMC** dient.
 
 ## Format
 
@@ -89,8 +90,8 @@ korrekt interpretierst und warum MCMC die Brücke von Theorie zur praktischen An
 
 ## Begleitmaterial
 
-- **Workshop-Seite (Quarto):** [{{ w.base }}/]({{ w.base }}/)
-- **Quellcode &amp; Issues:** [{{ w.repo }}]({{ w.repo }})
+- **Workshop-Seite:** [„{{ w.title }}“ öffnen]({{ w.base }}/)
+- **Quellcode &amp; Issues:** [Repository auf GitHub]({{ w.repo }})
 - **Foliensatz für Vortragende:** [Vortrag zu diesem Workshop]({{ links.hub_folien }}{{ w.key }}/), ca. 2 Stunden, mit Ablaufplan und Sprechernotizen
 
 <div class="bp-soon">
@@ -113,6 +114,6 @@ korrekt interpretierst und warum MCMC die Brücke von Theorie zur praktischen An
   <a class="bp-pillar" href="../../fragen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ FRAGEN</div>
     <h3>Einstieg über Fragen</h3>
-    <p>Konkrete Fragen → passende Kapitel und Methoden.</p>
+    <p>Von deiner Frage direkt zum passenden Kapitel.</p>
   </a>
 </div>

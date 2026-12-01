@@ -7,7 +7,7 @@ hide:
 <section class="bp-hero" style="padding: 3.5rem 2rem 4rem 2rem;">
   <div class="bp-hero__inner" style="grid-template-columns: 1fr;">
     <div>
-      <span class="bp-hero__eyebrow"><span class="dot"></span> Im eigenen Tempo · geführt in Planung</span>
+      <span class="bp-hero__eyebrow"><span class="dot"></span> Im eigenen Tempo · kostenfrei</span>
       <h1>Drei Workshops, <span class="grad">im eigenen Tempo</span>.</h1>
       <p class="bp-hero__lead">
         Alle Inhalte laufen vollständig im Browser. Keine Installation, keine Anmeldung.
@@ -52,7 +52,7 @@ interaktiven Runden.
 
 Die Folien ersetzen die Workshops nicht. Sie rahmen sie ein: die interaktiven Kapitel
 werden live gezeigt und von den Teilnehmenden selbst bedient, dazu kommen Vertiefungen,
-die über das Selbstlern-Material hinausgehen. Alles unter
+die über das Selbstlern-Material hinausgehen. Texte und Abbildungen der Folien stehen unter
 [Creative Commons CC BY 4.0]({{ links.cc_by }}), nutzbar mit Quellenangabe.
 
 <div class="bp-pillars">
@@ -87,7 +87,7 @@ die über das Selbstlern-Material hinausgehen. Alles unter
   <header class="bp-workshop__head bp-tone-{{ w.tone }}">
     <div class="bp-workshop__num">{{ w.number }}</div>
     <div>
-      <span class="bp-workshop__eyebrow">{{ w.eyebrow }}</span>
+      <span class="bp-workshop__eyebrow">{{ w.eyebrow.split(" · ")[0] }}<span class="bp-eyebrow-extra"> · {{ w.eyebrow.split(" · ")[1] }}</span></span>
       <h3 class="bp-workshop__title">{{ w.title }}</h3>
       <p class="bp-workshop__subtitle">{{ w.subtitle }}</p>
     </div>
@@ -99,7 +99,7 @@ die über das Selbstlern-Material hinausgehen. Alles unter
     <div class="bp-workshop__meta">
       <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
       <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-      <span>· Geführt: {{ w.duration_guided }}</span>
+      <span>· Geführt: in Planung</span>
     </div>
 
     <div class="bp-workshop__modes">
@@ -120,7 +120,7 @@ die über das Selbstlern-Material hinausgehen. Alles unter
           <span class="bp-pill bp-pill--soon">In Planung</span>
           <strong>noch nicht buchbar</strong>
         </div>
-        <p>{{ w.goal_guided }} Dieses Format ist in Planung.</p>
+        <p>{{ w.goal_guided }}</p>
       </div>
 
     </div>
@@ -169,6 +169,6 @@ die über das Selbstlern-Material hinausgehen. Alles unter
   </details>
   <details>
     <summary>Kann ich die Inhalte wiederverwenden?</summary>
-    <p>Ja. Sämtliche Materialien stehen unter Creative-Commons-Lizenz (CC BY 4.0). Nutzbar für Lehre und Schulung mit Quellenangabe.</p>
+    <p>Ja. Texte und Abbildungen stehen unter CC BY 4.0, nutzbar für Lehre und Schulung mit Quellenangabe. Der Quellcode steht unter der MIT-Lizenz. Das Logo ist ausgenommen.</p>
   </details>
 </div>

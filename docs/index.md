@@ -85,7 +85,7 @@ title: Besser forschen
   <a class="bp-bento__cell x3 tone-teal" href="ressourcen/tools/">
     <span class="icon">⚙</span>
     <h3>Tools & Software</h3>
-    <p>Bayes-Analysen mit JASP, Jamovi, brms und PyMC: von Klick-GUI bis Code.</p>
+    <p>Bayes-Analysen mit JASP, jamovi, brms und PyMC: von Klick-GUI bis Code.</p>
   </a>
 
   <a class="bp-bento__cell x3 tone-sand" href="methoden/p-werte/">
@@ -135,7 +135,7 @@ title: Besser forschen
     {% set w = workshops[key] %}
     <a class="bp-card" href="workshops/{{ w.slug }}/" style="text-decoration:none;color:inherit;">
       <span class="bp-card__num">{{ w.number }}</span>
-      <span class="bp-card__tag">{{ w.eyebrow }}</span>
+      <span class="bp-card__tag">{{ w.eyebrow.split(" · ")[1] }}</span>
       <h3 class="bp-card__title">{{ w.title }}</h3>
       <p class="bp-card__desc">{{ w.tagline }}</p>
       <div class="bp-card__meta">
@@ -224,7 +224,7 @@ title: Besser forschen
     <h3>Was sagen die Daten über die Hypothese?</h3>
     <p>
       Antwort: <strong>Bayesianische Datenanalyse.</strong> Wahrscheinlich&shy;keiten für Hypothesen,
-      Bayes-Faktoren und sequenzielles Lernen, statt binärem Sieger-Verlierer-Schema.
+      Bayes-Faktoren und schrittweises Lernen aus Daten, statt eines Urteils „signifikant oder nicht“.
     </p>
   </a>
 
@@ -257,7 +257,7 @@ title: Besser forschen
 
     <a class="bp-card" href="{{ links.jamovi }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Software · Open Source</span>
-      <h3 class="bp-card__title">Jamovi</h3>
+      <h3 class="bp-card__title">jamovi</h3>
       <p class="bp-card__desc">
         Modulare Plattform auf R-Basis. Klassische und bayesianische Tests stehen
         nebeneinander, erweiterbar mit zahlreichen Modulen.
@@ -272,7 +272,7 @@ title: Besser forschen
         Richard McElreaths Klassiker, wahrscheinlich der beste Einstieg in bayesianisches
         Denken überhaupt. Inklusive frei verfügbarer Vorlesungsreihe.
       </p>
-      <div class="bp-card__meta"><span>📘 612 Seiten</span><span>🎥 Vorlesungsreihe</span></div>
+      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>🎥 Vorlesungsreihe</span></div>
     </a>
 
     <a class="bp-card" href="ressourcen/literatur/">
@@ -292,7 +292,7 @@ title: Besser forschen
         Komplette „Statistical Rethinking“-Vorlesung, frei auf YouTube. Ideal als
         Begleitung zum Buch oder als eigenständiger Lernpfad.
       </p>
-      <div class="bp-card__meta"><span>🎥 20 Folgen</span><span>⏱ 30+ h</span></div>
+      <div class="bp-card__meta"><span>🎥 Playlist</span><span>EN</span></div>
     </a>
 
     <a class="bp-card" href="ressourcen/journals/">
@@ -302,7 +302,7 @@ title: Besser forschen
         <em>Basic and Applied Social Psychology</em> verzichtet seit 2015 vollständig auf
         p-Werte. Eine Blaupause für eine neue Berichtskultur.
       </p>
-      <div class="bp-card__meta"><span>📰 Quarterly</span><span>🔗 Editorial</span></div>
+      <div class="bp-card__meta"><span>📰 Journal</span><span>seit 2015</span></div>
     </a>
 
   </div>

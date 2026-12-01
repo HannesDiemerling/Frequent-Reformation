@@ -62,16 +62,16 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
 <div class="bp-soon">
   <span class="bp-pill bp-pill--soon">Geplant</span>
   <h3>Übungsdatensätze zu den Workshops</h3>
-  <p>Geplant sind Datensätze, die zu unseren Workshops passen, mit Begleitmaterial und Musterlösungen für JASP, Jamovi und R/brms.</p>
+  <p>Geplant sind Datensätze, die zu unseren Workshops passen, mit Begleitmaterial und Musterlösungen für JASP, jamovi und R/brms.</p>
 </div>
 
-| Set                                       | Disziplin            | Anwendung                             | Status                            |
-|-------------------------------------------|----------------------|---------------------------------------|-----------------------------------|
-| Stimmung & Schlafqualität                 | Klinische Psych.     | Bayes-t-Test, Effektgrößen            | <span class="bp-pill bp-pill--draft">Geplant</span>  |
-| Lerneffekt einer Online-Intervention      | Pädagogische Psych.  | Bayes-ANOVA, hierarchisches Modell    | <span class="bp-pill bp-pill--draft">Geplant</span>  |
-| Reaktionszeiten Stroop                    | Kognitive Psych.     | Bayes-Regression, Mixed Models        | <span class="bp-pill bp-pill--draft">Geplant</span>  |
-| Patient-Reported Outcomes nach RCT        | Medizin              | Bayes-Meta-Analyse mit `brms`         | <span class="bp-pill bp-pill--draft">Geplant</span>  |
-| Schul-Mehrebenen-Daten (Lernende in Klassen) | Bildungsforschung    | Hierarchische Modelle, Pooling        | <span class="bp-pill bp-pill--draft">Geplant</span>  |
+| Geplantes Set                             | Fach                 | Anwendung                             |
+|-------------------------------------------|----------------------|---------------------------------------|
+| Stimmung & Schlafqualität                 | Klinische Psychologie | Bayes-t-Test, Effektgrößen           |
+| Lerneffekt einer Online-Intervention      | Pädagogische Psychologie | Bayes-ANOVA, hierarchisches Modell |
+| Reaktionszeiten Stroop                    | Kognitive Psychologie | Bayes-Regression, Mixed Models       |
+| Patient-Reported Outcomes nach RCT        | Medizin              | Bayes-Meta-Analyse mit `brms`         |
+| Schuldaten auf mehreren Ebenen (Lernende in Klassen) | Bildungs&shy;forschung | Hierarchische Modelle, Pooling |
 
 Die eigenen Datensätze sollen mit **Codebook**, **Datenschutzhinweis** und einem
 durchgerechneten Beispiel erscheinen, unter der Lizenz **CC BY 4.0**.

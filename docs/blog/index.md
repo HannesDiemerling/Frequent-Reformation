@@ -58,7 +58,7 @@ die Methodenwende geplant.
       <span class="bp-card__tag">Reihe</span>
       <h3 class="bp-card__title">„Editor's Notebook“</h3>
       <p class="bp-card__desc">
-        Erfahrungsberichte aus Kooperationen mit Verlagen und Editorials: was läuft gut,
+        Erfahrungsberichte aus Kooperationen mit Verlagen und Redaktionen: was läuft gut,
         wo gibt es Reibung?
       </p>
       <div class="bp-card__meta"><span class="bp-pill bp-pill--soon">Geplant</span></div>

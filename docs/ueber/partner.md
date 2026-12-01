@@ -58,7 +58,7 @@ ist noch nichts angefragt, alle genannten Partner sind **geplant**.
 
 <div class="bp-soon">
   <span class="bp-pill bp-pill--live">Mitmachen</span>
-  <h3>Werde Partner</h3>
+  <h3>Mit uns kooperieren</h3>
   <p>Unsere Türen sind offen für Hochschulen, Forschungseinrichtungen, Fachverlage, Kliniken, Krankenkassen, Fachgesellschaften und einzelne Forschende, die die Methodenwende aktiv mittragen wollen. Schreib uns kurz, woran du interessiert bist.</p>
   <a class="bp-btn bp-btn--primary" href="../../kontakt/" style="margin-top: 1rem;">Kontakt aufnehmen</a>
 </div>
@@ -72,7 +72,7 @@ Bisher gibt es noch keine Berichte.
 | Partner / Stakeholder            | Geplante Wirkung                                              | Status                                              |
 |----------------------------------|---------------------------------------------------------------|-----------------------------------------------------|
 | Hochschulen                      | Methodenwissen in Curricula                                   | <span class="bp-pill bp-pill--draft">Geplant</span> |
-| Verlage / Editorials             | Veröffentlichungs-Richtlinien ohne p-Zwang                    | <span class="bp-pill bp-pill--draft">Geplant</span> |
+| Verlage / Redaktionen            | Veröffentlichungs-Richtlinien ohne p-Zwang                    | <span class="bp-pill bp-pill--draft">Geplant</span> |
 | Krankenkassen                    | Faktenbox-artige Information für Behandelte                   | <span class="bp-pill bp-pill--draft">Geplant</span> |
 | Fachgesellschaften               | Statements und Methoden-Empfehlungen                          | <span class="bp-pill bp-pill--draft">Geplant</span> |
 | Lehrende (Train-the-Trainer)     | Train-the-Trainer-Curriculum mit Materialien                  | <span class="bp-pill bp-pill--draft">Geplant</span> |

@@ -20,7 +20,7 @@ nicht auf eine erschöpfende Bibliographie.
         überhaupt, konzeptuell tief, didaktisch brillant. Mit kostenfreier Vorlesungsreihe
         auf YouTube.
       </p>
-      <div class="bp-card__meta"><span>📘 612 Seiten</span><span>R · Stan · brms</span></div>
+      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>R · Stan · brms</span></div>
     </div>
 
     <div class="bp-card">
@@ -30,7 +30,7 @@ nicht auf eine erschöpfende Bibliographie.
         John Kruschke. Academic Press, 2nd ed. 2014. Sehr ausführlich, didaktisch
         zugänglich. Enthält viele praktische R/JAGS/Stan-Beispiele.
       </p>
-      <div class="bp-card__meta"><span>📘 759 Seiten</span><span>R · JAGS · Stan</span></div>
+      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>R · JAGS · Stan</span></div>
     </div>
 
     <div class="bp-card">
@@ -40,7 +40,7 @@ nicht auf eine erschöpfende Bibliographie.
         Andrew Gelman et al., 3rd ed. 2013. Das Standardwerk, anspruchsvoller, aber
         umfassend. Kostenfrei als PDF auf Gelmans Website.
       </p>
-      <div class="bp-card__meta"><span>📘 675 Seiten</span><span>frei verfügbar</span></div>
+      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>frei verfügbar</span></div>
     </div>
 
     <div class="bp-card">
@@ -50,7 +50,7 @@ nicht auf eine erschöpfende Bibliographie.
         Lee & Wagenmakers, 2013. Bayes für die Psychologie, viele Beispiele aus der
         kognitiven Modellierung.
       </p>
-      <div class="bp-card__meta"><span>📘 264 Seiten</span><span>JAGS</span></div>
+      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>JAGS</span></div>
     </div>
 
     <div class="bp-card">
@@ -60,7 +60,7 @@ nicht auf eine erschöpfende Bibliographie.
         Gelman, Hill, Vehtari (2020). Sehr praxisnah, Regression bayesianisch und
         frequentistisch. Erstklassig für angewandte Forschung.
       </p>
-      <div class="bp-card__meta"><span>📘 486 Seiten</span><span>R · stan_glm</span></div>
+      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>R · stan_glm</span></div>
     </div>
 
     <div class="bp-card">
@@ -96,7 +96,7 @@ nicht auf eine erschöpfende Bibliographie.
 | **Cohen, J. (1994).** *The earth is round (p < .05).*       | Klassische Polemik gegen Schwellen-Logik                                |
 | **Wasserstein & Lazar (2016).** *ASA Statement on p-values.* | Offizieller Konsens der American Statistical Association                |
 | **Wasserstein, Schirm & Lazar (2019).** *Moving to a world beyond “p < 0.05”.* | Folge-Editorial mit konkreteren Empfehlungen                            |
-| **Simmons, Nelson & Simonsohn (2011).** *False-Positive Psychology.* | Wie QRPs die Falsch-positiv-Rate sprengen                               |
+| **Simmons, Nelson & Simonsohn (2011).** *False-Positive Psychology.* | Wie fragwürdige Forschungspraktiken (QRPs) die Falsch-positiv-Rate hochtreiben |
 | **Bakan, D. (1966).** *The test of significance in psychological research.* | Frühe, prophetische Kritik                                              |
 | **Meehl, P. E. (1978).** *Theoretical risks and tabular asterisks.* | Eine der prägnantesten Auseinandersetzungen mit der Signifikanz-Kultur  |
 
@@ -110,7 +110,7 @@ nicht auf eine erschöpfende Bibliographie.
 | **Kruschke & Liddell (2018).** *The Bayesian New Statistics.*                  | Bayes vs. Frequentismus für die Praxis                         |
 | **Haller & Krauss (2002).** *Misinterpretations of significance.*              | Empirischer Beleg, dass selbst Methoden-Lehrende falsch interpretieren |
 
-## Bücher · Reproduzierbarkeitskrise & Wissenschaftspraxis
+## Bücher · Reproduzier&shy;barkeits&shy;krise & Wissenschaftspraxis
 
 <div class="bp-carousel">
   <div class="bp-carousel__track">
@@ -122,7 +122,7 @@ nicht auf eine erschöpfende Bibliographie.
         Ziliak & McCloskey, 2008. Polemisch und brillant. Untertitel: <em>How the
         Standard Error Costs Us Jobs, Justice, and Lives.</em>
       </p>
-      <div class="bp-card__meta"><span>📘 322 Seiten</span><span>U Michigan Press</span></div>
+      <div class="bp-card__meta"><span>📘 Buch</span><span>U Michigan Press</span></div>
     </div>
 
     <div class="bp-card">
@@ -132,7 +132,7 @@ nicht auf eine erschöpfende Bibliographie.
         Stuart Ritchie, 2020. Bestandsaufnahme der Reproduzierbarkeitskrise, zugänglich
         geschrieben, auch ohne Statistik-Vorwissen gut lesbar.
       </p>
-      <div class="bp-card__meta"><span>📘 368 Seiten</span><span>Penguin</span></div>
+      <div class="bp-card__meta"><span>📘 Buch</span><span>Penguin</span></div>
     </div>
 
     <div class="bp-card">
@@ -142,7 +142,7 @@ nicht auf eine erschöpfende Bibliographie.
         Rex Kline, 2nd ed. 2013. Detaillierte Analyse plus Empfehlungen für eine andere
         Berichts-Praxis.
       </p>
-      <div class="bp-card__meta"><span>📘 349 Seiten</span><span>APA Press</span></div>
+      <div class="bp-card__meta"><span>📘 Buch</span><span>APA Press</span></div>
     </div>
 
   </div>

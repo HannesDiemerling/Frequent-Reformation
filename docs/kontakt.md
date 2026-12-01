@@ -39,7 +39,7 @@ umgehen, steht in der [Datenschutzerklärung](rechtliches/datenschutz.md).
   </details>
   <details>
     <summary>Sind eure Materialien offen verfügbar?</summary>
-    <p>Ja. Die Inhalte dieser Website und die Foliensätze stehen unter CC BY 4.0, der Quellcode der Workshops liegt offen auf GitHub. Aufzeichnungen sind geplant.</p>
+    <p>Ja. Texte und Abbildungen der Website, der Workshops und der Foliensätze stehen unter CC BY 4.0, der Quellcode unter der MIT-Lizenz. Er liegt offen auf GitHub. Aufzeichnungen sind geplant.</p>
   </details>
   <details>
     <summary>Beratung zu eigenen Studien?</summary>

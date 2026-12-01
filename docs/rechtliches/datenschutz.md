@@ -80,6 +80,10 @@ Tag Manager, Google Maps, **kein** Facebook-Pixel, **kein** HubSpot und **kein**
 Newsletter-Dienst wie Sendinblue/Brevo zum Einsatz. Es findet keine Profilbildung statt. Ein
 Cookie-Banner ist daher nicht erforderlich.
 
+Wenn du das Farbschema umschaltest (hell oder dunkel), merkt sich dein Browser diese Wahl im
+lokalen Speicher deines Geräts. Die Angabe bleibt auf deinem Gerät und wird nicht an uns
+übertragen.
+
 ## 5. Schriften, Icons und externe Inhalte
 
 Die Schriftart Inter und die Icon-Sets (Material Icons, Twemoji) werden lokal mit der Website
@@ -88,10 +92,14 @@ Es werden **keine** externen Schriftdienste wie Google Web Fonts eingebunden, so
 Seitenaufruf keine Verbindung zu Drittanbieter-Servern entsteht.
 
 Die Website verlinkt auf externe Inhalte (z. B. die Workshop-Seiten auf GitHub Pages, JASP,
-Jamovi, OSF, ZPID). Erst beim Klick auf einen solchen Link werden Daten an die jeweiligen
+jamovi, OSF, ZPID). Erst beim Klick auf einen solchen Link werden Daten an die jeweiligen
 Anbieter übertragen, dann nach deren Datenschutzbestimmungen. Die interaktiven Workshops
 laufen vollständig im Browser (Python via Shinylive). Deine Eingaben werden dabei lokal
 verarbeitet und nicht an einen Server übertragen oder dauerhaft gespeichert.
+
+Die Foliensätze für Vortragende zeigen auf einzelnen Folien Kapitel der Workshop-Seiten in
+einem eingebetteten Rahmen. Beim Öffnen einer solchen Folie wird die jeweilige Workshop-Seite
+geladen. Sie liegt wie diese Website bei GitHub Pages.
 
 ## 6. Empfänger deiner Daten
 

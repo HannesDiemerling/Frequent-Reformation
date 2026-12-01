@@ -15,10 +15,10 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
       <span class="bp-card__tag">★ Top-Empfehlung</span>
       <h3 class="bp-card__title">Statistical Rethinking · Vorlesung</h3>
       <p class="bp-card__desc">
-        Richard McElreath (MPI Leipzig). Komplette Vorlesung zum gleichnamigen Buch, frei
-        auf YouTube. Etwa 20 Folgen, jede ca. 90 min.
+        Richard McElreath. Die Vorlesung zum gleichnamigen Buch als Playlist, frei
+        auf YouTube.
       </p>
-      <div class="bp-card__meta"><span>🎥 ~30 h</span><span>EN</span><span>2023</span></div>
+      <div class="bp-card__meta"><span>🎥 Playlist</span><span>EN</span><span>2023</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.jasp_yt }}" target="_blank" rel="noopener">
@@ -28,16 +28,16 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
         Der offizielle Kanal des JASP-Teams. Kurze Anleitungen zu den Analysen in JASP,
         ideal als Begleitung zu eigenen Auswertungen.
       </p>
-      <div class="bp-card__meta"><span>🎥 Modular</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>🎥 Kanal</span><span>EN</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.coursera_bayes }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">MOOC</span>
       <h3 class="bp-card__title">Bayesian Statistics · Coursera</h3>
       <p class="bp-card__desc">
-        Mehrteiliges Curriculum von der UC Santa Cruz. Strukturiert mit Quiz und Übungen.
+        Online-Kurs der UC Santa Cruz auf Coursera.
       </p>
-      <div class="bp-card__meta"><span>🎓 5 Module</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>🎓 Online-Kurs</span><span>EN</span></div>
     </a>
 
   </div>
@@ -65,7 +65,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
         Gelmans eigene Liste seiner aufgezeichneten Vorträge, unter anderem zu
         hierarchischen Modellen, Replikation und dem „Garden of Forking Paths“.
       </p>
-      <div class="bp-card__meta"><span>⏱ Varia</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>🎥 Liste</span><span>EN</span></div>
     </a>
 
   </div>
@@ -83,7 +83,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
         Alexandre Andorra interviewt Anwendende und Forschende aus dem
         Bayes-Universum. Sehr zugänglich, sehr breit aufgestellt.
       </p>
-      <div class="bp-card__meta"><span>🎧 Wöchentlich</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>🎧 Podcast</span><span>EN</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.nicebread }}" target="_blank" rel="noopener">
@@ -92,7 +92,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
       <p class="bp-card__desc">
         Methodenreform und Open Science aus deutscher Perspektive. Empfehlenswert für den DACH-Kontext.
       </p>
-      <div class="bp-card__meta"><span>✍ Unregelmäßig</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>✍ Blog</span><span>EN</span></div>
     </a>
 
   </div>
@@ -100,13 +100,12 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
 ## Konferenzen · wo bayesianische Statistik präsentiert wird
 
-| Konferenz                                    | Schwerpunkt                                              | Frequenz |
-|----------------------------------------------|----------------------------------------------------------|----------|
-| **Bayesian Methods in Cognitive Science**    | Bayes in Psychologie und Kognitionswissenschaft          | jährlich |
-| **StanCon**                                  | Stan-Community-Konferenz                                 | jährlich |
-| **PROBPROG**                                 | Probabilistic Programming                                | 2-jährig |
-| **SIPS · Society for the Improvement of Psychological Science** | Open Science und Methodenreform | jährlich |
-| **TeaP · Tagung experimentell arbeitender Psychologen** | DACH-Konferenz, Methoden-Sektionen           | jährlich |
+| Konferenz                                    | Schwerpunkt                                              |
+|----------------------------------------------|----------------------------------------------------------|
+| **StanCon**                                  | Konferenz der Stan-Community                             |
+| **PROBPROG**                                 | Probabilistic Programming                                |
+| **SIPS · Society for the Improvement of Psychological Science** | Open Science und Methodenreform       |
+| **TeaP**                                     | Tagung der experimentellen Psychologie im deutschsprachigen Raum |
 
 <div class="bp-soon">
   <span class="bp-pill bp-pill--soon">Geplant</span>

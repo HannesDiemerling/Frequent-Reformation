@@ -19,7 +19,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
   <div class="bp-carousel__track">
 
     <a class="bp-card" href="{{ links.jasp }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Empfehlung Einstieg</span>
+      <span class="bp-card__tag">★ Empfehlung</span>
       <h3 class="bp-card__title">JASP</h3>
       <p class="bp-card__desc">
         Statistik-GUI mit erstklassiger Bayes-Implementierung. Klassische und bayesianische
@@ -29,23 +29,13 @@ empfohlene Software ist **kostenfrei und quelloffen**.
     </a>
 
     <a class="bp-card" href="{{ links.jamovi }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Empfehlung Einstieg</span>
-      <h3 class="bp-card__title">Jamovi</h3>
+      <span class="bp-card__tag">★ Empfehlung</span>
+      <h3 class="bp-card__title">jamovi</h3>
       <p class="bp-card__desc">
         Modulare Plattform auf R-Basis. Mit dem Modul <em>jsq</em> kommen Bayes-Tests dazu.
         Skalen-Erstellung, Reproduzierbarkeit und Publikations-Output stark.
       </p>
       <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>0 €</span></div>
-    </a>
-
-    <a class="bp-card" href="{{ links.r_project }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Programmierung</span>
-      <h3 class="bp-card__title">R + RStudio</h3>
-      <p class="bp-card__desc">
-        Standard im Wissenschaftsbetrieb. Vollständig kostenfrei. Brücke zu allen ernsthaften
-        Bayes-Workflows.
-      </p>
-      <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>Open Source</span></div>
     </a>
 
   </div>
@@ -62,8 +52,18 @@ empfohlene Software ist **kostenfrei und quelloffen**.
 <div class="bp-carousel">
   <div class="bp-carousel__track">
 
+    <a class="bp-card" href="{{ links.r_project }}" target="_blank" rel="noopener">
+      <span class="bp-card__tag">Grundlage</span>
+      <h3 class="bp-card__title">R + RStudio</h3>
+      <p class="bp-card__desc">
+        Die Programmiersprache R mit der Oberfläche RStudio. Kostenfrei und Grundlage für die
+        folgenden Pakete.
+      </p>
+      <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>Open Source</span></div>
+    </a>
+
     <a class="bp-card" href="{{ links.brms }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Empfehlung Fortgeschritten</span>
+      <span class="bp-card__tag">★ Empfehlung</span>
       <h3 class="bp-card__title">brms</h3>
       <p class="bp-card__desc">
         R-Wrapper für Stan. Formel-Syntax wie bei <code>lme4</code>, aber bayesianisch, von
@@ -200,8 +200,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
       <span class="bp-card__tag">Reporting</span>
       <h3 class="bp-card__title">Quarto</h3>
       <p class="bp-card__desc">
-        Reproduzierbares Publizieren: Markdown + R/Python/Julia. Nachfolger von R Markdown
-        und Jupyter-Reports.
+        Reproduzierbares Publizieren: Markdown + R/Python/Julia. Nachfolger von R Markdown.
       </p>
       <div class="bp-card__meta"><span>Multi-Sprache</span><span>HTML · PDF · DOCX</span></div>
     </a>
@@ -236,7 +235,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
 | Situation                                              | Empfehlung                |
 |--------------------------------------------------------|---------------------------|
 | Erste Bayes-Analyse, Lehre                             | **JASP**                  |
-| Klassische Tests + Bayes nebeneinander                 | **JASP** oder **Jamovi**  |
+| Klassische Tests + Bayes nebeneinander                 | **JASP** oder **jamovi**  |
 | Hierarchisches Modell ohne langen Code                 | **brms**                  |
 | Bayes-Faktor für Standard-Tests in R                   | **BayesFactor**           |
 | Studienplanung (BF-Design, Sequenz)                    | **BFDA**                  |

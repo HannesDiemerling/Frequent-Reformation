@@ -74,9 +74,9 @@ Das Verhältnis der Wahrscheinlichkeit deiner Daten unter zwei Hypothesen:
   </span>
 </div>
 
-| BF₁₀     | Lesart (Lee & Wagenmakers, 2013) |
+| BF<sub>10</sub> | Lesart (Lee & Wagenmakers, 2013) |
 |----------|----------------------------------|
-| 1&#8288;–&#8288;3 | Anekdotische Evidenz für H₁      |
+| 1&#8288;–&#8288;3 | Anekdotische Evidenz für H<sub>1</sub>      |
 | 3&#8288;–&#8288;10 | Moderate Evidenz                 |
 | 10&#8288;–&#8288;30 | Starke Evidenz                   |
 | 30&#8288;–&#8288;100 | Sehr starke Evidenz              |
@@ -85,7 +85,7 @@ Das Verhältnis der Wahrscheinlichkeit deiner Daten unter zwei Hypothesen:
 Die Stufen sind eine sprachliche Konvention und keine festen Grenzen. Berichte immer den
 Bayes-Faktor selbst und ordne ihn im Kontext deiner Fragestellung ein.
 
-Symmetrisch funktionieren die gleichen Stufen für **BF₀₁**, also Evidenz **für** die
+Symmetrisch funktionieren die gleichen Stufen für **BF<sub>01</sub>**, also Evidenz **für** die
 Nullhypothese. Genau das ist eine Stärke, die der Signifikanztest nicht hat.
 
 ### 3. Posterior-Wahrscheinlichkeiten
@@ -115,7 +115,7 @@ verstehen.
   <div class="bp-timeline__item">
     <div class="bp-timeline__date">Schritt 04</div>
     <h3 class="bp-timeline__title">Diagnostik</h3>
-    <p>Konvergenz prüfen (R̂, ESS, Trace-Plots). Ohne saubere Diagnostik ist Posterior wertlos.</p>
+    <p>Konvergenz prüfen (R̂, ESS, Trace-Plots). Ohne saubere Diagnostik ist der Posterior nicht belastbar.</p>
   </div>
   <div class="bp-timeline__item">
     <div class="bp-timeline__date">Schritt 05</div>
@@ -131,14 +131,14 @@ verstehen.
 
 ## Software: mit was anfangen?
 
-=== "Einsteigende: JASP / Jamovi"
+=== "Einsteigende: JASP / jamovi"
 
     Beide Programme bieten **klickbare Bayes-Tests** (t-Test, ANOVA, Korrelation, Regression)
     mit sinnvollen Default-Priors. Ideal für die Lehre, für erste eigene Analysen und für
     Forschende, die keine Programmiersprache lernen möchten.
 
     [JASP herunterladen]({{ links.jasp }}){ .md-button }
-    [Jamovi herunterladen]({{ links.jamovi }}){ .md-button }
+    [jamovi herunterladen]({{ links.jamovi }}){ .md-button }
 
 === "Fortgeschritten: R / brms"
 
@@ -167,7 +167,7 @@ verstehen.
 
   <details>
     <summary>„Aber Priors sind doch subjektiv!“</summary>
-    <p>Jede statistische Analyse trifft Annahmen, Priors machen sie nur explizit. Sensitivitätsanalysen zeigen, wie stark die Schlüsse vom Prior abhängen. Bei genug Daten dominiert die Likelihood ohnehin.</p>
+    <p>Jede statistische Analyse trifft Annahmen, Priors machen sie nur explizit. Sensitivitätsanalysen zeigen, wie stark die Schlüsse vom Prior abhängen. Bei der Schätzung eines Effekts verliert der Prior an Gewicht, je mehr Daten vorliegen. Für den Bayes-Faktor gilt das nicht: Er bleibt vom Prior abhängig, deshalb gehört die Sensitivitätsanalyse dort immer dazu.</p>
   </details>
 
   <details>
@@ -205,10 +205,10 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
-        <h3 class="bp-card__title">{{ ch.title }}</h3>
+        <span class="bp-card__tag">Workshop {{ ws.number }}</span>
+        <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
         <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
-        <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span></div>
+        <div class="bp-card__meta"><span>Kapitel {{ ch.num }}</span><span>⏱ {{ ch.time }}</span></div>
       </a>
     {% endfor %}
   </div>

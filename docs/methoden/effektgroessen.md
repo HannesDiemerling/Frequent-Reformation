@@ -13,7 +13,7 @@ Ein p-Wert verrät dir, wie überraschend deine Daten unter einer Annahme wären
 wie groß der Unterschied oder Zusammenhang tatsächlich ist. Genau das ist jedoch die Frage,
 die für Theoriebildung und Praxisentscheidungen zählt.
 
-!!! quote "Cohen, 1994"
+!!! quote "Cohen, 1990"
     *„The primary product of a research inquiry is one or more measures of effect size, not p values.“*
 
 ## Zwei Familien
@@ -46,13 +46,13 @@ die für Theoriebildung und Praxisentscheidungen zählt.
   <div class="bp-carousel__track">
 
     <div class="bp-card">
-      <span class="bp-card__tag">Mittelwertsdifferenz</span>
+      <span class="bp-card__tag">Differenz</span>
       <h3 class="bp-card__title">Cohen's d</h3>
       <p class="bp-card__desc">
         Differenz zweier Mittelwerte, geteilt durch die gepoolte Standardabweichung. Klassiker
         für Vergleich zweier Gruppen.
       </p>
-      <div class="bp-card__meta"><span>zwei Gruppen</span><span>Einheit: Standardabweichungen</span></div>
+      <div class="bp-card__meta"><span>zwei Gruppen</span><span>in SD-Einheiten</span></div>
     </div>
 
     <div class="bp-card">
@@ -62,7 +62,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
         Variante von d mit Korrektur für kleine Stichproben. In der Meta-Analyse oft
         bevorzugt.
       </p>
-      <div class="bp-card__meta"><span>SS-Korrektur</span><span>≈ d für n &gt; 50</span></div>
+      <div class="bp-card__meta"><span>für kleine Stichproben</span><span>≈ d für n &gt; 50</span></div>
     </div>
 
     <div class="bp-card">
@@ -138,7 +138,7 @@ Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 | Vergleich zweier Mittelwerte        | Cohen's d (oder Hedges' g)         |
 | Vergleich mehrerer Mittelwerte (ANOVA) | ω² oder partial η²                 |
 | Linearer Zusammenhang               | Pearson's r                        |
-| Nicht-linearer / Rang-Zusammenhang  | Spearman's ρ, Kendall's τ          |
+| Monotoner Zusammenhang, Rangdaten   | Spearman's ρ, Kendall's τ          |
 | 2×2-Tabelle                         | Odds Ratio, Phi                    |
 | Klinische Risiken                   | Risk Ratio, Number Needed to Treat |
 | Kommunikation für Laien             | Common Language Effect Size        |
@@ -147,7 +147,7 @@ Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 
 Auch im bayesianischen Workflow sind Effektgrößen zentral. Du erhältst sie als
 **Posterior-Verteilung über den Effekt** (nicht nur als Punktschätzer). Damit lassen sich
-direkt Aussagen formulieren wie: *„Mit 92 % Wahrscheinlichkeit ist der Effekt mindestens d = 0.3.“*
+direkt Aussagen formulieren wie: *„Mit 87 % Wahrscheinlichkeit ist der Effekt mindestens d = 0.3.“*
 
 → Mehr dazu in der [Bayesianischen Datenanalyse](bayesian.md).
 
@@ -167,10 +167,10 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
-        <h3 class="bp-card__title">{{ ch.title }}</h3>
+        <span class="bp-card__tag">Workshop {{ ws.number }}</span>
+        <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
         <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
-        <div class="bp-card__meta"><span>⏱ {{ ch.time }}</span></div>
+        <div class="bp-card__meta"><span>Kapitel {{ ch.num }}</span><span>⏱ {{ ch.time }}</span></div>
       </a>
     {% endfor %}
   </div>
