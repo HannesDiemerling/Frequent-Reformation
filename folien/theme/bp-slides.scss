@@ -177,6 +177,9 @@ $code-block-font-size: 0.62em !default;
   letter-spacing: 0.03em;
   z-index: 20;
   pointer-events: none;
+  // Lange Woerter brechen um, statt ueber den Bildrand zu laufen.
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 
 .reveal-viewport.has-dark-background .bp-qr-cap {
@@ -604,6 +607,23 @@ $code-block-font-size: 0.62em !default;
   left: auto !important;
 }
 
+// Die Fusszeile weicht der Navigationsleiste unten links und der Folienzahl
+// unten rechts aus: sie steht mittig in dem Streifen dazwischen. Die Breite der
+// Leiste ist in ihrer eigenen Schriftgroesse gerechnet (Hub, Alle Folien, Weiter).
+// div.footer: eine Stufe spezifischer als Quartos footer.css (width: 100 %).
+.reveal div.footer {
+  left: calc(var(--bp-nav-left) + 19 * var(--bp-nav-size));
+  right: 76px;
+  width: auto;
+}
+
+// Im Druck gibt es keine Leiste, dort steht die Fusszeile wieder mittig.
+.reveal.print-pdf div.footer,
+.print-pdf .reveal div.footer {
+  left: 0;
+  right: 0;
+}
+
 // Fusszeile und Folienzahl liegen ausserhalb der Folie und lassen sich nicht
 // folienweise umfaerben. Reveal setzt aber has-dark-background auf dem Viewport,
 // sobald die aktuelle Folie einen dunklen Hintergrund hat. Genau da haengen wir ein.
@@ -669,6 +689,11 @@ $code-block-font-size: 0.62em !default;
   .reveal .bp-nav {
     display: none;
   }
+
+  .reveal div.footer {
+    left: 0;
+    right: 0;
+  }
 }
 
 // Tabellen kompakter, sonst sprengen sie 720 px Hoehe
@@ -718,7 +743,7 @@ $code-block-font-size: 0.62em !default;
   .bp-demo-hinweis {
     position: absolute;
     left: 0;
-    bottom: 0;
+    bottom: 56px; // ueber der Fusszeile und der Navigationsleiste
     background: rgba(27, 36, 54, 0.82);
     color: #fff;
     font-size: 0.36em;

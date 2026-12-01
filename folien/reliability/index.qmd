@@ -636,8 +636,8 @@ Nicht fragen: „Ist null enthalten?“ Sondern: **Welche Werte passen zu den Da
 und was würde jeder davon praktisch bedeuten?**
 :::
 
-**Der Punktschätzer ist die unwahrscheinlichste Aussage, die du machen kannst.**
-Er ist genau ein Wert aus einer ganzen Spanne.
+**Der Punktschätzer ist der beste Einzelwert.** Exakt dort liegt der wahre Wert
+aber praktisch nie. Deshalb gehört das Intervall dazu.
 
 ::: notes
 Roter Faden: das Intervall ist die eigentliche Aussage, der Punktschätzer ist nur
@@ -654,8 +654,8 @@ Lerneffekt. Beides ist mit denselben Daten verträglich: ein großer Erfolg und 
 teures Nichts.
 
 Den Merksatz danach klar setzen: berichte nie einen Punktschätzer ohne Intervall.
-Der Punktschätzer ist die unwahrscheinlichste Aussage, die du machen kannst, er ist
-genau ein Wert aus einer ganzen Spanne.
+Der Punktschätzer ist der beste Einzelwert. Aber die Wahrscheinlichkeit, dass der
+wahre Wert exakt dort liegt, ist praktisch null. Deshalb gehört das Intervall dazu.
 
 Die Frage im Kasten stammt aus dem Kapitel, also vorlesen und nicht
 paraphrasieren: welche Werte passen zu den Daten, und was würde jeder davon

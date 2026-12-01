@@ -9,8 +9,7 @@ sich das, sobald neue Daten eintreffen?**
 {{< include ../assets/fig/f4-prior-posterior.svg >}}
 :::
 
-[SmartRail: der Hersteller verspricht 8 Minuten Einsparung, fünf Testfahrten
-zeigen 6. Der Posterior liegt dazwischen, und man sieht, warum.]{.bp-fig__satz}
+[SmartRail: 8 Minuten versprochen, 6 gemessen. Der Posterior liegt dazwischen.]{.bp-fig__satz}
 
 ::: notes
 **Typ** Abbildung · **Soll** 27:00 · **Dauer** 2:00 · kürzbar: nein
@@ -34,7 +33,7 @@ Annahmen, der Prior macht sie sichtbar. Eine unsichtbare Annahme ist nicht
 objektiver, nur unkritisierbar. Ausführlich im Anhang, mit `m` dorthin.
 :::
 
-## Was du dadurch sagen darfst {data-qr="hub_bayesian" data-qr-cap="Bayes-Faktor und Glaubwürdigkeitsintervall"}
+## Was du dadurch sagen darfst {data-qr="hub_bayesian" data-qr-cap="Bayes-Faktor und Intervall"}
 
 ::: {.bp-zwei}
 

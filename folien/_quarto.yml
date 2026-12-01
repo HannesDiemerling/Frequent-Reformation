@@ -40,6 +40,10 @@ format:
     height: 720
     margin: 0.06
 
+    # Formeln als MathML. Der Browser setzt sie selbst, es wird kein MathJax
+    # von einem fremden Server geladen (Datenschutz: keine Drittanbieter).
+    html-math-method: mathml
+
     # _daten.html wird von gen-assets.py erzeugt und liefert die Adressen.
     # bp-qr.html tauscht den QR-Code oben rechts je Folie aus und macht ihn
     # klickbar, bp-nav.html baut die kleine Leiste unten links.

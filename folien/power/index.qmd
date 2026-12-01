@@ -194,7 +194,7 @@ welchem n die Schwelle fällt, das sollen die Leute selbst finden. Nur so weit
 gehen, dass klar ist, welcher Regler gemeint ist.
 :::
 
-## Vertiefung A: alle sieben Fehlannahmen {data-qr="hub_pwerte" data-qr-cap="Die sieben Fehlannahmen nachlesen"}
+## Vertiefung A: alle sieben Fehlannahmen {data-qr="hub_pwerte" data-qr-cap="Die sieben Fehlannahmen"}
 
 Das Kapitel behandelt das binäre Denken. Hier die vollständige Liste.
 
@@ -434,7 +434,7 @@ vorgeschlagen, die keine eigenen Vergleichswerte haben. Als Kriterium waren sie
 nie gedacht. Wer sie wie eine Schwelle benutzt, hat das Ritual nur umbenannt.
 :::
 
-## Vertiefung B: der Werkzeugkasten hinter d {data-qr="hub_effektgroessen" data-qr-cap="Alle Maße mit Entscheidungshilfe"}
+## Vertiefung B: der Werkzeugkasten hinter d {data-qr="hub_effektgroessen" data-qr-cap="Alle Maße im Vergleich"}
 
 Die Kapitel zeigen d. In Manuskripten begegnen dir mehr Maße.
 

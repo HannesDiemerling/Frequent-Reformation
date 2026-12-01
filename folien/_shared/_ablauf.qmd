@@ -1,15 +1,15 @@
 ## Der Ablauf heute
 
-::: {.bp-ablauf}
-`00:00`  Ankommen und Einordnung  ·  **8 min**
-`00:08`  **Block A** Kapitel plus Vertiefung  ·  22 min
-`00:30`  **Übung 1** am interaktiven Kapitel, dann Auflösung  ·  20 min
-`00:50`  Pause  ·  10 min
-`01:00`  **Block B** Kapitel plus Vertiefung  ·  22 min
-`01:22`  **Übung 2**, dann Auflösung  ·  18 min
-`01:40`  **Vertiefung C** Praxis und Transfer auf eigene Studien  ·  15 min
-`01:55`  Abschluss und Wegweiser  ·  5 min
-:::
+| Zeit | Was | Dauer |
+|---|---|---|
+| `00:00` | Ankommen und Einordnung | 8 min |
+| `00:08` | **Block A** Kapitel plus Vertiefung | 22 min |
+| `00:30` | **Übung 1** am interaktiven Kapitel, dann Auflösung | 20 min |
+| `00:50` | Pause | 10 min |
+| `01:00` | **Block B** Kapitel plus Vertiefung | 22 min |
+| `01:22` | **Übung 2**, dann Auflösung | 18 min |
+| `01:40` | **Block C** Kapitel, Praxis und Transfer auf eigene Studien | 15 min |
+| `01:55` | Abschluss und Wegweiser | 5 min |
 
 ::: {.bp-callout}
 Die beiden Übungsblöcke laufen an deinem eigenen Gerät, im interaktiven Kapitel.

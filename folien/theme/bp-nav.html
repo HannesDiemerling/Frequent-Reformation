@@ -65,8 +65,11 @@ verloren geht. Das naechste Deck oeffnet im selben Tab, dort will man ja hin.
       if (i !== -1 && i + 1 < decks.length) {
         var next = decks[i + 1];
         bar.appendChild(
-          link(next.url, LABELS.weiter + ": " + next.title + " →", true)
+          link(next.url, LABELS.weiter + " →", true)
         );
+        // Der Titel des naechsten Decks steht im Tooltip. Ausgeschrieben in der
+        // Leiste lief er in die Fusszeile.
+        bar.lastChild.title = LABELS.weiter + ": " + next.title;
       } else if (i !== -1) {
         var span = document.createElement("span");
         span.className = "bp-nav__link bp-nav__link--aus";

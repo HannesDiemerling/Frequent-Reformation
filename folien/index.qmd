@@ -66,8 +66,9 @@ Literatur und die Übersetzung in die eigene Arbeit.
 | `e` | Druckansicht, danach über den Browser als PDF speichern |
 | `?` | alle Tastenkürzel |
 
-Die Decks sind je eine einzelne HTML-Datei. Sie laufen auch offline, etwa vom
-USB-Stick. Nur die eingebetteten Live-Demos brauchen eine Internetverbindung.
+Jedes Deck ist ein Ordner: eine HTML-Datei mit ihren Begleitdateien. Die Decks
+laufen auch offline, etwa vom USB-Stick, wenn der ganze Ordner `folien` mitkommt.
+Nur die eingebetteten Live-Demos brauchen eine Internetverbindung.
 
 ::: {.bp-hinweis}
 **Zur Vorbereitung:** Die interaktiven Kapitel brauchen beim ersten Aufruf bis zu

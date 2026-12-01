@@ -104,16 +104,16 @@ gar nicht vorkommt.
 
 ## Der Ablauf heute
 
-::: {.bp-ablauf}
-`00:00`  Ankommen und Einordnung  ·  **5 min**
-`00:05`  **Block A** Grundlagen, Kapitel 1 und 2, plus Vertiefung  ·  22 min
-`00:27`  **Übung 1** Basisraten, Kapitel 2  ·  20 min
-`00:47`  Pause  ·  10 min
-`00:57`  **Block B** Die drei Zutaten, Kapitel 3 bis 5, plus Vertiefungen  ·  25 min
-`01:22`  **Übung 2** Prior gegen Daten, Kapitel 5  ·  18 min
-`01:40`  **Block C** Anwendung, Kapitel 6 und 7, plus Workflow  ·  15 min
-`01:55`  Abschluss und Wegweiser  ·  5 min
-:::
+| Zeit | Was | Dauer |
+|---|---|---|
+| `00:00` | Ankommen und Einordnung | 5 min |
+| `00:05` | **Block A** Grundlagen, Kapitel 1 und 2, plus Vertiefung | 22 min |
+| `00:27` | **Übung 1** Basisraten, Kapitel 2 | 20 min |
+| `00:47` | Pause | 10 min |
+| `00:57` | **Block B** Die drei Zutaten, Kapitel 3 bis 5, plus Vertiefungen | 25 min |
+| `01:22` | **Übung 2** Prior gegen Daten, Kapitel 5 | 18 min |
+| `01:40` | **Block C** Anwendung, Kapitel 6 und 7, plus Workflow | 15 min |
+| `01:55` | Abschluss und Wegweiser | 5 min |
 
 ::: {.bp-callout}
 Sieben Kapitel in zwei Stunden heißt: zügig durch die Theorie, dafür zwei richtige
@@ -583,9 +583,16 @@ Bereich. Die Unterscheidung kommt in Vertiefung B.
 
 ## Vertiefung B: Evidenz in beide Richtungen {data-qr="hub_bayesian" data-qr-cap="Bayes-Faktor nachlesen"}
 
-In den sieben Kapiteln kommt er nicht vor. In JASP begegnet er dir zuerst.
+In den Kapiteln kommt er nicht vor. In JASP begegnet er dir zuerst.
 
 ::: {.bp-zwei}
+
+::: {}
+Ein **Verhältnis**: wie viel besser sagt H₁ die Daten vorher als H₀?
+
+Dieselben Stufen gelten symmetrisch für **BF₀₁**, also Evidenz **für** die
+Nullhypothese. BF₀₁ = 12 heißt: starke Evidenz, dass SmartRail nichts bringt.
+:::
 
 ::: {}
 | BF₁₀ | Evidenz für H₁ |
@@ -595,13 +602,6 @@ In den sieben Kapiteln kommt er nicht vor. In JASP begegnet er dir zuerst.
 | 10 – 30 | stark |
 | 30 – 100 | sehr stark |
 | > 100 | extrem |
-:::
-
-::: {}
-Ein **Verhältnis**: wie viel besser sagt H₁ die Daten vorher als H₀?
-
-Dieselben Stufen gelten symmetrisch für **BF₀₁**, also Evidenz **für** die
-Nullhypothese. BF₀₁ = 12 heißt: starke Evidenz, dass SmartRail nichts bringt.
 :::
 
 :::
@@ -644,7 +644,7 @@ hat das Problem nur umbenannt. Derselbe Vorbehalt gilt gleich noch einmal für d
 ROPE-Grenzen.
 :::
 
-## Vertiefung B: HDI, ETI und ROPE {data-qr="hub_bayesian" data-qr-cap="HDI und ROPE nachlesen"}
+## Vertiefung B: HDI, ETI und ROPE {data-qr="hub_bayesian" data-qr-cap="HDI und ROPE"}
 
 Aus einer Verteilung eine Entscheidung machen, ohne eine neue Schwelle zu
 ritualisieren.
@@ -930,7 +930,7 @@ Stufen. Zeitdruck: nur das Bild und der Kernsatz.
 
 ## Vertiefung C: der vollständige Workflow {data-qr="hub_bayesian" data-qr-cap="Workflow im Detail"}
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 1. **Modell spezifizieren.** Likelihood und Priors explizit hinschreiben.
 2. **Prior-Predictive-Check.** Erzeugt das Modell vor jedem Datenkontakt plausible
    Daten? Wenn nicht, sind die Priors falsch.

@@ -14,7 +14,7 @@
   <text x="638.5" y="368" text-anchor="middle" font-size="19" opacity="0.7">1000</text>
   <text x="733.9" y="368" text-anchor="middle" font-size="19" opacity="0.7">2000</text>
   <text x="860.0" y="368" text-anchor="middle" font-size="19" opacity="0.7">5000</text>
-  <text x="480" y="394" text-anchor="middle" font-size="20" opacity="0.7">Testfahrten n</text>
+  <text x="480" y="394" text-anchor="middle" font-size="20" opacity="0.7">Fahrten je Gruppe (n)</text>
   <text x="40" y="60" font-size="20" opacity="0.7" transform="rotate(-90 40 60)" text-anchor="end">p-Wert</text>
   <path d="M 100 325.5 L 860 325.5" stroke="var(--bp-coral, #E27C5C)" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
   <text x="112" y="315.5" font-weight="700" fill="var(--bp-coral, #E27C5C)">p = .05</text>

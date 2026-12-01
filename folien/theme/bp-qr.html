@@ -17,11 +17,19 @@ Gesteuert wird das ueber die Attribute der Folie:
   ## Ueberschrift {data-qr="hub_pwerte" data-qr-cap="Probleme des p-Werts"}
 
 Ohne data-qr zeigt die Folie den Deck-Standard aus dem logo-Feld im Frontmatter.
+Mit data-qr="aus" zeigt sie oben rechts keinen QR: fuer Folien, die selbst einen
+grossen QR zum Scannen tragen (Abstimmung).
 Die Zuordnung Schluessel zu Adresse steht in window.BP_QR_URLS, erzeugt von
 gen-assets.py aus mkdocs.yml. Faellt das Skript aus, bleibt der Standard-QR
 sichtbar, nur eben nicht klickbar.
 
 Groesse und Position: die Custom Properties --bp-qr-* in theme/bp-slides.scss.
+
+Platz freihalten: QR und Beschriftung liegen im Viewport, der Folieninhalt in der
+skalierten Ebene. Das Skript misst deshalb bei jedem Folienwechsel und bei jeder
+Groessenaenderung nach und gibt jedem Block der Folie, der in die Flaeche von QR
+und Beschriftung ragt, rechts so viel Rand, dass er links davon endet. Im
+Druckmodus (print-pdf) gibt es keinen QR, dort passiert nichts.
 -->
 <script>
   (function () {
@@ -72,6 +80,16 @@ Groesse und Position: die Custom Properties --bp-qr-* in theme/bp-slides.scss.
           cap = cap || slide.parentElement.getAttribute("data-qr-cap");
         }
 
+        // data-qr="aus": Folien mit eigenem grossen QR (Abstimmung) zeigen oben
+        // rechts keinen zweiten, damit niemand den falschen scannt.
+        if (key === "aus") {
+          link.style.display = "none";
+          caption.style.display = "none";
+          freihalten(slide, true);
+          return;
+        }
+        link.style.display = "";
+
         logo.setAttribute("src", key ? base + key + ".svg" : fallbackSrc);
 
         var url = urls[key || fallbackKey];
@@ -90,10 +108,98 @@ Groesse und Position: die Custom Properties --bp-qr-* in theme/bp-slides.scss.
 
         caption.textContent = cap || "";
         caption.style.display = cap ? "block" : "none";
+
+        freihalten(slide);
+      }
+
+      // Sichtbares eines Blocks: Textzeilen sowie Kaesten, Tabellen und Bilder.
+      // Reine Layout-Container (Raster, Spalten) zaehlen nicht mit ihrer Flaeche,
+      // sondern nur mit dem, was man in ihnen sieht.
+      var SICHTBAR =
+        ".bp-pillar,.bp-callout,.bp-warn,.bp-aufgabe,.bp-card,.bp-stat,.bp-qr--gross," +
+        ".bp-quote,.bp-zeit,.bp-pill,table,img,svg";
+
+      function ragtHinein(el, links, unten) {
+        function trifft(r) {
+          return r.width > 0 && r.height > 0 && r.top < unten && r.right > links;
+        }
+        var kaesten = Array.prototype.slice.call(el.querySelectorAll(SICHTBAR));
+        if (el.matches(SICHTBAR)) kaesten.push(el);
+        for (var i = 0; i < kaesten.length; i++) {
+          if (trifft(kaesten[i].getBoundingClientRect())) return true;
+        }
+        var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        var knoten;
+        var bereich = document.createRange();
+        while ((knoten = walker.nextNode())) {
+          if (!knoten.nodeValue.trim()) continue;
+          bereich.selectNodeContents(knoten);
+          var zeilen = bereich.getClientRects();
+          for (var j = 0; j < zeilen.length; j++) {
+            if (trifft(zeilen[j])) return true;
+          }
+        }
+        return false;
+      }
+
+      // Bloecke der Folie, die unter QR oder Beschriftung laegen, enden links davon.
+      function freihalten(slide, nurZuruecksetzen) {
+        if (/print-pdf/i.test(window.location.search)) return;
+        var kinder = Array.prototype.filter.call(slide.children, function (el) {
+          return (
+            el.tagName !== "ASIDE" &&
+            el.tagName !== "SECTION" &&
+            !el.classList.contains("bp-demo-hinweis")
+          );
+        });
+        kinder.forEach(function (el) {
+          el.style.marginRight = "";
+          el.style.maxWidth = "";
+          el.style.paddingRight = "";
+        });
+        if (nurZuruecksetzen || slide.classList.contains("bp-slide--full")) return;
+
+        var scale = window.Reveal.getScale() || 1;
+        var abstand = 10; // Viewport-Pixel Luft zum QR
+        var q = link.getBoundingClientRect();
+        var links = q.left;
+        var unten = q.bottom;
+        if (caption.style.display !== "none") {
+          var c = caption.getBoundingClientRect();
+          links = Math.min(links, c.left);
+          unten = Math.max(unten, c.bottom);
+        }
+        links -= abstand;
+        unten += abstand;
+
+        var fertig = [];
+        for (var runde = 0; runde < 5; runde++) {
+          var geaendert = false;
+          var rand = slide.getBoundingClientRect().right;
+          var frei = Math.ceil((rand - links) / scale);
+          kinder.forEach(function (el) {
+            if (fertig.indexOf(el) !== -1) return;
+            if (!ragtHinein(el, links, unten)) return;
+            if (/^H[12]$/.test(el.tagName)) {
+              // Ueberschriften halten den Platz ueber ihr padding-right frei.
+              el.style.paddingRight = frei + "px";
+              geaendert = true;
+            } else {
+              el.style.marginRight = frei + "px";
+              el.style.maxWidth = "calc(100% - " + frei + "px)";
+              geaendert = true;
+            }
+            fertig.push(el);
+          });
+          if (!geaendert) break;
+        }
       }
 
       window.Reveal.on("ready", update);
       window.Reveal.on("slidechanged", update);
+      window.Reveal.on("resize", update);
+      window.addEventListener("load", update);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
       update();
     }
 

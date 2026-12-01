@@ -14,7 +14,7 @@ Die Regel ansagen: QR scannen, sieben Aussagen lesen, ankreuzen, was aus dem
 p-Wert folgt. Dann weiterklicken, der QR steht groß auf der nächsten Folie.
 :::
 
-## [{{< fa square-poll-vertical >}}]{.bp-icon} Was folgt aus diesem p-Wert? {data-qr="hub_pwerte" data-qr-cap="Nachlesen im Hub"}
+## [{{< fa square-poll-vertical >}}]{.bp-icon} Was folgt aus diesem p-Wert? {data-qr="aus"}
 
 ::: {.bp-zwei .bp-zwei--breit}
 

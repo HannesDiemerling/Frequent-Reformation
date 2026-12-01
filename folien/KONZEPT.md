@@ -129,7 +129,11 @@ Die App lädt währenddessen.
   Sprach-Konventionen aus `CLAUDE.md`: keine Gedankenstriche, kein Gendern mit
   Sonderzeichen.
 - **Der QR oben rechts gehört zur Folie.** Jede Inhaltsfolie setzt `data-qr` auf die
-  Stelle im Hub, an der man das Gezeigte nachliest.
+  Stelle im Hub, an der man das Gezeigte nachliest. Blöcke, die unter QR oder
+  Beschriftung lägen, rückt `theme/bp-qr.html` beim Anzeigen nach links. Eine Folie
+  mit eigenem großen QR zum Scannen (Abstimmung) setzt `data-qr="aus"`.
+- **Formeln als MathML** (`html-math-method: mathml` in `_quarto.yml`). Kein MathJax
+  von einem fremden Server.
 
 ## 5. Symbole
 
