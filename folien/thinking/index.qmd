@@ -136,7 +136,7 @@ ist eine gute Landkarte, weil man an jedem Punkt weiß, wo man ist.
 Kapitel 1 und 2: zwei Begriffe von Wahrscheinlichkeit, und die Regel, die sie
 verbindet.
 
-## Kapitel 1: Zwei Welten der Wahrscheinlichkeit {data-qr="ch-thinking1" data-qr-cap="Kapitel 1 öffnen"}
+## Kapitel 1: Wahrscheinlichkeitsbegriffe {data-qr="ch-thinking1" data-qr-cap="Kapitel 1 öffnen"}
 
 [Kapitel 1 · 10 min]{.bp-zeit}
 
@@ -317,7 +317,7 @@ Drei Schieber, eine Intuition, die kippt.
 
 ::: {.bp-zwei}
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 2, alle drei Regler.**
 
 1. Stelle die Ausgangswerte ein: **3 %**, **95 %**, **8 %**. Notiere den Posterior.
@@ -377,25 +377,39 @@ Kapitel 3, 4 und 5. Drei Bausteine, ein Ergebnis.
 Der Prior beschreibt, welche Werte eines unbekannten Parameters wir **vor**
 Beobachtung der neuen Daten für plausibel halten.
 
-::: {.bp-zwei}
+::: {.bp-drei}
 
-::: {}
-**Uninformativ.** Alle Werte gleich plausibel. Klingt neutral, ist es nicht: er
-erlaubt auch absurde Werte, etwa eine Verspätungsreduktion von **30 Minuten** auf
-einer Strecke, die keine 30 Minuten Verspätung hat.
+::: {.bp-pillar .tone-sand}
+[Prior 01]{.bp-pillar__num}
 
-**Informativ.** Nutzt Vorwissen aus früheren Studien oder Logik, um Unsinn
-auszuschließen.
+### Uninformativ
 
-**Schwach informativ.** Der praktische Mittelweg: schließt Unsinn aus, lässt aber
-den Daten alle Freiheit.
+Alle Werte gleich plausibel. Klingt neutral, ist es nicht: er erlaubt auch absurde
+Werte, etwa eine Einsparung von **30 Minuten** auf einer Strecke, die keine 30
+Minuten Verspätung hat.
+:::
+
+::: {.bp-pillar .tone-navy}
+[Prior 02]{.bp-pillar__num}
+
+### Informativ
+
+Nutzt Vorwissen aus früheren Studien oder Logik, um Unsinn auszuschließen.
+:::
+
+::: {.bp-pillar .tone-teal}
+[Prior 03]{.bp-pillar__num}
+
+### Schwach informativ
+
+Der praktische Mittelweg: schließt Unsinn aus, lässt aber den Daten alle Freiheit.
+:::
+
 :::
 
 ::: {.bp-callout}
 Der Prior macht inhärente und ohnehin vorhandene subjektive Annahmen mathematisch
 angreifbar und transparent.
-:::
-
 :::
 
 ::: notes
@@ -407,8 +421,8 @@ welche Werte wir vor den neuen Daten für plausibel halten. Nicht mehr, nicht
 weniger, und insbesondere nichts über Wünsche.
 
 Das 30-Minuten-Argument ist das stärkste Stück dieser Folie, also Zeit dafür
-nehmen. Ein flacher Prior behauptet, eine Verspätungsreduktion um 30 Minuten sei
-genauso plausibel wie eine um 2 Minuten. Auf einer Strecke, auf der es keine 30
+nehmen. Ein flacher Prior behauptet, eine Einsparung von 30 Minuten sei
+genauso plausibel wie eine von 3 Minuten. Auf einer Strecke, auf der es keine 30
 Minuten Verspätung gibt. Das ist keine Neutralität, das ist eine Behauptung, und
 zwar eine offensichtlich falsche.
 
@@ -434,10 +448,9 @@ Zeit im Auge behalten, dieser Block hat drei Kapitel in 25 Minuten.
 
 [Kapitel 4 · 10 min]{.bp-zeit}
 
-*Wie wahrscheinlich ist es, exakt die vorliegenden Daten zu beobachten, falls die
-spezifische Hypothese wahr wäre?*
+*Wie wahrscheinlich sind genau diese Daten, falls die Hypothese wahr wäre?*
 
-**Fünf Testfahrten, gemessene Ersparnis:** 3 · 7 · 5 · 9 · 6 Minuten.
+**Fünf Testfahrten, gemessene Einsparung:** 3 · 7 · 5 · 9 · 6 Minuten.
 
 ::: {.bp-zwei}
 
@@ -451,9 +464,8 @@ spezifische Hypothese wahr wäre?*
 :::
 
 ::: {}
-Die Likelihood ist der **Filter**, durch den die Daten auf den Prior wirken. Sie
-ist keine Wahrscheinlichkeitsverteilung über θ, sondern eine Bewertung jeder
-Hypothese anhand derselben Daten.
+Die Likelihood ist der **Filter**, durch den die Daten auf den Prior wirken. Keine
+Verteilung über θ, sondern eine Bewertung jeder Hypothese.
 :::
 
 :::
@@ -503,16 +515,37 @@ brauchen die Minuten dringender.
 **Prior gegen Daten.** Herstellerangaben und Simulationen sagen **8 Minuten**. Die
 fünf Testfahrten sagen **6 Minuten**.
 
-::: {.bp-zwei}
-
-::: {}
 Der Posterior landet **dazwischen**. Wie nah an den Daten, hängt davon ab, wie
 sicher der Prior formuliert war:
 
 - **Breiter Prior** heißt: die Daten dominieren.
 - **Schmaler Prior** heißt: es braucht viele Daten, um ihn zu bewegen.
 - **Viele Daten** heißt: der Prior wird irrelevant.
+
+::: notes
+**Typ** Aha · **Soll** 01:06 · **Dauer** 3:00 · kürzbar: nein
+
+**Woher** Prior (Kapitel 3) und Likelihood (Kapitel 4) stehen. Jetzt kommen beide
+zusammen. Roter Faden: der Posterior ist ein Kompromiss, dessen Gewichtung sichtbar
+und begründbar ist.
+
+**Hier** „Die bayesianische Antwort ist nicht, wem ich glaube, sondern wie viel.“
+Ausgangslage nennen: der Hersteller sagt 8 Minuten, die fünf Testfahrten sagen 6.
+Beide Quellen sind legitim, beide unsicher. Der Posterior landet dazwischen, im
+Kapitel bei 6,4 Minuten. In der App liegen drei Kurven übereinander: Prior grau
+gepunktet, Likelihood türkis gestrichelt, Posterior dunkelblau durchgezogen. Hier
+Zeit lassen und nicht weiterklicken, während man redet. Die drei Regeln wörtlich
+sagen. Die letzte überzeugt Skeptiker: mit genug Daten ist es egal, was du vorher
+geglaubt hast.
+
+**Wohin** Die nächste Folie zeigt, was man aus dem Posterior ablesen darf.
+Übergang: „Und aus dieser Kurve lese ich etwas ab, das bisher verboten war.“
+
+**Wenn** Zeitdruck: nur die erste und die dritte Regel. Den Prior-Regler nur
+ankündigen, das Kippen des Posteriors stellen die Leute in Übung 2 selbst her.
 :::
+
+## Kapitel 5: Das Glaubwürdigkeitsintervall {data-qr="ch-thinking5" data-qr-cap="Kapitel 5 öffnen"}
 
 ::: {.bp-callout}
 Das bayesianische Glaubwürdigkeitsintervall liefert exakt die Aussage, die
@@ -521,39 +554,31 @@ Menschen intuitiv suchen:
 **Mit 95 % Wahrscheinlichkeit liegt der wahre Wert in genau diesem Bereich.**
 :::
 
-:::
+SmartRail nach fünf Testfahrten: im Schnitt **6,4 Minuten** Einsparung, mit 95 %
+Wahrscheinlichkeit zwischen **4,6 und 8,2 Minuten**.
 
 **Damit ist die offene Rechnung aus Workshop 02 beglichen.**
 
 ::: notes
-Roter Faden: der Posterior ist ein Kompromiss, dessen Gewichtung sichtbar und
-begründbar ist.
+**Typ** Aha · **Soll** 01:09 · **Dauer** 2:00 · kürzbar: nein
 
-Die Ausgangslage ist konkret und deshalb gut: der Hersteller sagt 8 Minuten, die
-eigenen fünf Testfahrten sagen 6. Beide Quellen sind legitim, beide sind unsicher.
-Die Frage, die sich der Raum selbst stellt, lautet: wem glaube ich?
+**Woher** Der Posterior steht als Kurve da. Auf diesen Moment laufen beide
+vorherigen Workshops hinaus.
 
-Die bayesianische Antwort ist nicht wem, sondern wie viel. Der Posterior landet
-dazwischen, und wo genau, hängt daran, wie sicher der Prior formuliert war. Das ist
-keine Ausrede, das ist die Rechnung.
+**Hier** „Mit 95 % Wahrscheinlichkeit liegt der wahre Wert in genau diesem Bereich.“
+Den Satz im Kasten langsam vorlesen und danach eine Pause machen. Dann die Zahlen
+aus dem Kapitel: 6,4 Minuten, mit 95 % Wahrscheinlichkeit zwischen 4,6 und 8,2
+Minuten (Prior Mitte 8 mit SD 2, fünf Fahrten mit Mittel 6). Wer Workshop 02
+gemacht hat, bekommt den ausdrücklichen Rückverweis: das ist genau die Lesart, die
+beim Konfidenzintervall verboten war. Dazusagen: sie gilt, wenn Modell und Prior
+stimmen.
 
-In der App liegen drei Kurven übereinander: Prior grau gepunktet, Likelihood
-türkis gestrichelt, Posterior dunkelblau durchgezogen. Dieses Bild ist der Höhepunkt des Workshops. Hier Zeit lassen und nicht
-weiterklicken, während man redet.
+**Wohin** Vertiefung B: was sich aus dem Posterior noch ablesen lässt, zuerst der
+Bayes-Faktor. Danach Übung 2 an genau dieser App.
 
-Die drei Regeln zum Zusammenspiel wörtlich sagen, sie beantworten den
-Subjektivitätsvorwurf praktisch. Breiter Prior heißt, die Daten dominieren.
-Schmaler Prior heißt, es braucht viele Daten, um ihn zu bewegen. Viele Daten heißt,
-der Prior wird irrelevant. Der letzte Punkt ist der, der Skeptiker überzeugt: mit
-genug Daten ist es egal, was du vorher geglaubt hast.
-
-Der Kasten mit dem Glaubwürdigkeitsintervall ist der Moment, auf den beide
-vorherigen Workshops hinauslaufen. Den Satz langsam vorlesen und danach eine Pause
-machen. Wer Workshop 02 gemacht hat, bekommt hier den ausdrücklichen Rückverweis:
-das ist genau die Lesart, die beim Konfidenzintervall verboten war.
-
-Das führt direkt in Übung 2. Also den Prior-Regler nur ankündigen und nicht schon
-ausreizen, das Kippen des Posteriors sollen die Leute selbst herstellen.
+**Wenn** Nachfrage, ob das ein HDI ist: bei einer symmetrischen Kurve mit einem
+Gipfel wie hier sind HDI und das Intervall mit je 2,5 % an den Rändern derselbe
+Bereich. Die Unterscheidung kommt in Vertiefung B.
 :::
 
 ## Vertiefung B: Evidenz in beide Richtungen {data-qr="hub_bayesian" data-qr-cap="Bayes-Faktor nachlesen"}
@@ -573,20 +598,17 @@ In den sieben Kapiteln kommt er nicht vor. In JASP begegnet er dir zuerst.
 :::
 
 ::: {}
-Ein **Verhältnis**: wie viel besser hat die eine Hypothese diese Daten
-vorhergesagt als die andere?
+Ein **Verhältnis**: wie viel besser sagt H₁ die Daten vorher als H₀?
 
 Dieselben Stufen gelten symmetrisch für **BF₀₁**, also Evidenz **für** die
-Nullhypothese. BF₀₁ = 12 heißt: die Daten sprechen stark dafür, dass SmartRail
-nichts bringt.
+Nullhypothese. BF₀₁ = 12 heißt: starke Evidenz, dass SmartRail nichts bringt.
 :::
 
 :::
 
 ::: {.bp-callout}
-**Die Antwort auf Fehlannahme 6 aus Workshop 01.** Der Signifikanztest kann
-*keine Evidenz* und *Evidenz für die Null* nicht auseinanderhalten. Der
-Bayes-Faktor kann es.
+**Antwort auf Fehlannahme 6 aus Workshop 01:** Der Signifikanztest trennt *keine
+Evidenz* nicht von *Evidenz für die Null*. Der Bayes-Faktor schon.
 :::
 
 ::: {.bp-quelle}
@@ -681,10 +703,10 @@ begründet sind. Die Begründung ist inhaltlich, wie in Workshop 01.
 
 ## Vertiefung B: Prior-Sensitivität berichten {data-qr="hub_bayesian" data-qr-cap="Bayesianischer Workflow"}
 
-Die Kapitel zeigen, **dass** der Prior wirkt. Offen bleibt, wie man damit in einer
-Publikation umgeht.
+Die Kapitel zeigen, **dass** der Prior wirkt.\
+Offen bleibt, wie man damit in einer Publikation umgeht.
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Sensitivitätsanalyse, in vier Schritten:**
 
 1. Rechne dasselbe Modell mit **mehreren** Priors: einem skeptischen, einem
@@ -726,7 +748,7 @@ Wann gewinnen die Daten?
 
 ::: {.bp-zwei}
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 5, Regler „Mitte“ und „Unsicherheit (SD)“ des Priors.**
 
 1. Setze den Prior auf **8 Minuten** mit großer Streuung. Wo liegt der Posterior?
@@ -754,7 +776,7 @@ mir.
 
 Schritt 4 einsammeln und laut vergleichen. Häufiger Fehler: die Leute schreiben
 wieder eine Signifikanzaussage. Dann gemeinsam umformulieren. Zielsatz etwa: „Die
-Reduktion beträgt 6,4 Minuten, 95 % HDI [4,6; 8,2]. Mit mehr als 99,9 %
+Einsparung beträgt im Schnitt 6,4 Minuten, 95 % HDI [4,6; 8,2]. Mit mehr als 99,9 %
 Wahrscheinlichkeit liegt sie über der Relevanzschwelle von 3 Minuten.“
 
 Dieser Satz ist das Endprodukt aller drei Workshops. Ihn ausdrücklich so benennen.
@@ -834,70 +856,76 @@ Genauigkeit zu behaupten, die es nicht gibt. Und Behandelten gegenüber ist die
 breite Angabe die fairere.
 :::
 
-## Kapitel 7: Wenn die Mathematik aufgibt {data-qr="ch-thinking7" data-qr-cap="Kapitel 7 öffnen"}
+## Kapitel 7: Wenn die Formel nicht mehr reicht {data-qr="ch-thinking7" data-qr-cap="Kapitel 7 öffnen"}
 
 [Kapitel 7 · 10 min]{.bp-zeit}
 
 Erinnerung an Kapitel 2: der Nenner $P(D)$ normiert. Bei realistischen Modellen
 ist dieses Integral **nicht analytisch lösbar**.
 
-::: {.bp-zwei}
-
-::: {}
-**Spaziergang im Nebel.** MCMC ist ein Verfahren, das Stichproben aus dem
-Posterior zieht, statt ihn zu berechnen:
-
-- Start bei θ = 0, zufälliger Vorschlag in der Nähe.
-- Liegt der Vorschlag höher: immer hingehen.
-- Liegt er tiefer: nur manchmal **bergab** gehen, je tiefer, desto seltener.
-- Nach 5.000 Schritten bilden die besuchten Orte den Posterior ab.
-:::
-
 ::: {.bp-callout}
 MCMC ist die Brücke von der Theorie zur praktischen Anwendbarkeit. Ohne sie wäre
 bayesianische Statistik auf Lehrbuchbeispiele beschränkt geblieben.
 :::
 
+::: notes
+**Typ** Aha · **Soll** 01:44 · **Dauer** 2:00 · kürzbar: nein
+
+**Woher** Kapitel 6 hat aus dem Posterior eine Vorhersage gemacht. Bisher kam jeder
+Posterior aus einer Formel. Roter Faden: MCMC ist kein Trick, sondern der Grund,
+warum Bayes heute praktikabel ist.
+
+**Hier** „Bei realistischen Modellen ist dieses Integral nicht schwierig, sondern
+nicht lösbar.“
+Auf Kapitel 2 zurückverweisen und den Nenner wieder hervorholen: das war die Zeile,
+die später wichtig wird. Realistisch heißt: viele Parameter gleichzeitig. Deshalb
+blieb bayesianische Statistik über Jahrzehnte auf Lehrbuchbeispiele beschränkt,
+obwohl die Theorie aus dem 18. Jahrhundert stammt. Den Kasten als Antwort lesen.
+
+**Wohin** Die nächste Folie zeigt, wie MCMC das Problem umgeht. Übergang: „Wenn
+man die Kurve nicht ausrechnen kann, läuft man sie ab.“
+
+**Wenn** Nachfrage, warum es bei SmartRail ohne MCMC ging: Prior und Likelihood
+sind dort beide Glockenkurven, dann gibt es eine Formel. Das Kapitel nutzt das, um
+den Spaziergang gegen die exakte Kurve (Mitte 6,4, SD 0,9) zu prüfen.
 :::
+
+## Kapitel 7: Spaziergang im Nebel {data-qr="ch-thinking7" data-qr-cap="Kapitel 7 öffnen"}
+
+MCMC ist ein Verfahren, das Stichproben aus dem Posterior zieht,\
+statt ihn zu berechnen:
+
+- Start bei θ = 0, zufälliger Vorschlag in der Nähe.
+- Liegt der Vorschlag höher: immer hingehen.
+- Liegt er tiefer: nur manchmal **bergab** gehen, je tiefer, desto seltener.
+- Nach 5.000 Schritten bilden die besuchten Orte den Posterior ab.
 
 **Und deshalb gibt es Diagnostik:** wer approximiert, muss prüfen, ob die
 Approximation getaugt hat.
 
 ::: notes
-Roter Faden: MCMC ist kein Trick, sondern der Grund, warum Bayes heute praktikabel
-ist.
+**Typ** Aha · **Soll** 01:46 · **Dauer** 3:00 · kürzbar: nein
 
-Zuerst auf Kapitel 2 zurückverweisen und den Nenner wieder hervorholen. Dort wurde
-er angekündigt, hier wird er eingelöst. Diesen Bogen auch als Bogen benennen: das
-war die Zeile, bei der ich gesagt habe, dass sie später wichtig wird.
+**Woher** Das Integral ist nicht lösbar. Jetzt der Weg darum herum, mit dem Bild
+aus dem Kapitel.
 
-Die Aussage selbst ist knapp. Bei realistischen Modellen, also mehreren Parametern
-und hierarchischer Struktur, ist dieses Integral nicht analytisch lösbar. Nicht
-schwierig, sondern nicht lösbar. Deshalb blieb bayesianische Statistik über
-Jahrzehnte auf Lehrbuchbeispiele beschränkt, obwohl die Theorie aus dem 18.
-Jahrhundert stammt.
+**Hier** „MCMC sucht nicht das Maximum, es bildet die ganze Kurve mit ihrer Breite
+ab.“
+Das Bild ausspielen: jemand läuft im dichten Nebel über einen Hügel und schreibt
+mit, wo er gewesen ist. Wo es hoch ist, hält er sich lange auf, wo es tief ist,
+selten. Nach 5.000 Schritten sind seine Notizen eine Stichprobe aus dem Posterior.
+Das Bergabgehen nicht überspringen: ohne es bliebe der Spaziergang am Gipfel
+stehen, man wüsste den plausibelsten Wert, aber nichts über die Unsicherheit. In
+der App: der Weg der ersten 100 Schritte (Trace-Plot) und das Histogramm der
+besuchten Orte mit der exakten Kurve aus Kapitel 5. Längere waagerechte Stücke im
+Weg sind abgelehnte Vorschläge und normal.
 
-Das Bild vom Spaziergang im Nebel trägt weit, also ausspielen: jemand läuft im
-dichten Nebel über einen Hügel und will wissen, wie er aussieht. Überblicken kann
-er ihn nicht. Aber er kann ihn ablaufen und mitschreiben, wo er gewesen ist. Wo es
-hoch ist, hält er sich lange auf, wo es tief ist, selten. Nach 5.000 Schritten
-sind seine Notizen eine Stichprobe aus dem Posterior.
+**Wohin** Vertiefung C. Übergang: „Wer approximiert, muss prüfen, ob die
+Approximation getaugt hat. Und die Software prüft das nicht von allein.“
 
-Der Punkt mit dem gelegentlichen Bergabgehen ist der wichtigste und wird gern
-übersprungen. Ohne ihn bliebe der Spaziergang am Gipfel stehen: man wüsste den
-plausibelsten Wert, aber nichts über die Unsicherheit. MCMC sucht nicht das
-Maximum, es bildet die ganze Kurve mit ihrer Breite ab.
-
-In der App gibt es den Weg der ersten 100 Schritte, also den Trace-Plot, und das
-Histogramm der besuchten Orte mit der exakten Kurve aus Kapitel 5. Kurze
-waagerechte Stücke im Weg sind abgelehnte Vorschläge und normal. Der Trace-Plot
-ist die Diagnostik, auf die es ankommt: eine gesunde Kette sieht aus wie Rauschen um einen Wert, eine
-kranke sieht aus wie ein Trend oder wie Stufen. Beides einmal zeigen, das Auge
-lernt das schnell.
-
-Der Schlusssatz unten ist die Überleitung in Vertiefung C: wer approximiert, muss
-prüfen, ob die Approximation getaugt hat. Und die Software prüft das nicht von
-allein.
+**Wenn** Zeit ist: am Trace-Plot zeigen, woran man eine gesunde Kette erkennt. Sie
+sieht aus wie Rauschen um einen Wert, eine kranke wie ein Trend oder wie lange
+Stufen. Zeitdruck: nur das Bild und der Kernsatz.
 :::
 
 ## Vertiefung C: der vollständige Workflow {data-qr="hub_bayesian" data-qr-cap="Workflow im Detail"}
@@ -907,10 +935,8 @@ allein.
 2. **Prior-Predictive-Check.** Erzeugt das Modell vor jedem Datenkontakt plausible
    Daten? Wenn nicht, sind die Priors falsch.
 3. **Inferenz.** MCMC laufen lassen.
-4. **Diagnostik.** $\hat{R}$ nahe 1, ausreichende ESS, Trace-Plots ohne Trend und
-   ohne Stufen.
-5. **Posterior-Predictive-Check.** Sehen die vom Modell erzeugten Daten aus wie
-   die echten?
+4. **Diagnostik.** $\hat{R}$ nahe 1, genug ESS, Trace-Plots ohne Trend und Stufen.
+5. **Posterior-Predictive-Check.** Sehen simulierte Daten aus wie die echten?
 6. **Schlüsse ziehen.** Posterior, HDI, ROPE, Bayes-Faktor, Sensitivität.
 :::
 

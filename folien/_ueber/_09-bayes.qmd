@@ -9,7 +9,7 @@ sich das, sobald neue Daten eintreffen?**
 {{< include ../assets/fig/f4-prior-posterior.svg >}}
 :::
 
-[SmartRail: der Hersteller verspricht 8 Minuten Ersparnis, fünf Testfahrten
+[SmartRail: der Hersteller verspricht 8 Minuten Einsparung, fünf Testfahrten
 zeigen 6. Der Posterior liegt dazwischen, und man sieht, warum.]{.bp-fig__satz}
 
 ::: notes
