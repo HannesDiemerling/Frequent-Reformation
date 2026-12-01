@@ -15,9 +15,17 @@ title: Bayesianische Datenanalyse
 
 Mathematisch:
 
-$$
-P(H \mid D) \;=\; \frac{P(D \mid H) \cdot P(H)}{P(D)}
-$$
+<div class="bp-formula" role="math" aria-label="P von H gegeben D ist gleich P von D gegeben H mal P von H, geteilt durch P von D">
+  <span><i>P</i>(<i>H</i> | <i>D</i>)</span>
+  <span class="bp-formula__op">=</span>
+  <span class="bp-frac">
+    <span class="bp-frac__num"><i>P</i>(<i>D</i> | <i>H</i>) · <i>P</i>(<i>H</i>)</span>
+    <span class="bp-frac__den"><i>P</i>(<i>D</i>)</span>
+  </span>
+</div>
+
+Dabei steht *H* für die Hypothese und *D* für die Daten. Der senkrechte Strich heißt
+„gegeben“: *P*(*H* | *D*) ist die Wahrscheinlichkeit der Hypothese, wenn die Daten vorliegen.
 
 In Worten: **Posterior = (Likelihood × Prior) / Evidenz**.
 
@@ -57,9 +65,14 @@ Intuition vermutet: *„Mit 95 % Wahrscheinlichkeit liegt der wahre Wert im Inte
 
 Das Verhältnis der Wahrscheinlichkeit deiner Daten unter zwei Hypothesen:
 
-$$
-\text{BF}_{10} \;=\; \frac{P(D \mid H_1)}{P(D \mid H_0)}
-$$
+<div class="bp-formula" role="math" aria-label="B F eins null ist gleich P von D gegeben H eins, geteilt durch P von D gegeben H null">
+  <span>BF<sub>10</sub></span>
+  <span class="bp-formula__op">=</span>
+  <span class="bp-frac">
+    <span class="bp-frac__num"><i>P</i>(<i>D</i> | <i>H</i><sub>1</sub>)</span>
+    <span class="bp-frac__den"><i>P</i>(<i>D</i> | <i>H</i><sub>0</sub>)</span>
+  </span>
+</div>
 
 | BF₁₀     | Lesart (Lee & Wagenmakers, 2013) |
 |----------|----------------------------------|
