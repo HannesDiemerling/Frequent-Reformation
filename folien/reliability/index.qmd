@@ -108,8 +108,8 @@ geht.
 ::: {}
 | Stichprobe | gemessener Effekt |
 |---|---|
-| n = 20, Team A | **0,8 min** |
-| n = 20, Team B | **4,2 min** |
+| n = 20, Team A | **5,1 min** |
+| n = 20, Team B | **0,4 min** |
 | n = 500 | nahe 2,5 min |
 | n = 1000 | noch näher |
 :::
@@ -128,8 +128,8 @@ Verzerrung nicht.
 Roter Faden: zwei Fehlerquellen unterscheiden, und nur eine davon lässt sich mit
 Fallzahl bekämpfen.
 
-Mit den beiden Teams bei n = 20 anfangen. Team A misst 0,8 Minuten, Team B misst
-4,2 Minuten, und beide haben korrekt gerechnet. Das laut sagen, denn der erste
+Mit den beiden Teams bei n = 20 anfangen. Team A misst 5,1 Minuten, Team B misst
+0,4 Minuten, und beide haben korrekt gerechnet. Das laut sagen, denn der erste
 Reflex im Raum ist, dass jemand einen Fehler gemacht haben muss. Hat niemand. Das
 ist Streuung, und bei 20 Fahrten ist sie genau so groß.
 
@@ -258,13 +258,12 @@ Verzerrung selbst herstellen.
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe}
-**Kapitel 2, Schieber für die Drop-out-Schwelle.**
+**Kapitel 2, Regler „Vollständig bis Komplexität“.**
 
-1. Setze die Schwelle so, dass **alle** Fahrten sichtbar sind. Notiere den
-   mittleren Effekt.
-2. Schiebe die Schwelle hoch, bis der berichtete Effekt sich **verdoppelt** hat.
-   Wie viele Fahrten hast du dafür entfernt?
-3. Schau auf die Punktwolke: **welche** Fahrten sind verschwunden? Beschreibe den
+1. Regler auf 10: **alle** 100 Fahrten zählen. Notiere den mittleren Effekt.
+2. Schiebe den Regler herunter, bis der berichtete Effekt sich **verdoppelt** hat.
+   Wie viele Fahrten bleiben übrig?
+3. Schau auf die Punktwolke: **welche** Fahrten fehlen jetzt? Beschreibe den
    Mechanismus in einem Satz.
 4. Übertrage: in **deiner** Forschung, wer fällt systematisch aus? Und in welche
    Richtung verzerrt das?
@@ -279,8 +278,10 @@ Verzerrung selbst herstellen.
 :::
 
 ::: notes
-Schritt 2 ist quantitativ und erzeugt den Aha-Moment: es braucht überraschend
-wenige entfernte Fälle für eine Verdopplung.
+Schritt 2 ist quantitativ und erzeugt den Aha-Moment: schon wenn nur 10 Fahrten
+fehlen (Regler auf 9), steigt der Durchschnitt von 2,5 auf 2,8 Minuten. Verdoppelt
+ist er erst am unteren Ende des Reglers: bei 2 bleiben 14 Fahrten mit im Schnitt
+5,2 Minuten.
 
 Schritt 4 ist der wichtigste und sollte eingesammelt werden. Erfahrungsgemäß kommen
 hier die besten Beispiele des ganzen Workshops, weil sie aus echten Projekten
@@ -312,7 +313,7 @@ plant.
 
 [Kapitel 3 · 15 min]{.bp-zeit}
 
-Strecke **Köln–Düsseldorf**, 30 Fahrten pro Bedingung. Der wahre Effekt ist
+Strecke **Köln–Düsseldorf**, 60 Fahrten pro Bedingung. Der wahre Effekt ist
 **exakt null**.
 
 ::: {.bp-zwei}
@@ -320,10 +321,10 @@ Strecke **Köln–Düsseldorf**, 30 Fahrten pro Bedingung. Der wahre Effekt ist
 ::: {}
 | Analyseschritt | p |
 |---|---|
-| Alle Daten | **0.35** |
-| ohne „Sonderfälle" | sinkt |
-| ohne „Messfehler" | sinkt weiter |
-| Endergebnis | **0.04** |
+| Alle Daten | **0.369** |
+| ohne Regentage | 0.127 |
+| dazu nur Werktage | 0.135 |
+| dazu nur Berufsverkehr | **0.041** |
 :::
 
 ::: {.bp-warn}
@@ -351,11 +352,12 @@ Alles, was hier gefunden wird, ist per Konstruktion falsch. Ohne diesen Satz wir
 die Folie wie ein Betrugsvorwurf, mit ihm wird sie ein Experiment.
 
 Jeden Schritt einzeln plausibel machen, und zwar ernsthaft, nicht ironisch.
-Ausreißer entfernen steht in jedem Lehrbuch. Defekte Messungen ausschließen ist
-methodisch korrekt. Nur Werktage betrachten ist bei Bahndaten sogar klug. Jede
+Regentage herausnehmen klingt nach sauberer Kontrolle. Nur Werktage betrachten ist
+bei Bahndaten sogar klug. Sich auf den Berufsverkehr zu beschränken lässt sich
+inhaltlich begründen. Jede
 dieser Entscheidungen würde ein Gutachten durchgehen lassen, und zwar zu Recht.
 
-Und trotzdem steht am Ende 0.04, wo vorher 0.35 stand. Hier den Begriff einführen:
+Und trotzdem steht am Ende 0.04, wo vorher 0.37 stand. Hier den Begriff einführen:
 verborgene Freiheitsgrade. Nicht die einzelne Entscheidung ist das Problem,
 sondern die Zahl der möglichen Entscheidungen, aus denen erst hinterher ausgewählt
 wird.
@@ -549,7 +551,7 @@ Im Garten der sich verzweigenden Pfade.
 **Kapitel 3.** Der wahre Effekt ist null. Trotzdem:
 
 1. Notiere den p-Wert **ohne** jede Anpassung.
-2. Probiere Kombinationen aus den drei Filtern und der Subgruppen-Auswahl. **Wie
+2. Probiere Kombinationen aus den drei Schaltern und „Welche Fahrten?“. **Wie
    klein bekommst du p?**
 3. Lies ab: **wie viele** der möglichen Pfade sind bereits signifikant?
 4. Begründe **jeden** deiner Filter in einem Satz, so wie du es in einem
@@ -593,7 +595,7 @@ Kapitel 5, der strukturelle Gegenzug, und Transfer auf eigene Designs.
 **Die gefährliche Illusion der Präzision.** Punktschätzer: **2,5 Minuten**.
 
 ::: {.bp-warn}
-Das Intervall reicht von **5,0 Minuten** bis **0,1 Minuten**. Beides ist mit den
+Das Intervall reicht von rund **5 Minuten** bis rund **0 Minuten**. Beides ist mit den
 Daten verträglich: ein großer Erfolg und ein Nichts.
 :::
 
@@ -615,7 +617,7 @@ Minuten zeigen, das Intervall verdeckt lassen, und den Raum fragen: soll SmartRa
 netzweit ausgerollt werden? Meist deutliche Zustimmung, ruhig per Handzeichen
 auszählen.
 
-Dann das Intervall einblenden, 0,1 bis 5,0 Minuten, und dieselbe Frage wortgleich
+Dann das Intervall einblenden, rund 0 bis rund 5 Minuten, und dieselbe Frage wortgleich
 wiederholen. Die Antwort ändert sich, und das Umschwenken im Raum ist der
 Lerneffekt. Beides ist mit denselben Daten verträglich: ein großer Erfolg und ein
 teures Nichts.
@@ -630,7 +632,7 @@ anzubeten, bewerten wir die gesamte Spanne der plausiblen Wahrheiten.
 
 Und dann ehrlich bleiben, auch wenn es die Folie Kraft kostet. Ein
 Konfidenzintervall erlaubt die intuitive Lesart trotzdem nicht. Es heißt nicht,
-dass der wahre Wert mit 95 Prozent Wahrscheinlichkeit zwischen 0,1 und 5,0 liegt.
+dass der wahre Wert mit 95 Prozent Wahrscheinlichkeit zwischen 0 und 5 Minuten liegt.
 Es beschreibt die langfristige Erfolgsquote des Verfahrens.
 
 Diese offene Rechnung nicht wegwischen, sondern ausdrücklich als offene Rechnung
