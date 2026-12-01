@@ -26,9 +26,11 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: Light Mode aktivieren
-  font:
-    text: Inter
-    code: JetBrains Mono
+  # Schriften kommen NICHT von Google Fonts (Datenschutz, Abschnitt 5).
+  # font: false schaltet Materials Schrift-Einbindung ab. Inter liegt unter
+  # docs/assets/fonts/ und wird in stylesheets/extra.css per @font-face
+  # eingebunden, Code nutzt die Monospace-Schrift des Systems.
+  font: false
   features:
     - navigation.tabs                # Tabs-Leiste anzeigen
     # bewusst NICHT: navigation.tabs.sticky  -> Tabs scrollen mit Inhalt weg

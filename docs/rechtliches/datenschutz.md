@@ -82,9 +82,10 @@ Cookie-Banner ist daher nicht erforderlich.
 
 ## 5. Schriften, Icons und externe Inhalte
 
-Schriftarten (Inter, JetBrains Mono) und Icon-Sets (Material Icons, Twemoji) werden lokal mit
-der Website ausgeliefert. Es werden **keine** externen Schriftdienste wie Google Web Fonts
-eingebunden, sodass beim Seitenaufruf keine Verbindung zu Drittanbieter-Servern entsteht.
+Die Schriftart Inter und die Icon-Sets (Material Icons, Twemoji) werden lokal mit der Website
+ausgeliefert. Für Code-Beispiele nutzen wir die Schrift, die auf deinem Gerät vorhanden ist.
+Es werden **keine** externen Schriftdienste wie Google Web Fonts eingebunden, sodass beim
+Seitenaufruf keine Verbindung zu Drittanbieter-Servern entsteht.
 
 Die Website verlinkt auf externe Inhalte (z. B. die Workshop-Seiten auf GitHub Pages, JASP,
 Jamovi, OSF, ZPID). Erst beim Klick auf einen solchen Link werden Daten an die jeweiligen
@@ -159,4 +160,4 @@ KI-gestützte Werkzeuge nutzen wir ausschließlich intern bei der Erstellung der
 werden keine personenbezogenen Daten von Besuchenden verarbeitet. Der Transparenzhinweis dazu
 steht unter [Methodik & Dokumentation](../ueber/methodik.md#einsatz-von-ki-werkzeugen).
 
-*Stand: September 2026.*
+*Stand: Dezember 2026.*
