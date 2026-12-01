@@ -96,11 +96,11 @@ hinausgehen.
 Kapitel 1 und 2: von der Stichprobe zur Population, und was auf dem Weg verloren
 geht.
 
-## Kapitel 1: Die Suche nach der Wahrheit {data-qr="ch-reliability1" data-qr-cap="Kapitel 1 öffnen"}
+## Kapitel 1: Vom Teil auf das Ganze {data-qr="ch-reliability1" data-qr-cap="Kapitel 1 öffnen"}
 
 [Kapitel 1 · 15 min]{.bp-zeit}
 
-**Die trügerische Stichprobe.** Der wahre netzweite Effekt von SmartRail ist
+**Zwei Teams, zwei Ergebnisse.** Der wahre netzweite Effekt von SmartRail ist
 **2,5 Minuten**. Niemand kennt ihn, alle schätzen ihn.
 
 ::: {.bp-zwei}
@@ -151,32 +151,38 @@ Merksatz zum Mitnehmen, ruhig zweimal: eine publizierte Studie ist eine Ziehung
 aus dieser Verteilung. Welche, weiß niemand, auch die Autorenschaft nicht.
 :::
 
-## Kapitel 2: Drop-out ist ein Auswahlmechanismus {data-qr="ch-reliability2" data-qr-cap="Kapitel 2 öffnen"}
+## Kapitel 2: Drop-out ist eine Auswahl {data-qr="ch-reliability2" data-qr-cap="Kapitel 2 öffnen"}
 
 [Kapitel 2 · 15 min]{.bp-zeit}
 
-**Die verschwundenen Problemfahrten.** 100 Fahrten. Die Sensoren fallen genau dort
-aus, wo es schwierig wird: Baustellen, Weichenstörungen, schlechtes Wetter.
+**Die verschwundenen Problemfahrten.** 100 Fahrten. Die Sensoren fallen dort aus,
+wo es schwierig wird: Baustellen, Störungen, Unwetter.
 
 ::: {.bp-zwei}
 
-::: {}
-- Übrig bleiben die **einfachen** Strecken.
-- Dort wirkt SmartRail besser.
-- Der berichtete Effekt wird **künstlich aufgebläht**.
-- Kein Rechenfehler ist passiert.
+::: {.bp-pillar .tone-teal}
+[Die Kette]{.bp-pillar__num}
+
+### Was dann passiert
+
+Übrig bleiben die **einfachen** Strecken.
+
+Dort wirkt SmartRail besser.
+
+Der berichtete Effekt wird **künstlich aufgebläht**.
+
+Kein Rechenfehler ist passiert.
 :::
 
-::: {.bp-quote}
+::: {.bp-quote .bp-quote--klein}
 Die Daten lügen nicht, aber sie zeigen nur noch die verzerrte halbe Wahrheit.
 :::
 
 :::
 
 ::: {.bp-callout}
-Entscheidend ist nicht, **wie viele** ausfallen, sondern **wer**. Wenn 30 % deiner
-Stichprobe abbricht und das nicht zufällig geschieht, hast du keine
-repräsentative Stichprobe mehr.
+Entscheidend ist nicht, **wie viele** ausfallen, sondern **wer**. Fallen 30 %
+nicht zufällig aus, ist die Stichprobe nicht mehr repräsentativ.
 :::
 
 ::: notes
@@ -220,16 +226,30 @@ unterschiedliche Konsequenzen.
 | **MAR** | fehlend abhängig von **beobachteten** Variablen | korrigierbar, etwa durch multiple Imputation |
 | **MNAR** | fehlend abhängig von **unbeobachteten** Werten selbst | nicht aus den Daten korrigierbar |
 
-::: {.bp-warn}
-Das SmartRail-Beispiel ist **MNAR**: die Ausfälle hängen an der Streckenkomplexität,
-und die fehlt genau dort. Das ist der Fall, der sich nicht wegrechnen lässt. Man
-kann ihn nur benennen und in der Diskussion offenlegen.
+::: {.bp-zwei}
+
+::: {.bp-pillar .tone-coral}
+[Einordnung]{.bp-pillar__num}
+
+### Das SmartRail-Beispiel ist MNAR
+
+Die Ausfälle hängen an der Streckenkomplexität, und die fehlt genau dort. Das ist
+der Fall, der sich nicht wegrechnen lässt. Man kann ihn nur benennen und in der
+Diskussion offenlegen.
 :::
 
-**Dazu die Frage der Verallgemeinerung:** WEIRD-Stichproben (Western, Educated,
-Industrialised, Rich, Democratic) dominieren die Forschung bis heute. Auch eine
-perfekt vollständige Stichprobe von Psychologie-Studierenden im zweiten Semester
-verallgemeinert nur auf Psychologie-Studierende im zweiten Semester.
+::: {.bp-pillar .tone-teal}
+[Dazu]{.bp-pillar__num}
+
+### Die Frage der Verallgemeinerung
+
+WEIRD-Stichproben (Western, Educated, Industrialised, Rich, Democratic) dominieren
+die Forschung bis heute. Auch eine perfekt vollständige Stichprobe von
+Psychologie-Studierenden im zweiten Semester verallgemeinert nur auf
+Psychologie-Studierende im zweiten Semester.
+:::
+
+:::
 
 ::: notes
 Vertiefung, nicht im Selbstlern-Kapitel enthalten. Die Begriffe MCAR, MAR und MNAR
@@ -257,7 +277,7 @@ Verzerrung selbst herstellen.
 
 ::: {.bp-zwei}
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 2, Regler „Vollständig bis Komplexität“.**
 
 1. Regler auf 10: **alle** 100 Fahrten zählen. Notiere den mittleren Effekt.
@@ -309,7 +329,7 @@ Danach: der Garten der sich verzweigenden Pfade.
 Kapitel 3 und 4: wie Freiheitsgrade Befunde erzeugen, und wie man Stichproben
 plant.
 
-## Kapitel 3: Der manipulierte Streckentest {data-qr="ch-reliability3" data-qr-cap="Kapitel 3 öffnen"}
+## Kapitel 3: Der Streckentest bei Köln {data-qr="ch-reliability3" data-qr-cap="Kapitel 3 öffnen"}
 
 [Kapitel 3 · 15 min]{.bp-zeit}
 
@@ -391,24 +411,36 @@ Um den Fehler zu **halbieren**, musst du die Stichprobengröße
 **vervierfachen**.
 :::
 
-::: {.bp-zwei}
+::: {.bp-drei}
 
-::: {}
-Das ist das Wurzelgesetz, und es ist die praktische Ernüchterung jeder
-Studienplanung: Genauigkeit skaliert nicht linear mit Aufwand.
+::: {.bp-pillar .tone-teal}
+[Die Regel]{.bp-pillar__num}
+
+### Das Wurzelgesetz
+
+Die praktische Ernüchterung jeder Studienplanung: Genauigkeit skaliert nicht
+linear mit Aufwand.
 :::
 
-::: {}
-**Der Vorteil dieser Frage:** sie ist inhaltlich beantwortbar. Wie genau du
-schätzen willst, weißt du. Wie groß der Effekt ist, weißt du nicht, das willst du
-ja erst herausfinden.
+::: {.bp-pillar .tone-teal}
+[Die Planung]{.bp-pillar__num}
+
+### Der Vorteil dieser Frage
+
+Sie ist inhaltlich beantwortbar. Wie genau du schätzen willst, weißt du. Wie groß
+der Effekt ist, weißt du nicht, das willst du ja erst herausfinden.
+:::
+
+::: {.bp-pillar .tone-coral}
+[Die Grenze]{.bp-pillar__num}
+
+### Abnehmender Grenznutzen
+
+Irgendwann kostet jede weitere Testfahrt mehr, als sie wert ist. Das ist eine
+legitime Entscheidung, sie muss nur bewusst getroffen werden.
 :::
 
 :::
-
-**Abnehmender Grenznutzen zusätzlicher Testfahrten:** irgendwann kostet jede
-weitere Verbesserung mehr, als sie wert ist. Das ist eine legitime Entscheidung,
-sie muss nur bewusst getroffen werden.
 
 ::: notes
 Roter Faden: die Präzisionsfrage ist beantwortbar, die Effektfrage nicht. Deshalb
@@ -503,7 +535,7 @@ setzen.
 
 ## Vertiefung B: Simulation statt Tabelle {data-qr="hub_stichproben" data-qr-cap="Code-Skizze im Hub"}
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Der Weg, der immer funktioniert:** simuliere deine eigene Studie, tausendmal.
 
 1. Datengenerierenden Prozess aufschreiben: Effekt, Streuung, Fallzahl,
@@ -547,7 +579,7 @@ Im Garten der sich verzweigenden Pfade.
 
 ::: {.bp-zwei}
 
-::: {.bp-aufgabe}
+::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 3.** Der wahre Effekt ist null. Trotzdem:
 
 1. Notiere den p-Wert **ohne** jede Anpassung.
@@ -599,10 +631,9 @@ Das Intervall reicht von rund **5 Minuten** bis rund **0 Minuten**. Beides ist m
 Daten verträglich: ein großer Erfolg und ein Nichts.
 :::
 
-::: {.bp-quote}
-Die Betrachtung dieser Intervalle zwingt uns, die fehlerhafte und reduktive binäre
-Logik von signifikant und nicht signifikant zu überwinden. Anstatt eine künstliche
-Schwelle anzubeten, bewerten wir die gesamte Spanne der plausiblen Wahrheiten.
+::: {.bp-callout}
+Nicht fragen: „Ist null enthalten?“ Sondern: **Welche Werte passen zu den Daten,
+und was würde jeder davon praktisch bedeuten?**
 :::
 
 **Der Punktschätzer ist die unwahrscheinlichste Aussage, die du machen kannst.**
@@ -626,9 +657,10 @@ Den Merksatz danach klar setzen: berichte nie einen Punktschätzer ohne Interval
 Der Punktschätzer ist die unwahrscheinlichste Aussage, die du machen kannst, er ist
 genau ein Wert aus einer ganzen Spanne.
 
-Das Zitat auf der Folie ist länger als üblich, also vorlesen und nicht
-paraphrasieren. Der Kern steckt im zweiten Satz: statt eine künstliche Schwelle
-anzubeten, bewerten wir die gesamte Spanne der plausiblen Wahrheiten.
+Die Frage im Kasten stammt aus dem Kapitel, also vorlesen und nicht
+paraphrasieren: welche Werte passen zu den Daten, und was würde jeder davon
+praktisch bedeuten? „Ist null enthalten?“ wäre wieder das Ja-Nein-Urteil, nur in
+anderer Verpackung. Der Maßstab im Kapitel ist die Mindestwirkung von 1 Minute.
 
 Und dann ehrlich bleiben, auch wenn es die Folie Kraft kostet. Ein
 Konfidenzintervall erlaubt die intuitive Lesart trotzdem nicht. Es heißt nicht,
