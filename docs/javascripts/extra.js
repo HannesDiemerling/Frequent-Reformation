@@ -105,7 +105,9 @@
     "code, pre, kbd, abbr"
   ].join(", ");
 
-  const WORD_RE = /[A-Za-z0-9_äöüÄÖÜß]/;
+  // \u00AD (weiches Trennzeichen) zählt als Wortzeichen: kein Tooltip auf
+  // einem Wortteil wie "Stichproben" in "Stichproben&shy;qualität".
+  const WORD_RE = /[A-Za-z0-9_äöüÄÖÜß\u00AD]/;
 
   function buildGlossaryRegex() {
     const terms = Object.keys(BP_GLOSSARY).sort((a, b) => b.length - a.length);
@@ -302,11 +304,16 @@
   );
 
   function initReveal() {
+    // Wer im System "Bewegung reduzieren" gewählt hat, sieht alles sofort.
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const targets = document.querySelectorAll(
       ".bp-bento__cell, .bp-card, .bp-pillar, .bp-stat, .bp-person"
     );
     targets.forEach((el, i) => {
       if (el.dataset.bpReveal === "1") return;
+      // Karten im Karussell nicht einblenden: Die angeschnittene Randkarte
+      // erreicht die Schwelle nie und bliebe unsichtbar.
+      if (el.closest(".bp-carousel")) return;
       el.dataset.bpReveal = "1";
       el.style.opacity = "0";
       el.style.transform = "translateY(16px)";

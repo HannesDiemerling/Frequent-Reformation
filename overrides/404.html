@@ -1,0 +1,18 @@
+{#
+  Eigene 404-Seite: deutsch, mit Rückweg. Ersetzt Materials "404 - Not found".
+  Die Adressen sind absolut (config.site_url), weil die Seite unter jeder
+  beliebigen falschen Adresse ausgeliefert wird.
+#}
+{% extends "main.html" %}
+
+{% block content %}
+<div class="bp-404">
+  <h1>Diese Seite gibt es nicht</h1>
+  <p>
+    Die Adresse ist falsch geschrieben, oder die Seite wurde verschoben. Von der Startseite
+    aus findest du alle Workshops, Fragen und Methoden.
+  </p>
+  <a class="bp-btn bp-btn--primary" href="{{ config.site_url }}">Zur Startseite →</a>
+  <a class="bp-btn bp-btn--ghost" href="{{ config.site_url }}fragen/">Mit einer Frage starten</a>
+</div>
+{% endblock %}

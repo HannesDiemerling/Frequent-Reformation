@@ -326,6 +326,7 @@
 .bp-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
   padding: 0.85rem 1.4rem;
   border-radius: 999px;
@@ -384,15 +385,15 @@
 /* minmax(0, 1fr) statt 1fr: sonst weitet ein langes Wort die Spalte auf und
    die Kacheln ragen am Handy über den Rand. */
 /* Vier Spalten nur, wenn der Platz reicht: Ist die Fläche schmaler als
-   900 px (Textspalte neben dem Inhaltsverzeichnis, Tablet), werden es zwei.
-   Der Ausdruck (900px - 100%) * 999 ist unter 900 px riesig, darüber negativ,
+   45rem (Textspalte neben dem Inhaltsverzeichnis, Tablet), werden es zwei.
+   Der Ausdruck (45rem - 100%) * 999 ist unter 45rem riesig, darüber negativ,
    und schaltet so die Mindestbreite zwischen halber und viertel Breite um.
    Nie drei Spalten, damit keine einzelne Kachel übrig bleibt. */
 .bp-stats {
   display: grid;
   grid-template-columns: repeat(
     auto-fit,
-    minmax(max(calc(25% - 1rem), min(calc(50% - 1rem), (900px - 100%) * 999)), 1fr)
+    minmax(max(calc(25% - 1rem), min(calc(50% - 1rem), (45rem - 100%) * 999)), 1fr)
   );
   gap: 1rem;
   margin: 0 0 4rem 0;
@@ -647,7 +648,10 @@
 .bp-carousel__track {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: minmax(280px, 320px);
+  /* rem statt px: Material vergrößert die Schrift ab 1600 px Fensterbreite,
+     die Karten wachsen mit, sonst brechen dort Wörter mitten im Wort. */
+  grid-auto-columns: minmax(14rem, 16rem);
+  scroll-padding-inline: 0.8rem;
   gap: 1rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -685,9 +689,9 @@
   border-color: rgba(79,168,160,0.4);
 }
 .bp-card__tag {
-  font-size: 0.7rem;
+  font-size: 0.66rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--bp-teal);
 }
@@ -713,7 +717,7 @@
   padding-top: 0.7rem;
   margin-top: auto;
 }
-.bp-card__meta span { display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap; }
+.bp-card__meta span { display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap; max-width: 100%; }
 
 /* Karten mit großer Zahl oben rechts: Die Dachzeile hält den Platz frei,
    damit Zahl und Text sich nicht überdecken. */
@@ -775,7 +779,9 @@
   outline: none;
 }
 .bp-callout input[type="email"]::placeholder { color: rgba(255,255,255,0.55); }
-.bp-callout small { display: block; margin-top: 0.6rem; opacity: 0.6; font-size: 0.75rem; }
+.bp-callout small { display: block; margin-top: 0.6rem; opacity: 0.6; font-size: 0.75rem; overflow-wrap: anywhere; }
+.bp-callout > * { min-width: 0; }
+.bp-callout .bp-btn { white-space: normal; max-width: 100%; text-align: center; justify-content: center; }
 
 @media (max-width: 800px) {
   .bp-callout { grid-template-columns: 1fr; padding: 1.8rem; }
@@ -791,7 +797,7 @@
      schmalen Textspalte neben dem Inhaltsverzeichnis, ca. 690 px), zwei
      teilen sich die Breite, eine einzelne füllt sie. Unter 800 px stapeln
      sie (Media Query weiter unten). */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
   gap: 1.2rem;
   margin: 1.5rem 0 3rem 0;
 }
@@ -815,6 +821,7 @@ a.bp-pillar:hover,
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--bp-coral);
   margin-bottom: 0.4rem;
 }
@@ -828,7 +835,17 @@ a.bp-pillar:hover,
   font-size: 0.92rem;
   line-height: 1.55;
 }
-@media (max-width: 800px) { .bp-pillars { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .bp-pillars, .bp-team { grid-template-columns: 1fr; } }
+
+/* In der schmalen Textspalte neben dem Inhaltsverzeichnis stehen drei
+   Kacheln auf rund 690 px. Dort Schrift in Fließtextgröße und weniger
+   Innenabstand, damit mehr als zwei Wörter in eine Zeile passen. */
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar { padding: 1rem 0.9rem; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar__num { font-size: 0.62rem; letter-spacing: 0.06em; white-space: nowrap; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar h3 { font-size: 0.9rem; margin-bottom: 0.4rem; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar p { font-size: 0.75rem; line-height: 1.5; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-person { padding: 1rem 0.9rem; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-person h3 { font-size: 0.85rem; }
 
 /* =========================================================
    STATUS PILLS / BADGES
@@ -890,7 +907,7 @@ a.bp-pillar:hover,
 
 .bp-team {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
   gap: 1rem;
   margin: 1.5rem 0;
 }
@@ -984,7 +1001,7 @@ a.bp-pillar:hover,
 
 .bp-partners {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
   gap: 0.8rem;
   margin: 1.5rem 0 3rem 0;
 }
@@ -1523,7 +1540,7 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 }
 .bp-question__links {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   gap: 0.7rem;
 }
 
@@ -1636,3 +1653,54 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 }
 [data-md-color-scheme="slate"] .bp-tip[data-placement="top"]::after    { border-top-color: #2a3550; }
 [data-md-color-scheme="slate"] .bp-tip[data-placement="bottom"]::after { border-bottom-color: #2a3550; }
+
+/* =========================================================
+   NACHTRAG Prüfrunde 2
+   ========================================================= */
+
+/* Vier Verweise in einer Fragen-Karte: 2 x 2 statt 3 + 1 */
+@media (min-width: 601px) {
+  .bp-question__links:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Material-Buttons nebeneinander: sichtbarer Abstand, auch beim Umbruch */
+.md-typeset .md-button { margin: 0 0.5rem 0.5rem 0; }
+
+/* Tiefgestellte Ziffern (BF10, H1) gut lesbar */
+.md-typeset sub { font-size: 0.75em; }
+
+/* Tabellen am Handy: Zellen brechen um, statt rechts abgeschnitten zu werden */
+@media (max-width: 600px) {
+  .md-typeset table:not([class]) { display: table; width: 100%; font-size: 0.62rem; }
+  .md-typeset table:not([class]) th,
+  .md-typeset table:not([class]) td { min-width: 0; padding: 0.55em 0.6em; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+  .md-typeset table:not([class]) .bp-pill { white-space: nowrap; font-size: 0.58rem; padding-inline: 0.5em; }
+}
+
+/* Workshop-Karten am Handy: weniger Innenabstand, damit Pille und Zusatz in eine Zeile passen */
+@media (max-width: 480px) {
+  .bp-workshop__body { padding: 1.2rem 1rem 1.3rem 1rem; }
+  .bp-mode { padding: 1rem 0.9rem; }
+  .bp-mode__head strong { font-size: 0.72rem; }
+}
+
+/* 404-Seite */
+.bp-404 { text-align: center; padding: 3rem 0 4rem 0; }
+.bp-404 p { max-width: 32rem; margin: 0.8rem auto 1.6rem auto; color: var(--md-default-fg-color--light); }
+.bp-404 .bp-btn { margin: 0.3rem; }
+.bp-404 .bp-btn--ghost { color: var(--bp-navy) !important; border-color: var(--bp-border); background: var(--bp-surface-strong); }
+[data-md-color-scheme="slate"] .bp-404 .bp-btn--ghost { color: #fff !important; }
+
+/* Dachzeilen bleiben einzeilig, damit kein Mittelpunkt am Zeilenende hängt.
+   Die Texte sind dafür kurz gehalten (siehe Vorlagen). */
+.bp-hero__eyebrow, .bp-workshop__eyebrow, .bp-qlink__tag { white-space: nowrap; }
+@media (max-width: 480px) {
+  .bp-hero__eyebrow { font-size: 0.62rem; letter-spacing: 0.04em; padding: 0.35rem 0.7rem; }
+  .bp-workshop__eyebrow { font-size: 0.62rem; letter-spacing: 0.08em; }
+  .bp-qlink__tag { font-size: 0.64rem; letter-spacing: 0.05em; }
+}
+@media (max-width: 480px) { .bp-eyebrow-extra { display: none; } }
+
+/* Einzelne Karte in einem Karussell: volle Breite statt leerer Fläche daneben */
+.bp-carousel__track:has(> .bp-card:only-child) { grid-auto-columns: minmax(0, 1fr); overflow-x: visible; }
+.bp-carousel__track > .bp-card:only-child { min-height: 0; }
