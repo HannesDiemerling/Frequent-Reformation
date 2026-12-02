@@ -201,7 +201,7 @@ ich eine Verteilung über plausible Werte, und die kann ich direkt lesen.
 
 Die App zeigt beides nebeneinander und aktualisiert mit jedem Klick. Der
 bayesianische Teil ist eine Beta-Verteilung mit flachem Prior. Der Name ist
-unwichtig, wichtig ist, dass die Kurve mit jeder Fahrt schmaler wird und dass man
+unwichtig, wichtig ist, dass die Kurve mit mehr Fahrten schmaler wird und dass man
 ihr ansieht, wie unsicher man noch ist.
 
 Als Aufhänger funktioniert die Pünktlichkeitsangabe der Bahn gut: was für eine
