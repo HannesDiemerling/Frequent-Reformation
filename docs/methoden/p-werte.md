@@ -66,7 +66,7 @@ Er sagt **nichts** darüber,
 
   <details>
     <summary>5. „p ist die Wahrscheinlichkeit, dass das Ergebnis Zufall war.“</summary>
-    <p><strong>Falsch.</strong> Der p-Wert beschreibt eine bedingte Häufigkeit unter unendlich vielen hypothetischen Wiederholungen, keine Aussage über dein konkretes Ergebnis.</p>
+    <p><strong>Falsch.</strong> Der p-Wert wird unter der Annahme berechnet, dass nur der Zufall wirkt. Er kann deshalb nicht angeben, wie wahrscheinlich es ist, dass der Zufall das Ergebnis erzeugt hat.</p>
   </details>
 
   <details>

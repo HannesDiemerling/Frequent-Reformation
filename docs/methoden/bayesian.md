@@ -74,7 +74,7 @@ Das Verhältnis der Wahrscheinlichkeit deiner Daten unter zwei Hypothesen:
   </span>
 </div>
 
-| BF<sub>10</sub> | Lesart (Lee & Wagenmakers, 2013) |
+| BF<sub>10</sub> | Sprechweise (Lee & Wagenmakers, 2013) |
 |----------|----------------------------------|
 | 1&#8288;–&#8288;3 | Anekdotische Evidenz für H<sub>1</sub>      |
 | 3&#8288;–&#8288;10 | Moderate Evidenz                 |
@@ -82,8 +82,9 @@ Das Verhältnis der Wahrscheinlichkeit deiner Daten unter zwei Hypothesen:
 | 30&#8288;–&#8288;100 | Sehr starke Evidenz              |
 | > 100    | Extreme Evidenz                  |
 
-Die Stufen sind eine sprachliche Konvention und keine festen Grenzen. Berichte immer den
-Bayes-Faktor selbst und ordne ihn im Kontext deiner Fragestellung ein.
+Die Stufen sind eine sprachliche Konvention nach Lee & Wagenmakers (2013): keine Schwellen,
+kein Entscheidungsautomat. Berichte immer den Bayes-Faktor selbst und ordne ihn im Kontext
+deiner Fragestellung ein.
 
 Symmetrisch funktionieren die gleichen Stufen für **BF<sub>01</sub>**, also Evidenz **für** die
 Nullhypothese. Genau das ist eine Stärke, die der Signifikanztest nicht hat.

@@ -67,7 +67,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
 
     <div class="bp-card">
       <span class="bp-card__tag">ANOVA</span>
-      <h3 class="bp-card__title">η² · ω² · partial η²</h3>
+      <h3 class="bp-card__title">η²&nbsp;·&nbsp;ω²&nbsp;·&nbsp;partial η²</h3>
       <p class="bp-card__desc">
         Anteil aufgeklärter Varianz. ω² ist weniger verzerrt; partial η² wird in mehrfaktoriellen
         Designs berichtet.
@@ -86,7 +86,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
 
     <div class="bp-card">
       <span class="bp-card__tag">Kategorial</span>
-      <h3 class="bp-card__title">Odds Ratio · Risk Ratio</h3>
+      <h3 class="bp-card__title">Odds Ratio&nbsp;·&nbsp;Risk Ratio</h3>
       <p class="bp-card__desc">
         Standard für binäre Outcomes, vor allem in Medizin und Epidemiologie.
       </p>
@@ -128,7 +128,7 @@ Empirische Verteilungen für viele Subdisziplinen findest du in:
 Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 
 - **Punktschätzer** (z. B. d = 0.42)
-- **Intervall** (z. B. 95 % CI [0.18, 0.66] oder bayesianisch HDI [0.20, 0.65])
+- **Intervall** (z. B. 95-%-KI [0.18, 0.66] oder bayesianisch HDI [0.20, 0.65])
 - **Modellannahmen** und Effektgrößen-Variante (z. B. korrigiert für kleine Stichproben)
 
 ## Cheatsheet: welche Effektgröße wann?
