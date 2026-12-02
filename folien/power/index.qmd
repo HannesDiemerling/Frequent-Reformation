@@ -269,7 +269,7 @@ ganze Zeit bei 12 Sekunden.
 Ablauf: QR zeigen, warten bis die Hälfte des Raums die Seite offen hat, erst dann
 die Aufgabe vorlesen. Sonst hören alle nur halb zu.
 
-Die Ladezeit ansprechen, bevor Unruhe entsteht: bis zu 30 Sekunden beim ersten
+Die Ladezeit ansprechen, bevor Unruhe entsteht: bis zu einer Minute beim ersten
 Aufruf, das ist normal.
 
 Herumgehen. Schritt 2 ist die Stelle, an der es klickt, dort gezielt fragen „und

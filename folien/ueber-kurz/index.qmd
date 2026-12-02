@@ -48,7 +48,7 @@ title-slide-attributes:
 **Alles kostenfrei, ohne Anmeldung, vollständig im Browser.**
 
 Drei Workshops, 18 Kapitel, dazu Methoden-Seiten und kuratierte Ressourcen.
-Inhalte unter Creative Commons CC BY 4.0, nutzbar in eigener Lehre.
+Texte und Abbildungen unter CC BY 4.0, Code unter MIT, nutzbar in eigener Lehre.
 
 Geführte Sessions für Institute und Teams sind **in Planung**.
 

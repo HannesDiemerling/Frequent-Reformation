@@ -310,7 +310,7 @@ Eine Folie ohne vollständiges Raster gilt als unfertig.
    Speaker-View das Layout auf **Tall** oder **Notes only** stellen, dann ist das ganze
    Raster ohne Scrollen lesbar.
 2. Internet prüfen. Drei Seiten in einem **zweiten Fenster** vorladen: Workshop 01,
-   Kapitel 2 (die Shinylive-App braucht bis zu 30 Sekunden), den Stichprobenrechner
+   Kapitel 2 (die Shinylive-App braucht bis zu einer Minute), den Stichprobenrechner
    und die Fragen-Seite des Hubs. Die Link-Folien öffnen genau diese Adressen.
 3. Den QR der Mitlesen-Folie mit dem eigenen Handy scannen. Öffnet sich der Hub?
 4. Einmal `b` drücken (Tafel) und `c` (Stift), dann wieder `b`. Funktioniert, dann

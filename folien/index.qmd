@@ -15,8 +15,9 @@ Lehrende und Vortragende. Sie ersetzen die Workshops nicht, sie rahmen sie ein.
 Die interaktiven Kapitel bleiben der Kern, die Folien führen hin, ordnen ein und
 vertiefen.
 
-Alles steht unter [Creative Commons CC BY 4.0]({{< meta links.cc_by >}}) und darf
-mit Quellenangabe in Lehre und Schulung verwendet werden.
+Texte und Abbildungen stehen unter [Creative Commons CC BY 4.0]({{< meta links.cc_by >}})
+und dürfen mit Quellenangabe in Lehre und Schulung verwendet werden. Der Code steht
+unter der [MIT-Lizenz]({{< meta links.mit_license >}}). Das Logo ist ausgenommen.
 
 ## Der Überblicks-Vortrag
 
@@ -72,7 +73,7 @@ Nur die eingebetteten Live-Demos brauchen eine Internetverbindung.
 
 ::: {.bp-hinweis}
 **Zur Vorbereitung:** Die interaktiven Kapitel brauchen beim ersten Aufruf bis zu
-30 Sekunden, bis sie im Browser gestartet sind. Öffne die Kapitel, die du zeigen
+einer Minute, bis sie im Browser gestartet sind. Öffne die Kapitel, die du zeigen
 willst, vor dem Vortrag einmal in einem zweiten Fenster. Dann läuft die Demo
 sofort, und du hast gleichzeitig einen Rückfallweg, falls das eingebettete
 Fenster streikt.

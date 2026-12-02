@@ -80,7 +80,7 @@ format:
     preview-links: true
 
     # Reveal laedt Iframes fuer die naechste Folie mit vor. Genau eine Folie
-    # Vorlauf ist gewollt: die Shinylive-Apps brauchen bis zu 30 Sekunden zum
+    # Vorlauf ist gewollt: die Shinylive-Apps brauchen bis zu einer Minute zum
     # Starten, mehrere Pyodide-Instanzen parallel wuerden den Rechner ausbremsen.
     view-distance: 2
 

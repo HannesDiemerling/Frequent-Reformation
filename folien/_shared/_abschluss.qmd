@@ -41,8 +41,9 @@ wenn Wochen später ein konkretes Problem auftaucht.
 
 ## Mitnehmen und weitergeben {data-qr="repo_issues" data-qr-cap="Fehler melden"}
 
-- Alle Inhalte stehen unter **Creative Commons CC BY 4.0**. Du darfst sie in
-  eigener Lehre verwenden, umbauen und weitergeben, mit Quellenangabe.
+- Texte und Abbildungen stehen unter **CC BY 4.0**, der Code unter **MIT**, das
+  Logo ausgenommen. Du darfst sie in eigener Lehre verwenden, umbauen und
+  weitergeben, mit Quellenangabe.
 - Auch diese Folien. Sie liegen im Hub unter *Folien*.
 - Geführte Workshops sind **in Planung** und noch nicht buchbar. Verfügbar ist
   alles im eigenen Tempo.

@@ -92,8 +92,8 @@ gezielt zur passenden Anhang-Folie springen und wieder zurück.
 
 **Wenn** Keine Fragen: selbst eine stellen. „Welchen der fünf Punkte setzt ihr
 diese Woche um?“ Danach bleibt die Folie stehen, bis der Raum sich leert.
-Nachfrage zur Nutzung: alles unter CC BY 4.0, in eigener Lehre frei verwendbar,
-auch diese Folien.
+Nachfrage zur Nutzung: Texte und Abbildungen unter CC BY 4.0, Code unter MIT, in
+eigener Lehre frei verwendbar, auch diese Folien.
 :::
 
 {{< include ../_ueber/_99-anhang.qmd >}}
