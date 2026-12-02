@@ -42,6 +42,7 @@
   --bp-sand:    #E8C9A4;
   --bp-cream:   #F7F2EA;
   --bp-ink:     #1B2436;
+  --bp-h1:      var(--bp-ink);
 
   /* Material Theme Hooks (palette: custom) */
   --md-primary-fg-color:           var(--bp-navy);
@@ -78,6 +79,7 @@
   --bp-surface-strong:          rgba(35, 45, 70, 0.85);
   --bp-border:                  rgba(255, 255, 255, 0.08);
   --bp-cream:                   #1a2238;
+  --bp-h1:                      var(--md-default-fg-color);
 }
 
 /* =========================================================
@@ -94,6 +96,13 @@
   letter-spacing: -0.015em;
   font-weight: 700;
 }
+
+/* Material setzt h1 in --md-default-fg-color--light (54 % Schwarz), die h2
+   darunter in 87 %. Der Seitentitel wirkte dadurch blasser als die Abschnitte.
+   Im Hub traegt er die Textfarbe der Marke (--bp-h1, im dunklen Schema die
+   volle Vordergrundfarbe). Die Hero-Ueberschrift setzt ihre Farbe weiter
+   unten selbst und gewinnt bei gleicher Spezifitaet durch die Reihenfolge. */
+.md-typeset h1 { color: var(--bp-h1); }
 
 /* Haengender Einzug: bricht eine h2 um, beginnt die zweite Zeile buendig mit
    dem Text, nicht unter dem Farbbalken. Breite = Balken 6px + Abstand 0.6em. */
@@ -198,14 +207,16 @@
   opacity: 1;
 }
 .md-tabs__link:hover { color: #fff; }
-.md-tabs__link--active {
+/* Material 9 markiert den aktiven Reiter am <li> (.md-tabs__item--active),
+   nicht am Link. Eine Klasse .md-tabs__link--active gibt es nicht. */
+.md-tabs__item--active .md-tabs__link {
   color: #fff;
   font-weight: 600;
 }
-.md-tabs__link--active::after {
+.md-tabs__item--active .md-tabs__link::after {
   content: "";
   position: absolute;
-  left: 0; right: 0; bottom: -1px;
+  left: 0; right: 0; bottom: -0.35rem;
   height: 2px;
   background: var(--bp-teal);
   border-radius: 2px;
@@ -296,8 +307,11 @@
   50%      { box-shadow: 0 0 0 8px rgba(79,168,160,0.05); }
 }
 
+/* Obergrenze in px statt rem: Material vergroessert ab 1600 px Fensterbreite
+   die Grundschrift, die Textspalte des Hero bleibt aber bei max. 1200 px. Mit
+   3.8rem brach dort „Besser forschen.“ auf zwei Zeilen. */
 .bp-hero h1 {
-  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-size: clamp(2.4rem, 5vw, 76px);
   line-height: 1.05;
   font-weight: 800;
   letter-spacing: -0.03em;
@@ -1611,6 +1625,7 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   font-weight: inherit;
   border: 0;
 }
+.md-typeset abbr[data-tip].bp-nobreak { white-space: nowrap; }
 .md-typeset abbr[data-tip]:focus-visible {
   outline: 2px solid var(--bp-coral);
   outline-offset: 3px;

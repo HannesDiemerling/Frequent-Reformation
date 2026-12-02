@@ -167,6 +167,9 @@
         abbr.setAttribute("data-tip", BP_GLOSSARY[term]);
         abbr.setAttribute("tabindex", "0");
         abbr.textContent = term;
+        // Begriffe mit Bindestrich (p-Wert, Bayes-Faktor) nicht am Bindestrich
+        // umbrechen: „p-“ allein am Zeilenende liest sich wie ein Fehler.
+        if (term.indexOf("-") !== -1) abbr.classList.add("bp-nobreak");
         frag.appendChild(abbr);
         lastIdx = start + term.length;
         matched = true;
