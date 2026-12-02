@@ -1,4 +1,4 @@
-## Was der p-Wert tatsächlich ist {data-qr="hub_pwerte" data-qr-cap="Probleme des p-Werts"}
+## Was der p-Wert tatsächlich ist {data-qr="hub_pwerte" data-qr-cap="Probleme des p‑Werts"}
 
 ::: {.bp-callout}
 [{{< fa lightbulb >}}]{.bp-icon} Der p-Wert ist die Wahrscheinlichkeit, **ein

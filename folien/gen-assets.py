@@ -170,24 +170,51 @@ def write_qr(name: str, url: str) -> None:
     )
 
 
+# Demo-Folien: Auf dem Bildschirm fuellt das Kapitel die Folie (Titel und
+# Hinweis blendet das Theme aus, den Hinweis zeigt bp-qr.html unter dem QR). Im
+# PDF erscheinen Iframes nicht, dort steht der Block .bp-demo-druck: Titel,
+# ausgeschriebene Adresse und QR. Adressen kommen als meta-Shortcode, im
+# background-iframe-Attribut expandiert der nicht, dort steht sie ausgeschrieben.
 DEMO_TEMPLATE = """<!-- Erzeugt von folien/gen-assets.py. Nicht von Hand bearbeiten. -->
 
 ## {title} {{.bp-slide--full background-iframe="{url}" background-interactive="true" data-qr="ch-{key}" data-qr-cap="Selbst ausprobieren"}}
 
 ::: {{.bp-demo-hinweis}}
-{workshop}, Kapitel {num} · live im Browser · {time}
+Kapitel {num} · {time} · live im Browser
+:::
+
+::: {{.bp-demo-druck}}
+::: {{.bp-zwei .bp-zwei--mitte}}
+
+::: {{}}
+[{workshop} · Kapitel {num} · {time}]{{.bp-eyebrow}}
+
+**Live-Demo, im Browser öffnen.** Das Kapitel läuft vollständig im Browser,
+ohne Konto und ohne Installation.
+
+[**{{{{< meta ch.{key}.url >}}}}**]({{{{< meta ch.{key}.url >}}}}){{.bp-url target="_blank" data-preview-link="false"}}
+:::
+
+::: {{.bp-qr .bp-qr--gross}}
+![](../assets/qr/ch-{key}.svg)
+
+[Selbst ausprobieren]{{.bp-qr__cap}}
+:::
+
+:::
 :::
 
 ::: notes
 **Typ** Demo · kein eigenes Soll · kürzbar: nein
 
 **Hier** Live-Demo, Kapitel {num}: {title}. Die Folie ist bedienbar: ein Klick
-landet in der Anwendung, nicht im Vortrag. Zum Weiterblättern neben die
-Anwendung klicken oder die Pfeiltasten benutzen.
+landet in der Anwendung, nicht im Vortrag. Zum Weiterblättern den Pfeil rechts
+neben dem Kapitel klicken. Die Pfeiltasten wirken erst wieder nach einem Klick
+neben das Kapitel.
 
 **Wenn** Lädt das Fenster nicht: das Kapitel liegt im zweiten Tab, dorthin
 wechseln. Der QR oben rechts führt zur selben Seite, der Raum kann sofort
-mitmachen. Lädt auch das nicht: die Folie danach zeigt das Ergebnis als Grafik.
+mitmachen. Lädt auch das nicht: weiterblättern und die Aufgabe mündlich auflösen.
 :::
 """
 
@@ -198,6 +225,24 @@ SITE_TEMPLATE = """<!-- Erzeugt von folien/gen-assets.py. Nicht von Hand bearbei
 
 ::: {{.bp-demo-hinweis}}
 Live auf der Website · scrollbar und klickbar
+:::
+
+::: {{.bp-demo-druck}}
+::: {{.bp-zwei .bp-zwei--mitte}}
+
+::: {{}}
+**Live auf der Website, im Browser öffnen.**
+
+[**{{{{< meta links.{key} >}}}}**]({{{{< meta links.{key} >}}}}){{.bp-url target="_blank" data-preview-link="false"}}
+:::
+
+::: {{.bp-qr .bp-qr--gross}}
+![](../assets/qr/{key}.svg)
+
+[Direkt aufrufen]{{.bp-qr__cap}}
+:::
+
+:::
 :::
 
 ::: notes

@@ -31,7 +31,7 @@ Hypothese nachträglich ans Ergebnis anpassen. Keine Betrugsvorwürfe, auch nich
 auf Nachfrage: der Punkt ist, dass gute Absicht nicht schützt.
 :::
 
-## Und das bleibt nicht im Journal {data-qr="hub_literatur" data-qr-cap="Schlüsselliteratur"}
+## Und das bleibt nicht im Journal {data-qr="hub_literatur" data-qr-cap="Literatur"}
 
 ::: {.bp-zwei}
 
@@ -79,7 +79,7 @@ Meehl-Satz auf der nächsten reicht. (persönlich: wer ein eigenes Beispiel aus
 dem Gesundheitsbereich hat, bringt es hier, es trifft direkter.)
 :::
 
-## Seit über sechzig Jahren gesagt {data-qr="hub_literatur" data-qr-cap="Schlüsselliteratur"}
+## Seit über sechzig Jahren gesagt {data-qr="hub_literatur" data-qr-cap="Literatur"}
 
 ::: {.bp-quote}
 … one of the worst things that ever happened in the history of psychology.

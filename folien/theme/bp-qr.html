@@ -30,6 +30,10 @@ skalierten Ebene. Das Skript misst deshalb bei jedem Folienwechsel und bei jeder
 Groessenaenderung nach und gibt jedem Block der Folie, der in die Flaeche von QR
 und Beschriftung ragt, rechts so viel Rand, dass er links davon endet. Im
 Druckmodus (print-pdf) gibt es keinen QR, dort passiert nichts.
+
+Demo-Folien (bp-slide--full): Ihr Hinweis (.bp-demo-hinweis, etwa „Kapitel 2 ·
+15 min · live im Browser“) steht auf dem Bildschirm nicht in der Folie, sondern
+unter der QR-Beschriftung, damit nichts auf dem eingebetteten Kapitel liegt.
 -->
 <script>
   (function () {
@@ -65,6 +69,11 @@ Druckmodus (print-pdf) gibt es keinen QR, dort passiert nichts.
       var caption = document.createElement("div");
       caption.className = "bp-qr-cap";
       caption.style.display = "none";
+      var capText = document.createElement("span");
+      var info = document.createElement("span");
+      info.className = "bp-qr-info";
+      caption.appendChild(capText);
+      caption.appendChild(info);
       link.parentNode.insertBefore(caption, link.nextSibling);
 
       function update() {
@@ -106,7 +115,12 @@ Druckmodus (print-pdf) gibt es keinen QR, dort passiert nichts.
           cap ? cap + ", in neuem Tab öffnen" : "Zielseite in neuem Tab öffnen"
         );
 
-        caption.textContent = cap || "";
+        capText.textContent = cap || "";
+        var hinweis = slide.classList.contains("bp-slide--full")
+          ? slide.querySelector(".bp-demo-hinweis")
+          : null;
+        info.textContent = hinweis ? hinweis.textContent.trim() : "";
+        info.style.display = hinweis ? "" : "none";
         caption.style.display = cap ? "block" : "none";
 
         freihalten(slide);

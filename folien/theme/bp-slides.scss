@@ -182,6 +182,7 @@ $code-block-font-size: 0.62em !default;
   hyphens: auto;
 }
 
+.reveal.has-dark-background .bp-qr-cap,
 .reveal-viewport.has-dark-background .bp-qr-cap {
   color: rgba(255, 255, 255, 0.85);
 }
@@ -625,9 +626,12 @@ $code-block-font-size: 0.62em !default;
 }
 
 // Fusszeile und Folienzahl liegen ausserhalb der Folie und lassen sich nicht
-// folienweise umfaerben. Reveal setzt aber has-dark-background auf dem Viewport,
-// sobald die aktuelle Folie einen dunklen Hintergrund hat. Genau da haengen wir ein.
-.reveal-viewport.has-dark-background {
+// folienweise umfaerben. Reveal setzt aber has-dark-background auf .reveal
+// (im Scroll-Modus auf den Viewport), sobald die aktuelle Folie einen dunklen
+// Hintergrund hat, etwa die navy Trennfolien. Genau da haengen wir ein. Im Druck
+// (html.print-pdf) bleibt die Klasse der ersten Folie haengen, dort nicht umfaerben.
+html:not(.print-pdf) .reveal.has-dark-background,
+html:not(.print-pdf) .reveal-viewport.has-dark-background {
   .footer,
   .slide-number,
   .bp-nav__link {
@@ -738,18 +742,91 @@ $code-block-font-size: 0.62em !default;
   margin-bottom: 0.25em;
 }
 
-// Vollflaechen-Demo: die eingebettete App bekommt allen Platz
+// =========================================================
+// Demo-Folien mit eingebettetem Kapitel (erzeugt von gen-assets.py)
+//
+// Bildschirm: Das Kapitel bekommt die Flaeche links und oben. Rechts bleibt
+// eine Spalte fuer QR, Beschriftung und den Demo-Hinweis (bp-qr.html haengt ihn
+// unter die Beschriftung), unten ein Streifen fuer Menue, Tafel, Leiste,
+// Fusszeile und Folienzahl, links Platz fuer den Zurueck-Pfeil. So liegt nichts
+// auf der eingebetteten Seite. Die Hintergrund-Ebene liegt im Viewport, die Masse
+// sind also echte Pixel wie bei QR und Leiste.
+//
+// Druck: Iframes erscheinen im PDF nicht. Dort steht stattdessen der Block
+// .bp-demo-druck mit Titel, Adresse und QR.
+// =========================================================
+:root {
+  --bp-demo-links: 44px;  // Reveal-Pfeil links: 2 bis 38 px
+  --bp-demo-unten: 50px;  // Menue, Tafel und Fusszeile beginnen 44 px ueber dem Rand
+  --bp-demo-rechts: calc(var(--bp-qr-size) + 2 * var(--bp-qr-right));
+}
+
+.reveal .backgrounds .slide-background.bp-slide--full .slide-background-content {
+  top: var(--bp-qr-top);
+  left: var(--bp-demo-links);
+  width: calc(100% - var(--bp-demo-links) - var(--bp-demo-rechts));
+  height: calc(100% - var(--bp-qr-top) - var(--bp-demo-unten));
+  border: 1px solid var(--bp-border);
+  border-radius: var(--bp-r-sm);
+  box-shadow: var(--bp-shadow-md);
+  overflow: hidden;
+  background-color: #fff;
+}
+
 .reveal section.bp-slide--full {
-  .bp-demo-hinweis {
-    position: absolute;
-    left: 0;
-    bottom: 56px; // ueber der Fusszeile und der Navigationsleiste
-    background: rgba(27, 36, 54, 0.82);
-    color: #fff;
-    font-size: 0.36em;
-    padding: 0.45em 0.8em;
-    border-radius: var(--bp-r-sm);
+  > h2,
+  .bp-demo-hinweis,
+  .bp-demo-druck {
+    display: none;
   }
+}
+
+// Demo-Hinweis unter der QR-Beschriftung, im Bildschirmmodus
+.reveal .bp-qr-info {
+  display: block;
+  margin-top: 0.7em;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  opacity: 0.8;
+}
+
+// Im Druck: die normale Folienanordnung, Titel sichtbar, Ersatzblock statt Iframe
+.print-pdf .reveal .slides section.bp-slide--full {
+  display: flex !important;
+  flex-direction: column;
+  min-height: 100%;
+  box-sizing: border-box;
+  padding-bottom: 84px !important;
+
+  > h2 {
+    display: block;
+    order: -2;
+    flex: 0 0 auto;
+  }
+
+  .bp-demo-druck {
+    display: block;
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  &::before {
+    order: -1;
+  }
+
+  &::after {
+    order: 99;
+  }
+}
+
+.print-pdf .reveal .slide-background.bp-slide--full .slide-background-content {
+  display: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -853,6 +930,11 @@ $code-block-font-size: 0.62em !default;
 // Kompaktere Abbildung, wenn ueber oder unter ihr noch ein Kasten steht
 .reveal .bp-fig--klein svg {
   max-height: 330px;
+}
+
+// Noch kompakter, wenn zusaetzlich ein Satz und eine Quellzeile darunter stehen
+.reveal .bp-fig--kleiner svg {
+  max-height: 290px;
 }
 
 // Dichter Aufgabenkasten, z. B. fuer die Umfrage mit sieben Aussagen
