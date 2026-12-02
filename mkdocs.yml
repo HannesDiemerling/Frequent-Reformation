@@ -92,9 +92,17 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/glossar.css
 
 extra_javascript:
   - javascripts/extra.js
+  - javascripts/glossar.js
+
+# Glossar: prüft extra.glossary beim Bauen, gibt die Daten an overrides/main.html
+# weiter und schreibt glossar/glossar.json. Dieselbe Datei kopiert die Begriffe,
+# glossar.js und glossar.css in die drei Workshops (python tools/glossar_export.py).
+hooks:
+  - tools/glossar_export.py
 
 # ============================================================
 # ZENTRALE DATEN: werden via mkdocs-macros-plugin in alle
@@ -420,20 +428,28 @@ extra:
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
   # ============================================================
-  # GLOSSAR: eine Quelle für die Tooltips im Fließtext UND für die
-  # Seite /glossar/. Nur HIER pflegen.
+  # GLOSSAR: eine Quelle für die Tooltips im Fließtext, die Seite
+  # /glossar/ UND die drei Workshops. Nur HIER pflegen.
+  # Nach jeder Änderung: python tools/glossar_export.py, dann die
+  # Kopien (assets/glossar.json) in den drei Workshops committen.
+  # Prüfen: python tools/glossar_export.py --check und
+  # python tools/glossar_test.py (Wortformen, Treffer, Nicht-Treffer).
   #   id     stabiler Anker der Glossar-Seite (…/glossar/#p-wert). Die
   #          Workshops verlinken darauf: bestehende ids nicht ändern.
   #   term   Grundform, so steht der Begriff im Glossar
-  #   forms  weitere Schreibweisen im Fließtext (Plural, Genitiv). Der
-  #          Tooltip-Scanner achtet auf Groß- und Kleinschreibung und auf
-  #          Wortgrenzen, jede Form braucht deshalb einen eigenen Eintrag.
+  #   forms  weitere Schreibweisen im Fließtext. Die Endungen -e, -en,
+  #          -n, -s, -es, -er, -ern, -em und der große Anfangsbuchstabe am
+  #          Satzanfang erkennt glossar.js selbst. Hier stehen nur Formen,
+  #          die sich anders bilden (Umlaut-Plural, Bindestrich-Varianten,
+  #          ein großgeschriebenes Wort, das klein im Text steht).
   #   auch   Synonyme: bekommen denselben Tooltip und stehen im Glossar
   #          als "auch: …"
   #   seite  optional, Hub-Seite mit mehr dazu (relativ zur Startseite)
   #   text   ein bis zwei einfache Sätze, ohne Daumenregeln
   # Weitergabe an die Tooltips: overrides/main.html schreibt die Liste als
-  # JSON in jede Seite, docs/javascripts/extra.js liest sie dort.
+  # JSON in jede Seite, docs/javascripts/glossar.js liest sie dort.
+  # Regel: je Abschnitt (h2) wird jeder Begriff beim ersten Vorkommen
+  # markiert, in jeder Wortform.
   # ============================================================
   glossary:
     - id: alpha-fehler
@@ -641,6 +657,7 @@ extra:
 
     - id: omega-quadrat
       term: "ω²"
+      auch: ["Omega-Quadrat"]
       text: "Omega-Quadrat: wenig verzerrte Variante von η² für ANOVA-Effekte."
 
     - id: open-science

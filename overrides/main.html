@@ -1,15 +1,17 @@
 {#
   Einzige Anpassung am Material-Theme: Die Glossar-Daten aus mkdocs.yml
-  (extra.glossary) stehen als JSON in jeder Seite. docs/javascripts/extra.js
+  (extra.glossary) stehen als JSON in jeder Seite. docs/javascripts/glossar.js
   liest sie und baut daraus die Tooltips. So gibt es für Tooltips und
   Glossar-Seite eine einzige Quelle, ohne zusätzliche Anfrage an einen Server.
   type="application/json" wird vom Browser nicht ausgeführt.
+  extra.glossar_daten setzt tools/glossar_export.py (Hook) aus extra.glossary:
+  je Begriff id, Hauptform, alle Schreibweisen, Kurztext, dazu die Workshop-Titel
+  (Eigennamen, in denen keine Tooltips stehen). Dieselben Daten bekommen die
+  Workshops als assets/glossar.json.
 #}
 {% extends "base.html" %}
 
 {% block extrahead %}
   {{ super() }}
-  <script id="bp-glossary-data" type="application/json">{{ config.extra.glossary | tojson }}</script>
-  {# Workshop-Titel: Eigennamen, in denen extra.js keine Tooltips setzt. #}
-  <script id="bp-names-data" type="application/json">{{ config.extra.workshops.values() | map(attribute="title") | list | tojson }}</script>
+  <script id="bp-glossary-data" type="application/json">{{ config.extra.glossar_daten | tojson }}</script>
 {% endblock %}
