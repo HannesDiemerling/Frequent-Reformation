@@ -99,7 +99,8 @@ Falls Leute nur heute dabei sind: kein Problem, es wird nichts vorausgesetzt.
 ::: {.bp-quelle}
 Sieben Kapitel in drei Blöcken, dazu drei Vertiefungen, die über das
 Selbstlern-Material hinausgehen. Darunter der Bayes-Faktor, der in den Kapiteln
-gar nicht vorkommt.
+gar nicht vorkommt. Durch alle Kapitel zieht sich SmartRail, ein fiktives
+Pilot-System der Deutschen Bahn.
 :::
 
 ## Der Ablauf heute
@@ -338,8 +339,12 @@ Drei Schieber, eine Intuition, die kippt.
 :::
 
 ::: notes
-Schritt 3 ist der Kern: die Fehlalarmrate schlägt die Erkennungsrate deutlich,
-sobald die Basisrate klein ist. Das ist kontraintuitiv, weil Hersteller mit
+Schritt 1: Ausgangswert 26,9 %. Schritt 3 ist der Kern: beide Hebel wirken fast
+gleich stark, Basisrate verdoppeln ergibt 43,1 %, Fehlalarmrate halbieren 42,3 %.
+Bei seltenen Störungen sind die meisten Alarme Fehlalarme. Ob sich die echten
+Alarme verdoppeln oder die falschen halbieren, das Verhältnis echter zu falschen
+Alarmen verdoppelt sich beide Male ungefähr. Die Erkennungsrate kann nach oben
+kaum noch etwas bewegen, sie steht schon bei 95 % (100 % ergäbe 27,9 %). Das ist kontraintuitiv, weil Hersteller mit
 Erkennungsraten werben.
 
 Schritt 4 ist die Übertragung und die eigentliche Pointe. Bei seltenen Ereignissen
@@ -591,11 +596,11 @@ In den Kapiteln kommt er nicht vor. In JASP begegnet er dir zuerst.
 Ein **Verhältnis**: wie viel besser sagt H₁ die Daten vorher als H₀?
 
 Dieselben Stufen gelten symmetrisch für **BF₀₁**, also Evidenz **für** die
-Nullhypothese. BF₀₁ = 12 heißt: starke Evidenz, dass SmartRail nichts bringt.
+Nullhypothese. BF₀₁ = 12: Die Daten passen zwölfmal besser zur Null.
 :::
 
 ::: {}
-| BF₁₀ | Evidenz für H₁ |
+| BF₁₀ | Sprechweise |
 |---|---|
 | 1 – 3 | anekdotisch |
 | 3 – 10 | moderat |
@@ -612,7 +617,8 @@ Evidenz* nicht von *Evidenz für die Null*. Der Bayes-Faktor schon.
 :::
 
 ::: {.bp-quelle}
-Stufen nach Lee & Wagenmakers (2013).
+Sprachliche Konvention nach Lee & Wagenmakers (2013): keine Schwellen, kein
+Entscheidungsautomat.
 :::
 
 ::: notes

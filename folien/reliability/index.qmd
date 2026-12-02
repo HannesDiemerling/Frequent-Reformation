@@ -100,8 +100,9 @@ geht.
 
 [Kapitel 1 · 15 min]{.bp-zeit}
 
-**Zwei Teams, zwei Ergebnisse.** Der wahre netzweite Effekt von SmartRail ist
-**2,5 Minuten**. Niemand kennt ihn, alle schätzen ihn.
+**Zwei Teams, zwei Ergebnisse.** SmartRail, ein fiktives Pilot-System der
+Deutschen Bahn, ist das Laufbeispiel aller Kapitel. Sein wahrer netzweiter Effekt
+ist **2,5 Minuten**. Niemand kennt ihn, alle schätzen ihn.
 
 ::: {.bp-zwei}
 
@@ -111,7 +112,7 @@ geht.
 | n = 20, Team A | **5,1 min** |
 | n = 20, Team B | **0,4 min** |
 | n = 500 | nahe 2,5 min |
-| n = 1000 | noch näher |
+| n = 1.000 | noch näher |
 :::
 
 ::: {.bp-warn}
@@ -121,7 +122,7 @@ groß sie ist.
 
 :::
 
-**Zwei verschiedene Probleme:** zufällige Streuung schrumpft mit n. Systematische
+**Zwei verschiedene Probleme:** zufällige Streuung schrumpft mit&nbsp;n. Systematische
 Verzerrung nicht.
 
 ::: notes
@@ -133,7 +134,7 @@ Mit den beiden Teams bei n = 20 anfangen. Team A misst 5,1 Minuten, Team B misst
 Reflex im Raum ist, dass jemand einen Fehler gemacht haben muss. Hat niemand. Das
 ist Streuung, und bei 20 Fahrten ist sie genau so groß.
 
-Dann n hochziehen und das Gesetz der großen Zahlen zeigen. Bei 500 und 1000
+Dann n hochziehen und das Gesetz der großen Zahlen zeigen. Bei 500 und 1.000
 Fahrten laufen die Schätzungen auf die wahren 2,5 Minuten zu. Hier kurz
 innehalten, denn das ist die Hälfte der Botschaft, und es ist die Hälfte, die die
 Intuition schon kennt: mehr Daten, präziser.
@@ -231,11 +232,12 @@ unterschiedliche Konsequenzen.
 ::: {.bp-pillar .tone-coral}
 [Einordnung]{.bp-pillar__num}
 
-### Das SmartRail-Beispiel ist MNAR
+### Das SmartRail-Beispiel: MAR oder MNAR?
 
-Die Ausfälle hängen an der Streckenkomplexität, und die fehlt genau dort. Das ist
-der Fall, der sich nicht wegrechnen lässt. Man kann ihn nur benennen und in der
-Diskussion offenlegen.
+Die Ausfälle hängen an der Streckenkomplexität. Ist sie für jede Fahrt erfasst,
+ist das MAR: Man kann sie ins Modell nehmen, solange es zu jeder Komplexität noch
+Messwerte gibt. Geht sie mit der Fahrt verloren, ist es MNAR. Dann bleibt nur,
+den Mechanismus zu benennen.
 :::
 
 ::: {.bp-pillar .tone-teal}
@@ -243,7 +245,7 @@ Diskussion offenlegen.
 
 ### Die Frage der Verallgemeinerung
 
-WEIRD-Stichproben (Western, Educated, Industrialised, Rich, Democratic) dominieren
+WEIRD-Stichproben (Western, Educated, Industrialized, Rich, Democratic) dominieren
 die Forschung bis heute. Auch eine perfekt vollständige Stichprobe von
 Psychologie-Studierenden im zweiten Semester verallgemeinert nur auf
 Psychologie-Studierende im zweiten Semester.
@@ -253,7 +255,9 @@ Psychologie-Studierende im zweiten Semester.
 
 ::: notes
 Vertiefung, nicht im Selbstlern-Kapitel enthalten. Die Begriffe MCAR, MAR und MNAR
-kommen dort nicht vor, obwohl das Kapitel einen MNAR-Fall zeigt.
+kommen dort nicht vor, obwohl das Kapitel genau diese Frage aufwirft. In der App
+ist die Komplexität jeder Fahrt bekannt, streng genommen also MAR. Über dem
+Regler fehlen aber alle Messwerte, dort kann auch ein Modell nur raten.
 
 Praktisch relevant ist genau diese Einordnung: Imputation ist verbreitet und wird
 oft angewandt, ohne zu prüfen, ob der Mechanismus sie überhaupt zulässt. Bei MNAR

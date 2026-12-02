@@ -43,8 +43,8 @@ Entscheidungsgrundlage. Deshalb beides.
 
 ## Aber Vorsicht mit den Faustregeln {data-qr="hub_effektgroessen" data-qr-cap="Benchmarks im Kontext"}
 
-Cohen 1988 für r: **klein .10 · mittel .30 · groß .50.** Von Cohen selbst als
-Notlösung gedacht, falls ein Feld keine eigenen Vergleichswerte hat.
+Historische Konvention (Cohen 1988) für r: „klein“ .10 · „mittel“ .30 · „groß“ .50.
+Von Cohen selbst als Notlösung gedacht, kein Maßstab.
 
 ::: {.bp-fig .bp-fig--klein}
 ![](../assets/fig/effektgroessen-verteilung.webp)
@@ -57,7 +57,7 @@ klein.
 :::
 
 ::: {.bp-quelle}
-Median der publizierten Effektstärken (r) je Teildisziplin, Linie: Gesamtmedian.
+Median der publizierten Effektgrößen (r) je Teildisziplin, Linie: Gesamtmedian.
 Schäfer & Schwarz (2019), Frontiers in Psychology.
 :::
 

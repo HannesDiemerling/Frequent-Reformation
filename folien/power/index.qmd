@@ -97,8 +97,9 @@ Kapitel 1 und 2: die harte Grenze und was sie wirklich misst.
 
 [Kapitel 1 · 15 min]{.bp-zeit}
 
-**SmartRail auf zwei Strecken.** Je 30 Fahrten, beide Strecken sparen rund
-**2,1 Minuten**.
+**SmartRail auf zwei Strecken.** SmartRail ist ein fiktives Pilot-System der
+Deutschen Bahn und das Laufbeispiel aller Kapitel. Je 30 Fahrten, beide Strecken
+sparen rund **2,1 Minuten**.
 
 | Strecke | Ersparnis | p | Urteil |
 |---|---|---|---|
@@ -134,8 +135,7 @@ Regler „Streuung der Verspätung“ in der App dieses Kapitels.
 Der Einwand „irgendwo muss man doch eine Grenze ziehen“ kommt oft, und er ist
 berechtigt. Zustimmen und die Frage verschieben: das Problem ist nicht die Zahl
 .05, das Problem ist die binäre Behandlung. Wer .05 durch .005 ersetzt,
-verschiebt die Grenze und behält das Ritual. Dieser Vorschlag kommt in Kapitel 6
-tatsächlich vor, dort greife ich das wieder auf.
+verschiebt die Grenze und behält das Ritual.
 
 Übergang zu Kapitel 2 als Frage formulieren: wenn nicht der Effekt über die
 Signifikanz entscheidet, was dann?
@@ -154,7 +154,7 @@ Signifikanz entscheidet, was dann?
 | Stichprobe | p-Wert | Urteil |
 |---|---|---|
 | n = 20 | deutlich über .05 | nichts gefunden |
-| n = 5000 | weit unter .05 | hochsignifikant |
+| n = 5.000 | weit unter .05 | hochsignifikant |
 :::
 
 ::: {.bp-warn}
@@ -223,7 +223,7 @@ Die Tabelle nicht durchlesen. Stattdessen zwei Zeilen herausgreifen:
 
 Nummer 4, weil sie die schädlichste ist. Wer glaubt, ein p von .01 bedeute 99 %
 Replikationschance, wundert sich zu Recht über die Replikationskrise. Die
-Replizierbarkeit hängt an wahrer Effektstärke und Stichprobenqualität, nicht am p
+Replizierbarkeit hängt an wahrer Effektgröße und Stichprobenqualität, nicht am p
 der Originalstudie.
 
 Nummer 6, weil sie die häufigste Fehlentscheidung in der Praxis erzeugt. „Absence
@@ -247,7 +247,7 @@ Jetzt du. Am eigenen Gerät, im interaktiven Kapitel 2.
 
 1. Stelle **n = 20** ein. Notiere den p-Wert und die Breite des Intervalls.
 2. Schiebe hoch, bis p erstmals unter **.05** fällt. Bei welchem n passiert das?
-3. Gehe auf **n = 5000**. Was ist mit dem Effekt passiert? Was mit dem Intervall?
+3. Gehe auf **n = 5.000**. Was ist mit dem Effekt passiert? Was mit dem Intervall?
 4. Diskutiere mit der Person neben dir: **Ab welcher Ersparnis würdest du
    SmartRail ausrollen?** Und brauchst du dafür den p-Wert?
 :::
@@ -401,8 +401,8 @@ d. Erst das macht sie vergleichbar.
 :::
 
 ::: {.bp-warn}
-**Vorbehalt.** Cohens Richtwerte (0.2, 0.5, 0.8) sind grobe Orientierungen, keine
-Kriterien. Ein d = 0.3 kann hier wichtig und dort trivial sein.
+**Vorbehalt.** Cohens Richtwerte (0.2 · 0.5 · 0.8) sind eine historische
+Konvention, kein Maßstab. Ein d = 0.3 kann hier wichtig und dort trivial sein.
 :::
 
 ::: notes
@@ -438,18 +438,18 @@ nie gedacht. Wer sie wie eine Schwelle benutzt, hat das Ritual nur umbenannt.
 
 Die Kapitel zeigen d. In Manuskripten begegnen dir mehr Maße.
 
-| Maß | Wofür | Cohens Konvention (1988) |
-|---|---|---|
-| **Cohen's d** | Mittelwertsvergleich zweier Gruppen | 0.2 · 0.5 · 0.8 |
-| **Hedges' g** | wie d, korrigiert für kleine Stichproben (≈ d ab n > 50) | wie d |
-| **η² / ω²** | Varianzaufklärung, ANOVA | .01 · .06 · .14 |
-| **Pearson's r** | Zusammenhang zweier stetiger Variablen | .10 · .30 · .50 |
-| **CLES** | Wahrscheinlichkeit, dass ein zufälliger Fall besser ist (0.50 = Zufall) | keine |
-| **Odds / Risk Ratio** | binäre Ergebnisse, Medizin und Epidemiologie (1 = kein Unterschied) | keine |
+| Maß | Wofür |
+|---|---|
+| **Cohen's d** | Mittelwertsvergleich zweier Gruppen |
+| **Hedges' g** | wie d, korrigiert für kleine Stichproben (≈ d ab n > 50) |
+| **η² / ω²** | Varianzaufklärung, ANOVA |
+| **Pearson's r** | Zusammenhang zweier stetiger Variablen |
+| **CLES** | Wahrscheinlichkeit, dass ein zufälliger Fall besser ist (0.50 = Zufall) |
+| **Odds / Risk Ratio** | binäre Ergebnisse, Medizin und Epidemiologie (1 = kein Unterschied) |
 
 ::: {.bp-quelle}
-Die rechte Spalte ist eine historische Konvention, kein Maßstab. Wie man einordnet,
-zeigt die nächste Folie.
+Bewusst ohne „klein, mittel, groß“. Wie man einordnet, zeigt die nächste Folie:
+im Vergleich mit dem Feld.
 :::
 
 ::: {.bp-callout}
@@ -460,12 +460,13 @@ behandelten Person besser“ versteht jede Person sofort. „d = 0.8“ nicht.
 ::: notes
 Vertiefung, nicht im Selbstlern-Kapitel enthalten.
 
-Die rechte Spalte ausdrücklich als historische Konvention von Cohen (1988)
-benennen, nicht als Empfehlung. Die Kritik daran kommt auf der nächsten Folie.
+Die Tabelle ordnet die Maße nach Zweck, sie bewertet nichts. Cohens Stufen
+(1988) fehlen mit Absicht. Fragt jemand danach: eine historische Konvention, als
+Notlösung gedacht, kein Maßstab. Warum, zeigt die nächste Folie.
 
 Nicht die ganze Tabelle durchgehen, das wird zäh. Statt dessen: fragen, welche
 Maße die Anwesenden in ihren Feldern tatsächlich berichten, und nur die
-besprechen. Die Tabelle bleibt als Nachschlagewerk stehen, dafür ist der QR da.
+besprechen. Die übrigen Maße erklärt die Hub-Seite hinter dem QR.
 
 CLES ist der Punkt, der am meisten mitgenommen wird. Es rechnet ein
 standardisiertes Maß in eine Aussage über Einzelfälle um, und das ist genau, was
@@ -482,7 +483,7 @@ häufigen Ereignissen liegen OR und RR weit auseinander.
 
 1. **Unstandardisiert**, in der Einheit der Sache. *4,2 Punkte im BDI-II.*
 2. **Standardisiert**, für die Einordnung. *d = 0.42.*
-3. **Ein Intervall**, immer. *95 % CI [0.18, 0.66]* oder bayesianisch
+3. **Ein Intervall**, immer. *95-%-KI [0.18, 0.66]* oder bayesianisch
    *HDI [0.20, 0.65]*.
 4. **Ein Vergleich mit dem Feld**, nicht mit Cohens Faustregel.
 :::
@@ -496,7 +497,7 @@ in einem etablierten Feld ist eher mittelmäßig.
 ::: {.bp-quelle}
 Schäfer & Schwarz (2019). *The meaningfulness of effect sizes in psychological
 research.* Frontiers in Psychology. Liefert empirische Verteilungen von
-Effektstärken als Vergleichsmaßstab.
+Effektgrößen als Vergleichsmaßstab.
 :::
 
 ::: notes

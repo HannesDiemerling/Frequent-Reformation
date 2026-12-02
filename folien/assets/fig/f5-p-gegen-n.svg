@@ -11,9 +11,9 @@
   <text x="321.5" y="368" text-anchor="middle" font-size="19" opacity="0.7">100</text>
   <text x="416.9" y="368" text-anchor="middle" font-size="19" opacity="0.7">200</text>
   <text x="543.1" y="368" text-anchor="middle" font-size="19" opacity="0.7">500</text>
-  <text x="638.5" y="368" text-anchor="middle" font-size="19" opacity="0.7">1000</text>
+  <text x="638.5" y="368" text-anchor="middle" font-size="19" opacity="0.7">1.000</text>
   <text x="733.9" y="368" text-anchor="middle" font-size="19" opacity="0.7">2000</text>
-  <text x="860.0" y="368" text-anchor="middle" font-size="19" opacity="0.7">5000</text>
+  <text x="860.0" y="368" text-anchor="middle" font-size="19" opacity="0.7">5.000</text>
   <text x="480" y="394" text-anchor="middle" font-size="20" opacity="0.7">Fahrten je Gruppe (n)</text>
   <text x="40" y="60" font-size="20" opacity="0.7" transform="rotate(-90 40 60)" text-anchor="end">p-Wert</text>
   <path d="M 100 325.5 L 860 325.5" stroke="var(--bp-coral, #E27C5C)" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
@@ -22,7 +22,7 @@
   <circle cx="100.0" cy="98.1" r="10" fill="var(--bp-navy, #2A3F66)"/>
   <circle cx="860.0" cy="339.8" r="10" fill="var(--bp-navy, #2A3F66)"/>
   <text x="120.0" y="82.1" font-weight="700">n = 20: p = 0.83</text>
-  <text x="840.0" y="270.0" text-anchor="end" font-weight="700">n = 5000: p &lt; .001</text>
+  <text x="840.0" y="270.0" text-anchor="end" font-weight="700">n = 5.000: p &lt; .001</text>
   <text x="110" y="38" font-size="26" font-weight="800" fill="var(--bp-navy, #2A3F66)">Effekt: immer 12 Sekunden.</text>
 </g>
 </svg>

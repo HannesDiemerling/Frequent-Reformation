@@ -8,14 +8,9 @@ Gleich: Kapitel 2 aus dem ersten Workshop.
 ::: {.bp-aufgabe}
 [{{< fa hand >}}]{.bp-icon} SmartRail verbessert die Pünktlichkeit um **12
 Sekunden**. Der Effekt bleibt. Nur die Stichprobe wächst, von 20 Fahrten auf
-5000.
+5.000.
 
 **Was passiert mit dem p-Wert? Und was mit dem Effekt?**
-:::
-
-::: {.bp-quelle}
-SmartRail ist ein fiktives Pilot-System der Deutschen Bahn und zieht sich durch
-alle Kapitel.
 :::
 
 ::: notes
@@ -69,7 +64,7 @@ der Anwendung selbst.
 
 **Hier** „Schauen wir nach.“
 Auf die Adresse klicken, das Kapitel öffnet sich im zweiten Fenster (vorher
-geladen, siehe Checkliste). Den Schieber von 20 auf 5000 ziehen, den p-Wert laut
+geladen, siehe Checkliste). Den Schieber von 20 auf 5.000 ziehen, den p-Wert laut
 mitlesen, dann auf den Effekt zeigen: unverändert. Wer mag, scannt den QR und
 schiebt selbst, dann ruft jemand im Raum eine Zahl, die man nicht kontrolliert.
 
@@ -100,7 +95,7 @@ funktioniert.
 
 **Hier** „Der Effekt hat sich nie geändert. Der p-Wert hat sich völlig
 geändert. Mit genug Daten wird jeder beliebig kleine Effekt signifikant.“
-Auf die Kurve zeigen: bei 20 Fahrten unauffällig, bei 5000 hochsignifikant,
+Auf die Kurve zeigen: bei 20 Fahrten unauffällig, bei 5.000 hochsignifikant,
 die 12 Sekunden stehen oben drüber und bleiben. Dann die praktische Frage, die
 unbeantwortet bleibt: sind 12 Sekunden pro Fahrt es wert?
 
