@@ -16,7 +16,7 @@ präziser.
 **Woher** Frage 02: wie verlässlich ist die Schätzung? Zwei Dinge entscheiden
 das, und nur eines davon lässt sich mit Fallzahl kaufen.
 
-**Hier** „Erst Qualität, dann Größe. Mehr Fälle heilen keine Verzerrung."
+**Hier** „Erst Qualität, dann Größe. Mehr Fälle heilen keine Verzerrung.“
 Zuerst die Kurve: sie zeigt, was Fallzahl kauft, nämlich Präzision, und zu
 welchem Preis. Von 50 auf 200 Fälle halbiert sich die Breite. Vierfache
 Stichprobe für den halben Fehler, das ist das Wurzelgesetz. Dann der Kasten:
@@ -25,12 +25,12 @@ abbrechen und das nicht zufällig geschieht, ist die Stichprobe verzerrt, egal
 wie groß.
 
 **Wohin** Drei Wege zur Stichprobengröße. Übergang: „Und wie viele brauche ich
-dann? Darauf gibt es drei Antworten."
+dann? Darauf gibt es drei Antworten.“
 
 **Wenn** Nachfrage zur Verallgemeinerung: WEIRD-Stichproben (Western, Educated,
 Industrialised, Rich, Democratic) dominieren bis heute, Henrich, Heine und
 Norenzayan 2010. Pointe, optional: „Psychologie ist zu großen Teilen die
-Wissenschaft von Psychologie-Studierenden im zweiten Semester."
+Wissenschaft von Psychologie-Studierenden im zweiten Semester.“
 :::
 
 ## Drei Wege zur Stichprobengröße {data-qr="hub_stichproben" data-qr-cap="Die drei Wege im Detail"}
@@ -72,7 +72,7 @@ Obviously the important thing in such is to have a low real error, not to have
 a “significant” result at a particular station. The latter seems to me to be
 nearly valueless in itself.
 :::
-[William Sealy Gosset („Student"), 1937, an Egon Pearson]{.bp-quote__author}
+[William Sealy Gosset („Student“), 1937, an Egon Pearson]{.bp-quote__author}
 
 ::: notes
 **Typ** Säulen · **Soll** 24:45 · **Dauer** 1:00 · kürzbar: ja
@@ -81,17 +81,17 @@ nearly valueless in itself.
 ist der schwächste.
 
 **Hier** „Die Power-Analyse braucht als Eingabe genau das, was man wissen will:
-den wahren Effekt."
+den wahren Effekt.“
 Die drei Wege als drei Fragen vortragen, nicht als drei Verfahren. Weg 1: man
 kennt den Effekt nicht, also setzt man ein, was man sich wünscht, und bekommt
 systematisch zu kleine Stichproben. Weg 2: die Frage „wie genau will ich
-schätzen" ist inhaltlich beantwortbar. Dann Gosset: der Erfinder des t-Tests
-selbst sagt 1937, ein signifikantes Ergebnis sei „nearly valueless", worauf es
+schätzen“ ist inhaltlich beantwortbar. Dann Gosset: der Erfinder des t-Tests
+selbst sagt 1937, ein signifikantes Ergebnis sei „nearly valueless“, worauf es
 ankomme, sei ein kleiner wahrer Fehler. Das ist Präzisionsplanung, fast 90
 Jahre alt.
 
 **Wohin** Der Stichprobenrechner, live. Übergang: „Und wie rechnet man das?
-Dafür gibt es ein Werkzeug."
+Dafür gibt es ein Werkzeug.“
 
 **Wenn** Zeitdruck: Folie überspringen. Quelle für Gosset: Ziliak und McCloskey
 2008. Nachfrage zur Simulation: eine Schleife um die eigene Auswertung,
@@ -147,11 +147,11 @@ Werkzeug dazu, aus dem eigenen Haus. Diese Folie kauft der nächsten Ladezeit:
 mindestens 30 Sekunden hier bleiben, die App startet im Hintergrund.
 
 **Hier** „Ihr gebt ein, wie genau ihr schätzen wollt. Nicht, wie groß der Effekt
-ist. Den kennt ihr ja nicht."
+ist. Den kennt ihr ja nicht.“
 Die drei Säulen je ein Satz. Der Punkt in der ersten Säule ist der Unterschied
 zur Power-Analyse: die Eingabe ist inhaltlich entscheidbar.
 
-**Wohin** Der Rechner live. Übergang: „Schauen wir rein."
+**Wohin** Der Rechner live. Übergang: „Schauen wir rein.“
 
 **Wenn** Zeitdruck: diese und die nächste Folie überspringen, der QR oben rechts
 reicht als Hinweis. Nachfrage nach dem Lehrbuch: erscheint 2026 bei Springer.
@@ -185,13 +185,13 @@ Klick auf die Adresse öffnet den Rechner in einem neuen Fenster.
 
 **Woher** Die drei Säulen haben erklärt, was der Rechner tut. Jetzt der Zugang.
 
-**Hier** „Hier ist er. Wer will, rechnet gleich mit."
+**Hier** „Hier ist er. Wer will, rechnet gleich mit.“
 Auf die Adresse klicken, der Rechner öffnet sich im zweiten Fenster (vorher
 geladen). Ein Beispiel in dreißig Sekunden: gewünschte Breite eingeben, Streuung
 eingeben, Mindest-n ablesen. Nicht mehr, die Zeit ist knapp.
 
 **Wohin** Antwort 03, Bayes. Übergang: „Das war die zweite Frage. Die dritte
-dreht die Logik um."
+dreht die Logik um.“
 
 **Wenn** Zeitdruck: Folie überspringen, der QR oben rechts auf der Folie davor
 reicht. Kein WLAN: nur QR und Adresse zeigen.

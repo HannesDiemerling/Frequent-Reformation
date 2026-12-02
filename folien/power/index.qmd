@@ -131,7 +131,7 @@ beiden Strecken denn tatsächlich? Die Antwort ist die Streuung, nicht der Effek
 Auf der unruhigeren Strecke rauscht dasselbe Signal stärker. Genau daran dreht der
 Regler „Streuung der Verspätung“ in der App dieses Kapitels.
 
-Der Einwand „irgendwo muss man doch eine Grenze ziehen" kommt oft, und er ist
+Der Einwand „irgendwo muss man doch eine Grenze ziehen“ kommt oft, und er ist
 berechtigt. Zustimmen und die Frage verschieben: das Problem ist nicht die Zahl
 .05, das Problem ist die binäre Behandlung. Wer .05 durch .005 ersetzt,
 verschiebt die Grenze und behält das Ritual. Dieser Vorschlag kommt in Kapitel 6
@@ -181,7 +181,7 @@ Bahn gelernt, er hat etwas über unser Messbudget gelernt.
 
 Der Umkehrschluss ist der praktisch wichtigere und wird gern übersehen. Bei
 kleiner Fallzahl bleibt ein großer, wichtiger Effekt unentdeckt, und im Bericht
-steht dann „kein Unterschied". Das ist Fehlannahme 6 aus der nächsten Folie, und
+steht dann „kein Unterschied“. Das ist Fehlannahme 6 aus der nächsten Folie, und
 sie kostet in der Praxis mehr als alle anderen. Absence of evidence is not
 evidence of absence.
 
@@ -226,8 +226,8 @@ Replikationschance, wundert sich zu Recht über die Replikationskrise. Die
 Replizierbarkeit hängt an wahrer Effektstärke und Stichprobenqualität, nicht am p
 der Originalstudie.
 
-Nummer 6, weil sie die häufigste Fehlentscheidung in der Praxis erzeugt. "Absence
-of evidence is not evidence of absence."
+Nummer 6, weil sie die häufigste Fehlentscheidung in der Praxis erzeugt. „Absence
+of evidence is not evidence of absence.“
 
 Nummer 7 als Cliffhanger für Workshop 03 stehen lassen.
 :::
@@ -272,8 +272,8 @@ die Aufgabe vorlesen. Sonst hören alle nur halb zu.
 Die Ladezeit ansprechen, bevor Unruhe entsteht: bis zu 30 Sekunden beim ersten
 Aufruf, das ist normal.
 
-Herumgehen. Schritt 2 ist die Stelle, an der es klickt, dort gezielt fragen "und
-der Effekt?".
+Herumgehen. Schritt 2 ist die Stelle, an der es klickt, dort gezielt fragen „und
+der Effekt?“.
 
 Schritt 4 ist der eigentliche Kern und braucht Zeit. Wenn die Gruppe schnell ist,
 zusätzlich fragen: welche Information bräuchtest du, um das zu entscheiden? Antwort
@@ -548,8 +548,8 @@ einräumen und einsammeln. Zwei oder drei Sätze vorlesen lassen. Aus den
 Formulierungen des Raums lässt sich meist gemeinsam ein guter Satz bauen, das ist
 lehrreicher als eine Musterlösung von mir.
 
-Schritt 4 ist die Pointe: die Antwort ist nicht "eine von beiden", sondern
-"unterschiedliche Zahlen für unterschiedliche Zwecke". Vorstand bekommt Rohwerte,
+Schritt 4 ist die Pointe: die Antwort ist nicht „eine von beiden“, sondern
+„unterschiedliche Zahlen für unterschiedliche Zwecke“. Vorstand bekommt Rohwerte,
 Meta-Analyse bekommt d, Publikation bekommt beides.
 
 Wenn Zeit knapp wird, Schritt 2 streichen, nicht Schritt 3.
@@ -587,8 +587,8 @@ Statistisch gesehen ein Triumph. Praktisch gesehen ein teures Nichts.
 :::
 
 ::: {.bp-callout}
-Die Frage ist nicht *„Ist der Effekt von null verschieden?"*, sondern
-*„Ist der Effekt groß genug, um die Kosten zu rechtfertigen?"*
+Die Frage ist nicht *„Ist der Effekt von null verschieden?“*, sondern
+*„Ist der Effekt groß genug, um die Kosten zu rechtfertigen?“*
 :::
 
 **Die Relevanzschwelle ist eine inhaltliche Entscheidung, keine statistische.**
@@ -610,8 +610,8 @@ vollkommen korrekt gerechnet. Er ist nur irrelevant für die Frage, die zur Deba
 steht.
 
 Die Frage im Kasten ist die eigentliche Botschaft der Folie, und sie passt auf
-fast jedes Projekt im Raum. Nicht „ist der Effekt von null verschieden", sondern
-„ist er groß genug, um die Kosten zu rechtfertigen".
+fast jedes Projekt im Raum. Nicht „ist der Effekt von null verschieden“, sondern
+„ist er groß genug, um die Kosten zu rechtfertigen“.
 
 Die App hat einen Schieber für die eigene Relevanzschwelle. Das ist didaktisch der
 wichtigste Regler des ganzen Workshops, weil er sichtbar macht, dass diese Zahl
@@ -720,7 +720,7 @@ Ergebnis. Damit verschwindet der Anreiz.
 | **BASP, seit 2015** | publiziert vollständig ohne p-Werte und ohne Konfidenzintervalle |
 | **Benjamin et al. (2018)** | Vorschlag, die Schwelle auf .005 zu senken, kontrovers |
 | **McShane et al. (2019)** | Vorschlag, Signifikanztests ganz abzuschaffen |
-| **Wasserstein et al. (2019)** | „Moving to a world beyond p < 0.05" |
+| **Wasserstein et al. (2019)** | „Moving to a world beyond p < 0.05“ |
 
 ::: notes
 Vertiefung, nicht im Selbstlern-Kapitel enthalten.
@@ -763,8 +763,8 @@ in eigenen Auswertungen fast immer zur Verfügung, es wurde nur nie berichtet.
 Wenn niemand etwas dabei hat, habe ich zwei anonymisierte Beispielsätze in der
 Tasche. Die vorher vorbereiten.
 
-Beim Vorlesen nichts korrigieren, sondern fragen: "Was weiß der Leser jetzt, was
-er vorher nicht wusste?" Das beantwortet der Raum selbst.
+Beim Vorlesen nichts korrigieren, sondern fragen: „Was weiß der Leser jetzt, was
+er vorher nicht wusste?“ Das beantwortet der Raum selbst.
 :::
 
 {{< include ../_shared/_abschluss.qmd >}}

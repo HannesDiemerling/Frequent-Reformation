@@ -8,7 +8,7 @@
   Daten schaust.
 - [{{< fa book-open >}}]{.bp-icon} **Vergleiche mit deinem Feld**, nicht mit
   Cohens Faustregel.
-- [{{< fa dice >}}]{.bp-icon} **Nicht signifikant heißt nicht „kein Effekt".**
+- [{{< fa dice >}}]{.bp-icon} **Nicht signifikant heißt nicht „kein Effekt“.**
 :::
 :::
 
@@ -24,15 +24,15 @@ Aufmerksamkeit.
 Sie macht ihn praktisch, und sie ist das Letzte, was hängen bleibt.
 
 **Hier** „Die ersten vier Punkte kosten nichts außer Aufmerksamkeit. Niemand
-muss auf Bayes umsteigen, um besser zu berichten."
+muss auf Bayes umsteigen, um besser zu berichten.“
 Punkt für Punkt einblenden, je ein Satz. Zum Schluss den Kasten. Lineal,
 Intervall, Buch und Würfel sind die Symbole aus dem Vortrag: wer sie
 wiedererkennt, hat die Struktur mitgenommen.
 
-**Wohin** Danke und Fragen. Übergang: „Das war es von mir. Jetzt ihr."
+**Wohin** Danke und Fragen. Übergang: „Das war es von mir. Jetzt ihr.“
 
 **Wenn** Wenn Zeit ist, eine letzte Frage an den Raum: „Welchen der fünf Punkte
-könnt ihr im laufenden Projekt noch umsetzen?" Das erzeugt
+könnt ihr im laufenden Projekt noch umsetzen?“ Das erzeugt
 Selbstverpflichtung. Zeitdruck: alle Punkte auf einmal einblenden (Taste Ende)
 und nur den Kasten sagen.
 :::

@@ -205,7 +205,7 @@ unwichtig, wichtig ist, dass die Kurve mit mehr Fahrten schmaler wird und dass m
 ihr ansieht, wie unsicher man noch ist.
 
 Als Aufhänger funktioniert die Pünktlichkeitsangabe der Bahn gut: was für eine
-Aussage ist „80 Prozent pünktlich" eigentlich? Eine relative Häufigkeit über eine
+Aussage ist „80 Prozent pünktlich“ eigentlich? Eine relative Häufigkeit über eine
 vergangene Menge Fahrten, oder eine Überzeugung über die nächste? Darüber lassen
 sich zwei gute Minuten diskutieren, aber nicht mehr, der Block ist eng.
 :::
@@ -683,7 +683,7 @@ bedeutungslos gilt. Liegt das HDI außerhalb, ist die Sache klar.
 ::: {.bp-callout}
 **ROPE ist die Brücke zu Workshop 01.** Die Relevanzschwelle, die dort inhaltlich
 festgelegt wurde, wird hier zum statistischen Kriterium. Nicht *„ist der Effekt
-von null verschieden"*, sondern *„liegt er außerhalb dessen, was mir egal ist"*.
+von null verschieden“*, sondern *„liegt er außerhalb dessen, was mir egal ist“*.
 :::
 
 ::: notes

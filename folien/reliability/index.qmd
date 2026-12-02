@@ -517,7 +517,7 @@ zu finden, wenn d = 0.5?*
 ::: {.bp-quelle}
 Maxwell, Kelley & Rausch (2008) zur Präzisionsplanung ·
 Schönbrodt & Wagenmakers (2018) zur Bayes-Faktor-Design-Analyse ·
-Cumming (2014) zur „new statistics".
+Cumming (2014) zur „new statistics“.
 :::
 
 ::: notes
@@ -604,8 +604,8 @@ Die Begründungen klingen nämlich nicht unseriös, sie klingen gut. Genau das i
 Lektion.
 
 Auflösung im Plenum: zwei Personen lesen ihre Begründungen vor. Dann die Frage
-stellen, die niemand beantworten kann: "Woran hättest du als Gutachten gemerkt,
-dass das nachträglich entschieden wurde?" Antwort: an nichts. Deshalb braucht es
+stellen, die niemand beantworten kann: „Woran hättest du als Gutachten gemerkt,
+dass das nachträglich entschieden wurde?“ Antwort: an nichts. Deshalb braucht es
 Präregistrierung, und das führt direkt in Vertiefung C.
 
 Wettbewerbselement funktioniert hier gut: wer findet das kleinste p? Das lockert
@@ -751,8 +751,8 @@ Das ist der Kern der geführten Session bei diesem Thema, und dieser Workshop ha
 dafür bewusst mehr Zeit als die anderen beiden. Nicht kürzen.
 
 Schritt 1 ist am schwersten und am wertvollsten. Viele haben nie eine Zahl mit
-Einheit genannt. Bei Widerstand hilft die Rückfrage: "Ab welchem Unterschied würde
-sich eure Praxis ändern?" Das ist beantwortbar.
+Einheit genannt. Bei Widerstand hilft die Rückfrage: „Ab welchem Unterschied würde
+sich eure Praxis ändern?“ Das ist beantwortbar.
 
 Schritt 3 überrascht regelmäßig. Wenn jemand zwölf offene Entscheidungen zählt, ist
 das ein Garten mit sehr vielen Pfaden, und das lässt sich ausrechnen.

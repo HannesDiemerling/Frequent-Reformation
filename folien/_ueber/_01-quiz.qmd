@@ -9,7 +9,7 @@ ableiten? Abstimmung per QR, niemand sieht deine Antwort.
 **Typ** Trenner · **Soll** 01:30 · **Dauer** 0:15 · kürzbar: nein
 
 **Hier** „Bevor ich irgendetwas erkläre, ein kleiner Test. Anonym, per Handy.
-Niemand sieht, was ihr antwortet, auch ich nicht."
+Niemand sieht, was ihr antwortet, auch ich nicht.“
 Die Regel ansagen: QR scannen, sieben Aussagen lesen, ankreuzen, was aus dem
 p-Wert folgt. Dann weiterklicken, der QR steht groß auf der nächsten Folie.
 :::
@@ -58,13 +58,13 @@ aus diesem p-Wert ableiten?
 Vortrags: der Raum merkt am eigenen Leib, dass er p falsch liest, und zwar
 anonym, ohne Konformitäts- und Peinlichkeitseffekte.
 
-**Hier** „Scannt den großen QR rechts. Lest in Ruhe, kreuzt an. Zwei Minuten."
+**Hier** „Scannt den großen QR rechts. Lest in Ruhe, kreuzt an. Zwei Minuten.“
 Die Aussagen nicht vorlesen, sie stehen in der Umfrage. Währenddessen still
 sein oder leise sagen: das ist die Originalformulierung aus einer Studie, die
 genau das mit Forschenden gemacht hat. Wenn die Antworten eingehen, das
 Ergebnis der Umfrage zeigen (Thomas hat das Werkzeug), erst dann weiter.
 
-**Wohin** Auflösung auf der nächsten Folie. Übergang: „Dann lösen wir auf."
+**Wohin** Auflösung auf der nächsten Folie. Übergang: „Dann lösen wir auf.“
 Kurze Pause davor, die Spannung ist gewollt.
 
 **Wenn** WLAN oder Umfrage fallen aus: kein Handzeichen, das funktioniert bei
@@ -93,15 +93,15 @@ Haller & Krauss (2002), bis heute mehrfach repliziert.
 zwar ohne Triumph: nur Antwort 9 ist richtig.
 
 **Hier** „Keine einzige der sieben Aussagen stimmt. Nicht ungenau, falsch. Und
-damit seid ihr in bester Gesellschaft."
+damit seid ihr in bester Gesellschaft.“
 Die drei Balken von oben nach unten: Studierende hundert Prozent, Forschende
 neunzig, und dann der dritte Balken, kurz Pause: Methoden-Lehrende achtzig
 Prozent. Haller und Krauss haben die ersten sechs Aussagen genau so vorgelegt.
 Der Satz, der sitzen muss: „Das ist kein Wissensproblem einzelner Personen. Das
-ist ein Ausbildungsproblem. Und genau deshalb gibt es dieses Projekt."
+ist ein Ausbildungsproblem. Und genau deshalb gibt es dieses Projekt.“
 
 **Wohin** Die nächste Folie liefert den Maßstab: was der p-Wert tatsächlich ist.
-Übergang: „Was stimmt denn dann? Das hier, und nur das."
+Übergang: „Was stimmt denn dann? Das hier, und nur das.“
 
 **Wenn** Nachfrage zu Aussage 7 (Zufall): p setzt voraus, dass der Zufall die
 ganze Erklärung ist, und kann deshalb nicht messen, wie wahrscheinlich das ist.

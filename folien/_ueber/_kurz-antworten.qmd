@@ -47,14 +47,14 @@ Null.
 Wende ist angekündigt, jetzt die drei Antworten in einem Bild.
 
 **Hier** „Drei Fragen, die fast jede Studie stellt. Der Signifikanztest
-beantwortet keine davon. Diese drei Antworten tun es."
+beantwortet keine davon. Diese drei Antworten tun es.“
 Eine Spalte, ein Gedanke, ungefähr eine Minute. Pro Spalte ein Satz, der
-hängen bleibt: links „der p-Wert kann die Größe prinzipbedingt nicht liefern",
-Mitte „mehr Fälle heilen keine Verzerrung", rechts „der Bayes-Faktor kann auch
-für die Nullhypothese sprechen".
+hängen bleibt: links „der p-Wert kann die Größe prinzipbedingt nicht liefern“,
+Mitte „mehr Fälle heilen keine Verzerrung“, rechts „der Bayes-Faktor kann auch
+für die Nullhypothese sprechen“.
 
 **Wohin** Das Angebot. Übergang: „Ausbilden tut das hier nicht. Dafür gibt es
-die Workshops."
+die Workshops.“
 
 **Wenn** Nicht versuchen, hier alles zu erklären. Die Folie soll neugierig
 machen. Zeitdruck: nur die drei fetten Sätze, nicht die Beispielzeilen.

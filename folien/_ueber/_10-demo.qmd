@@ -25,16 +25,16 @@ alle Kapitel.
 Gedankenspiel ist. Diese Folie kauft der nächsten Ladezeit, also nicht hetzen.
 
 **Hier** „Bevor ich den Schieber bewege: Was passiert mit dem p-Wert? Und was
-passiert mit dem Effekt?"
+passiert mit dem Effekt?“
 Die Frage wirklich stellen und eine Antwort abwarten. Meist kommt „p wird
-kleiner". Nachfragen: „Und der Effekt?" Dann wird es still, und genau das ist
+kleiner“. Nachfragen: „Und der Effekt?“ Dann wird es still, und genau das ist
 der Lerneffekt. Mindestens 30 Sekunden auf dieser Folie bleiben, die App
 startet im Hintergrund.
 
-**Wohin** Die Demo. Übergang: „Schauen wir nach."
+**Wohin** Die Demo. Übergang: „Schauen wir nach.“
 
 **Wenn** Pointe, optional: „SmartRail ist fiktiv. Die Verspätungen der Bahn
-nicht." Wer will, scannt den QR der nächsten Folie und schiebt selbst mit: dann
+nicht.“ Wer will, scannt den QR der nächsten Folie und schiebt selbst mit: dann
 ruft jemand im Raum eine Zahl, die man nicht kontrolliert, das ist gut so.
 :::
 
@@ -67,17 +67,17 @@ Klick auf die Adresse öffnet das Kapitel in einem neuen Fenster.
 **Woher** Die Frage ist gestellt, der Raum hat getippt. Jetzt die Antwort aus
 der Anwendung selbst.
 
-**Hier** „Schauen wir nach."
+**Hier** „Schauen wir nach.“
 Auf die Adresse klicken, das Kapitel öffnet sich im zweiten Fenster (vorher
 geladen, siehe Checkliste). Den Schieber von 20 auf 5000 ziehen, den p-Wert laut
 mitlesen, dann auf den Effekt zeigen: unverändert. Wer mag, scannt den QR und
 schiebt selbst, dann ruft jemand im Raum eine Zahl, die man nicht kontrolliert.
 
 **Wohin** Zurück zu den Folien, die Auflösung als Grafik. Übergang: „Und das
-war kein Zufall. Das ist die Regel."
+war kein Zufall. Das ist die Regel.“
 
 **Wenn** Fenster lädt nicht oder kein WLAN: direkt zur nächsten Folie, dort
-steht die Kurve. Sagen: „Die Demo hätte genau das gezeigt."
+steht die Kurve. Sagen: „Die Demo hätte genau das gezeigt.“
 :::
 
 ## Was wir gerade gesehen haben {data-qr="ch-power2" data-qr-cap="Kapitel 2 selbst öffnen"}
@@ -99,16 +99,16 @@ p-Wert, sondern der Kontext.
 funktioniert.
 
 **Hier** „Der Effekt hat sich nie geändert. Der p-Wert hat sich völlig
-geändert. Mit genug Daten wird jeder beliebig kleine Effekt signifikant."
+geändert. Mit genug Daten wird jeder beliebig kleine Effekt signifikant.“
 Auf die Kurve zeigen: bei 20 Fahrten unauffällig, bei 5000 hochsignifikant,
 die 12 Sekunden stehen oben drüber und bleiben. Dann die praktische Frage, die
 unbeantwortet bleibt: sind 12 Sekunden pro Fahrt es wert?
 
 **Wohin** Jetzt das Projekt. Übergang: „Es gibt ein Problem, und es gibt
-Antworten. Jetzt, wer das aufbaut."
+Antworten. Jetzt, wer das aufbaut.“
 
 **Wenn** Demo hat nicht geladen: diese Folie ist Plan C. Sagen: „Die Demo hätte
-genau das gezeigt", die Kurve erklären, weiter. Wenn Zeit ist: 180 Millionen
+genau das gezeigt“, die Kurve erklären, weiter. Wenn Zeit ist: 180 Millionen
 Euro Rollout, hochsignifikant, realer Gewinn vier Sekunden pro Fahrt.
 Statistisch ein Triumph, praktisch ein teures Nichts.
 :::

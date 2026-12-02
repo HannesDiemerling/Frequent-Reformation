@@ -27,14 +27,14 @@ size, not p values.
 sind zwei Zahlen, in dieser Reihenfolge.
 
 **Hier** „Erst die Zahl in der Einheit der Sache. Dann die Zahl, die man
-vergleichen kann. Und nie ohne Intervall."
+vergleichen kann. Und nie ohne Intervall.“
 Links zuerst: 4,2 Punkte. Der Satz funktioniert, weil jeder sofort fragt, ob
 das viel ist. Genau diese Frage ist die richtige, und bei p ist sie nicht
 möglich. Dann rechts: d = 0.42 mit Intervall. Ein Punktschätzer ohne Intervall
 ist eine Behauptung ohne Fehlerangabe.
 
 **Wohin** Die Faustregel-Folie, damit das neue Ritual nicht das alte ersetzt.
-Übergang: „Und jetzt fragt ihr: ist 0.42 viel? Vorsicht."
+Übergang: „Und jetzt fragt ihr: ist 0.42 viel? Vorsicht.“
 
 **Wenn** Zeitdruck: Cohen-Zitat nicht vorlesen, es steht da. Nachfrage, warum
 nicht nur d: weil d die Einheit verliert, und mit ihr die
@@ -65,11 +65,11 @@ Schäfer & Schwarz (2019), Frontiers in Psychology.
 **Typ** Abbildung · **Soll** 21:45 · **Dauer** 1:15 · kürzbar: ja · **Wer** Thomas
 
 **Woher** Wer gerade gelernt hat, d zu berichten, ersetzt sonst nur ein Ritual
-durch ein anderes: statt „p kleiner .05" dann „mittlerer Effekt nach Cohen".
+durch ein anderes: statt „p kleiner .05“ dann „mittlerer Effekt nach Cohen“.
 Hier übernimmt Thomas, es ist seine Studie.
 
 **Hier** „Vergleiche deinen Effekt mit deinem Feld, nicht mit Cohens
-Faustregel."
+Faustregel.“
 Die Grafik von oben nach unten: biologische Psychologie Median .49,
 Sozialpsychologie .30, Gesamtmedian .36. Ein r von .30 ist in der einen
 Disziplin unterdurchschnittlich, in der anderen typisch. Cohen hat seine Werte
@@ -77,10 +77,10 @@ selbst als Notlösung bezeichnet, für Felder ohne eigene Vergleichswerte. Die
 gibt es jetzt.
 
 **Wohin** Antwort 02, die Stichprobe. Übergang: „Die Zahl ist das eine. Ob sie
-überhaupt trägt, das andere."
+überhaupt trägt, das andere.“
 
 **Wenn** Nachfrage nach der Datenbasis: publizierte Effekte, getrennt nach
 präregistriert und nicht präregistriert, die präregistrierten liegen deutlich
 niedriger. Das ist zugleich das Publikationsbias-Argument von vorhin mit Daten.
-Zeitdruck: Folie überspringen, der Hinweis steht in „Morgen anders" als Punkt 4.
+Zeitdruck: Folie überspringen, der Hinweis steht in „Morgen anders“ als Punkt 4.
 :::

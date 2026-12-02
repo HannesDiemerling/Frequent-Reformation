@@ -11,7 +11,7 @@ Diese Folien gehören nicht in den Durchlauf. Sie sind für die Diskussion da.
 springen, wenn eine Frage darauf zielt. Danach mit `m` zurück zur Danke-Folie.
 :::
 
-## „Aber Priors sind doch subjektiv" {data-qr="hub_bayesian" data-qr-cap="Häufige Sorgen"}
+## „Aber Priors sind doch subjektiv“ {data-qr="hub_bayesian" data-qr-cap="Häufige Sorgen"}
 
 ::: {.bp-zwei}
 
@@ -51,7 +51,7 @@ Und es gibt ein Verfahren dafür, die Sensitivitätsanalyse.
 bleibt. Freundlich stellen, nicht triumphierend.
 :::
 
-## „Kann ich beides berichten?" {data-qr="hub_bayesian" data-qr-cap="Häufige Sorgen"}
+## „Kann ich beides berichten?“ {data-qr="hub_bayesian" data-qr-cap="Häufige Sorgen"}
 
 p-Wert und Bayes-Faktor nebeneinander? **Ja.** Gerade in einem Umfeld, das
 p-Werte erwartet, ist das oft sinnvoll.
@@ -68,9 +68,9 @@ Datenanalyse.
 **Typ** Anhang · bei Frage nach Review-Praxis
 
 **Hier** „Niemand verlangt, dass ihr aufhört, p-Werte zu berichten. Effektgröße
-und Intervall gehören immer dazu. Bayes kommt obendrauf."
+und Intervall gehören immer dazu. Bayes kommt obendrauf.“
 Wer gerade einen Artikel im Review hat, kann nicht einfach umsteigen. Die
-Botschaft ist „und", nicht „entweder oder".
+Botschaft ist „und“, nicht „entweder oder“.
 :::
 
 ## Schlüsselliteratur {data-qr="hub_literatur" data-qr-cap="Kuratierte Literaturliste"}
@@ -134,10 +134,10 @@ Alle genannten Werkzeuge sind Open Source und kostenfrei.
 :::
 
 ::: notes
-**Typ** Anhang · bei Frage „und womit rechne ich das"
+**Typ** Anhang · bei Frage „und womit rechne ich das“
 
 **Hier** „Rechne deine letzte Analyse heute Abend in JASP noch einmal,
-bayesianisch, und vergleiche. Eine halbe Stunde, und du kommst nicht zurück."
+bayesianisch, und vergleiche. Eine halbe Stunde, und du kommst nicht zurück.“
 Bei JASP betonen: nichts installieren, nichts konfigurieren, bayesianische
 Verfahren stehen gleichberechtigt neben den klassischen.
 

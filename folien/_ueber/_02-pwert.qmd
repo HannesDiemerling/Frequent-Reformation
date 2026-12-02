@@ -31,17 +31,17 @@ Hypothese.**
 an dem die Fehler messbar werden: die Definition.
 
 **Hier** „Der p-Wert beschreibt die Daten unter einer Annahme. Nicht die
-Hypothese."
+Hypothese.“
 Die Definition langsam und wörtlich vorlesen. Dann die drei Symbole: nass zu
 sein, wenn es regnet, ist etwas anderes als Regen, wenn ich nass bin. Genau
 diese Verwechslung steckt in Aussage 2, 4, 5 und 7 des Quiz. Den Halbsatz „und alle
-Modellannahmen zutreffen" nicht unterschlagen: bei verletzten Annahmen ist p
+Modellannahmen zutreffen“ nicht unterschlagen: bei verletzten Annahmen ist p
 nicht ungenau, sondern bedeutungslos.
 
 **Wohin** Die nächste Folie zählt auf, was p alles nicht sagt. Übergang: „Das
-ist alles, was er kann. Jetzt, was er nicht kann."
+ist alles, was er kann. Jetzt, was er nicht kann.“
 
-**Wenn** Widerstand („p ist doch nicht nutzlos"): zustimmen. Er ist ein Maß für
+**Wenn** Widerstand („p ist doch nicht nutzlos“): zustimmen. Er ist ein Maß für
 Überraschung unter einer Annahme. Das Problem ist nicht p, sondern p als
 einziges Kriterium. Diese Nuance schützt vor dem Eindruck, der Vortrag sei
 ideologisch.
@@ -71,13 +71,13 @@ eigentlich stellen wollen.
 nicht vorkommt, kann p auch nicht liefern.
 
 **Hier** „Die Liste dessen, was p nicht kann, ist die Liste dessen, was wir
-wissen wollen."
+wissen wollen.“
 Punkt für Punkt einblenden, bei jedem eine Sekunde Pause. Erst zum Schluss den
 Kasten einblenden und den Satz oben sagen. Dann kurz schweigen, die Pointe
 trägt allein.
 
 **Wohin** Jetzt die Zahlen: wie verbreitet das Problem ist. Übergang: „Man könnte
-sagen, das sei ein Randproblem. Ist es nicht."
+sagen, das sei ein Randproblem. Ist es nicht.“
 
 **Wenn** Nachfrage zum Zufall: p ist unter der Annahme gerechnet, dass nur der
 Zufall wirkt. Er kann diese Annahme nicht selbst prüfen, das wäre ein

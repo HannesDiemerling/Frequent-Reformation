@@ -19,16 +19,16 @@ umgekehrt, wie wahrscheinlich die Daten sind, wenn nichts los ist. Hier drehen
 wir die Frage um.
 
 **Hier** „Der Posterior ist ein Kompromiss zwischen dem, was ich vorher wusste,
-und dem, was die Daten sagen. Und man sieht, wie er zustande kommt."
+und dem, was die Daten sagen. Und man sieht, wie er zustande kommt.“
 Erst den Satz im Kasten, dann das Bild: der Hersteller sagt 8 Minuten, die
 fünf Testfahrten sagen 6, der Posterior landet bei 6,4 und ist schmaler als
 beide. Mit mehr Daten wandert er zu den Daten, der Prior wird irrelevant. Die
 Formel ist nur die Buchführung, erst zum Schluss nennen.
 
 **Wohin** Die nächste Folie zeigt, was man dadurch sagen darf. Übergang: „Und
-das ändert, welche Sätze erlaubt sind."
+das ändert, welche Sätze erlaubt sind.“
 
-**Wenn** Einwand „Priors sind subjektiv" kommt fast immer: jede Analyse trifft
+**Wenn** Einwand „Priors sind subjektiv“ kommt fast immer: jede Analyse trifft
 Annahmen, der Prior macht sie sichtbar. Eine unsichtbare Annahme ist nicht
 objektiver, nur unkritisierbar. Ausführlich im Anhang, mit `m` dorthin.
 :::
@@ -40,14 +40,14 @@ objektiver, nur unkritisierbar. Ausführlich im Anhang, mit `m` dorthin.
 ::: {}
 ::: {.bp-warn}
 [{{< fa triangle-exclamation >}}]{.bp-icon} **Konfidenzintervall:** „Mit 95 %
-Wahrscheinlichkeit liegt der wahre Wert darin." Falsch. Es beschreibt die
+Wahrscheinlichkeit liegt der wahre Wert darin.“ Falsch. Es beschreibt die
 Trefferquote des Verfahrens, nicht diesen einen Wert.
 :::
 
 ::: {.bp-callout}
 [{{< fa lightbulb >}}]{.bp-icon} **Glaubwürdigkeitsintervall:** derselbe Satz,
 und hier stimmt er. Oder direkt: „Mit 87 % Wahrscheinlichkeit ist der Effekt
-mindestens d = 0.3."
+mindestens d = 0.3.“
 :::
 :::
 
@@ -81,14 +81,14 @@ wollen. Wir mussten sie bisher nur verbieten, weil das Verfahren sie nicht
 hergab."
 Links: beim Konfidenzintervall ist die intuitive Lesart verboten, beim
 Glaubwürdigkeitsintervall ist genau sie richtig. Rechts: der Bayes-Faktor
-unterscheidet zwischen „keine Evidenz" und „Evidenz für die Null". Nicht
-signifikant heißt beim Test nur „wir wissen nichts". Für Wirksamkeitsnachweise
+unterscheidet zwischen „keine Evidenz“ und „Evidenz für die Null“. Nicht
+signifikant heißt beim Test nur „wir wissen nichts“. Für Wirksamkeitsnachweise
 und Nicht-Unterlegenheit ist das der wichtigste Unterschied.
 
 **Wohin** Genug Theorie, die Demo. Übergang: „Das war viel Theorie. Schauen wir
-zu, was das in der Praxis heißt."
+zu, was das in der Praxis heißt.“
 
 **Wenn** Die Stufentabelle nicht als neue .05-Schwelle verkaufen. Sie ist eine
-Sprachhilfe, kein Entscheidungsautomat. Nachfrage „kann ich beides berichten":
+Sprachhilfe, kein Entscheidungsautomat. Nachfrage „kann ich beides berichten“:
 ja, steht im Anhang.
 :::

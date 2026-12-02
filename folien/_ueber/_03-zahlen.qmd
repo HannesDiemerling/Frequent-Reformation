@@ -34,7 +34,7 @@ The earth is round (p < .05).
 **Woher** Bis hier war es ein Verständnisproblem. Jetzt vier Zahlen, die zeigen,
 dass es ein Systemproblem ist.
 
-**Hier** „Vier Zahlen. Keine davon ist eine Meinung."
+**Hier** „Vier Zahlen. Keine davon ist eine Meinung.“
 Jede Kachel einzeln, nicht als Block. 61 Prozent: Simmons, Nelson und Simonsohn
 kombinieren vier übliche Freiheitsgrade, nominal fünf Prozent, faktisch 61.
 Kommt in der Folgekette wieder. Punkt null fünf: Fisher hat die Schwelle als
@@ -43,9 +43,9 @@ Punkt, an dem der Vortrag von Kritik zu Machbarkeit kippt. Ein Journal
 publiziert seit über zehn Jahren ohne p-Werte, und es funktioniert.
 
 **Wohin** Die Folgekette zeigt, wie aus den Zahlen ein Kreislauf wird. Übergang:
-„Und diese Zahlen hängen zusammen."
+„Und diese Zahlen hängen zusammen.“
 
 **Wenn** Pointe zum Cohen-Zitat: „Dass die Erde rund ist, würde niemand mit
-einem p-Wert belegen wollen. Alles andere offenbar schon." Zeitdruck: nur 61 und
+einem p-Wert belegen wollen. Alles andere offenbar schon.“ Zeitdruck: nur 61 und
 2015 kommentieren.
 :::

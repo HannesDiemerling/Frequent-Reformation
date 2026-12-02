@@ -8,7 +8,7 @@ vollständig im Browser.
 ::: notes
 **Typ** Trenner · **Soll** 37:00 · **Dauer** 0:15 · kürzbar: nein
 
-**Hier** „Alles, was jetzt kommt, könnt ihr heute Abend benutzen."
+**Hier** „Alles, was jetzt kommt, könnt ihr heute Abend benutzen.“
 Weiterklicken. Die Landkarte kommt auf der nächsten Folie.
 :::
 
@@ -58,12 +58,12 @@ Wer systematisch lernen will, die Workshops.
 **Woher** Das Angebot ist angekündigt. Diese Folie ist die Landkarte: wer sie
 verstanden hat, findet sich auf der Website zurecht.
 
-**Hier** „Menschen kommen selten mit ‚ich will Bayes lernen'. Sie kommen mit
-‚wie viele Probanden brauche ich'. Deshalb gibt es die Fragen-Seite."
+**Hier** „Menschen kommen selten mit ‚ich will Bayes lernen‘. Sie kommen mit
+‚wie viele Probanden brauche ich‘. Deshalb gibt es die Fragen-Seite.“
 Die drei Wege je in einem Satz. Den Unterschied zwischen Weg 01 und Weg 02
 betonen, das ist die Designentscheidung der Seite.
 
-**Wohin** Die Fragen-Seite live. Übergang: „So sieht das aus."
+**Wohin** Die Fragen-Seite live. Übergang: „So sieht das aus.“
 
 **Wenn** Zeitdruck: die Live-Seite überspringen (nächste Folie), direkt zu den
 drei Workshops.
@@ -98,13 +98,13 @@ Klick auf die Adresse öffnet die Seite in einem neuen Fenster.
 **Woher** Die Landkarte hat die drei Wege gezeigt. Der zweite Weg, die Fragen,
 ist die Designentscheidung der Seite, deshalb einmal live.
 
-**Hier** „So sieht das aus."
+**Hier** „So sieht das aus.“
 Auf die Adresse klicken, die Seite öffnet sich im zweiten Fenster. Einmal
 scrollen, eine Frage aufklappen, zeigen, dass sie ins Kapitel führt. Nicht
 länger als dreißig Sekunden.
 
 **Wohin** Die drei Workshops. Übergang: „Und wer lieber systematisch lernt,
-nimmt einen der drei."
+nimmt einen der drei.“
 
 **Wenn** Zeitdruck: Folie überspringen, der QR oben rechts auf der nächsten
 Folie führt zu den Workshops. Kein WLAN: nur den QR zeigen und weiter.
@@ -173,13 +173,13 @@ Die Reihenfolge ist didaktisch: vom Problem (Effekte) über die Methodik
 konkret: drei Workshops, dieselben drei Symbole wie bei den drei Fragen.
 
 **Hier** „Wer nur einen Workshop machen kann, nimmt den ersten. Er hat den
-größten Effekt pro investierter Stunde."
+größten Effekt pro investierter Stunde.“
 Die Reihenfolge in einem Satz: erst verstehen, warum p die Frage nicht
 beantwortet, dann klären, ob die Stichprobe trägt, dann Bayes als Vertiefung.
 Karten nicht vorlesen, die Zahlen stehen da.
 
 **Wohin** Die Mitnahme-Folie. Übergang: „Und falls ihr keinen Workshop macht:
-fünf Dinge, die ab morgen trotzdem gehen."
+fünf Dinge, die ab morgen trotzdem gehen.“
 
 **Wenn** Nachfrage nach geführten Sessions: ehrlich sagen, in Planung, noch
 nicht buchbar. Im eigenen Tempo ist alles sofort verfügbar.
