@@ -95,10 +95,13 @@
   font-weight: 700;
 }
 
+/* Haengender Einzug: bricht eine h2 um, beginnt die zweite Zeile buendig mit
+   dem Text, nicht unter dem Farbbalken. Breite = Balken 6px + Abstand 0.6em. */
 .md-typeset h2 {
   margin-top: 3rem;
   position: relative;
-  padding-left: 0;
+  padding-left: calc(6px + 0.6em);
+  text-indent: calc(-6px - 0.6em);
 }
 
 .md-typeset h2::before {
@@ -470,6 +473,7 @@
   font-size: 1.8rem;
 }
 .bp-section-head h2::before { display: none; }
+.bp-section-head h2 { padding-left: 0; text-indent: 0; }
 .bp-section-head__eyebrow {
   display: inline-block;
   font-size: 0.75rem;
@@ -837,15 +841,25 @@ a.bp-pillar:hover,
 }
 @media (max-width: 800px) { .bp-pillars, .bp-team { grid-template-columns: 1fr; } }
 
-/* In der schmalen Textspalte neben dem Inhaltsverzeichnis stehen drei
-   Kacheln auf rund 690 px. Dort Schrift in Fließtextgröße und weniger
-   Innenabstand, damit mehr als zwei Wörter in eine Zeile passen. */
-.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar { padding: 1rem 0.9rem; }
-.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar__num { font-size: 0.62rem; letter-spacing: 0.06em; white-space: nowrap; }
-.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar h3 { font-size: 0.9rem; margin-bottom: 0.4rem; }
-.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar p { font-size: 0.75rem; line-height: 1.5; }
-.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-person { padding: 1rem 0.9rem; }
-.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-person h3 { font-size: 0.85rem; }
+/* In der schmalen Textspalte neben dem Inhaltsverzeichnis (rund 690 px)
+   waren drei Kacheln nebeneinander zu schmal: zwei bis vier Woerter je Zeile.
+   Dort deshalb zwei Spalten; genau drei Kacheln stehen untereinander als
+   Zeilen, damit keine allein in einer zweiten Reihe steht. Die Team-Seite
+   blendet das Inhaltsverzeichnis aus und behaelt drei Spalten. */
+@media (min-width: 801px) {
+  .md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillars,
+  .md-sidebar--secondary:not([hidden]) ~ .md-content .bp-team {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillars:has(> :nth-child(3):last-child) {
+    grid-template-columns: 1fr;
+  }
+}
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar { padding: 1.1rem 1.1rem; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar__num { font-size: 0.68rem; letter-spacing: 0.08em; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar h3 { font-size: 1rem; margin-bottom: 0.45rem; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-pillar p { font-size: 0.82rem; line-height: 1.5; }
+.md-sidebar--secondary:not([hidden]) ~ .md-content .bp-person { padding: 1.1rem 1.1rem; }
 
 /* =========================================================
    STATUS PILLS / BADGES

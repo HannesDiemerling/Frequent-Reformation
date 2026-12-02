@@ -1,5 +1,7 @@
 ---
 title: Team
+hide:
+  - toc
 ---
 
 # Team

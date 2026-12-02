@@ -13,7 +13,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
     <a class="bp-card" href="{{ links.mcelreath_yt }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">★ Top-Empfehlung</span>
-      <h3 class="bp-card__title">Statistical Rethinking · Vorlesung</h3>
+      <h3 class="bp-card__title">Statistical Rethinking&nbsp;·&nbsp;Vorlesung</h3>
       <p class="bp-card__desc">
         Richard McElreath. Die Vorlesung zum gleichnamigen Buch als Playlist, frei
         auf YouTube.
@@ -23,7 +23,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
     <a class="bp-card" href="{{ links.jasp_yt }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Tutorials</span>
-      <h3 class="bp-card__title">JASP Statistics · YouTube-Kanal</h3>
+      <h3 class="bp-card__title">JASP Statistics&nbsp;·&nbsp;YouTube-Kanal</h3>
       <p class="bp-card__desc">
         Der offizielle Kanal des JASP-Teams. Kurze Anleitungen zu den Analysen in JASP,
         ideal als Begleitung zu eigenen Auswertungen.
@@ -33,7 +33,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
     <a class="bp-card" href="{{ links.coursera_bayes }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">MOOC</span>
-      <h3 class="bp-card__title">Bayesian Statistics · Coursera</h3>
+      <h3 class="bp-card__title">Bayesian Statistics&nbsp;·&nbsp;Coursera</h3>
       <p class="bp-card__desc">
         Online-Kurs der UC Santa Cruz auf Coursera.
       </p>
@@ -50,7 +50,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
     <a class="bp-card" href="{{ links.lakens_mooc }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">MOOC</span>
-      <h3 class="bp-card__title">Daniel Lakens · Improving Your Statistical Inferences</h3>
+      <h3 class="bp-card__title">Daniel Lakens&nbsp;·&nbsp;Improving Your Statistical Inferences</h3>
       <p class="bp-card__desc">
         Online-Kurs der TU Eindhoven auf Coursera: p-Werte, Effektgrößen, Bayes und
         Open Science. Klar, pragmatisch und für ein breites Publikum verständlich.
@@ -60,7 +60,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
     <a class="bp-card" href="{{ links.gelman_videos }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Talks</span>
-      <h3 class="bp-card__title">Andrew Gelman · Bayes & Reform</h3>
+      <h3 class="bp-card__title">Andrew Gelman&nbsp;·&nbsp;Bayes & Reform</h3>
       <p class="bp-card__desc">
         Gelmans eigene Liste seiner aufgezeichneten Vorträge, unter anderem zu
         hierarchischen Modellen, Replikation und dem „Garden of Forking Paths“.
@@ -88,7 +88,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 
     <a class="bp-card" href="{{ links.nicebread }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Blog</span>
-      <h3 class="bp-card__title">Felix Schönbrodt · Website und Blog</h3>
+      <h3 class="bp-card__title">Felix Schönbrodt&nbsp;·&nbsp;Website und Blog</h3>
       <p class="bp-card__desc">
         Methodenreform und Open Science aus deutscher Perspektive. Empfehlenswert für den DACH-Kontext.
       </p>

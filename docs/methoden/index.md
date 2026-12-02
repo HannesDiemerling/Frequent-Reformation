@@ -57,19 +57,19 @@ klassische Signifikanztest beantwortet keine davon vollständig.
   <a class="bp-pillar" href="effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">FRAGE 01</div>
     <h3>Gibt es einen Effekt, und wie groß?</h3>
-    <p>Antwort: <strong>Effektgrößen.</strong> → Mehr lesen</p>
+    <p>Antwort: <strong>Effektgrößen.</strong> →&nbsp;Mehr&nbsp;lesen</p>
   </a>
 
   <a class="bp-pillar" href="stichproben/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">FRAGE 02</div>
     <h3>Wie verlässlich ist die Schätzung?</h3>
-    <p>Antwort: <strong>Stichproben&shy;qualität.</strong> → Mehr lesen</p>
+    <p>Antwort: <strong>Stichproben&shy;qualität.</strong> →&nbsp;Mehr&nbsp;lesen</p>
   </a>
 
   <a class="bp-pillar" href="bayesian/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">FRAGE 03</div>
     <h3>Was sagen die Daten über die Hypothese?</h3>
-    <p>Antwort: <strong>Bayesianische Analyse.</strong> → Mehr lesen</p>
+    <p>Antwort: <strong>Bayesianische Analyse.</strong> →&nbsp;Mehr&nbsp;lesen</p>
   </a>
 
 </div>

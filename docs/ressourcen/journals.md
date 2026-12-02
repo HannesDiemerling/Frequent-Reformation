@@ -89,7 +89,7 @@ die Methodenreform einen relevanten Beitrag leisten.
 
     <a class="bp-card" href="{{ links.cos_rr }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Liste</span>
-      <h3 class="bp-card__title">Center for Open Science · RR-Verzeichnis</h3>
+      <h3 class="bp-card__title">Center for Open Science&nbsp;·&nbsp;RR-Verzeichnis</h3>
       <p class="bp-card__desc">
         Aktuelle Übersicht aller Journals, die Registered Reports anbieten. Stark wachsend.
       </p>

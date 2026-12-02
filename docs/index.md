@@ -176,7 +176,7 @@ title: Besser forschen
   <div class="bp-carousel__track">
     {% for q in questions[:6] %}
     <a class="bp-card" href="fragen/#{{ q.key }}">
-      <span class="bp-card__tag">{{ q.icon }} &nbsp; Frage</span>
+      <span class="bp-card__tag"><span style="text-transform:none">{{ q.icon }}</span> &nbsp; Frage</span>
       <h3 class="bp-card__title">{{ q.title | replace("p-Wert", "p&#8209;Wert") }}</h3>
       <p class="bp-card__desc">{{ q.lead | replace("Glaubwürdigkeitsintervalle", "Glaubwürdigkeits&shy;intervalle") }}</p>
       <div class="bp-card__meta">

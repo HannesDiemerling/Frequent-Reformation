@@ -29,8 +29,8 @@ title: Denke Bayesianisch
 
   <div class="bp-mode bp-mode--guided">
     <div class="bp-mode__head">
-      <span class="bp-pill bp-pill--soon">In Planung</span>
-      <strong>noch nicht buchbar</strong>
+      <span class="bp-pill bp-pill--soon">Geführt</span>
+      <strong>in Planung</strong>
     </div>
     <p>{{ w.goal_guided }}</p>
   </div>

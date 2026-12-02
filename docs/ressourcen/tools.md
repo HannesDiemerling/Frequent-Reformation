@@ -170,7 +170,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
 
     <a class="bp-card" href="{{ links.osf }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Plattform</span>
-      <h3 class="bp-card__title">OSF · Open Science Framework</h3>
+      <h3 class="bp-card__title">OSF&nbsp;·&nbsp;Open Science Framework</h3>
       <p class="bp-card__desc">
         Präregistrierung, Datenarchivierung, Projekt-Hosting. Standard für Open-Science-Workflows.
       </p>
@@ -179,7 +179,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
 
     <a class="bp-card" href="{{ links.zpid }}" target="_blank" rel="noopener">
       <span class="bp-card__tag">Plattform</span>
-      <h3 class="bp-card__title">ZPID · Leibniz-Institut für Psychologie</h3>
+      <h3 class="bp-card__title">ZPID&nbsp;·&nbsp;Leibniz-Institut für Psychologie</h3>
       <p class="bp-card__desc">
         Datenarchiv PsychArchives, PsychOpen, Service für Präregistrierung und Methodenkurse,
         die zentrale Open-Science-Infrastruktur für Psychologie im DACH-Raum.

@@ -29,8 +29,8 @@ title: Beyond Significance
 
   <div class="bp-mode bp-mode--guided">
     <div class="bp-mode__head">
-      <span class="bp-pill bp-pill--soon">In Planung</span>
-      <strong>noch nicht buchbar</strong>
+      <span class="bp-pill bp-pill--soon">Geführt</span>
+      <strong>in Planung</strong>
     </div>
     <p>{{ w.goal_guided }}</p>
   </div>
@@ -71,7 +71,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 - [x] Sagen, was ein **p-Wert** ist und was er nicht ist.
 - [x] Erklären, warum mit genug Daten auch winzige Effekte signifikant werden.
 - [x] Einen Effekt in **echten Einheiten** angeben und in den Alltag übersetzen.
-- [x] **Cohens d** berechnen und durch Vergleiche einordnen.
+- [x] **Cohen's d** berechnen und durch Vergleiche einordnen.
 - [x] „Signifikant“ von „relevant“ unterscheiden und dafür eine begründete Schwelle setzen.
 - [x] Erklären, warum veröffentlichte Effekte oft zu groß ausfallen (**Publikationsbias**).
 
