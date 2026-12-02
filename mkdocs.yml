@@ -4,9 +4,13 @@ site_url: https://hannesdiemerling.github.io/Frequent-Reformation/
 site_author: HMU Health and Medical University Erfurt
 
 # Snippets sind keine eigenen Seiten.
+# folien/**/*.md: Quarto legt in jedes Deck die README des Tafel-Plugins
+# (reveal-chalkboard). Nach dem Kopieren von folien/_site nach docs/folien
+# (Workflow) würde MkDocs daraus fünf englische Hub-Seiten in der Sitemap machen.
 exclude_docs: |
   _includes/
   _data/
+  folien/**/*.md
 
 # Der Blog hat noch keine Beiträge und steht deshalb nicht in der Navigation.
 # Die Seite bleibt im Repo und unter /blog/ erreichbar. Sobald es Beiträge
@@ -315,6 +319,9 @@ extra:
 
   # Themenfeld "Fragen": typische Nutzerfragen, jeweils mit
   # Verweisen auf konkrete Kapitel + Methoden-Seiten.
+  # Kapitel-Verweise tragen keine eigene Beschriftung: die Fragen-Seite zeigt
+  # den Kapiteltitel aus extra.workshops, damit beide nie auseinanderlaufen.
+  # Optional prefix, z. B. "Verwandt", steht vor dem Titel.
   questions:
     - key: q-pwert
       icon: "?"
@@ -322,8 +329,8 @@ extra:
       title: "Was bedeutet ein p-Wert eigentlich genau?"
       lead: "Was der p-Wert aussagt, was nicht, und warum die Grenze 0.05 trügt."
       links:
-        - { type: "chapter", workshop: "power",       chapter: 1, label: "Fehlinterpretationen & binäres Denken" }
-        - { type: "chapter", workshop: "power",       chapter: 2, label: "p-Wert und Stichprobengröße" }
+        - { type: "chapter", workshop: "power",       chapter: 1 }
+        - { type: "chapter", workshop: "power",       chapter: 2 }
         - { type: "method",  path: "methoden/p-werte/",        label: "Probleme des p-Werts" }
 
     - key: q-effekt
@@ -332,9 +339,9 @@ extra:
       title: "Wie groß ist mein Effekt, und ist er bedeutsam?"
       lead: "Effektgrößen, im Kontext eingeordnet statt nach Daumenregel."
       links:
-        - { type: "chapter", workshop: "power",       chapter: 3, label: "Unstandardisierte Effekte" }
-        - { type: "chapter", workshop: "power",       chapter: 4, label: "Standardisierte Effektgrößen" }
-        - { type: "chapter", workshop: "power",       chapter: 5, label: "Praktische Bedeutsamkeit" }
+        - { type: "chapter", workshop: "power",       chapter: 3 }
+        - { type: "chapter", workshop: "power",       chapter: 4 }
+        - { type: "chapter", workshop: "power",       chapter: 5 }
         - { type: "method",  path: "methoden/effektgroessen/", label: "Effekte & Effektgrößen" }
 
     - key: q-stichprobe
@@ -343,8 +350,8 @@ extra:
       title: "Wie viele Teilnehmende brauche ich wirklich?"
       lead: "Erst festlegen, wie genau die Schätzung sein soll, dann die Stichprobe planen."
       links:
-        - { type: "chapter", workshop: "reliability", chapter: 4, label: "Schätzgenauigkeit und tolerierbarer Fehler" }
-        - { type: "chapter", workshop: "reliability", chapter: 1, label: "Von der Stichprobe zur Population" }
+        - { type: "chapter", workshop: "reliability", chapter: 4 }
+        - { type: "chapter", workshop: "reliability", chapter: 1 }
         - { type: "method",  path: "methoden/stichproben/",    label: "Stichproben & Präzision" }
 
     - key: q-prior
@@ -353,8 +360,8 @@ extra:
       title: "Was ist ein Prior, und ist er nicht zu subjektiv?"
       lead: "Wie Vorwissen mathematisch transparent gemacht wird."
       links:
-        - { type: "chapter", workshop: "thinking",    chapter: 3, label: "Der Prior" }
-        - { type: "chapter", workshop: "thinking",    chapter: 5, label: "Der Posterior: Vorwissen und Daten zusammen" }
+        - { type: "chapter", workshop: "thinking",    chapter: 3 }
+        - { type: "chapter", workshop: "thinking",    chapter: 5 }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
     - key: q-update
@@ -362,18 +369,18 @@ extra:
       title: "Wie aktualisiere ich Überzeugungen mit neuen Daten?"
       lead: "Das Bayes-Theorem im Detail, Schritt für Schritt nachvollzogen."
       links:
-        - { type: "chapter", workshop: "thinking",    chapter: 2, label: "Das Bayes-Theorem" }
-        - { type: "chapter", workshop: "thinking",    chapter: 4, label: "Die Likelihood" }
-        - { type: "chapter", workshop: "thinking",    chapter: 5, label: "Der Posterior" }
+        - { type: "chapter", workshop: "thinking",    chapter: 2 }
+        - { type: "chapter", workshop: "thinking",    chapter: 4 }
+        - { type: "chapter", workshop: "thinking",    chapter: 5 }
 
     - key: q-95
       icon: "%"
       title: 'Wie formuliere ich „mit 95 % Wahrscheinlichkeit liegt der Wert in …“?'
       lead: "Glaubwürdigkeitsintervall und Konfidenzintervall: was welches aussagt."
       links:
-        - { type: "chapter", workshop: "thinking",    chapter: 1, label: "Zwei Lesarten von Wahrscheinlichkeit" }
-        - { type: "chapter", workshop: "thinking",    chapter: 5, label: "Der Posterior & Glaubwürdigkeitsintervall" }
-        - { type: "chapter", workshop: "reliability", chapter: 5, label: "Unsicherheit quantifizieren" }
+        - { type: "chapter", workshop: "thinking",    chapter: 1 }
+        - { type: "chapter", workshop: "thinking",    chapter: 5 }
+        - { type: "chapter", workshop: "reliability", chapter: 5 }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
     - key: q-hacking
@@ -382,8 +389,8 @@ extra:
       title: "Was ist p-Hacking, und woran erkenne ich es?"
       lead: "Entscheidungen nach dem Blick in die Daten: bis zu 61 % falsch-positive Ergebnisse."
       links:
-        - { type: "chapter", workshop: "reliability", chapter: 3, label: "p-Hacking und falsch-positive Ergebnisse" }
-        - { type: "chapter", workshop: "power",       chapter: 6, label: "Verwandt: Publikationsbias" }
+        - { type: "chapter", workshop: "reliability", chapter: 3 }
+        - { type: "chapter", workshop: "power",       chapter: 6, prefix: "Verwandt" }
         - { type: "method",  path: "methoden/p-werte/",        label: "Probleme des p-Werts" }
 
     - key: q-bias
@@ -391,8 +398,8 @@ extra:
       title: "Wann ist eine Stichprobe verzerrt, und was tun?"
       lead: "Wer fehlt in den Daten, und warum? Fehlende Werte können ein Ergebnis schönen."
       links:
-        - { type: "chapter", workshop: "reliability", chapter: 1, label: "Von der Stichprobe zur Population" }
-        - { type: "chapter", workshop: "reliability", chapter: 2, label: "Dropouts und Missings" }
+        - { type: "chapter", workshop: "reliability", chapter: 1 }
+        - { type: "chapter", workshop: "reliability", chapter: 2 }
         - { type: "method",  path: "methoden/stichproben/",    label: "Stichproben & Präzision" }
 
     - key: q-vorhersage
@@ -401,7 +408,7 @@ extra:
       title: "Wie mache ich verlässliche Vorhersagen für neue Daten?"
       lead: "Warum die Vorhersage für den Einzelfall unsicherer ist als die Schätzung des Durchschnitts."
       links:
-        - { type: "chapter", workshop: "thinking",    chapter: 6, label: "Vorhersagen" }
+        - { type: "chapter", workshop: "thinking",    chapter: 6 }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
     - key: q-mcmc
@@ -409,7 +416,7 @@ extra:
       title: "Was tun, wenn sich der Posterior nicht mehr ausrechnen lässt?"
       lead: "MCMC: Der Computer zieht Stichproben, wenn es keine Formel mehr gibt."
       links:
-        - { type: "chapter", workshop: "thinking",    chapter: 7, label: "Numerische Berechnung (MCMC)" }
+        - { type: "chapter", workshop: "thinking",    chapter: 7 }
         - { type: "method",  path: "methoden/bayesian/",       label: "Bayesianische Datenanalyse" }
 
   # ============================================================
@@ -601,7 +608,7 @@ extra:
     - id: konfidenzintervall
       term: "Konfidenzintervall"
       forms: ["Konfidenzintervalle", "Konfidenzintervalls", "Konfidenzintervallen"]
-      text: "Wertebereich aus einer frequentistischen Schätzung: Würde man die Studie sehr oft wiederholen, enthielten etwa X % der so berechneten Intervalle den wahren Wert. Es bedeutet NICHT, dass der wahre Wert mit X % Wahrscheinlichkeit in diesem einen Intervall liegt."
+      text: "Wertebereich aus einer frequentistischen Schätzung: Würde man die Studie sehr oft wiederholen, enthielten etwa X % der so berechneten Intervalle den wahren Wert. Es bedeutet NICHT, dass der wahre Wert mit X % Wahrscheinlichkeit in diesem einen Intervall liegt."
 
     - id: likelihood
       term: "Likelihood"
@@ -847,8 +854,9 @@ extra:
     deprecated: In Überarbeitung
 
 copyright: >
-  Gefördert durch die VolkswagenStiftung ·
-  Copyright &copy; 2026 HMU Health and Medical University Erfurt
+  Gefördert durch die VolkswagenStiftung&nbsp;·
+  in Trägerschaft der HMU Health and Medical University Erfurt&nbsp;·
+  Texte und Abbildungen CC&nbsp;BY&nbsp;4.0, Code&nbsp;MIT
 
 # ============================================================
 # NAVIGATION

@@ -40,7 +40,7 @@ hide:
             {% set ch = ws.chapters[l.chapter - 1] %}
             <a class="bp-qlink bp-qlink--chapter" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
               <span class="bp-qlink__tag">Workshop {{ ws.number }} · Kapitel {{ ch.num }}</span>
-              <span class="bp-qlink__title">{{ l.label }}</span>
+              <span class="bp-qlink__title">{% if l.prefix %}{{ l.prefix }}: {% endif %}{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</span>
               <span class="bp-qlink__meta">⏱ {{ ch.time }} · ↗ extern</span>
             </a>
           {% elif l.type == "method" %}
