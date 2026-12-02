@@ -454,6 +454,7 @@ extra:
   glossary:
     - id: alpha-fehler
       term: "Alpha-Fehler"
+      auch: ["Typ-I-Fehler"]
       text: "Typ-I-Fehler: fälschliche Ablehnung der Nullhypothese, obwohl sie wahr ist. Konventionell auf 5 % begrenzt."
 
     - id: alternativhypothese
@@ -462,11 +463,16 @@ extra:
 
     - id: anova
       term: "ANOVA"
+      auch: ["Varianzanalyse"]
       text: "Varianzanalyse: testet Mittelwerts-Unterschiede zwischen mehreren Gruppen, indem sie die Gesamtvarianz in erklärte und nicht erklärte Anteile zerlegt."
 
     - id: asa
       term: "ASA"
       text: "American Statistical Association: Berufsverband; veröffentlichte 2016 das einflussreiche Statement zu p-Werten."
+
+    - id: auswahlverzerrung
+      term: "Auswahlverzerrung"
+      text: "Verzerrung, die entsteht, wenn die ausgewertete Gruppe anders zusammengesetzt ist als die Population, über die du etwas sagen willst. Sie hat eine Richtung und verschwindet nicht, wenn die Stichprobe größer wird."
 
     - id: basp
       term: "BASP"
@@ -475,6 +481,7 @@ extra:
     - id: bayes-faktor
       term: "Bayes-Faktor"
       forms: ["Bayes-Faktoren", "Bayes-Faktors"]
+      auch: ["BF"]
       seite: "methoden/bayesian/"
       text: "Verhältnis der Wahrscheinlichkeit der Daten unter zwei konkurrierenden Hypothesen. Er ist das bayesianische Maß für die Stärke der Evidenz."
 
@@ -492,8 +499,20 @@ extra:
       term: "Bayesianismus"
       text: "Statistik-Schule, die Wahrscheinlichkeit als Grad der Überzeugung versteht, der durch Daten aktualisiert wird."
 
+    - id: bedingte-wahrscheinlichkeit
+      term: "bedingte Wahrscheinlichkeit"
+      forms: ["bedingten Wahrscheinlichkeit", "bedingte Wahrscheinlichkeiten", "bedingten Wahrscheinlichkeiten"]
+      text: "Wahrscheinlichkeit eines Ereignisses A, wenn feststeht, dass B eingetreten ist, geschrieben P(A | B). Die Reihenfolge zählt: P(A | B) und P(B | A) sind meist verschieden."
+
+    - id: beschreibende-statistik
+      term: "beschreibende Statistik"
+      forms: ["beschreibenden Statistik", "deskriptiven Statistik"]
+      auch: ["deskriptive Statistik"]
+      text: "Teil der Statistik, der die vorliegenden Daten zusammenfasst, etwa mit Mittelwert, Standardabweichung oder Grafiken. Anders als die Inferenzstatistik schließt sie nicht über die Stichprobe hinaus."
+
     - id: beta-fehler
       term: "Beta-Fehler"
+      auch: ["Typ-II-Fehler"]
       text: "Typ-II-Fehler: fälschliche Beibehaltung der Nullhypothese, obwohl sie falsch ist."
 
     - id: bfda
@@ -544,6 +563,10 @@ extra:
       forms: ["Effektstärken"]
       text: "Anderes Wort für Effektgröße: Maß dafür, wie groß ein Effekt tatsächlich ist."
 
+    - id: erkennungsrate
+      term: "Erkennungsrate"
+      text: "Anteil der echten Fälle, die ein Test oder Alarm richtig erkennt. In der Medizin heißt sie Sensitivität."
+
     - id: ess
       term: "ESS"
       text: "Effective Sample Size: Sie gibt an, wie vielen unabhängigen Ziehungen eine MCMC-Kette entspricht. Niedrige Werte zeigen, dass die Ziehungen stark voneinander abhängen."
@@ -564,12 +587,17 @@ extra:
 
     - id: falsch-negativ
       term: "Falsch-negativ"
+      forms: ["falsch-negativ"]
       text: "Übersehen eines tatsächlichen Effekts. Auch: Beta-Fehler oder Typ-II-Fehler."
 
     - id: falsch-positiv
       term: "Falsch-positiv"
       forms: ["falsch-positiv"]
       text: "Fälschliche Annahme eines Effekts (Ablehnung der Nullhypothese), obwohl in Wahrheit kein Effekt existiert. Auch: Alpha-Fehler oder Typ-I-Fehler."
+
+    - id: fehlalarmrate
+      term: "Fehlalarmrate"
+      text: "Anteil der Fälle ohne echtes Ereignis, in denen trotzdem Alarm ausgelöst wird. Sie ist die Rate der falsch-positiven Meldungen."
 
     - id: frequentismus
       term: "Frequentismus"
@@ -603,6 +631,18 @@ extra:
       forms: ["Hierarchische Modelle", "hierarchisches Modell", "hierarchische Modelle"]
       text: "Statistisches Modell mit mehreren Ebenen (z. B. Lernende in Klassen). Erlaubt partielles Pooling: Schätzungen pro Gruppe profitieren von der Information aller Gruppen."
 
+    - id: histogramm
+      term: "Histogramm"
+      text: "Diagramm, das zeigt, wie oft Werte in bestimmten Bereichen vorkommen. Die Werte werden in gleich breite Klassen sortiert, jeder Balken zählt die Fälle in seiner Klasse."
+
+    - id: hmc
+      term: "HMC"
+      text: "Hamiltonian Monte Carlo: MCMC-Verfahren, das die Form der Posterior-Verteilung nutzt, um weite und trotzdem passende Schritte zu machen. Stan nutzt eine Variante davon (NUTS)."
+
+    - id: hypothese
+      term: "Hypothese"
+      text: "Überprüfbare Annahme über die Welt, zum Beispiel, dass ein Training die Leistung verbessert. Daten können mehr oder weniger für sie sprechen."
+
     - id: inferenz
       term: "Inferenz"
       text: "Schluss von den Daten einer Stichprobe auf etwas Allgemeineres, etwa auf die Population oder auf eine Hypothese."
@@ -611,6 +651,10 @@ extra:
       term: "Inferenzstatistik"
       forms: ["inferenzstatistisch", "inferenzstatistische", "inferenzstatistischen", "inferenzstatistischer"]
       text: "Teil der Statistik, der von einer Stichprobe auf die Population schließt und dabei angibt, wie unsicher dieser Schluss ist."
+
+    - id: jags
+      term: "JAGS"
+      text: "Just Another Gibbs Sampler: freie Software, die bayesianische Modelle mit MCMC schätzt. Sie ist älter als Stan und wird meist über R angesprochen."
 
     - id: jamovi
       term: "jamovi"
@@ -623,29 +667,57 @@ extra:
 
     - id: konfidenzintervall
       term: "Konfidenzintervall"
-      forms: ["Konfidenzintervalle", "Konfidenzintervalls", "Konfidenzintervallen"]
+      forms: ["Konfidenzintervalle", "Konfidenzintervalls", "Konfidenzintervallen", "95-%-KI"]
       text: "Wertebereich aus einer frequentistischen Schätzung: Würde man die Studie sehr oft wiederholen, enthielten etwa X % der so berechneten Intervalle den wahren Wert. Es bedeutet NICHT, dass der wahre Wert mit X % Wahrscheinlichkeit in diesem einen Intervall liegt."
+
+    - id: korrelation
+      term: "Korrelation"
+      text: "Maß für den Zusammenhang zweier Variablen, meist als Wert zwischen −1 und 1. Ein Zusammenhang allein zeigt noch nicht, was Ursache und was Wirkung ist."
 
     - id: likelihood
       term: "Likelihood"
-      text: "Wahrscheinlichkeit, die beobachteten Daten unter einer bestimmten Annahme (Parameterwert) zu sehen. Verbindet Daten und Hypothese."
+      text: "Wahrscheinlichkeit, die beobachteten Daten unter einer bestimmten Annahme (Parameterwert) zu sehen. Sie zeigt, wie gut Daten und Annahme zusammenpassen, ist aber keine Wahrscheinlichkeit dafür, dass die Annahme stimmt."
+
+    - id: markov-kette
+      term: "Markov-Kette"
+      text: "Folge von Zufallsschritten, bei der jeder Schritt nur vom aktuellen Zustand abhängt, nicht vom Weg dorthin. Sie ist das „Markov Chain“ in MCMC."
+
+    - id: maximum-likelihood-schaetzer
+      term: "Maximum-Likelihood-Schätzer"
+      text: "Der Parameterwert, zu dem die beobachteten Daten am besten passen, also der Wert mit der größten Likelihood. Für die Mitte einer Normalverteilung ist das der Mittelwert der Stichprobe."
 
     - id: mcmc
       term: "MCMC"
-      text: "Markov Chain Monte Carlo: numerischer Algorithmus, der die Posterior-Verteilung durch intelligentes Sampling approximiert, wenn analytische Lösungen nicht möglich sind."
+      text: "Markov Chain Monte Carlo: Rechenverfahren, das eine Kette von Zufallsschritten erzeugt, deren Werte zusammen eine Stichprobe aus der Posterior-Verteilung bilden. Es wird genutzt, wenn sich der Posterior nicht direkt ausrechnen lässt."
 
     - id: mcmc-konvergenz
       term: "MCMC-Konvergenz"
+      auch: ["Konvergenz"]
       text: "Zustand, in dem die MCMC-Ketten die Posterior-Verteilung stabil annähern. Geprüft wird das mit R̂, ESS und Trace-Plots."
 
     - id: meta-analyse
       term: "Meta-Analyse"
-      forms: ["Meta-Analysen"]
+      forms: ["Meta-Analysen", "Metaanalyse", "Metaanalysen"]
       text: "Statistische Zusammenfassung mehrerer Einzelstudien zu einer gemeinsamen Schätzung des Effekts. Sie bündelt die Evidenz über Studien hinweg."
+
+    - id: metropolis-algorithmus
+      term: "Metropolis-Algorithmus"
+      text: "Einfaches MCMC-Verfahren: Von der aktuellen Stelle aus wird ein zufälliger Schritt vorgeschlagen. Ist die neue Stelle plausibler, wird er angenommen, sonst nur mit einer Wahrscheinlichkeit, die vom Verhältnis der beiden Plausibilitäten abhängt."
 
     - id: missings
       term: "Missings"
+      forms: ["fehlenden Werte", "fehlender Wert", "fehlenden Wert"]
+      auch: ["fehlende Werte"]
       text: "Fehlende Werte in einem Datensatz. Je nachdem, warum sie fehlen, können sie das Ergebnis erheblich verzerren."
+
+    - id: mittelwert
+      term: "Mittelwert"
+      text: "Durchschnitt: alle Werte zusammenzählen und durch ihre Anzahl teilen. Er ist die häufigste Angabe für die Mitte von Daten."
+
+    - id: normalverteilung
+      term: "Normalverteilung"
+      auch: ["Glockenkurve"]
+      text: "Symmetrische, glockenförmige Verteilung. Zwei Zahlen legen sie fest: die Mitte (Mittelwert) und die Breite (Standardabweichung)."
 
     - id: nullhypothese
       term: "Nullhypothese"
@@ -679,6 +751,10 @@ extra:
       seite: "methoden/p-werte/"
       text: "Wahrscheinlichkeit, ein mindestens so extremes Ergebnis wie das beobachtete zu sehen, wenn die Nullhypothese wahr wäre. Er sagt nichts darüber, wie wahrscheinlich die Hypothese selbst ist."
 
+    - id: parameter
+      term: "Parameter"
+      text: "Feste, aber unbekannte Größe in einem statistischen Modell, die aus Daten geschätzt wird, etwa der wahre Mittelwert in der Population."
+
     - id: pearsons-r
       term: "Pearson's r"
       text: "Korrelationskoeffizient: Stärke und Richtung eines linearen Zusammenhangs zweier Variablen, im Bereich [-1, 1]."
@@ -700,6 +776,8 @@ extra:
 
     - id: posterior-predictive
       term: "Posterior-Predictive"
+      forms: ["posterior-prädiktiven Verteilung"]
+      auch: ["posterior-prädiktive Verteilung"]
       text: "Bayesianische Vorhersageverteilung für neue, noch nicht beobachtete Daten. Sie berücksichtigt die Unsicherheit über die Parameter und das natürliche Rauschen."
 
     - id: power
@@ -709,6 +787,12 @@ extra:
     - id: power-analyse
       term: "Power-Analyse"
       text: "Berechnung der nötigen Stichprobengröße, um einen angenommenen Effekt mit gewünschter Wahrscheinlichkeit signifikant zu finden."
+
+    - id: praktische-bedeutsamkeit
+      term: "praktische Bedeutsamkeit"
+      forms: ["praktischen Bedeutsamkeit", "Bedeutsamkeit", "praktisch bedeutsam"]
+      auch: ["Praxisrelevanz"]
+      text: "Ein Effekt ist praktisch bedeutsam, wenn er groß genug ist, um für eine Entscheidung oder im Alltag zu zählen. Das entscheidet der Inhalt, nicht der p-Wert."
 
     - id: praeregistrierung
       term: "Präregistrierung"
@@ -745,7 +829,8 @@ extra:
 
     - id: qrp
       term: "QRP"
-      forms: ["QRPs"]
+      forms: ["QRPs", "fragwürdigen Forschungspraktiken"]
+      auch: ["fragwürdige Forschungspraktiken"]
       text: "Questionable Research Practices: methodisch fragwürdige Vorgehensweisen wie p-Hacking, HARKing oder selektives Reporting."
 
     - id: quarto
@@ -754,7 +839,13 @@ extra:
 
     - id: r-hat
       term: "R̂"
+      auch: ["R-Hat"]
       text: "R-Hat: Konvergenz-Diagnostik für MCMC-Verfahren. Werte nahe 1.00 zeigen, dass mehrere Sampling-Ketten dieselbe Verteilung erreicht haben."
+
+    - id: randomisierung
+      term: "Randomisierung"
+      forms: ["randomisiert"]
+      text: "Zufällige Zuteilung der Teilnehmenden auf die Gruppen einer Studie. So unterscheiden sich die Gruppen vor der Behandlung nur zufällig, nicht systematisch."
 
     - id: rct
       term: "RCT"
@@ -764,6 +855,15 @@ extra:
       term: "Registered Report"
       forms: ["Registered Reports"]
       text: "Publikationsformat, bei dem Studiendesign und Hypothesen vor Datenerhebung begutachtet und akzeptiert werden, unabhängig vom Ergebnis."
+
+    - id: regression
+      term: "Regression"
+      text: "Verfahren, das beschreibt, wie sich eine Zielgröße mit einer oder mehreren anderen Größen verändert, etwa als Gerade durch eine Punktwolke."
+
+    - id: relevanzschwelle
+      term: "Relevanzschwelle"
+      auch: ["Mindestwirkung"]
+      text: "Kleinster Effekt, der für eine Entscheidung noch zählt. Er wird inhaltlich begründet und vor der Auswertung festgelegt, nicht aus den Daten abgelesen."
 
     - id: replikation
       term: "Replikation"
@@ -776,6 +876,7 @@ extra:
 
     - id: repraesentativitaet
       term: "Repräsentativität"
+      forms: ["repräsentativ"]
       seite: "methoden/stichproben/"
       text: "Eigenschaft einer Stichprobe, die Zielpopulation in den relevanten Merkmalen unverzerrt abzubilden."
 
@@ -795,8 +896,13 @@ extra:
       term: "ROPE"
       text: "Region of Practical Equivalence: vorab festgelegter Wertebereich um null, innerhalb dessen ein Effekt als praktisch bedeutungslos gilt."
 
+    - id: schaetzfehler
+      term: "Schätzfehler"
+      text: "Abstand zwischen einer Schätzung und dem wahren Wert. Weil der wahre Wert unbekannt ist, lässt sich nur angeben, wie groß er mit einer gewählten Sicherheit höchstens wird, etwa in 95 von 100 Studien."
+
     - id: self-selection
       term: "Self-Selection"
+      auch: ["Selbstselektion"]
       text: "Selbstselektion: Personen entscheiden selbst, ob sie an einer Studie teilnehmen. Das kann die Stichprobe verzerren, weil sich Teilnehmende und Nicht-Teilnehmende systematisch unterscheiden können."
 
     - id: sensitivitaetsanalyse
@@ -810,7 +916,13 @@ extra:
 
     - id: signifikanz
       term: "Signifikanz"
+      forms: ["signifikant"]
       text: "Aussage, dass ein Ergebnis unter der Nullhypothese unwahrscheinlich genug ist, um sie zu verwerfen. Sie sagt nichts über Effektgröße oder Bedeutsamkeit."
+
+    - id: signifikanzschwelle
+      term: "Signifikanzschwelle"
+      auch: ["Signifikanzniveau"]
+      text: "Grenze für den p-Wert, die vor der Studie festgelegt wird, meist 0.05. Liegt der p-Wert darunter, heißt das Ergebnis „signifikant“. Über Größe oder Nutzen eines Effekts sagt das nichts."
 
     - id: signifikanztest
       term: "Signifikanztest"
@@ -828,10 +940,12 @@ extra:
     - id: standardabweichung
       term: "Standardabweichung"
       forms: ["Standardabweichungen"]
-      text: "Maß dafür, wie stark die einzelnen Werte um ihren Mittelwert streuen."
+      auch: ["SD"]
+      text: "Maß dafür, wie stark einzelne Werte um ihren Mittelwert streuen. Bei einer Verteilungskurve gibt sie an, wie breit die Kurve ist."
 
     - id: standardfehler
       term: "Standardfehler"
+      auch: ["SE"]
       text: "Maß dafür, wie stark eine Schätzung (zum Beispiel ein Mittelwert) von Stichprobe zu Stichprobe schwanken würde. Er wird kleiner, wenn die Stichprobe größer wird."
 
     - id: stichprobe
@@ -845,18 +959,82 @@ extra:
       seite: "methoden/stichproben/"
       text: "Anzahl der Untersuchungseinheiten in einer Studie. Sie bestimmt, wie genau geschätzt werden kann."
 
+    - id: stichprobenplanung
+      term: "Stichprobenplanung"
+      text: "Vor der Datenerhebung festlegen, wie viele Fälle eine Studie braucht: etwa über eine Power-Analyse, eine gewünschte Präzision oder eine Simulation mit Bayes-Faktoren (BFDA)."
+
+    - id: streudiagramm
+      term: "Streudiagramm"
+      text: "Diagramm, das jeden Fall als Punkt zeigt, gelegt nach zwei Messwerten: einer waagerecht, einer senkrecht. So wird sichtbar, ob und wie zwei Größen zusammenhängen."
+
+    - id: streuung
+      term: "Streuung"
+      text: "Wie stark einzelne Werte um ihren Mittelwert schwanken. Das übliche Maß dafür ist die Standardabweichung."
+
+    - id: t-test
+      term: "t-Test"
+      text: "Signifikanztest für den Unterschied zweier Mittelwerte. Er setzt die Differenz ins Verhältnis zu ihrem Standardfehler."
+
+    - id: theta
+      term: "θ"
+      auch: ["Theta"]
+      text: "Griechischer Buchstabe Theta. In Formeln steht er meist für einen unbekannten Parameter, den du schätzen willst."
+
+    - id: tolerierbarer-fehler
+      term: "tolerierbarer Fehler"
+      forms: ["tolerierbare Fehler", "tolerierbaren Fehler", "tolerierbaren Fehlers"]
+      text: "Größte Abweichung zwischen Schätzung und wahrem Wert, mit der du für deine Frage noch arbeiten kannst. Aus ihm und der Streuung ergibt sich die nötige Stichprobengröße."
+
     - id: trace-plot
       term: "Trace-Plot"
       forms: ["Trace-Plots"]
       text: "Verlaufsdiagramm einer MCMC-Kette. Es zeigt, ob sich die Ketten gut durchmischen oder hängen bleiben."
 
+    - id: unstandardisierter-effekt
+      term: "unstandardisierter Effekt"
+      forms: ["unstandardisierte Effekt", "unstandardisierten Effekt", "unstandardisierte Effekte", "unstandardisierten Effekte", "unstandardisierten Effekts"]
+      text: "Effekt in der Einheit der Messung, etwa in Minuten, Punkten oder Euro. Er ist oft am leichtesten zu deuten, lässt sich aber nicht direkt mit Effekten in anderen Einheiten vergleichen."
+
+    - id: varianz
+      term: "Varianz"
+      text: "Maß für die Streuung: die mittlere quadrierte Abweichung der Werte von ihrem Mittelwert. Die Wurzel daraus ist die Standardabweichung."
+
     - id: variational-inference
       term: "Variational Inference"
       text: "Approximative Bayes-Inferenz: ersetzt das Sampling durch Optimierung einer einfacheren Verteilung. Meist schneller als MCMC, aber oft weniger genau."
 
+    - id: verteilung
+      term: "Verteilung"
+      text: "Zeigt, welche Werte wie häufig vorkommen oder wie plausibel sie sind, etwa als Histogramm oder als Kurve."
+
+    - id: verzerrung
+      term: "Verzerrung"
+      forms: ["verzerrt"]
+      auch: ["Bias"]
+      text: "Systematische Abweichung eines Ergebnisses vom wahren Wert, in eine bestimmte Richtung. Anders als der Zufallsfehler verschwindet sie nicht, wenn mehr Daten dazukommen."
+
+    - id: wahrscheinlichkeit
+      term: "Wahrscheinlichkeit"
+      text: "Zahl zwischen 0 und 1 (oder 0 und 100 %). Frequentistisch ist sie der Anteil, der sich bei sehr vielen Wiederholungen einpendelt, bayesianisch der Grad der Überzeugung, gegeben das vorhandene Wissen."
+
+    - id: wahrscheinlichkeitsdichte
+      term: "Wahrscheinlichkeitsdichte"
+      auch: ["Dichte"]
+      text: "Höhe einer Verteilungskurve für eine Größe mit unendlich vielen möglichen Werten. Wahrscheinlichkeiten sind Flächen unter der Kurve, die ganze Fläche ist 1."
+
+    - id: wahrscheinlichkeitsverteilung
+      term: "Wahrscheinlichkeitsverteilung"
+      text: "Ordnet jedem möglichen Wert einer Größe zu, wie wahrscheinlich oder plausibel er ist. Als Kurve gezeichnet liegen die plausiblen Werte dort, wo die Kurve hoch ist."
+
     - id: weird
       term: "WEIRD"
       text: "Akronym für Western, Educated, Industrialized, Rich, Democratic: Stichproben, die in der psychologischen Forschung dominieren und nicht repräsentativ für die Weltbevölkerung sind."
+
+    - id: wissens-unsicherheit
+      term: "Wissens-Unsicherheit"
+      forms: ["epistemischen Unsicherheit"]
+      auch: ["epistemische Unsicherheit"]
+      text: "Unsicherheit, die aus fehlendem Wissen kommt, etwa darüber, wie groß ein Durchschnitt wirklich ist. Mehr Daten machen sie kleiner."
 
     - id: wurzelgesetz
       term: "Wurzelgesetz"
@@ -865,6 +1043,21 @@ extra:
     - id: zpid
       term: "ZPID"
       text: "Leibniz-Institut für Psychologie (Trier): zentrale Open-Science-Infrastruktur für Psychologie im DACH-Raum."
+
+    - id: zufalls-schwankung
+      term: "Zufalls-Schwankung"
+      forms: ["aleatorischen Unsicherheit"]
+      auch: ["aleatorische Unsicherheit"]
+      text: "Schwankung einzelner Fälle um ihren Durchschnitt, die auch bei vollständigem Wissen bleibt. Mehr Daten machen sie nicht kleiner."
+
+    - id: zufallsauswahl
+      term: "Zufallsauswahl"
+      auch: ["Zufallsstichprobe"]
+      text: "Auswahl, bei der jeder Fall der Population die gleiche Chance hat, in die Stichprobe zu kommen. Sie ist der beste Schutz vor einer Auswahlverzerrung."
+
+    - id: zufallsfehler
+      term: "Zufallsfehler"
+      text: "Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Er hat keine feste Richtung und wird mit größerer Stichprobe kleiner."
 
   status:
     new: Neu hinzugefügt
