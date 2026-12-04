@@ -59,7 +59,12 @@ theme:
     repo: fontawesome/brands/github
 
 plugins:
-  - search
+  # Trenner: auch Klammern, Anführungszeichen, Schrägstrich und Satzzeichen trennen
+  # Wörter, sonst findet die Suche „Lindley“ in „(Lindley, 1957)“ nicht. Ein Punkt
+  # trennt nur, wenn keine Ziffer folgt, damit „.05“ ganz bleibt. Sprache kommt aus
+  # theme.language.
+  - search:
+      separator: '[\s\-,:!=\[\]()"/]+|\.(?!\d)|&[lg]t;'
   - macros:
       include_dir: docs/_includes
 
@@ -556,7 +561,7 @@ extra:
       forms: ["Bayes-Faktoren", "Bayes-Faktors"]
       auch: ["BF"]
       seite: "methoden/bayesian/"
-      text: "Verhältnis der Wahrscheinlichkeit der Daten unter zwei konkurrierenden Hypothesen. Er ist das bayesianische Maß für die Stärke der Evidenz."
+      text: "Verhältnis der Wahrscheinlichkeit der Daten unter zwei konkurrierenden Hypothesen. Er ist ein bayesianisches Maß für die Stärke der Evidenz."
 
     - id: bayes-theorem
       term: "Bayes-Theorem"
@@ -670,7 +675,8 @@ extra:
 
     - id: fehlalarmrate
       term: "Fehlalarmrate"
-      text: "Anteil der Fälle ohne echtes Ereignis, in denen trotzdem Alarm ausgelöst wird. Sie ist die Rate der falsch-positiven Meldungen."
+      auch: ["Falsch-positiv-Rate"]
+      text: "Anteil der Fälle ohne echtes Ereignis, in denen trotzdem Alarm ausgelöst wird, etwa Studien ohne echten Effekt mit signifikantem Ergebnis. Sie ist die Rate der falsch-positiven Meldungen."
 
     - id: frequentismus
       term: "Frequentismus"
@@ -829,7 +835,8 @@ extra:
       text: "Feste, aber unbekannte Größe in einem statistischen Modell, die aus Daten geschätzt wird, etwa der wahre Mittelwert in der Population."
 
     - id: pearsons-r
-      term: "Pearson's r"
+      term: "Pearsons r"
+      auch: ["Pearson's r"]
       text: "Korrelationskoeffizient: Stärke und Richtung eines linearen Zusammenhangs zweier Variablen, im Bereich [-1, 1]."
 
     - id: pioniervorhaben
@@ -844,6 +851,7 @@ extra:
 
     - id: posterior
       term: "Posterior"
+      forms: ["Posterior-Verteilung"]
       seite: "methoden/bayesian/"
       text: "Aktualisierte Wahrscheinlichkeitsverteilung über einen Parameter NACH Berücksichtigung der beobachteten Daten. Sie ist das Hauptergebnis bayesianischer Analysen."
 
@@ -985,7 +993,7 @@ extra:
 
     - id: shinylive
       term: "Shinylive"
-      text: "Technologie, mit der Python-Anwendungen direkt im Browser laufen. Eine Installation ist nicht nötig."
+      text: "Technologie, mit der Shiny-Anwendungen (hier in Python) direkt im Browser laufen. Eine Installation ist nicht nötig."
 
     - id: signifikanz
       term: "Signifikanz"
@@ -1126,7 +1134,7 @@ extra:
     - id: zufallsauswahl
       term: "Zufallsauswahl"
       auch: ["Zufallsstichprobe"]
-      text: "Auswahl, bei der jeder Fall der Population die gleiche Chance hat, in die Stichprobe zu kommen. Sie ist der beste Schutz vor einer Auswahlverzerrung."
+      text: "Auswahl per Zufallsverfahren: Jede Einheit der Population hat eine bekannte Chance größer als null, in die Stichprobe zu kommen, bei der einfachen Zufallsauswahl alle dieselbe. Sie ist der beste Schutz vor einer Auswahlverzerrung."
 
     - id: zufallsfehler
       term: "Zufallsfehler"

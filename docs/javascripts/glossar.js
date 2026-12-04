@@ -22,7 +22,11 @@
    -er, -ern, -em (bei Abkürzungen nur -s), den großen Anfangsbuchstaben am
    Satzanfang, ’ statt ', geschützte Leerzeichen und weiche Trennstellen im
    Wort. Es zählen nur ganze Wörter: „Prior“ trifft nicht in „Priorität“.
-   Längere Begriffe gehen vor kürzeren. */
+   Längere Begriffe gehen vor kürzeren. In einem Bindestrich-Kompositum
+   („Posterior-Verteilung“) bekommt nur der vordere Begriff einen Tooltip;
+   soll das ganze Wort markiert werden, steht es als Form in mkdocs.yml.
+   Ein Vorsatz aus Zahl und Prozent („95-%-Konfidenzintervall“) wird mit
+   markiert. */
 (function () {
   "use strict";
 
@@ -33,6 +37,8 @@
   var WORT = "A-Za-z0-9_À-ɏ­̀-ͯ";
   var WORT_RE = new RegExp("[" + WORT + "]");
   var ENDUNGEN = ["ern", "en", "er", "es", "em", "e", "n", "s"];
+  // „95-%-“, „89,5-%-“, „90 %-“ direkt vor einem Begriff
+  var PROZENT_VOR = /\d+(?:[.,]\d+)?[-‑   ]?%[-‑]$/;
 
   // ============================================================
   // Ausnahmen: hier wird nie markiert
@@ -159,15 +165,30 @@
       while (i !== -1) { sperre.push([i, i + n.length]); i = text.indexOf(n, i + n.length); }
     });
     muster.lastIndex = 0;
-    var m;
+    var m, letztesEnde = -2;
     while ((m = muster.exec(text)) !== null) {
       var s = m.index;
       // Wortgrenze davor: Steht ein Wortzeichen vor dem Treffer, ab der
       // nächsten Stelle weitersuchen (wie der frühere Lookbehind).
       if (s > 0 && WORT_RE.test(text.charAt(s - 1))) { muster.lastIndex = s + 1; continue; }
       if (sperre.some(function (r) { return s >= r[0] && s < r[1]; })) continue;
+      // Bindestrich-Kompositum: Hängt der Treffer nur über einen Bindestrich
+      // am vorigen Treffer („Posterior-Verteilung“), gehört er zu einem Wort.
+      // Ein Wort bekommt höchstens einen Tooltip, den des vorderen Teils.
+      // Ganze Komposita mit eigenem Tooltip stehen als Form in mkdocs.yml.
+      if (s === letztesEnde + 1 && /[-‑]/.test(text.charAt(letztesEnde))) {
+        letztesEnde = s + m[0].length;
+        continue;
+      }
       var g = begriffZu(m[0]);
-      if (g) out.push({ start: s, ende: s + m[0].length, wort: m[0], id: g.id, begriff: g });
+      if (g) {
+        // Vorsatz aus Zahl und Prozent („95-%-Konfidenzintervall“, „89-%-HDI“)
+        // gehört zum Wort und wird mit markiert.
+        var a = s, vor = PROZENT_VOR.exec(text.slice(Math.max(0, s - 14), s));
+        if (vor && !(s - vor[0].length > 0 && WORT_RE.test(text.charAt(s - vor[0].length - 1)))) a = s - vor[0].length;
+        out.push({ start: a, ende: s + m[0].length, wort: text.slice(a, s + m[0].length), id: g.id, begriff: g });
+        letztesEnde = s + m[0].length;
+      }
     }
     return out;
   }
