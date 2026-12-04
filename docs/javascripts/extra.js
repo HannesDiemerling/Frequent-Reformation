@@ -49,6 +49,50 @@
   }
 
   // ============================================================
+  // Hell/dunkel aus einem anderen Tab übernehmen
+  // ============================================================
+  // Material speichert die Wahl im localStorage unter „<Pfad der Site>.__palette“,
+  // als {"index":1,"color":{"media":"","scheme":"slate",…}}. Die drei Workshops
+  // schreiben denselben Schlüssel (assets/kopf.html). Ändert ein anderer Tab die
+  // Wahl, meldet der Browser das hier per „storage“, ohne Neuladen. Dann wird der
+  // passende Umschalter ausgelöst: Material setzt wie beim Klick die Attribute am
+  // <body>, zeigt den richtigen Knopf und speichert. Hört Material nicht zu,
+  // setzt der Rückfall dieselben Attribute und den Knopf selbst.
+  function schemaAusAnderemTab(e) {
+    if (!e.key || !/\.__palette$/.test(e.key) || !e.newValue) return;
+    var p;
+    try { p = JSON.parse(e.newValue); } catch (err) { return; }
+    var farbe = p && p.color;
+    if (!farbe || typeof farbe !== "object") return;
+    var schema = farbe.scheme;
+    if (farbe.media === "(prefers-color-scheme)" && window.matchMedia) {
+      schema = window.matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default";
+    }
+    if (typeof schema !== "string" || !document.body) return;
+    if (document.body.getAttribute("data-md-color-scheme") === schema) return;
+
+    const knoepfe = Array.prototype.slice.call(
+      document.querySelectorAll('input.md-option[name="__palette"]')
+    );
+    const ziel = knoepfe.find((k) => k.getAttribute("data-md-color-scheme") === schema);
+    if (!ziel) return; // unbekanntes Schema: nichts ändern
+
+    ziel.checked = true;
+    ziel.dispatchEvent(new Event("change", { bubbles: true }));
+
+    if (document.body.getAttribute("data-md-color-scheme") !== schema) {
+      ["media", "scheme", "primary", "accent"].forEach((k) => {
+        document.body.setAttribute("data-md-color-" + k, ziel.getAttribute("data-md-color-" + k) || "");
+      });
+      knoepfe.forEach((k) => {
+        const knopf = k.nextElementSibling;
+        if (knopf && knopf.tagName === "LABEL") knopf.hidden = k !== ziel;
+      });
+    }
+  }
+  window.addEventListener("storage", schemaAusAnderemTab);
+
+  // ============================================================
   // Init bei Page-Load und bei navigation.instant Page-Wechsel
   // ============================================================
   if (typeof document$ !== "undefined") {

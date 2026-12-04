@@ -482,6 +482,13 @@
   overflow-wrap: break-word;
 }
 
+/* Kein Umbruch nach dem Bindestrich von „p-Wert“, „p-Values“, „R-Basis“:
+   „p-“ allein am Zeilenende liest sich wie ein Fehler. Kleiner Span um das
+   ganze Wort, in Titeln, Karten und Links (dort markiert das Glossar nicht);
+   Suche und Glossar-Abgleich sehen weiter dasselbe Wort. Glossar-Begriffe
+   selbst bekommen das per bp-nobreak (glossar.css). */
+.bp-nobr { white-space: nowrap; }
+
 /* =========================================================
    SECTION HEADER (mit Eyebrow)
    ========================================================= */
@@ -642,7 +649,8 @@
 }
 
 /* =========================================================
-   CALLOUT / NEWSLETTER
+   CALLOUT (dunkler Kasten mit E-Mail-Knopf: Startseite,
+   Kontakt, Ressourcen)
    ========================================================= */
 
 .bp-callout {
@@ -668,21 +676,10 @@
 }
 .md-typeset .bp-callout h2 { padding-left: 0; text-indent: 0; }
 .md-typeset .bp-callout h2::before { display: none; }
+/* Kontakt: Der Kasten steht direkt unter der h1 und ist deshalb eine h2,
+   behaelt aber die Zeilenhoehe der frueheren h3. */
+.md-typeset .bp-callout h2.bp-h3-look { line-height: 1.5; }
 .bp-callout p { color: rgba(255,255,255,0.82); margin: 0 0 1.2rem 0; }
-.bp-callout form {
-  display: flex; gap: 0.5rem; flex-wrap: wrap;
-}
-.bp-callout input[type="email"] {
-  flex: 1 1 220px;
-  background: rgba(255,255,255,0.12);
-  border: 1px solid rgba(255,255,255,0.22);
-  border-radius: 999px;
-  padding: 0.85rem 1.2rem;
-  color: #fff;
-  font-size: 0.95rem;
-  outline: none;
-}
-.bp-callout input[type="email"]::placeholder { color: rgba(255,255,255,0.55); }
 .bp-callout small { display: block; margin-top: 0.6rem; opacity: 0.6; font-size: 0.75rem; overflow-wrap: anywhere; }
 .bp-callout > * { min-width: 0; }
 .bp-callout .bp-btn { white-space: normal; max-width: 100%; text-align: center; justify-content: center; }
@@ -778,7 +775,6 @@ a.bp-pillar:hover,
 }
 .bp-pill, .bp-btn { white-space: nowrap; }
 .bp-pill--live  { background: rgba(79,168,160,0.12); color: var(--bp-teal); }
-.bp-pill--draft { background: rgba(120,120,120,0.12); color: #888; }
 
 /* =========================================================
    TIMELINE (Roadmap)
@@ -845,7 +841,11 @@ a.bp-pillar:hover,
   font-size: 1.4rem;
   margin-bottom: 0.8rem;
 }
-.bp-person h3 { margin: 0; font-size: 1.05rem; }
+/* Der Name ist eine h2 (Gliederung h1 -> h2), sieht aber aus wie zuvor die h3:
+   ohne Farbbalken und haengenden Einzug der Abschnittsueberschriften. */
+.md-typeset .bp-person h2,
+.md-typeset .bp-person h3 { margin: 0; font-size: 1.05rem; line-height: 1.5; padding-left: 0; text-indent: 0; }
+.md-typeset .bp-person h2::before { display: none; }
 .bp-person .role {
   font-size: 0.8rem;
   color: var(--bp-teal);
@@ -907,38 +907,6 @@ a.bp-pillar:hover,
 }
 .md-typeset .bp-faq details[open] > summary::after { transform: rotate(45deg); }
 .md-typeset .bp-faq details > p { margin: 0.8rem 0 0 0; }
-
-/* =========================================================
-   PARTNER LOGOS
-   ========================================================= */
-
-.bp-partners {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
-  gap: 0.8rem;
-  margin: 1.5rem 0 3rem 0;
-}
-.bp-partner {
-  background: var(--bp-surface-strong);
-  border: 1px dashed var(--bp-border);
-  border-radius: var(--bp-r-sm);
-  padding: 1.2rem;
-  text-align: center;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--md-default-fg-color--light);
-  transition: border-color 0.2s, color 0.2s;
-}
-.bp-partner:hover { border-color: var(--bp-teal); color: var(--bp-teal); }
-.bp-partner small {
-  display: block;
-  font-size: 0.7rem;
-  font-weight: 500;
-  opacity: 0.7;
-  margin-top: 0.3rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
 
 /* =========================================================
    LOGO-LEISTE — Träger- und Förderer-Logos
@@ -1103,17 +1071,6 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 .bp-glossary__more { white-space: nowrap; font-weight: 600; }
 
 /* =========================================================
-   SEPARATOR
-   ========================================================= */
-
-.bp-sep {
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--bp-border), transparent);
-  border: 0;
-  margin: 3rem 0;
-}
-
-/* =========================================================
    Cleanup of mkdocs-material default content overrides
    ========================================================= */
 
@@ -1137,9 +1094,6 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 .md-footer-meta {
   background: #14192a;
 }
-
-/* Hide default H1 spacing on top of pages with hero */
-.bp-no-top-margin h1:first-child { margin-top: 0; }
 
 /* =========================================================
    REDUCED MOTION — respektiere Nutzer-Einstellungen
@@ -1202,10 +1156,6 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 .bp-workshop__head.bp-tone-navy {
   background: linear-gradient(135deg, var(--bp-navy), #1d2c4a);
 }
-.bp-workshop__head.bp-tone-sand {
-  background: linear-gradient(135deg, #f1d9b8, #e8c9a4);
-  color: var(--bp-ink);
-}
 
 .bp-workshop__num {
   font-size: 3rem;
@@ -1246,13 +1196,25 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   color: var(--md-default-fg-color);
   margin: 0 0 1rem 0;
 }
+/* Trennpunkte per CSS: Jeder Teil ab dem zweiten bekommt seinen Punkt in die
+   Lücke davor. Bricht die Zeile um, liegt der Punkt des ersten Teils der neuen
+   Zeile links außerhalb der Fläche und wird abgeschnitten (overflow: hidden).
+   So beginnt keine Zeile mit „·“. Jeder Teil bricht nicht in sich um. */
 .bp-workshop__meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: 0.25rem 1.1em;
+  overflow: hidden;
   font-size: 0.85rem;
   color: var(--md-default-fg-color--light);
   margin-bottom: 1.2rem;
+}
+.bp-workshop__meta > span { position: relative; white-space: nowrap; max-width: 100%; }
+.bp-workshop__meta > span + span::before {
+  content: "·";
+  content: "·" / "";
+  position: absolute;
+  left: -0.7em;
 }
 
 .bp-workshop__modes {
@@ -1476,8 +1438,28 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   .bp-question__links:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* Kontrast-Reste aus Materials Vorgaben (beide Schemata, Ziel 4,5 : 1):
+   Abschnittstitel im aufgeklappten Menü am Handy (hell 4,4, dunkel 4,1 : 1)
+   und Kommentare, Operatoren, Satzzeichen im Code (hell knapp unter 4,5)
+   sowie Zahlen im Code (dunkel 4,45 : 1). */
+[data-md-color-scheme="default"] .md-nav__title { color: rgba(0, 0, 0, 0.62); }
+[data-md-color-scheme="slate"] .md-nav__title { color: hsla(225, 15%, 90%, 0.72); }
+[data-md-color-scheme="default"] {
+  --md-code-hl-comment-color:     rgba(0, 0, 0, 0.6);
+  --md-code-hl-operator-color:    rgba(0, 0, 0, 0.6);
+  --md-code-hl-punctuation-color: rgba(0, 0, 0, 0.6);
+}
+[data-md-color-scheme="slate"] { --md-code-hl-number-color: hsla(6, 74%, 68%, 1); }
+
 /* Material-Buttons nebeneinander: sichtbarer Abstand, auch beim Umbruch */
 .md-typeset .md-button { margin: 0 0.5rem 0.5rem 0; }
+/* Dunkles Schema: Material nimmt für Schrift und Rahmen (currentColor) die
+   Primärfarbe, Navy auf dunklem Grund (1,16:1). Hier die Linkfarbe (Teal).
+   Beim Zeigen und mit Fokus bleibt Materials Akzentfläche (Coral, weiße Schrift)
+   wie bei den Primärknöpfen. .md-button--primary hat eine eigene Fläche. */
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary):not(:hover):not(:focus) {
+  color: var(--md-typeset-a-color);
+}
 
 /* Tiefgestellte Ziffern (BF10, H1) gut lesbar */
 .md-typeset sub { font-size: 0.75em; }
