@@ -26,23 +26,23 @@ Strukturiert lernen. Drei Workshops, 18 Kapitel, jedes mit einer interaktiven
 Anwendung.
 :::
 
+::: {.bp-pillar .tone-teal}
+[{{< fa book-open >}}]{.bp-icon}
+[Weg 02]{.bp-pillar__num}
+
+### Methoden
+
+Die drei methodischen Fragen nachlesen und vertiefen. Dazu das Glossar.
+:::
+
 ::: {.bp-pillar .tone-coral}
 [{{< fa circle-question >}}]{.bp-icon}
-[Weg 02]{.bp-pillar__num}
+[Weg 03]{.bp-pillar__num}
 
 ### Fragen
 
 Mit dem eigenen Problem einsteigen. Zehn Fragen, jede führt ins passende
 Kapitel.
-:::
-
-::: {.bp-pillar .tone-teal}
-[{{< fa book-open >}}]{.bp-icon}
-[Weg 03]{.bp-pillar__num}
-
-### Methoden
-
-Nachlesen und vertiefen. p-Werte, Effektgrößen, Stichproben, Bayes.
 :::
 
 :::
@@ -60,8 +60,9 @@ verstanden hat, findet sich auf der Website zurecht.
 
 **Hier** „Menschen kommen selten mit ‚ich will Bayes lernen‘. Sie kommen mit
 ‚wie viele Probanden brauche ich‘. Deshalb gibt es die Fragen-Seite.“
-Die drei Wege je in einem Satz. Den Unterschied zwischen Weg 01 und Weg 02
-betonen, das ist die Designentscheidung der Seite.
+Die drei Wege je in einem Satz, in der Reihenfolge der Startseite. Den
+Unterschied zwischen Weg 01 (Workshops) und Weg 03 (Fragen) betonen, das ist die
+Designentscheidung der Seite.
 
 **Wohin** Die Fragen-Seite live. Übergang: „So sieht das aus.“
 
@@ -95,7 +96,7 @@ Klick auf die Adresse öffnet die Seite in einem neuen Fenster.
 ::: notes
 **Typ** Wegweiser · **Soll** 38:00 · **Dauer** 0:30 · kürzbar: ja
 
-**Woher** Die Landkarte hat die drei Wege gezeigt. Der zweite Weg, die Fragen,
+**Woher** Die Landkarte hat die drei Wege gezeigt. Der dritte Weg, die Fragen,
 ist die Designentscheidung der Seite, deshalb einmal live.
 
 **Hier** „So sieht das aus.“
@@ -181,6 +182,8 @@ Karten nicht vorlesen, die Zahlen stehen da.
 **Wohin** Die Mitnahme-Folie. Übergang: „Und falls ihr keinen Workshop macht:
 fünf Dinge, die ab morgen trotzdem gehen.“
 
-**Wenn** Nachfrage nach geführten Sessions: ehrlich sagen, in Planung, noch
-nicht buchbar. Im eigenen Tempo ist alles sofort verfügbar.
+**Wenn** Nachfrage nach geführten Sessions: gibt es auf Anfrage, momentan
+kostenfrei, für Gruppen. Eine E-Mail an
+die Adresse auf der Danke-Folie genügt. Im eigenen Tempo ist alles sofort
+verfügbar.
 :::

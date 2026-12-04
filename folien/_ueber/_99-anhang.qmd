@@ -5,9 +5,9 @@
 Diese Folien gehören nicht in den Durchlauf. Sie sind für die Diskussion da.
 
 ::: notes
-**Typ** Anhang · kein Soll · kürzbar: immer
+**Typ** Trenner · kein Soll · kürzbar: immer
 
-**Hier** Nicht hierher klicken. Über das Menü (`m`) gezielt zur passenden Folie
+**Hier** „Reserve für Fragen.“ Nicht hierher klicken. Über das Menü (`m`) gezielt zur passenden Folie
 springen, wenn eine Frage darauf zielt. Danach mit `m` zurück zur Danke-Folie.
 :::
 
@@ -39,16 +39,23 @@ kritisierbar.**
 :::
 
 ::: notes
-**Typ** Anhang · bei Frage nach Subjektivität
+**Typ** Anhang · **Soll** keins · **Dauer** 1:30 · bei Frage nach Subjektivität
 
-**Hier** „Mit welcher Begründung hast du in deiner letzten Analyse den t-Test
-gewählt und nicht Mann-Whitney? Das war auch eine Annahme. Sie stand nur
-nirgends."
+**Woher** Jemand hat eingewandt, Priors seien subjektiv. Mit `m` hierher
+gesprungen, meist von der Danke-Folie oder von Antwort 03.
+
+**Hier** „Jede Analyse trifft Annahmen. Der Prior ist die eine, die man sehen und
+kritisieren kann.“
 Die Antwort in drei Zügen: ja, der Prior ist eine Annahme. Alles andere auch.
-Und es gibt ein Verfahren dafür, die Sensitivitätsanalyse.
+Und es gibt ein Verfahren dafür, die Sensitivitätsanalyse: mehrere Priors
+rechnen und berichten, ob sich die Schlussfolgerung ändert.
 
-**Wenn** Die Rückfrage oben ist die stärkste Erwiderung, wenn jemand hartnäckig
-bleibt. Freundlich stellen, nicht triumphierend.
+**Wohin** Mit `m` zurück zur Danke-Folie, nächste Frage.
+
+**Wenn** Jemand bleibt hartnäckig: freundlich zurückfragen, nicht
+triumphierend. „Mit welcher Begründung fiel in deiner letzten Analyse die Wahl
+auf den t-Test und nicht auf Mann-Whitney? Auch das war eine Annahme. Sie stand
+nur nirgends.“
 :::
 
 ## „Kann ich beides berichten?“ {data-qr="hub_bayesian" data-qr-cap="Häufige Sorgen"}
@@ -57,20 +64,31 @@ p-Wert und Bayes-Faktor nebeneinander? **Ja.** Gerade in einem Umfeld, das
 p-Werte erwartet, ist das oft sinnvoll.
 
 ::: {.bp-callout}
-[{{< fa lightbulb >}}]{.bp-icon} Widersprechen sich beide, liegt das meist
-daran, dass der p-Wert die Frage falsch beantwortet, nicht der Bayes-Faktor.
+[{{< fa lightbulb >}}]{.bp-icon} Widersprechen sich beide, beantworten sie
+verschiedene Fragen. Dann beide Fragen offen benennen.
 :::
 
 Weitere häufige Fragen stehen auf der Methoden-Seite zur bayesianischen
 Datenanalyse.
 
 ::: notes
-**Typ** Anhang · bei Frage nach Review-Praxis
+**Typ** Anhang · **Soll** keins · **Dauer** 1:00 · bei Frage nach Review-Praxis
+
+**Woher** Jemand fragt, ob man im Review überhaupt ohne p-Werte durchkommt. Mit
+`m` hierher gesprungen.
 
 **Hier** „Niemand verlangt, dass ihr aufhört, p-Werte zu berichten. Effektgröße
 und Intervall gehören immer dazu. Bayes kommt obendrauf.“
 Wer gerade einen Artikel im Review hat, kann nicht einfach umsteigen. Die
-Botschaft ist „und“, nicht „entweder oder“.
+Botschaft ist „und“, nicht „entweder oder“. Zum Kasten: p misst, wie
+überraschend die Daten unter der Nullhypothese wären. Der Bayes-Faktor vergleicht,
+wie gut zwei Hypothesen die Daten vorhersagen. Das sind zwei Fragen.
+
+**Wohin** Mit `m` zurück zur Danke-Folie.
+
+**Wenn** Nachfrage nach einem Beispiel für einen Widerspruch: sehr große
+Stichprobe, winziger Effekt. p kann klein sein, während der Bayes-Faktor die
+Nullhypothese stützt (Lindley-Paradox, Lindley 1957).
 :::
 
 ## Schlüsselliteratur {data-qr="hub_literatur" data-qr-cap="Kuratierte Literaturliste"}
@@ -85,14 +103,21 @@ Botschaft ist „und“, nicht „entweder oder“.
 | Schäfer & Schwarz (2019) | Bedeutsamkeit von Effektgrößen, empirisch |
 | Schönbrodt & Wagenmakers (2018) | Bayes-Faktor-Design-Analyse |
 | Lee & Wagenmakers (2013) | Bayesianische Modellierung, inklusive BF-Stufen |
-| McElreath, Statistical Rethinking | Wahrscheinlich der beste Bayes-Einstieg |
+| McElreath, Statistical Rethinking | Bayes-Einstieg mit freier Vorlesungsreihe |
 
 ::: notes
-**Typ** Anhang · bei Frage nach Quellen
+**Typ** Anhang · **Soll** keins · **Dauer** 0:45 · bei Frage nach Quellen
 
-**Hier** Nicht vorlesen. Auf den QR zeigen: die vollständige, kommentierte
-Liste steht im Hub. Wenn jemand einen Einstieg will: McElreath, dazu gibt es
-die Vorlesungsreihe frei im Netz.
+**Woher** Jemand will nachlesen. Mit `m` hierher gesprungen.
+
+**Hier** „Die vollständige, kommentierte Liste steht im Hub, der QR führt hin.“
+Nicht vorlesen. Wenn jemand einen Einstieg will: McElreath, die Vorlesungsreihe
+dazu ist frei im Netz (Hub, Seite Videos & Talks).
+
+**Wohin** Mit `m` zurück zur Danke-Folie.
+
+**Wenn** Nachfrage nach einer Einzelquelle aus dem Vortrag (Haller & Krauss,
+Simmons, Schäfer & Schwarz): steht in der Tabelle, Jahreszahl nennen.
 :::
 
 ## Werkzeuge, mit denen es sofort geht {data-qr="hub_tools" data-qr-cap="Tools und Software"}
@@ -105,7 +130,7 @@ die Vorlesungsreihe frei im Netz.
 
 ### JASP und Jamovi
 
-Klick-Oberfläche, klassische und bayesianische Tests nebeneinander. Der
+Klick-Oberfläche, klassische und bayesianische Verfahren nebeneinander. Der
 Einstieg für heute Abend.
 :::
 
@@ -134,12 +159,16 @@ Alle genannten Werkzeuge sind Open Source und kostenfrei.
 :::
 
 ::: notes
-**Typ** Anhang · bei Frage „und womit rechne ich das“
+**Typ** Anhang · **Soll** keins · **Dauer** 1:00 · bei Frage „und womit rechne ich das“
+
+**Woher** Jemand fragt nach Software. Mit `m` hierher gesprungen.
 
 **Hier** „Rechne deine letzte Analyse heute Abend in JASP noch einmal,
-bayesianisch, und vergleiche. Eine halbe Stunde, und du kommst nicht zurück.“
-Bei JASP betonen: nichts installieren, nichts konfigurieren, bayesianische
-Verfahren stehen gleichberechtigt neben den klassischen.
+bayesianisch, und vergleiche.“
+Bei JASP betonen: einmal installieren, dann ohne Code, bayesianische Verfahren
+stehen gleichberechtigt neben den klassischen. Wer in R arbeitet, nimmt brms.
+
+**Wohin** Mit `m` zurück zur Danke-Folie.
 
 **Wenn** Bei Kliniken und Schulen: Open Source heißt keine Lizenzkosten, keine
 Beschaffung. Wenn das Publikum sehr anwendungsnah ist, kann diese Folie auch

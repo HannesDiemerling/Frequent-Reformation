@@ -50,9 +50,9 @@ title-slide-attributes:
 Drei Workshops, 18 Kapitel, dazu Methoden-Seiten und kuratierte Ressourcen.
 Texte und Abbildungen unter CC BY 4.0, Code unter MIT, nutzbar in eigener Lehre.
 
-Geführte Sessions für Institute und Teams sind **in Planung**.
+**Geführte Workshops** für Gruppen gibt es auf Anfrage, momentan kostenfrei.
 
-**Kontakt:** [{{< meta contact.email >}}](mailto:{{< meta contact.email >}})
+**Anfrage und Kontakt:** [{{< meta contact.email >}}](mailto:{{< meta contact.email >}})
 :::
 
 ::: {.bp-qr .bp-qr--gross}
@@ -76,13 +76,15 @@ vollständig steht.
 
 **Hier** „Drei Workshops, 18 Kapitel, kostenfrei, ohne Anmeldung, im Browser.
 Alles ab heute Abend.“
-Die drei Zahlen nennen, dann den Kontakt. Die Folie stehen lassen, der QR ist
-groß.
+Die drei Zahlen nennen, dann das Angebot für Gruppen: geführte Workshops auf
+Anfrage, momentan kostenfrei, eine E-Mail an die Adresse auf der Folie genügt.
+Die Folie stehen lassen, der QR ist groß.
 
 **Wohin** Als Aufschlag vor einem Workshop-Tag: direkt in den Tagesablauf
 überleiten. Als Vorstellung gegenüber einer Institution: fragen, welcher Bereich
 für die Einrichtung am interessantesten ist.
 
-**Wenn** Nachfrage nach geführten Sessions: in Planung, noch nicht buchbar.
-Interesse wird gesammelt, der Kontakt steht auf der Folie.
+**Wenn** Nachfrage nach Format und Kosten: momentan kostenfrei, online oder vor
+Ort, Tempo und Tiefe nach Absprache. Details per E-Mail. Keine Fragen: selbst
+eine stellen, „Welche der drei Fragen stellt sich in eurer Arbeit am häufigsten?“
 :::

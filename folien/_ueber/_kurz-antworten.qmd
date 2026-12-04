@@ -1,4 +1,4 @@
-## Drei Fragen, drei Antworten {data-qr="hub_methoden" data-qr-cap="Die drei Säulen im Detail"}
+## Drei Fragen, drei Antworten {data-qr="hub_methoden" data-qr-cap="Die drei methodischen Fragen"}
 
 ::: {.bp-drei}
 

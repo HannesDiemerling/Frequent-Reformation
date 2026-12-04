@@ -52,8 +52,8 @@ Von Cohen selbst als Notlösung gedacht, kein Maßstab.
 
 ::: {.bp-warn}
 [{{< fa triangle-exclamation >}}]{.bp-icon} **Domänenwissen schlägt Faustregel.**
-r = .30 ist in der Sozialpsychologie typisch, in der biologischen Psychologie
-klein.
+r = .30 liegt in der Sozialpsychologie beim Median, in der biologischen
+Psychologie deutlich darunter.
 :::
 
 ::: {.bp-quelle}
@@ -81,6 +81,5 @@ gibt es jetzt.
 
 **Wenn** Nachfrage nach der Datenbasis: publizierte Effekte, getrennt nach
 präregistriert und nicht präregistriert, die präregistrierten liegen deutlich
-niedriger. Das ist zugleich das Publikationsbias-Argument von vorhin mit Daten.
-Zeitdruck: Folie überspringen, der Hinweis steht in „Morgen anders“ als Punkt 4.
+niedriger: das Publikationsbias-Argument mit Daten. Zeitdruck: Folie überspringen, der Hinweis steht in „Morgen anders“ als Punkt 4.
 :::

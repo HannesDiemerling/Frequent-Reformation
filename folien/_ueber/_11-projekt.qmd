@@ -15,7 +15,7 @@ Den Satz vorlesen, weiterklicken. Der Wechsel von Inhalt zu Träger ist hier,
 also kurz die Stimme wechseln: weniger Vortrag, mehr Vorstellung.
 :::
 
-## Warum jetzt? {data-qr="hub_ueber" data-qr-cap="Mission und Wirkungslogik"}
+## Warum jetzt? {data-qr="hub_ueber" data-qr-cap="Mission"}
 
 ::: {.bp-drei}
 
@@ -65,14 +65,15 @@ die Alternative Spezialistenwissen. Heute klickt man sie in JASP zusammen. Das
 unterscheidet diesen Anlauf von allen früheren. Faktor 03 nimmt den Einwand
 „das geht doch nicht“ vorweg: es geht, seit über zehn Jahren.
 
-**Wohin** Was wir tun, in vier Stufen. Übergang: „Und so gehen wir es an.“
+**Wohin** Worauf das Vorhaben zielt, in vier Stufen. Übergang: „Und so gehen wir
+es an.“
 
 **Wenn** Zeitdruck: Folie überspringen, der Satz im Kasten reicht als
 Überleitung. Wenn Journal- oder Verlagsleute im Raum sind: hier bleiben und
 Faktor 03 ausbauen.
 :::
 
-## Was wir tun {data-qr="hub_ueber" data-qr-cap="Mission und Wirkungslogik"}
+## Worauf das Vorhaben zielt {data-qr="hub_ueber" data-qr-cap="Mission"}
 
 ::: {.bp-drei}
 
@@ -82,7 +83,8 @@ Faktor 03 ausbauen.
 
 ### Aufklärung und Training
 
-Workshops, Train-the-Trainer, offene Materialien. Kostenfrei.
+Drei Workshops, Methoden-Seiten, offene Materialien. Kostenfrei, ab heute
+nutzbar.
 :::
 
 ::: {.bp-pillar .tone-coral}
@@ -121,21 +123,23 @@ Disziplinen.
 ::: notes
 **Typ** Säulen · **Soll** 35:30 · **Dauer** 1:00 · kürzbar: nein · **Wer** Thomas
 
-**Woher** Die Gründe sind benannt. Jetzt die Wirkungslogik: vier Stufen, die
-aufeinander aufbauen, keine Aktivitätenliste.
+**Woher** Die Gründe sind benannt. Jetzt die Wirkungslogik aus dem Antrag: vier
+Stufen, die aufeinander aufbauen, keine Aktivitätenliste.
 
 **Hier** „Training allein ändert das System nicht, solange die Anreize gleich
-bleiben. Deshalb gibt es Stufe 02.“
-Stufe 01 ist das, was ihr heute seht. Stufe 02 greift die Anreize an. Stufe 03
-bringt es in die Praxis: eine Faktenbox zeigt Nutzen und Schaden einer
-Maßnahme in absoluten Zahlen, etabliert vom Harding-Zentrum. Stufe 04 hält es
-am Leben, wenn die Förderung endet.
+bleiben. Deshalb zielt das Vorhaben auch auf Stufe 02.“
+Stufe 01 ist das, was es heute schon gibt und was ihr gleich seht. Stufe 02
+setzt bei den Anreizen an. Stufe 03 bringt es in die Praxis: eine Faktenbox
+zeigt Nutzen und Schaden einer Maßnahme in absoluten Zahlen, etabliert vom
+Harding-Zentrum. Stufe 04 hält es am Leben, wenn die Förderung endet. Stufe 02
+bis 04 als Ziele des Vorhabens sagen, nicht als laufende Angebote.
 
 **Wohin** Das Team. Übergang: „Und das sind die Leute dahinter.“
 
-**Wenn** Nachfrage nach Partnern: ehrlich sagen, dass alle Kooperationen
-geplant sind, nichts ist angefragt oder zugesagt. Wenn Journal-Leute im Raum
-sind, ist Stufe 02 der Anknüpfungspunkt, dann hier länger bleiben.
+**Wenn** Nachfrage nach Partnern: Träger ist die HMU, Förderer die
+VolkswagenStiftung, weitere Kooperationen sind nicht vereinbart. Wer anknüpfen
+will, schreibt an die Kontaktadresse. Journal-Leute im Raum: Stufe 02 ist der
+Anknüpfungspunkt, dann hier länger bleiben.
 :::
 
 ## Wer dahintersteht {data-qr="hub_team" data-qr-cap="Team und Förderung"}
@@ -187,5 +191,5 @@ und gehört auf jede Präsentation. Nicht weglassen, auch nicht bei Zeitdruck.
 **Wohin** Das Angebot. Übergang: „Und das alles könnt ihr ab heute nutzen.“
 
 **Wenn** Kein Humor auf dieser Folie. Nachfrage nach der Förderhöhe oder
-Laufzeit: auf die Website verweisen, Seite Über das Projekt.
+Laufzeit: auf die Website verweisen, Seiten „Mission“ und „Träger & Förderer“.
 :::

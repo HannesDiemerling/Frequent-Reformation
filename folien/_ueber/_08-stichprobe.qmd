@@ -61,8 +61,8 @@ Wissenschaft von Psychologie-Studierenden im zweiten Semester.“
 
 ### Bayes-Faktor-Design
 
-*Wie viele, damit der Bayes-Faktor mindestens 10 wird, falls der Effekt
-existiert?*
+*Wie viele, damit der Bayes-Faktor eine vorab gewählte Schwelle erreicht,
+falls der Effekt existiert?*
 :::
 
 :::
@@ -93,10 +93,8 @@ Jahre alt.
 **Wohin** Der Stichprobenrechner, live. Übergang: „Und wie rechnet man das?
 Dafür gibt es ein Werkzeug.“
 
-**Wenn** Zeitdruck: Folie überspringen. Quelle für Gosset: Ziliak und McCloskey
-2008. Nachfrage zur Simulation: eine Schleife um die eigene Auswertung,
-tausendmal, mit 10 bis 20 Zeilen Code. Der Gewinn ist, dass man seine Annahmen
-aufschreiben muss.
+**Wenn** Zeitdruck: Folie überspringen. Gosset-Quelle: Ziliak und McCloskey
+2008. Weg 3: Schwelle und Prior vorab festlegen (Schönbrodt und Wagenmakers 2018).
 :::
 
 ## [{{< fa calculator >}}]{.bp-icon} Der Stichprobenrechner {data-qr="stichprobenrechner" data-qr-cap="Rechner öffnen"}

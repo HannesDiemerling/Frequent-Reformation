@@ -84,7 +84,7 @@ tatsächlich schreiben darf.
 
 **Hier** „Die bayesianische Formulierung ist die, die alle ohnehin hören
 wollen. Wir mussten sie bisher nur verbieten, weil das Verfahren sie nicht
-hergab."
+hergab.“
 Links: beim Konfidenzintervall ist die intuitive Lesart verboten, beim
 Glaubwürdigkeitsintervall ist genau sie richtig. Rechts: der Bayes-Faktor
 unterscheidet zwischen „keine Evidenz“ und „Evidenz für die Null“. Nicht
