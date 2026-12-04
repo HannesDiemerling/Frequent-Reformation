@@ -1,0 +1,315 @@
+/* Spickzettel von Beyond p-values.
+   Ein Blatt = A4 quer (297 x 210 mm). Alle Maße in mm und pt, damit Bildschirm und Druck
+   dasselbe Blatt zeigen. Farben: Marken-Token aus docs/stylesheets/extra.css.
+   Kleinste Schrift im Druck: 7,5 pt. Kein fremder Server: Inter liegt lokal. */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --navy:  #2A3F66;
+  --teal:  #4FA8A0;
+  --coral: #E27C5C;
+  --sand:  #E8C9A4;
+  --cream: #F7F2EA;
+  --ink:   #1B2436;
+  --grau:  #5A6475;
+  --linie: rgba(42, 63, 102, 0.18);
+  /* Akzent des Blatts, je Workshop überschrieben */
+  --akz:       var(--navy);
+  --akz-text:  #243554;
+  --akz-hell:  #EEF1F6;
+  --akz-kante: var(--sand);
+}
+body.ws01 { --akz: #E27C5C; --akz-text: #9A4F3A; --akz-hell: #FBF0EC; --akz-kante: #E27C5C; }
+body.ws02 { --akz: #4FA8A0; --akz-text: #2F6F70; --akz-hell: #EDF6F5; --akz-kante: #4FA8A0; }
+body.ws03 { --akz: #2A3F66; --akz-text: #243554; --akz-hell: #EEF1F6; --akz-kante: #E8C9A4; }
+body.quer { --akz: #2A3F66; --akz-text: #243554; --akz-hell: #F4EFE6; --akz-kante: #E8C9A4; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 8pt;
+  line-height: 1.27;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ---------- Leiste am Bildschirm (verschwindet im Druck) ---------- */
+.leiste {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  padding: 8px 16px;
+  background: var(--navy); color: #fff;
+  font-size: 14px; line-height: 1.3;
+  border-bottom: 3px solid var(--akz-kante);
+}
+.leiste img { width: 26px; height: 26px; border-radius: 6px; background: #fff; }
+.leiste .wo { font-weight: 650; margin-right: auto; }
+.leiste .wo span { font-weight: 400; opacity: .85; }
+.leiste a {
+  color: #fff; text-decoration: none; font-weight: 600;
+  padding: 6px 12px; border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, .55);
+  transition: background .2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.leiste a:hover, .leiste a:focus-visible { background: rgba(255, 255, 255, .16); }
+.leiste a.haupt { background: #fff; color: var(--navy); border-color: #fff; }
+.leiste a.haupt:hover, .leiste a.haupt:focus-visible { background: var(--cream); }
+@media (prefers-reduced-motion: reduce) { .leiste a { transition: none; } }
+
+/* ---------- Das Blatt ---------- */
+.blatt {
+  width: 297mm; height: 210mm;
+  margin: 7mm auto;
+  padding: 5.5mm 7mm 4.5mm;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(27, 36, 54, .10), 0 12px 32px rgba(27, 36, 54, .08);
+  display: flex; flex-direction: column;
+  overflow: hidden;
+}
+
+/* Kopfzeile */
+.kopf {
+  flex: 0 0 auto;
+  display: flex; align-items: center; gap: 3.2mm;
+  background: var(--navy); color: #fff;
+  border-radius: 1.6mm;
+  border-bottom: 1.3mm solid var(--akz-kante);
+  padding: 1.6mm 3.2mm 1.5mm;
+  margin-bottom: 2.4mm;
+}
+.kopf img { width: 9mm; height: 9mm; border-radius: 1.6mm; background: #fff; flex: 0 0 auto; }
+.kopf .titel { flex: 1 1 auto; min-width: 0; }
+.kopf .eyebrow {
+  font-size: 7.5pt; font-weight: 650; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--sand);
+}
+.kopf h1 { margin: .2mm 0 0; font-size: 16pt; line-height: 1.1; font-weight: 750; letter-spacing: -.01em; }
+.kopf h1 small { font-size: 10pt; font-weight: 450; opacity: .92; letter-spacing: 0; }
+.kopf .seite {
+  flex: 0 0 auto; text-align: right; font-size: 8pt; line-height: 1.3; max-width: 78mm;
+}
+.kopf .seite b { display: block; font-size: 9.5pt; font-weight: 700; color: var(--sand); }
+
+/* Spalten */
+.spalten {
+  flex: 1 1 auto; min-height: 0;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr);
+  gap: 3.2mm;
+}
+.sp { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 2mm; }
+.sp-2 { grid-column: span 2; }
+.reihe { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.2mm; flex: 1 1 auto; min-height: 0; }
+.sp > .block:last-child, .sp > .reihe:last-child { flex: 1 1 auto; }
+
+/* Fußzeile */
+.fuss {
+  flex: 0 0 auto;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 4mm;
+  margin-top: 2.2mm; padding-top: 1.3mm;
+  border-top: .3mm solid var(--linie);
+  font-size: 7.5pt; line-height: 1.25; color: var(--grau);
+}
+.fuss .adr { color: var(--ink); font-weight: 600; white-space: nowrap; }
+
+/* ---------- Blöcke ---------- */
+.block {
+  background: var(--akz-hell);
+  border-top: .9mm solid var(--akz);
+  border-radius: 1.2mm;
+  padding: 1.5mm 2.1mm 1.7mm;
+  min-width: 0;
+}
+.block h2 {
+  margin: 0 0 .9mm; font-size: 9.6pt; line-height: 1.15; font-weight: 750; color: var(--ink);
+  display: flex; align-items: baseline; gap: 1.5mm;
+}
+.block h2 .kap {
+  flex: 0 0 auto; order: 2; margin-left: auto;
+  font-size: 7.5pt; font-weight: 650; color: var(--akz-text); white-space: nowrap;
+}
+.block h3 {
+  margin: 1.3mm 0 .5mm; font-size: 8pt; font-weight: 750; color: var(--akz-text);
+}
+.block p { margin: 0 0 .9mm; }
+.block p:last-child, .block ul:last-child, .block ol:last-child { margin-bottom: 0; }
+.block ul, .block ol { margin: 0 0 .9mm; padding-left: 3.4mm; }
+.block li { margin: 0 0 .35mm; }
+.block li::marker { color: var(--akz-text); font-weight: 700; }
+b, strong { font-weight: 700; }
+.nw { white-space: nowrap; }
+
+/* Laufende Etiketten: Was es ist, Formel, Beispiel, So liest du es, Fehldeutung */
+.lab {
+  font-size: 7.5pt; font-weight: 750; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--akz-text); margin-right: .7mm; white-space: nowrap;
+}
+
+/* Beispiel SmartRail */
+.bsp {
+  background: #fff; border-left: .9mm solid var(--sand); border-radius: .8mm;
+  padding: 1mm 1.5mm 1.1mm; margin: 1mm 0;
+}
+.bsp .lab { color: #8A6A3A; }
+.bsp p { margin-bottom: .6mm; }
+
+/* Merksatz */
+.merk {
+  background: var(--navy); color: #fff; border-radius: 1mm;
+  padding: 1.1mm 1.7mm 1.2mm; margin: 1.1mm 0 0; font-weight: 600;
+}
+.merk .lab { color: var(--sand); }
+
+/* Fehldeutung und Richtigstellung */
+.fd { list-style: none; margin: 0; padding: 0; }
+.fd li { margin: 0 0 1.1mm; padding: 0; }
+.fd li:last-child { margin-bottom: 0; }
+.fd .nein, .fd .ja { display: block; padding-left: 3.5mm; position: relative; }
+.fd .nein { font-style: italic; }
+.fd .nein::before, .fd .ja::before {
+  content: ""; position: absolute; left: 0; top: .55mm; width: 2.5mm; height: 2.5mm;
+  background-repeat: no-repeat; background-size: contain;
+}
+.fd .nein::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 2l6 6M8 2l-6 6' stroke='%23C9573A' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.fd .ja::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1.5 5.4l2.6 2.6 4.6-5.6' fill='none' stroke='%232F7F78' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* Formeln (HTML, kein MathML: druckt zuverlässig) */
+.m { font-family: Cambria, "Times New Roman", Georgia, serif; font-style: italic; font-size: 1.08em; }
+.m sub, .m sup { font-style: normal; font-size: .72em; line-height: 0; }
+.formel {
+  background: #fff; border: .25mm solid var(--linie); border-radius: 1mm;
+  padding: 1.2mm 1.6mm 1.1mm; margin: 1mm 0; text-align: center;
+}
+.formel .gl { font-size: 10.5pt; line-height: 1.2; }
+.formel table.fo { border-collapse: collapse; margin: 0 auto; font-size: 10.5pt; line-height: 1.2; }
+.formel table.fo td { padding: .7mm 1.2mm; text-align: left; vertical-align: middle; }
+.formel table.fo td.name { text-align: right; line-height: 1.2; }
+.formel table.fo .m { font-size: 11pt; }
+.formel table.fo.kl2, .formel table.fo.kl2 .m { font-size: 8.8pt; }
+.formel .kl { font-size: 1.7em; font-weight: 300; vertical-align: middle; line-height: 1; }
+.formel sup { font-size: .72em; vertical-align: 1.1em; line-height: 0; }
+.formel .gl .m { font-size: 11pt; }
+.formel .leg { margin-top: .9mm; font-size: 7.6pt; line-height: 1.28; text-align: left; color: var(--ink); }
+.fr { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1.15; }
+.fr > span { padding: 0 .9mm; white-space: nowrap; }
+.fr > span + span { border-top: .28mm solid currentColor; padding-top: .25mm; margin-top: .25mm; }
+.wz { white-space: nowrap; }
+.wz > span { border-top: .28mm solid currentColor; padding: 0 .3mm; }
+.name { font-size: 7.5pt; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--akz-text); font-style: normal; font-family: "Inter", "Segoe UI", Arial, sans-serif; }
+
+/* Tabellen */
+table.t { width: 100%; border-collapse: collapse; margin: .9mm 0; font-size: 7.8pt; line-height: 1.24; background: #fff; border-radius: .8mm; overflow: hidden; }
+table.t th {
+  font-size: 7.5pt; font-weight: 700; text-align: left; color: #fff; background: var(--akz-text);
+  padding: .55mm 1.2mm; vertical-align: bottom;
+}
+table.t td { padding: .5mm 1.2mm; border-top: .2mm solid var(--linie); vertical-align: top; }
+table.t tr.hl td { background: #FFF6E9; font-weight: 650; }
+table.t .z { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+table.t th.z { text-align: right; }
+table.t td.k { font-weight: 700; white-space: nowrap; }
+table.t.eng th, table.t.eng td { padding-left: .5mm; padding-right: .7mm; }
+
+/* Statt / Besser */
+.statt, .besser { border-radius: .8mm; padding: 1mm 1.5mm 1.1mm; margin: .9mm 0; background: #fff; }
+.statt { border-left: .9mm solid #C9573A; color: #4A2A22; }
+.besser { border-left: .9mm solid #2F7F78; }
+.statt .lab { color: #B04A30; }
+.besser .lab { color: #2F6F70; }
+
+/* Checkliste */
+.check { list-style: none; margin: 0; padding: 0; }
+.check li { position: relative; padding-left: 4mm; margin: 0 0 .7mm; }
+.check li::before {
+  content: ""; position: absolute; left: 0; top: .5mm; width: 2.4mm; height: 2.4mm;
+  border: .3mm solid var(--akz-text); border-radius: .4mm; background: #fff;
+}
+
+/* Abbildungen */
+figure { margin: 1mm 0; }
+figure svg { display: block; width: 100%; height: auto; background: #fff; border-radius: .8mm; }
+figure svg text { font-family: "Inter", "Segoe UI", Arial, sans-serif; font-size: 7.7px; fill: #1B2436; }
+figure svg text.f { font-weight: 700; }
+figure svg text.g { fill: #5A6475; }
+figure svg text.h { paint-order: stroke; stroke: #fff; stroke-width: 2.4px; stroke-linejoin: round; }
+figure svg text.mi { font-family: Cambria, "Times New Roman", Georgia, serif; font-style: italic; font-size: 8.4px; }
+figcaption { margin-top: .5mm; font-size: 7.5pt; line-height: 1.25; color: var(--grau); }
+
+/* Wegweiser-Karten (Blatt „Ergebnisse berichten“) */
+.karte { border-radius: 1mm; padding: 1.1mm 1.6mm 1.2mm; margin: 0 0 1.1mm; color: #fff; }
+.karte:last-child { margin-bottom: 0; }
+.karte .lab { color: rgba(255, 255, 255, .88); }
+.karte.c { background: #C9634A; }
+.karte.t { background: #3B8780; }
+.karte.n { background: var(--navy); }
+.karte b.fr-titel { display: block; font-size: 9pt; line-height: 1.2; margin-bottom: .4mm; }
+
+/* ---------- Bildschirm: große Fenster vergrößern, kleine einspaltig ---------- */
+@media screen and (min-width: 1560px) { .blatt { zoom: 1.28; } }
+@media screen and (min-width: 1900px) { .blatt { zoom: 1.55; } }
+@media screen and (max-width: 1180px) {
+  body { font-size: 15px; line-height: 1.45; }
+  .blatt { width: auto; max-width: 680px; height: auto; margin: 14px auto; padding: 14px; overflow: visible; }
+  .kopf { flex-wrap: wrap; padding: 10px 12px; margin-bottom: 12px; }
+  .kopf img { width: 40px; height: 40px; }
+  .kopf h1 { font-size: 22px; } .kopf h1 small { display: block; font-size: 15px; margin-top: 2px; }
+  .kopf .eyebrow { font-size: 12px; }
+  .kopf .seite { text-align: left; font-size: 13px; max-width: none; flex-basis: 100%; }
+  .kopf .seite b { font-size: 14px; }
+  .spalten, .reihe { display: block; }
+  .sp, .reihe { gap: 12px; }
+  .sp > * + *, .spalten > * + *, .reihe > * + * { margin-top: 12px; }
+  .block { padding: 10px 12px 12px; }
+  .block h2 { font-size: 18px; margin-bottom: 6px; }
+  .block h2 .kap, .lab, .name { font-size: 12px; }
+  .block h3 { font-size: 15px; margin: 10px 0 4px; }
+  .block p, .block ul, .block ol { margin-bottom: 7px; }
+  .bsp, .statt, .besser, .formel, .merk, .karte { padding: 8px 10px; margin: 8px 0; }
+  .formel .gl { font-size: 18px; } .formel .gl .m { font-size: 19px; } .formel .leg { font-size: 13px; }
+  table.t { font-size: 13.5px; } table.t th { font-size: 12px; } table.t th, table.t td { padding: 4px 6px; }
+  .fd .nein, .fd .ja, .check li { padding-left: 22px; }
+  .fd .nein::before, .fd .ja::before { width: 14px; height: 14px; top: 4px; }
+  .check li::before { width: 13px; height: 13px; top: 4px; }
+  .fd li { margin-bottom: 9px; }
+  figcaption { font-size: 12.5px; }
+  .fuss { display: block; font-size: 12px; margin-top: 12px; }
+  .fuss .adr { white-space: normal; display: block; margin-top: 4px; }
+  .karte b.fr-titel { font-size: 16px; }
+}
+
+/* ---------- Druck ---------- */
+@page { size: A4 landscape; margin: 0; }
+@media print {
+  body { background: #fff; }
+  .leiste { display: none !important; }
+  .blatt { margin: 0; box-shadow: none; zoom: 1; page-break-after: always; break-after: page; }
+  .blatt:last-of-type { page-break-after: auto; break-after: auto; }
+}

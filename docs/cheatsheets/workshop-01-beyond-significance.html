@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spickzettel Workshop 01: Beyond Significance · Beyond p-values</title>
+<meta name="description" content="Druckbarer Spickzettel (A4 quer) von Beyond p-values: Beyond Significance. Effekte verstehen statt p-Werte ablesen.">
+<link rel="icon" href="../assets/p_icon.png">
+<link rel="stylesheet" href="spickzettel.css">
+</head>
+<body class="ws01">
+<nav class="leiste" aria-label="Spickzettel">
+  <img src="../assets/p_icon.png" alt="">
+  <span class="wo">Spickzettel <span>· Workshop 01 · Beyond Significance</span></span>
+  <a class="haupt" href="workshop-01-beyond-significance.pdf" download>PDF herunterladen</a>
+  <a href="https://hannesdiemerling.github.io/Beyond_Significance">Zurück zum Workshop</a>
+</nav>
+<main>
+<section class="blatt" aria-label="Seite 1 von 2">
+<header class="kopf">
+  <img src="../assets/p_icon.png" alt="Beyond p-values">
+  <div class="titel">
+    <div class="eyebrow">Beyond p-values · Spickzettel · Workshop 01</div>
+    <h1>Beyond Significance <small>· Effekte verstehen statt p-Werte ablesen</small></h1>
+  </div>
+  <div class="seite"><b>Begriffe und Regeln</b>Seite 1 von 2</div>
+</header>
+<div class="spalten">
+<div class="sp">
+  <section class="block">
+    <h2>Der <span class="nw">p-Wert</span> <span class="kap">Kapitel 1</span></h2>
+    <p><span class="lab">Was er ist</span> Die Wahrscheinlichkeit, einen mindestens so großen Unterschied wie den beobachteten zu finden, <b>wenn es in Wahrheit keinen Unterschied gibt</b> (und die übrigen Annahmen des Tests stimmen, etwa zufällig ausgewählte Fälle).</p>
+    <p><span class="lab">So liest du ihn</span> p&nbsp;=&nbsp;0.03: Ohne echten Unterschied käme ein mindestens so großer nur in etwa 3 von 100 Studien durch Zufall zustande.</p>
+    <p><span class="lab">Das sagt er nicht</span></p>
+    <ul>
+      <li>wie groß oder wie wichtig der Unterschied ist,</li>
+      <li>wie wahrscheinlich es ihn wirklich gibt,</li>
+      <li>ob eine Wiederholung dasselbe Ergebnis liefert.</li>
+    </ul>
+    <p><span class="lab">Was ihn bewegt</span> Bei gleichem Effekt: Mehr Streuung macht p größer, mehr Daten machen p kleiner.</p>
+    <p><span class="lab">„Signifikant“</span> heißt nur: p liegt unter der vorab gesetzten Grenze, meist 0.05. Über Größe oder Nutzen sagt das Wort nichts.</p>
+  </section>
+  <section class="block">
+    <h2>Die harte Grenze 0.05 <span class="kap">Kapitel 1</span></h2>
+    <p>Zwischen p&nbsp;=&nbsp;0.049 und p&nbsp;=&nbsp;0.051 liegt in den Daten kein Sprung. Die Grenze macht aus einem fließenden Maß ein Ja oder Nein.</p>
+    <figure><svg viewBox="0 0 180 66" role="img" aria-label="Zwei Strecken mit gleichem Zeitgewinn von 2,1 Minuten und fast gleichem Konfidenzintervall, aber p = 0.047 und p = 0.052."><line x1="38.33" y1="12.00" x2="38.33" y2="21.00" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><line x1="38.33" y1="32.00" x2="38.33" y2="45.00" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><text x="2.00" y="9.00" text-anchor="start" class="f">München–Frankfurt</text><text x="178.00" y="9.00" text-anchor="end" class="f" style="fill:#2F6F70">p = 0.047: „signifikant“</text><line x1="39.19" y1="16.50" x2="148.07" y2="16.50" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="93.63" cy="16.50" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><text x="2.00" y="29.00" text-anchor="start" class="f">Hamburg–Berlin</text><text x="178.00" y="29.00" text-anchor="end" class="f" style="fill:#B04A30">p = 0.052: „nicht signifikant“</text><line x1="37.83" y1="36.50" x2="149.43" y2="36.50" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="93.63" cy="36.50" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><line x1="12.00" y1="45.00" x2="170.00" y2="45.00" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><line x1="12.00" y1="45.00" x2="12.00" y2="46.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="12.00" y="54.00" text-anchor="middle" class="g">−1</text><line x1="38.33" y1="45.00" x2="38.33" y2="46.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="38.33" y="54.00" text-anchor="middle" class="g">0</text><line x1="64.67" y1="45.00" x2="64.67" y2="46.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="64.67" y="54.00" text-anchor="middle" class="g">1</text><line x1="91.00" y1="45.00" x2="91.00" y2="46.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="91.00" y="54.00" text-anchor="middle" class="g">2</text><line x1="117.33" y1="45.00" x2="117.33" y2="46.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="117.33" y="54.00" text-anchor="middle" class="g">3</text><line x1="143.67" y1="45.00" x2="143.67" y2="46.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="143.67" y="54.00" text-anchor="middle" class="g">4</text><line x1="170.00" y1="45.00" x2="170.00" y2="46.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="170.00" y="54.00" text-anchor="middle" class="g">5</text><text x="91.00" y="63.00" text-anchor="middle" class="g">Zeitgewinn in Minuten mit 95-%-KI</text></svg>
+      <figcaption>SmartRail auf zwei Strecken, je 30 Fahrten mit und ohne System, Zeitgewinn beide Male 2,1 Minuten. Die Streuung beträgt 4,0 und 4,1 Minuten. Bei Streuung 2,0 wäre p&nbsp;&lt;&nbsp;0.001, bei 5,0 wäre p&nbsp;=&nbsp;0.109.</figcaption>
+    </figure>
+    <p class="merk"><span class="lab">Merke</span> Gleicher Effekt, gegensätzliche Urteile. Ein p über 0.05 heißt nicht „kein Effekt“.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>p-Wert und Stichprobengröße <span class="kap">Kapitel 2</span></h2>
+    <p><b>Standardabweichung (SD):</b> Wie stark schwanken die einzelnen Werte? Sie beschreibt die Daten. Mehr Fälle machen sie nicht kleiner.</p>
+    <p><b>Standardfehler (SE):</b> Wie genau kennst du den Mittelwert? Er beschreibt die Schätzung.</p>
+    <div class="formel">
+      <div class="gl"><span class="m">SE</span> = <span class="fr m"><span>SD</span><span>√<span class="wz"><span>n</span></span></span></span></div>
+      <div class="leg"><span class="m">n</span>&nbsp;Stichprobengröße. Viermal so viele Fälle halbieren den SE. Bei SD&nbsp;=&nbsp;3&nbsp;Minuten: 9&nbsp;Fahrten SE&nbsp;=&nbsp;1&nbsp;Minute, 900&nbsp;Fahrten SE&nbsp;=&nbsp;0,1.</div>
+    </div>
+    <p><span class="lab">Regel</span> Bei festem Effekt und fester Streuung entscheidet allein die Stichprobengröße, ob das Ergebnis signifikant wird.</p>
+    <figure><svg viewBox="0 0 180 80" role="img" aria-label="Bei festem Zeitgewinn von 12 Sekunden wird das Konfidenzintervall mit mehr Fahrten schmaler und der p-Wert kleiner."><text x="2.00" y="8.00" text-anchor="start" class="f">Fahrten</text><text x="178.00" y="8.00" text-anchor="end" class="f">p-Wert</text><line x1="82.75" y1="11.00" x2="82.75" y2="58.00" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><text x="2.00" y="19.20" text-anchor="start">20</text><line x1="38.88" y1="16.50" x2="136.82" y2="16.50" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="87.85" cy="16.50" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><text x="178.00" y="19.20" text-anchor="end">0.8342</text><text x="2.00" y="28.40" text-anchor="start">500</text><line x1="78.36" y1="25.70" x2="97.34" y2="25.70" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="87.85" cy="25.70" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><text x="178.00" y="28.40" text-anchor="end">0.2921</text><text x="2.00" y="37.60" text-anchor="start">1.000</text><line x1="81.14" y1="34.90" x2="94.56" y2="34.90" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="87.85" cy="34.90" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><text x="178.00" y="37.60" text-anchor="end">0.1362</text><text x="2.00" y="46.80" text-anchor="start">1.740</text><line x1="82.76" y1="44.10" x2="92.94" y2="44.10" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="87.85" cy="44.10" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><text x="178.00" y="46.80" text-anchor="end" class="f" style="fill:#B04A30">0.0493</text><text x="2.00" y="56.00" text-anchor="start">5.000</text><line x1="84.85" y1="53.30" x2="90.85" y2="53.30" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="87.85" cy="53.30" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><text x="178.00" y="56.00" text-anchor="end" class="f" style="fill:#B04A30">0.0009</text><line x1="40.25" y1="59.00" x2="125.25" y2="59.00" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><line x1="40.25" y1="59.00" x2="40.25" y2="60.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="40.25" y="68.00" text-anchor="middle" class="g">−100</text><line x1="61.50" y1="59.00" x2="61.50" y2="60.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="61.50" y="68.00" text-anchor="middle" class="g">−50</text><line x1="82.75" y1="59.00" x2="82.75" y2="60.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="82.75" y="68.00" text-anchor="middle" class="g">0</text><line x1="104.00" y1="59.00" x2="104.00" y2="60.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="104.00" y="68.00" text-anchor="middle" class="g">50</text><line x1="125.25" y1="59.00" x2="125.25" y2="60.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="125.25" y="68.00" text-anchor="middle" class="g">100</text><text x="82.75" y="77.00" text-anchor="middle" class="g">Zeitgewinn in Sekunden mit 95-%-KI</text></svg>
+      <figcaption>Gedankenexperiment: SmartRail bringt nur 12 Sekunden (Streuung 3 Minuten, Fahrten je Gruppe). Ab 1.740 Fahrten gilt das als „signifikant“, obwohl sich am Effekt nichts geändert hat.</figcaption>
+    </figure>
+    <p class="merk"><span class="lab">Merke</span> Mit genug Daten wird jeder noch so kleine Effekt signifikant. Wie groß er ist, sagt das nicht.</p>
+  </section>
+  <section class="block">
+    <h2>Konfidenzintervall <span class="kap">Kapitel 2</span></h2>
+    <p><span class="lab">Was es ist</span> Ein Bereich um den gemessenen Effekt. Das Verfahren ist so gebaut, dass in 95 von 100 Studien das berechnete <span class="nw">95-%-KI</span> den wahren Wert enthält.</p>
+    <p><span class="lab">So liest du es</span> Welche Werte sind mit den Daten gut vereinbar? Breit: Die Daten lassen viel offen. Schmal um einen winzigen Wert: Du weißt sehr genau, dass der Effekt winzig ist.</p>
+    <p><span class="lab">Null im Intervall</span> Auch „kein Unterschied“ ist mit den Daten vereinbar. Das entspricht p über 0.05.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Effekt in echten Einheiten <span class="kap">Kapitel 3</span></h2>
+    <p><span class="lab">Was es ist</span> Der unstandardisierte Effekt ist ein Unterschied in der Einheit der Messung: Minuten, Euro, Punkte. Er nennt Richtung und Größe. Aus „p&nbsp;=&nbsp;0.01“ liest du beides nicht ab.</p>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Verspätung ohne System 12,5 Minuten, mit System 10,5: <b>2 Minuten je Fahrt</b>. Bei 230 Fahrten im Jahr sind das 460 Minuten, also 7,7 Stunden.</p>
+    </div>
+    <p><span class="lab">Das sagt er nicht</span> Wie verlässlich der einzelne Fall profitiert. Das hängt auch von der Streuung ab.</p>
+  </section>
+  <section class="block">
+    <h2>Cohens d <span class="kap">Kapitel 4</span></h2>
+    <div class="formel">
+      <div class="gl"><span class="m">d</span> = <span class="fr m"><span>M<sub>1</sub> − M<sub>2</sub></span><span>SD</span></span></div>
+      <div class="leg"><span class="m">M<sub>1</sub></span>, <span class="m">M<sub>2</sub></span>&nbsp;Mittelwerte der beiden Gruppen · <span class="m">SD</span>&nbsp;Standardabweichung der einzelnen Messwerte</div>
+    </div>
+    <figure><svg viewBox="0 0 180 78" role="img" aria-label="Zwei Verteilungen der Verspätung, ohne SmartRail um 12,5 Minuten und mit SmartRail um 10,5 Minuten, Streuung 4 Minuten. Cohens d ist 0.50."><path d="M6.00 44.00 L6.00 43.95 L7.89 43.93 L9.78 43.91 L11.66 43.89 L13.55 43.86 L15.44 43.81 L17.33 43.76 L19.21 43.70 L21.10 43.62 L22.99 43.53 L24.88 43.41 L26.76 43.27 L28.65 43.10 L30.54 42.90 L32.43 42.66 L34.31 42.37 L36.20 42.04 L38.09 41.65 L39.98 41.21 L41.87 40.69 L43.75 40.11 L45.64 39.45 L47.53 38.70 L49.42 37.87 L51.30 36.96 L53.19 35.95 L55.08 34.84 L56.97 33.65 L58.85 32.37 L60.74 31.00 L62.63 29.56 L64.52 28.05 L66.40 26.48 L68.29 24.87 L70.18 23.23 L72.07 21.58 L73.96 19.94 L75.84 18.32 L77.73 16.76 L79.62 15.26 L81.51 13.85 L83.39 12.56 L85.28 11.40 L87.17 10.39 L89.06 9.55 L90.94 8.89 L92.83 8.43 L94.72 8.16 L96.61 8.10 L98.49 8.24 L100.38 8.59 L102.27 9.14 L104.16 9.87 L106.04 10.79 L107.93 11.86 L109.82 13.07 L111.71 14.41 L113.60 15.86 L115.48 17.39 L117.37 18.98 L119.26 20.60 L121.15 22.25 L123.03 23.90 L124.92 25.53 L126.81 27.13 L128.70 28.67 L130.58 30.16 L132.47 31.57 L134.36 32.90 L136.25 34.15 L138.13 35.30 L140.02 36.37 L141.91 37.34 L143.80 38.22 L145.69 39.02 L147.57 39.73 L149.46 40.36 L151.35 40.91 L153.24 41.40 L155.12 41.82 L157.01 42.18 L158.90 42.49 L160.79 42.76 L162.67 42.98 L164.56 43.17 L166.45 43.33 L168.34 43.46 L170.22 43.57 L172.11 43.66 L174.00 43.73 L174.00 44.00 Z" fill="#DDE2EA" fill-opacity="0.35" stroke="#8C95A6" stroke-width="0" stroke-linejoin="round"/><path d="M6.00 43.95 L7.89 43.93 L9.78 43.91 L11.66 43.89 L13.55 43.86 L15.44 43.81 L17.33 43.76 L19.21 43.70 L21.10 43.62 L22.99 43.53 L24.88 43.41 L26.76 43.27 L28.65 43.10 L30.54 42.90 L32.43 42.66 L34.31 42.37 L36.20 42.04 L38.09 41.65 L39.98 41.21 L41.87 40.69 L43.75 40.11 L45.64 39.45 L47.53 38.70 L49.42 37.87 L51.30 36.96 L53.19 35.95 L55.08 34.84 L56.97 33.65 L58.85 32.37 L60.74 31.00 L62.63 29.56 L64.52 28.05 L66.40 26.48 L68.29 24.87 L70.18 23.23 L72.07 21.58 L73.96 19.94 L75.84 18.32 L77.73 16.76 L79.62 15.26 L81.51 13.85 L83.39 12.56 L85.28 11.40 L87.17 10.39 L89.06 9.55 L90.94 8.89 L92.83 8.43 L94.72 8.16 L96.61 8.10 L98.49 8.24 L100.38 8.59 L102.27 9.14 L104.16 9.87 L106.04 10.79 L107.93 11.86 L109.82 13.07 L111.71 14.41 L113.60 15.86 L115.48 17.39 L117.37 18.98 L119.26 20.60 L121.15 22.25 L123.03 23.90 L124.92 25.53 L126.81 27.13 L128.70 28.67 L130.58 30.16 L132.47 31.57 L134.36 32.90 L136.25 34.15 L138.13 35.30 L140.02 36.37 L141.91 37.34 L143.80 38.22 L145.69 39.02 L147.57 39.73 L149.46 40.36 L151.35 40.91 L153.24 41.40 L155.12 41.82 L157.01 42.18 L158.90 42.49 L160.79 42.76 L162.67 42.98 L164.56 43.17 L166.45 43.33 L168.34 43.46 L170.22 43.57 L172.11 43.66 L174.00 43.73" fill="none" stroke="#8C95A6" stroke-width="1.1" stroke-linejoin="round"/><line x1="96.22" y1="44.00" x2="96.22" y2="8.10" stroke="#8C95A6" stroke-width="0.6" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><path d="M6.00 44.00 L6.00 43.73 L7.89 43.66 L9.78 43.57 L11.66 43.46 L13.55 43.33 L15.44 43.17 L17.33 42.98 L19.21 42.76 L21.10 42.49 L22.99 42.18 L24.88 41.82 L26.76 41.40 L28.65 40.91 L30.54 40.36 L32.43 39.73 L34.31 39.02 L36.20 38.22 L38.09 37.34 L39.98 36.37 L41.87 35.30 L43.75 34.15 L45.64 32.90 L47.53 31.57 L49.42 30.16 L51.30 28.67 L53.19 27.13 L55.08 25.53 L56.97 23.90 L58.85 22.25 L60.74 20.60 L62.63 18.98 L64.52 17.39 L66.40 15.86 L68.29 14.41 L70.18 13.07 L72.07 11.86 L73.96 10.79 L75.84 9.87 L77.73 9.14 L79.62 8.59 L81.51 8.24 L83.39 8.10 L85.28 8.16 L87.17 8.43 L89.06 8.89 L90.94 9.55 L92.83 10.39 L94.72 11.40 L96.61 12.56 L98.49 13.85 L100.38 15.26 L102.27 16.76 L104.16 18.32 L106.04 19.94 L107.93 21.58 L109.82 23.23 L111.71 24.87 L113.60 26.48 L115.48 28.05 L117.37 29.56 L119.26 31.00 L121.15 32.37 L123.03 33.65 L124.92 34.84 L126.81 35.95 L128.70 36.96 L130.58 37.87 L132.47 38.70 L134.36 39.45 L136.25 40.11 L138.13 40.69 L140.02 41.21 L141.91 41.65 L143.80 42.04 L145.69 42.37 L147.57 42.66 L149.46 42.90 L151.35 43.10 L153.24 43.27 L155.12 43.41 L157.01 43.53 L158.90 43.62 L160.79 43.70 L162.67 43.76 L164.56 43.81 L166.45 43.86 L168.34 43.89 L170.22 43.91 L172.11 43.93 L174.00 43.95 L174.00 44.00 Z" fill="#2A3F66" fill-opacity="0.16" stroke="#2A3F66" stroke-width="0" stroke-linejoin="round"/><path d="M6.00 43.73 L7.89 43.66 L9.78 43.57 L11.66 43.46 L13.55 43.33 L15.44 43.17 L17.33 42.98 L19.21 42.76 L21.10 42.49 L22.99 42.18 L24.88 41.82 L26.76 41.40 L28.65 40.91 L30.54 40.36 L32.43 39.73 L34.31 39.02 L36.20 38.22 L38.09 37.34 L39.98 36.37 L41.87 35.30 L43.75 34.15 L45.64 32.90 L47.53 31.57 L49.42 30.16 L51.30 28.67 L53.19 27.13 L55.08 25.53 L56.97 23.90 L58.85 22.25 L60.74 20.60 L62.63 18.98 L64.52 17.39 L66.40 15.86 L68.29 14.41 L70.18 13.07 L72.07 11.86 L73.96 10.79 L75.84 9.87 L77.73 9.14 L79.62 8.59 L81.51 8.24 L83.39 8.10 L85.28 8.16 L87.17 8.43 L89.06 8.89 L90.94 9.55 L92.83 10.39 L94.72 11.40 L96.61 12.56 L98.49 13.85 L100.38 15.26 L102.27 16.76 L104.16 18.32 L106.04 19.94 L107.93 21.58 L109.82 23.23 L111.71 24.87 L113.60 26.48 L115.48 28.05 L117.37 29.56 L119.26 31.00 L121.15 32.37 L123.03 33.65 L124.92 34.84 L126.81 35.95 L128.70 36.96 L130.58 37.87 L132.47 38.70 L134.36 39.45 L136.25 40.11 L138.13 40.69 L140.02 41.21 L141.91 41.65 L143.80 42.04 L145.69 42.37 L147.57 42.66 L149.46 42.90 L151.35 43.10 L153.24 43.27 L155.12 43.41 L157.01 43.53 L158.90 43.62 L160.79 43.70 L162.67 43.76 L164.56 43.81 L166.45 43.86 L168.34 43.89 L170.22 43.91 L172.11 43.93 L174.00 43.95" fill="none" stroke="#2A3F66" stroke-width="1.1" stroke-linejoin="round"/><line x1="83.78" y1="44.00" x2="83.78" y2="8.10" stroke="#2A3F66" stroke-width="0.6" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><text x="58.27" y="12.00" text-anchor="end" class="f" style="fill:#2A3F66">mit SmartRail</text><text x="58.27" y="20.50" text-anchor="end" class="g">M = 10,5</text><text x="121.73" y="12.00" text-anchor="start" class="f" style="fill:#5A6475">ohne SmartRail</text><text x="121.73" y="20.50" text-anchor="start" class="g">M = 12,5</text><line x1="18.44" y1="44.00" x2="174.00" y2="44.00" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><line x1="18.44" y1="44.00" x2="18.44" y2="45.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="18.44" y="53.00" text-anchor="middle" class="g">0</text><line x1="49.56" y1="44.00" x2="49.56" y2="45.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="49.56" y="53.00" text-anchor="middle" class="g">5</text><line x1="80.67" y1="44.00" x2="80.67" y2="45.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="80.67" y="53.00" text-anchor="middle" class="g">10</text><line x1="111.78" y1="44.00" x2="111.78" y2="45.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="111.78" y="53.00" text-anchor="middle" class="g">15</text><line x1="142.89" y1="44.00" x2="142.89" y2="45.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="142.89" y="53.00" text-anchor="middle" class="g">20</text><line x1="174.00" y1="44.00" x2="174.00" y2="45.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="174.00" y="53.00" text-anchor="middle" class="g">25</text><rect x="6.00" y="59.00" width="16.00" height="4.20" rx="1" fill="#E27C5C"/><text x="41.00" y="63.00" text-anchor="start">Unterschied: 2 Minuten</text><rect x="6.00" y="68.50" width="32.00" height="4.20" rx="1" fill="#4FA8A0"/><text x="41.00" y="72.50" text-anchor="start">Streuung (SD): 4 Minuten</text><text x="174.00" y="63.00" text-anchor="end" class="f">d = 2 ÷ 4</text><text x="174.00" y="72.50" text-anchor="end" class="f">= 0.50</text></svg></figure>
+    <p><span class="lab">Streuung zählt</span> Dieselben 2 Minuten ergeben bei Streuung 2,0 d&nbsp;=&nbsp;1.00, bei 4,0 d&nbsp;=&nbsp;0.50, bei 8,0 d&nbsp;=&nbsp;0.25.</p>
+    <p><span class="lab">Wozu</span> d misst in Streuungen statt in Minuten oder Punkten. So vergleichst du Studien, die verschieden messen: 0,3 Punkte bei Streuung 0,6 und 6 Punkte bei Streuung 12 sind beide d&nbsp;=&nbsp;0.50.</p>
+    <p><span class="lab">Das sagt d nicht</span> Wie viele Minuten es sind und ob sich der Effekt lohnt.</p>
+    <p><span class="lab">Einordnen</span> Es gibt keine feste Grenze, ab der ein d viel oder wenig ist. Die Richtwerte 0.20, 0.50, 0.80 („klein“, „mittel“, „groß“) haben keine inhaltliche Begründung. Vergleiche mit anderen Effekten im selben Feld, mit den echten Einheiten und mit dem Nutzen.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Praktische Bedeutsamkeit <span class="kap">Kapitel 5</span></h2>
+    <p><b>Signifikanz fragt:</b> Wären solche Daten selten, wenn es keinen Effekt gäbe? <b>Bedeutsamkeit fragt:</b> Ist der Effekt groß genug, um etwas zu ändern? Das zeigt der Effekt, nicht der <span class="nw">p-Wert</span>.</p>
+    <p><span class="lab">Relevanzschwelle</span> Der kleinste Effekt, der für eine Entscheidung noch zählt. Du begründest sie inhaltlich (Was kostet die Maßnahme? Ab wann merkt jemand den Unterschied?) und legst sie fest, <b>bevor du die Daten siehst</b>.</p>
+    <figure><svg viewBox="0 0 180 48" role="img" aria-label="Gemessener Zeitgewinn von 4 Sekunden neben einer Relevanzschwelle von 120 Sekunden."><text x="8.00" y="8.00" text-anchor="start" class="f">Gemessen: 4 Sekunden</text><rect x="8.00" y="11.00" width="4.69" height="4.60" rx="0.6" fill="#2A3F66"/><text x="8.00" y="24.50" text-anchor="start" class="f">Relevanzschwelle: 120 Sekunden</text><rect x="8.00" y="27.50" width="140.57" height="4.60" rx="0.6" fill="#E8C9A4"/><line x1="148.57" y1="4.00" x2="148.57" y2="34.00" stroke="#1B2436" stroke-width="0.7" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><line x1="8.00" y1="35.00" x2="172.00" y2="35.00" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><line x1="8.00" y1="35.00" x2="8.00" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="8.00" y="44.00" text-anchor="middle" class="g">0</text><line x1="31.43" y1="35.00" x2="31.43" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="31.43" y="44.00" text-anchor="middle" class="g">20</text><line x1="54.86" y1="35.00" x2="54.86" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="54.86" y="44.00" text-anchor="middle" class="g">40</text><line x1="78.29" y1="35.00" x2="78.29" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="78.29" y="44.00" text-anchor="middle" class="g">60</text><line x1="101.71" y1="35.00" x2="101.71" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="101.71" y="44.00" text-anchor="middle" class="g">80</text><line x1="125.14" y1="35.00" x2="125.14" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="125.14" y="44.00" text-anchor="middle" class="g">100</text><line x1="148.57" y1="35.00" x2="148.57" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="148.57" y="44.00" text-anchor="middle" class="g">120</text><line x1="172.00" y1="35.00" x2="172.00" y2="36.80" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><text x="172.00" y="44.00" text-anchor="middle" class="g">140</text></svg></figure>
+    <div class="bsp">
+      <p><span class="lab">Gedankenexperiment</span> 200.000 Fahrten, p&nbsp;&lt;&nbsp;0.001, Zeitgewinn 4 Sekunden. 5 Millionen Fahrten in 10 Jahren sparen so 5.556 Stunden. Bei 180 Millionen Euro kostet jede davon <b>32.400 Euro</b>, an der Schwelle wären es 1.080 Euro.</p>
+    </div>
+    <p class="merk"><span class="lab">Merke</span> Signifikant heißt nicht relevant. Mehr Daten machen den Effekt nicht größer.</p>
+  </section>
+  <section class="block">
+    <h2>Publikationsbias <span class="kap">Kapitel 6</span></h2>
+    <p>Signifikantes wird eher veröffentlicht, der Rest bleibt oft in der Schublade. Signifikant wird eine Studie eher, wenn sie zufällig hoch gemessen hat. So überschätzt das Gedruckte den Effekt, ganz ohne Betrug.</p>
+    <figure><svg viewBox="0 0 180 84" role="img" aria-label="40 Studien nach gemessenem Zeitgewinn sortiert. Die 23 signifikanten liegen überwiegend hoch, ihr Durchschnitt ist 2,53 Minuten bei einem wahren Effekt von 2 Minuten."><line x1="14.00" y1="56.86" x2="176.00" y2="56.86" stroke="#C5CCD8" stroke-width="0.35" stroke-linecap="butt"/><text x="10.00" y="59.56" text-anchor="end" class="g">0</text><line x1="14.00" y1="38.00" x2="176.00" y2="38.00" stroke="#C5CCD8" stroke-width="0.35" stroke-linecap="butt"/><text x="10.00" y="40.70" text-anchor="end" class="g">2</text><line x1="14.00" y1="19.14" x2="176.00" y2="19.14" stroke="#C5CCD8" stroke-width="0.35" stroke-linecap="butt"/><text x="10.00" y="21.84" text-anchor="end" class="g">4</text><rect x="14.90" y="56.86" width="2.25" height="5.29" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="18.95" y="56.86" width="2.25" height="1.75" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="23.00" y="56.86" width="2.25" height="0.30" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="27.05" y="53.63" width="2.25" height="3.23" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="31.10" y="52.31" width="2.25" height="4.54" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="35.15" y="50.00" width="2.25" height="6.85" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="39.20" y="46.94" width="2.25" height="9.92" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="43.25" y="46.80" width="2.25" height="10.06" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="47.30" y="45.59" width="2.25" height="11.27" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="51.00" y="44.17" width="2.95" height="12.68" rx="0" fill="#2A3F66"/><rect x="55.40" y="44.09" width="2.25" height="12.77" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="59.45" y="43.54" width="2.25" height="13.32" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="63.15" y="43.02" width="2.95" height="13.84" rx="0" fill="#2A3F66"/><rect x="67.55" y="42.83" width="2.25" height="14.03" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="71.25" y="41.38" width="2.95" height="15.47" rx="0" fill="#2A3F66"/><rect x="75.65" y="41.14" width="2.25" height="15.71" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="79.35" y="41.00" width="2.95" height="15.86" rx="0" fill="#2A3F66"/><rect x="83.75" y="39.32" width="2.25" height="17.54" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="87.45" y="38.83" width="2.95" height="18.03" rx="0" fill="#2A3F66"/><rect x="91.50" y="38.47" width="2.95" height="18.39" rx="0" fill="#2A3F66"/><rect x="95.55" y="38.13" width="2.95" height="18.73" rx="0" fill="#2A3F66"/><rect x="99.60" y="36.72" width="2.95" height="20.14" rx="0" fill="#2A3F66"/><rect x="103.65" y="35.75" width="2.95" height="21.10" rx="0" fill="#2A3F66"/><rect x="108.05" y="35.52" width="2.25" height="21.33" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="111.75" y="35.13" width="2.95" height="21.73" rx="0" fill="#2A3F66"/><rect x="115.80" y="34.97" width="2.95" height="21.88" rx="0" fill="#2A3F66"/><rect x="120.20" y="34.69" width="2.25" height="22.17" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="123.90" y="34.67" width="2.95" height="22.19" rx="0" fill="#2A3F66"/><rect x="127.95" y="34.41" width="2.95" height="22.45" rx="0" fill="#2A3F66"/><rect x="132.00" y="34.14" width="2.95" height="22.72" rx="0" fill="#2A3F66"/><rect x="136.40" y="32.91" width="2.25" height="23.95" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><rect x="140.10" y="31.09" width="2.95" height="25.77" rx="0" fill="#2A3F66"/><rect x="144.15" y="29.57" width="2.95" height="27.29" rx="0" fill="#2A3F66"/><rect x="148.20" y="29.34" width="2.95" height="27.52" rx="0" fill="#2A3F66"/><rect x="152.25" y="28.52" width="2.95" height="28.34" rx="0" fill="#2A3F66"/><rect x="156.30" y="26.75" width="2.95" height="30.10" rx="0" fill="#2A3F66"/><rect x="160.35" y="25.81" width="2.95" height="31.04" rx="0" fill="#2A3F66"/><rect x="164.40" y="21.99" width="2.95" height="34.87" rx="0" fill="#2A3F66"/><rect x="168.45" y="21.98" width="2.95" height="34.88" rx="0" fill="#2A3F66"/><rect x="172.50" y="13.47" width="2.95" height="43.39" rx="0" fill="#2A3F66"/><line x1="14.00" y1="56.86" x2="176.00" y2="56.86" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt"/><line x1="14.00" y1="38.00" x2="176.00" y2="38.00" stroke="#1B2436" stroke-width="0.7" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><line x1="14.00" y1="33.01" x2="176.00" y2="33.01" stroke="#E27C5C" stroke-width="1.4" stroke-linecap="butt"/><text x="16.00" y="11.00" text-anchor="start" class="f" style="fill:#B04A30">nur die 23 signifikanten:</text><text x="16.00" y="19.50" text-anchor="start" class="f" style="fill:#B04A30">Durchschnitt 2,53 Minuten</text><text x="176.00" y="65.86" text-anchor="end" class="g">gepunktet: wahrer Effekt 2 Minuten</text><rect x="16.00" y="76.00" width="4.00" height="4.00" rx="0" fill="#2A3F66"/><text x="22.00" y="79.80" text-anchor="start">signifikant (gedruckt)</text><rect x="101.00" y="76.00" width="4.00" height="4.00" rx="0" fill="#fff" stroke="#4FA8A0" stroke-width="0.7"/><text x="107.00" y="79.80" text-anchor="start">nicht signifikant</text></svg>
+      <figcaption>40 Teams testen SmartRail. Durchschnitt aller 40 Studien: 1,93 Minuten.</figcaption>
+    </figure>
+    <p><span class="lab">Warnzeichen</span> Alle Studien einer Übersicht sind signifikant. Auch bei echtem Effekt verfehlen meist einige die Grenze.</p>
+  </section>
+</div>
+</div>
+<footer class="fuss"><span>Beyond p-values · HMU Erfurt · gefördert durch die VolkswagenStiftung · Texte und Abbildungen CC BY 4.0 · Stand Dezember 2026</span><span class="adr">hannesdiemerling.github.io/Beyond_Significance</span></footer>
+</section>
+
+<section class="blatt" aria-label="Seite 2 von 2">
+<header class="kopf">
+  <img src="../assets/p_icon.png" alt="Beyond p-values">
+  <div class="titel">
+    <div class="eyebrow">Beyond p-values · Spickzettel · Workshop 01</div>
+    <h1>Beyond Significance <small>· Effekte verstehen statt p-Werte ablesen</small></h1>
+  </div>
+  <div class="seite"><b>Anwenden und berichten</b>Seite 2 von 2</div>
+</header>
+<div class="spalten">
+<div class="sp">
+  <section class="block">
+    <h2>So berichtest du ein Ergebnis</h2>
+    <p>Der <span class="nw">p-Wert</span> beantwortet nur eine enge Frage. In den Bericht gehören drei Angaben:</p>
+    <ol>
+      <li><b>Wie groß ist der Effekt?</b> In echten Einheiten, zum Vergleichen zusätzlich als Cohens d.</li>
+      <li><b>Wie genau ist die Schätzung?</b> Ein Konfidenzintervall statt eines Ja oder Nein.</li>
+      <li><b>Ist der Effekt groß genug?</b> Gemessen an einer Schwelle, die du vorher inhaltlich begründest.</li>
+    </ol>
+    <div class="statt"><span class="lab">Statt</span> „SmartRail wirkt signifikant (p&nbsp;=&nbsp;0.047).“</div>
+    <div class="besser"><span class="lab">Besser</span> „SmartRail verringert die Verspätung im Mittel um 2,1 Minuten (<span class="nw">95-%-KI</span> von 0,0 bis 4,2 Minuten, d&nbsp;=&nbsp;0.53). Als relevant hatten wir vorab 2 Minuten festgelegt.“</div>
+    <p>Der zweite Satz sagt, wie viel SmartRail bringt und woran du es misst. Und er bleibt ehrlich: Das Intervall reicht von fast nichts bis gut 4 Minuten. Ob es reicht, ist nach 30 Fahrten je Gruppe noch offen.</p>
+    <p>Der <span class="nw">p-Wert</span> darf dabeistehen. Die Entscheidung stützen aber Effekt, Intervall und Schwelle. Das Wort „signifikant“ braucht der Satz nicht.</p>
+  </section>
+  <section class="block">
+    <h2>Rechenweg für zwei Gruppen</h2>
+    <p>Strecke München–Frankfurt, je 30 Fahrten: ohne SmartRail <span class="m">M<sub>1</sub></span>&nbsp;=&nbsp;12,5, mit SmartRail <span class="m">M<sub>2</sub></span>&nbsp;=&nbsp;10,4, <span class="m">SD</span>&nbsp;=&nbsp;4,0 Minuten.</p>
+    <table class="t">
+      <tr><th>Schritt</th><th>Rechnung</th><th class="z">Ergebnis</th></tr>
+      <tr><td>Effekt</td><td>12,5 − 10,4</td><td class="z">2,1 Minuten</td></tr>
+      <tr><td>Cohens d</td><td>2,1 ÷ 4,0</td><td class="z">0.53</td></tr>
+      <tr><td>SE des Unterschieds</td><td class="nw">4,0 · √(2 ÷ 30)</td><td class="z">1,03</td></tr>
+      <tr><td>95-%-KI</td><td class="nw">2,1 ± 2,00 · 1,03</td><td class="z">0,0 bis 4,2</td></tr>
+    </table>
+    <p>SE des Unterschieds: <span class="m">SD</span>&nbsp;·&nbsp;√(2&nbsp;÷&nbsp;<span class="m">n</span>), für zwei gleich große Gruppen mit je <span class="m">n</span> Fällen und gemeinsamer Streuung. Der Faktor davor ist bei großen Stichproben 1,96, bei 30 Fällen je Gruppe 2,00.</p>
+  </section>
+</div>
+
+<div class="sp sp-2">
+  <section class="block">
+    <h2>Welche Zahl beantwortet welche Frage?</h2>
+    <table class="t">
+      <colgroup><col style="width:15%"><col style="width:29%"><col style="width:30%"><col style="width:26%"></colgroup>
+      <tr><th>Angabe</th><th>Das beantwortet sie</th><th>Das beantwortet sie nicht</th><th>Beispiel SmartRail</th></tr>
+      <tr><td class="k">p-Wert</td><td>Wie selten wären mindestens so große Unterschiede, wenn es keinen Effekt gäbe?</td><td>Größe und Wichtigkeit, Wahrscheinlichkeit des Effekts, Ausgang einer Wiederholung</td><td>p = 0.047 und p = 0.052 bei gleichem Zeitgewinn</td></tr>
+      <tr><td class="k">Effekt in<br>echten Einheiten</td><td>Wie viel bringt es, und in welche Richtung?</td><td>Wie genau die Zahl ist, wie stark einzelne Fälle schwanken</td><td>2 Minuten je Fahrt, 7,7 Stunden im Jahr</td></tr>
+      <tr><td class="k">95-%-KI</td><td>Welche Werte passen gut zu den Daten? Wie genau ist die Schätzung?</td><td>Ob der Effekt zählt. Es ist keine Wahrscheinlichkeit für den wahren Wert.</td><td>2,1 Minuten, <span class="nw">95-%-KI</span> von 0,0 bis 4,2 Minuten</td></tr>
+      <tr><td class="k">Cohens d</td><td>Wie groß ist der Unterschied im Verhältnis zur Streuung? Vergleich über Skalen hinweg</td><td>Wie viele Minuten oder Punkte es sind, ob es sich lohnt</td><td>2 Minuten ÷ 4 Minuten: d = 0.50</td></tr>
+      <tr><td class="k">Relevanzschwelle</td><td>Ab welcher Größe zählt ein Effekt für die Entscheidung?</td><td>Sie kommt aus der Sache, nicht aus den Daten und nicht aus der Statistik.</td><td>vorab festgelegt: 2 Minuten</td></tr>
+    </table>
+  </section>
+  <div class="reihe">
+    <div class="sp">
+      <section class="block">
+        <h2>Stimmt das so? <span class="nw">p-Wert</span> und Intervall</h2>
+        <ul class="fd">
+          <li><span class="nein">„p = 0.01, also ist der Unterschied mit 99&nbsp;% Wahrscheinlichkeit echt.“</span>
+            <span class="ja">Der <span class="nw">p-Wert</span> rechnet unter der Annahme „kein Unterschied“. Wie wahrscheinlich der Unterschied ist, kann er deshalb nicht sagen.</span></li>
+          <li><span class="nein">„Studie A hat p = 0.049, Studie B p = 0.051. A hat einen Effekt gefunden, B nicht.“</span>
+            <span class="ja">Die <span class="nw">p-Werte</span> sind fast gleich. Ob die Studien Ähnliches fanden, zeigen die Effekte. Ein p über 0.05 heißt nicht „kein Effekt“.</span></li>
+          <li><span class="nein">„Der kleinere <span class="nw">p-Wert</span> zeigt den größeren Effekt.“</span>
+            <span class="ja">40 Fahrten, 1 Minute, p = 0.30 gegen 40.000 Fahrten, 6 Sekunden, p &lt; 0.001: Der größere Effekt ist die 1 Minute.</span></li>
+          <li><span class="nein">„Der wahre Wert liegt mit 95&nbsp;% Wahrscheinlichkeit in meinem Konfidenzintervall.“</span>
+            <span class="ja">Die 95&nbsp;% beschreiben das Verfahren über viele Studien, nicht dieses eine Intervall.</span></li>
+        </ul>
+      </section>
+    </div>
+    <div class="sp">
+      <section class="block">
+        <h2>Stimmt das so? Größe und Bedeutung</h2>
+        <ul class="fd">
+          <li><span class="nein">„p &lt; 0.001 bei 200.000 Fahrten, also lohnt sich das System.“</span>
+            <span class="ja">Den winzigen <span class="nw">p-Wert</span> liefert die Datenmenge. Ob es sich lohnt, zeigt der Effekt in echten Einheiten, verglichen mit einer begründeten Schwelle.</span></li>
+          <li><span class="nein">„d = 0.50 heißt: 50 Prozent besser.“</span>
+            <span class="ja">Die Gruppen liegen um halb so viel auseinander, wie einzelne Werte üblicherweise schwanken.</span></li>
+          <li><span class="nein">„d = 0.20 gilt als klein, also ist der Effekt unwichtig.“</span>
+            <span class="ja">Das Etikett ist eine Faustregel ohne inhaltliche Begründung. Ob 0.20 wichtig ist, zeigt erst der Vergleich mit anderen Effekten und dem Nutzen.</span></li>
+          <li><span class="nein">„Alle 15 veröffentlichten Studien sind signifikant, also wirkt es stark.“</span>
+            <span class="ja">Das macht eher skeptisch. Vermutlich liegen weitere Studien in Schubladen, und der wahre Effekt ist kleiner als der Durchschnitt der 15.</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Formeln und Zeichen</h2>
+    <table class="t">
+      <tr><th>Zeichen</th><th>Bedeutung</th></tr>
+      <tr><td class="k"><span class="m">p</span></td><td>p-Wert</td></tr>
+      <tr><td class="k">0.05</td><td>übliche Signifikanzschwelle</td></tr>
+      <tr><td class="k"><span class="m">n</span></td><td>Stichprobengröße: Anzahl der untersuchten Fälle</td></tr>
+      <tr><td class="k"><span class="m">M<sub>1</sub></span>, <span class="m">M<sub>2</sub></span></td><td>Mittelwerte zweier Gruppen</td></tr>
+      <tr><td class="k"><span class="m">SD</span></td><td>Standardabweichung: Streuung der einzelnen Werte</td></tr>
+      <tr><td class="k"><span class="m">SE</span></td><td>Standardfehler, <span class="m">SD</span> ÷ √<span class="m">n</span>: Genauigkeit des Mittelwerts</td></tr>
+      <tr><td class="k">95-%-KI</td><td>Konfidenzintervall um den gemessenen Effekt</td></tr>
+      <tr><td class="k"><span class="m">d</span></td><td>Cohens d, (<span class="m">M<sub>1</sub></span> − <span class="m">M<sub>2</sub></span>) ÷ <span class="m">SD</span></td></tr>
+    </table>
+    <p><span class="lab">Schreibweise</span> Zahlen im Text mit Dezimalkomma (2,1 Minuten). Statistische Kennwerte nach der Konvention des Fachs mit Punkt (p&nbsp;=&nbsp;0.047, d&nbsp;=&nbsp;0.50).</p>
+  </section>
+  <section class="block">
+    <h2>SmartRail in Zahlen</h2>
+    <table class="t">
+      <tr><th>Kapitel</th><th>Zahlen</th></tr>
+      <tr><td class="k">1</td><td>zwei Strecken, je 30 Fahrten je Gruppe, Zeitgewinn 2,1 Minuten, p = 0.047 und 0.052</td></tr>
+      <tr><td class="k">2</td><td>Gedankenexperiment: 12 Sekunden, Streuung 3 Minuten, 20 bis 5.000 Fahrten je Gruppe</td></tr>
+      <tr><td class="k">3, 4</td><td>12,5 gegen 10,5 Minuten Verspätung, Streuung 4 Minuten, d = 0.50</td></tr>
+      <tr><td class="k">5</td><td>Gedankenexperiment: 4 Sekunden, 180 Millionen Euro, 200.000 Fahrten</td></tr>
+      <tr><td class="k">6</td><td>40 Studien, wahrer Effekt 2 Minuten, 23 signifikant, ihr Durchschnitt 2,53 Minuten</td></tr>
+    </table>
+    <p>SmartRail ist ein fiktives Pilot-System der Deutschen Bahn. Alle Zahlen sind erfunden.</p>
+    <p><span class="lab">Weiter</span> Workshop 02: von der Stichprobe verlässlich auf alle schließen. Workshop 03: direkt ausrechnen, wie wahrscheinlich ein relevanter Effekt ist.</p>
+  </section>
+</div>
+</div>
+<footer class="fuss"><span>Beyond p-values · HMU Erfurt · gefördert durch die VolkswagenStiftung · Texte und Abbildungen CC BY 4.0 · Stand Dezember 2026</span><span class="adr">hannesdiemerling.github.io/Beyond_Significance</span></footer>
+</section>
+</main>
+</body>
+</html>
