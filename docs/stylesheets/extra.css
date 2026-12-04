@@ -90,6 +90,17 @@
   font-feature-settings: "kern", "ss01", "cv11";
 }
 
+/* Breite auf großen Bildschirmen: Material vergrößert die Grundschrift ab
+   1600 px Fensterbreite auf 137,5 % und ab 2000 px auf 150 %. Weil die
+   Inhaltsspalte (.md-grid, 61rem) in rem gemessen wird, wuchs damit die ganze
+   Seite mit: Spalte 1220 px am Laptop, 1342 px bei 1920, 1464 px bei 2560,
+   Hero bis 1000 px hoch. Hier bleibt es bei 125 % (20 px) wie am Laptop. So
+   steht auf jedem breiten Bildschirm dieselbe ruhige Spalte von 1220 px in
+   der Mitte, nahe an der festen Breite der Workshops (242/688/242 px). */
+@media screen and (min-width: 100em) {
+  html { font-size: 125%; }
+}
+
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h3 {
@@ -307,9 +318,9 @@
   50%      { box-shadow: 0 0 0 8px rgba(79,168,160,0.05); }
 }
 
-/* Obergrenze in px statt rem: Material vergroessert ab 1600 px Fensterbreite
-   die Grundschrift, die Textspalte des Hero bleibt aber bei max. 1200 px. Mit
-   3.8rem brach dort „Besser forschen.“ auf zwei Zeilen. */
+/* Obergrenze in px statt rem: Die Textspalte des Hero bleibt bei max.
+   1200 px. Mit 3.8rem brach „Besser forschen.“ auf zwei Zeilen, als Material
+   die Grundschrift auf großen Bildschirmen noch vergrößerte (siehe oben). */
 .bp-hero h1 {
   font-size: clamp(2.4rem, 5vw, 76px);
   line-height: 1.05;
@@ -666,8 +677,8 @@
 .bp-carousel__track {
   display: grid;
   grid-auto-flow: column;
-  /* rem statt px: Material vergrößert die Schrift ab 1600 px Fensterbreite,
-     die Karten wachsen mit, sonst brechen dort Wörter mitten im Wort. */
+  /* rem statt px: Die Karten wachsen mit der Grundschrift, sonst brechen
+     Wörter mitten im Wort, falls sie sich ändert. */
   grid-auto-columns: minmax(14rem, 16rem);
   scroll-padding-inline: 0.8rem;
   gap: 1rem;
