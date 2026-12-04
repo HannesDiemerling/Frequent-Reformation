@@ -35,7 +35,7 @@ nachliest.
 :::
 
 ::: notes
-**Typ** Wegweiser · **Soll** 00:30 · **Dauer** 0:45 · kürzbar: nein
+**Typ** Wegweiser · **Soll** direkt nach dem Titel · **Dauer** 0:45 · kürzbar: nein
 
 **Woher** Titel und Begrüßung sind vorbei. Bevor irgendein Inhalt kommt, nimmt
 diese Folie den Druck raus, mitschreiben zu müssen.
@@ -48,7 +48,7 @@ mitwandert. Die drei Symbole nicht erklären, sie erklären sich selbst.
 **Wohin** In den Einstieg des jeweiligen Decks: im Überblick das Quiz, in den
 Workshops die Standortfolie. Übergang im Überblick: „Und weil ihr nichts
 mitschreiben müsst, habt ihr die Hände frei für euer Handy. Das brauchen wir
-gleich."
+gleich.“
 
 **Wenn** Jemand scannt sofort und die Seite lädt nicht: das ist das WLAN, nicht
 die Seite. Kurz sagen, dass alles auch später zu Hause geht, und weitermachen.

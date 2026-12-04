@@ -1,5 +1,12 @@
 # Weiterarbeiten {.bp-trenner background-color="#2A3F66"}
 
+::: notes
+**Typ** Trenner · **Soll** 01:57 · **Dauer** 0:10 · kürzbar: nein
+
+**Hier** „Der Workshop endet hier, das Material nicht.“
+Weiterklicken, die Wege kommen auf der nächsten Folie.
+:::
+
 ## Wie du weiterkommst {data-qr="hub_fragen" data-qr-cap="Starte mit deiner Frage"}
 
 ::: {.bp-drei}
@@ -9,7 +16,7 @@
 
 ### Die Kapitel noch einmal
 
-Alle Kapitel bleiben offen zugänglich, jederzeit, ohne Anmeldung. Sie laufen
+Alle Kapitel und der Parcours bleiben offen zugänglich, ohne Anmeldung,
 vollständig im Browser.
 :::
 
@@ -18,8 +25,8 @@ vollständig im Browser.
 
 ### Die Methoden-Seiten
 
-Die Vertiefungen von heute stehen als Text im Hub: p-Werte, Effektgrößen,
-Stichproben, bayesianische Analyse.
+Die Vertiefungen von heute als Text: p-Werte, Effektgrößen, Stichproben,
+bayesianische Analyse. Dazu das Glossar.
 :::
 
 ::: {.bp-pillar .tone-coral}
@@ -34,9 +41,22 @@ konkreten Problem zurückkommst.
 :::
 
 ::: notes
-Hier den Bogen zum Anfang schließen: die Session war der Einstieg, das Material
-bleibt. Besonders die Fragen-Seite betonen, sie ist der Weg zurück ins Material,
-wenn Wochen später ein konkretes Problem auftaucht.
+**Typ** Säulen · **Soll** 01:57 · **Dauer** 0:50 · kürzbar: nein
+
+**Woher** Der Parcours hat den Workshop noch einmal am eigenen Gerät
+zusammengefasst. Jetzt, wie es nach heute weitergeht.
+
+**Hier** „Die Session war der Einstieg. Das Material bleibt, und die Fragen-Seite
+ist der Weg zurück, wenn in drei Wochen ein konkretes Problem auftaucht.“
+Die drei Wege je in einem Satz. Die Fragen-Seite betonen, der QR oben rechts
+führt direkt dorthin.
+
+**Wohin** Wie man das Material weitergibt. Übergang: „Und wenn ihr es weitergeben
+wollt: das dürft ihr.“
+
+**Wenn** Nachfrage nach den Folien: die Folien selbst bieten wir nicht an. Alles
+Gezeigte steht in den Kapiteln und auf den Methoden-Seiten, der QR jeder Folie
+führt dorthin. Zeitdruck: nur den Kernsatz sagen.
 :::
 
 ## Mitnehmen und weitergeben {data-qr="repo_issues" data-qr-cap="Fehler melden"}
@@ -44,15 +64,14 @@ wenn Wochen später ein konkretes Problem auftaucht.
 - Texte und Abbildungen stehen unter **CC BY 4.0**, der Code unter **MIT**, das
   Logo ausgenommen. Du darfst sie in eigener Lehre verwenden, umbauen und
   weitergeben, mit Quellenangabe.
-- Auch diese Folien. Sie liegen im Hub unter *Folien*.
-- Geführte Workshops sind **in Planung** und noch nicht buchbar. Verfügbar ist
-  alles im eigenen Tempo.
+- **Geführte Workshops** wie heute gibt es für weitere Gruppen auf Anfrage,
+  momentan kostenfrei. Eine E-Mail genügt.
 
 ::: {.bp-callout}
-**Fragen, Rückmeldungen, Kooperation:**
+**Anfragen, Fragen, Rückmeldungen:**
 [{{< meta contact.email >}}](mailto:{{< meta contact.email >}})
 
-**Fehler gefunden?** Bitte als Issue melden, das hilft am meisten.
+**Fehler gefunden?** Bitte als Issue melden, der QR oben rechts führt hin.
 :::
 
 ::: {.bp-quelle}
@@ -61,10 +80,21 @@ VolkswagenStiftung im Rahmen der Förderlinie Pioniervorhaben.
 :::
 
 ::: notes
-Wichtig und ehrlich bleiben: geführte Workshops sind noch nicht buchbar. Wenn
-jemand fragt, ob man das Format für sein Institut bekommen kann, ist die Antwort
-„noch nicht, aber schreib uns, wir sammeln Interesse“.
+**Typ** Wegweiser · **Soll** 01:58 · **Dauer** 1:00 · kürzbar: nein
 
-Der Hinweis auf Fehlermeldungen ist keine Floskel. Das Material ist neu, und
-Rückmeldungen aus echten Sessions sind die beste Qualitätssicherung.
+**Woher** Die Wege ins Material sind gezeigt. Jetzt, was man damit tun darf und
+wie man das Format für eine eigene Gruppe bekommt.
+
+**Hier** „Alles, was ihr heute gesehen habt, dürft ihr in eurer eigenen Lehre
+nutzen. Und wer diesen Workshop für eine eigene Gruppe will: eine E-Mail genügt.“
+Lizenz in einem Satz. Dann das Angebot: geführte Workshops auf Anfrage, momentan
+kostenfrei, die Adresse steht im Kasten. Zum Schluss die Bitte um Fehlermeldungen:
+das Material ist neu, Rückmeldungen aus echten Sessions sind die beste
+Qualitätssicherung.
+
+**Wohin** Die letzte Folie zeigt, wo die Vertiefungen von heute im Hub stehen.
+
+**Wenn** Nachfrage nach Kosten oder Format: momentan kostenfrei, online oder vor
+Ort, Tempo und Tiefe nach Absprache. Details per E-Mail. Der Förderhinweis unten ist
+eine Auflage, die Folie nicht überspringen.
 :::

@@ -1,30 +1,37 @@
-## Der Ablauf heute
+## [{{< fa clock >}}]{.bp-icon} Der Ablauf heute
 
 | Zeit | Was | Dauer |
 |---|---|---|
-| `00:00` | Ankommen und Einordnung | 8 min |
-| `00:08` | **Block A** Kapitel plus Vertiefung | 22 min |
-| `00:30` | **Übung 1** am interaktiven Kapitel, dann Auflösung | 20 min |
-| `00:50` | Pause | 10 min |
-| `01:00` | **Block B** Kapitel plus Vertiefung | 22 min |
-| `01:22` | **Übung 2**, dann Auflösung | 18 min |
-| `01:40` | **Block C** Kapitel, Praxis und Transfer auf eigene Studien | 15 min |
-| `01:55` | Abschluss und Wegweiser | 5 min |
+| `00:00` | Ankommen und Einordnung | 7 min |
+| `00:07` | **Block A** Kapitel plus Vertiefung | 20 min |
+| `00:27` | **Übung 1** am interaktiven Kapitel, Auflösung, Prüffrage | 18 min |
+| `00:45` | Pause | 10 min |
+| `00:55` | **Block B** Kapitel plus Vertiefung | 20 min |
+| `01:15` | **Übung 2**, Auflösung, Prüffrage | 15 min |
+| `01:30` | **Block C** Kapitel, Transfer auf eigene Studien | 15 min |
+| `01:45` | **Abschluss-Parcours** am eigenen Gerät | 12 min |
+| `01:57` | Weiterarbeiten | 3 min |
 
 ::: {.bp-callout}
-Die beiden Übungsblöcke laufen an deinem eigenen Gerät, im interaktiven Kapitel.
-Bring also etwas mit, auf dem ein Browser läuft. Installieren musst du nichts.
+Übungen und Parcours laufen an deinem eigenen Gerät, im Browser. Bring also etwas
+mit, auf dem ein Browser läuft. Installieren musst du nichts.
 :::
 
 ::: notes
-Diese Folie ist der Vertrag mit dem Raum. Zwei Dinge ansprechen:
+**Typ** Säulen · **Soll** 00:05 · **Dauer** 1:30 · kürzbar: nein
 
-Erstens, es gibt zwei echte Arbeitsphasen. Wer nur zuhören will, kann das, aber
-die Übungen sind der Teil, der hängen bleibt.
+**Woher** Ziele sind genannt. Jetzt der Vertrag mit dem Raum: wann gearbeitet,
+wann zugehört und wann Pause gemacht wird.
 
-Zweitens, die Pause ist eingeplant und wird eingehalten. Das nimmt Unruhe raus.
+**Hier** „Zwei Übungen und ein Parcours am eigenen Gerät. Das ist der Teil, der
+hängen bleibt.“
+Die drei Arbeitsphasen zeigen: Übung 1, Übung 2, Parcours. Nach jeder Übung
+kommt eine Prüffrage aus dem Kapitel, still für sich beantwortet. Die Pause ist
+fest eingeplant und wird eingehalten, das nimmt Unruhe raus.
 
-Wenn die Gruppe klein ist (unter zehn Personen), lohnt es, die Übungen zu Paaren
-zu machen: eine Person bedient, eine kommentiert. Das erzeugt mehr Gespräch als
-Einzelarbeit.
+**Wohin** Block A. Übergang: „Dann fangen wir an.“
+
+**Wenn** Gruppe unter zehn Personen: Übungen in Paaren, eine Person bedient, eine
+kommentiert. Das erzeugt mehr Gespräch als Einzelarbeit. Niemand hat ein Gerät
+dabei: Paare bilden oder die Übung auf dem Beamer gemeinsam steuern.
 :::

@@ -263,6 +263,10 @@ extra:
   # (Kopfzeile "Zeit: … min" jeder chapN.qmd). duration_self ist die Summe
   # der Kapitelzeiten und wird bei jeder Änderung dort nachgezogen.
   # Schwierigkeitsgrade gibt es bewusst nicht mehr.
+  # abschluss: die Abschlussseite jedes Workshops (Abschluss-Parcours, kein
+  # nummeriertes Kapitel, zählt nicht in duration_self). Bisher nur von den
+  # Folien genutzt: folien/gen-assets.py baut daraus Adresse und QR-Code
+  # (parcours-<key>). Eine Station direkt: Adresse plus #halt=<Stations-id>.
   workshops:
 
     thinking:
@@ -290,6 +294,7 @@ extra:
         - { num: 5, title: "Der Posterior",                time: "10 min", file: "chap5.html" }
         - { num: 6, title: "Vorhersagen",                  time: "10 min", file: "chap6.html" }
         - { num: 7, title: "Numerische Berechnung (MCMC)", time: "10 min", file: "chap7.html" }
+      abschluss: { title: "Abschluss-Parcours", time: "12–15 min", file: "abschluss.html" }
 
     power:
       key: power
@@ -315,6 +320,7 @@ extra:
         - { num: 4, title: "Standardisierte Effektgrößen",            time: "20 min", file: "chap4.html" }
         - { num: 5, title: "Praktische Bedeutsamkeit",                time: "15 min", file: "chap5.html" }
         - { num: 6, title: "Publikationsbias",                        time: "15 min", file: "chap6.html" }
+      abschluss: { title: "Abschluss-Parcours", time: "12–15 min", file: "abschluss.html" }
 
     reliability:
       key: reliability
@@ -339,6 +345,7 @@ extra:
         - { num: 3, title: "p-Hacking und falsch-positive Ergebnisse",   time: "15 min", file: "chap3.html" }
         - { num: 4, title: "Schätzgenauigkeit und tolerierbarer Fehler", time: "15 min", file: "chap4.html" }
         - { num: 5, title: "Unsicherheit quantifizieren",                time: "15 min", file: "chap5.html" }
+      abschluss: { title: "Abschluss-Parcours", time: "12–15 min", file: "abschluss.html" }
 
   # Themenfeld "Fragen": typische Nutzerfragen, jeweils mit
   # Verweisen auf konkrete Kapitel + Methoden-Seiten.

@@ -85,6 +85,36 @@ Quiz, Selbstprüfung, Demo, Morgen anders, Förderhinweis.
 | 10:30 | Angebot | 2:30 |
 | 13:00 | Morgen anders, Danke | 2:00 |
 
+### Zeitgerüst Workshop-Decks (je 120 Minuten)
+
+Stand 2026-12-04. Gilt für `power/` und `reliability/` über `_shared/_ablauf.qmd`.
+`thinking/` hat sieben Kapitel und eine eigene Ablauf-Folie mit anderen Blocklängen
+(Block A 18, Übung 1 17, Block B 25, Übung 2 15, Block C 13), Parcours und
+Weiterarbeiten wie unten. Das genaue Gerüst steht im YAML-Kopf jedes Decks.
+
+| Soll | Block | Dauer |
+|---|---|---|
+| 00:00 | Ankommen: Titel, Mitlesen, Wo wir stehen, Ziele, Ablauf | 7 |
+| 00:07 | Block A: Kapitel plus Vertiefung | 20 |
+| 00:27 | Übung 1 am eigenen Gerät, Auflösung, Prüffrage | 18 |
+| 00:45 | Pause | 10 |
+| 00:55 | Block B: Kapitel plus Vertiefung | 20 |
+| 01:15 | Übung 2, Auflösung, Prüffrage | 15 |
+| 01:30 | Block C: Kapitel, Transfer | 15 |
+| 01:45 | Abschluss-Parcours am eigenen Gerät | 12 |
+| 01:57 | Weiterarbeiten (`_shared/_abschluss.qmd`) und Schlussfolie | 3 |
+
+- **Übung:** Übungsfolie mit Aufgabe und großem QR, danach die eingebettete Demo
+  (`_demo/`), danach die **Prüffrage**: eine Auswahlfrage aus „Prüfe dich“ des
+  Kapitels, still für sich beantwortet, Auflösung als Fragment. Die Auflösung der
+  Übung steht in den Notizen der Prüffrage.
+- **Abschluss-Parcours:** Trenner plus Wegweiser mit großem QR auf die
+  Abschlussseite des Workshops (`parcours-<key>`, Adresse `{{< meta parcours.<key>.url >}}`,
+  beides aus `extra.workshops.<key>.abschluss` in `mkdocs.yml`). Eine einzelne
+  Station: Adresse plus `#halt=<Stations-id>`, die ids stehen in den Notizen.
+- Die Soll-Zeiten der Workshop-Decks sind Stunden:Minuten, die des Überblicks
+  Minuten:Sekunden.
+
 ## 3. Folientypen
 
 Jede Folie ist genau ein Typ. Der Typ steht in der ersten Zeile der Notizen.
@@ -416,7 +446,7 @@ Inhalt blieb, Form wurde auf Abschnitt 4 gebracht, Notizen kamen ins Raster.
 | Gesehen | Abbildung | Die Auflösung | Umbau: Abbildung F5 als Plan B und PDF-Form |
 | Projekt Trenner | Trenner | Wechsel zum Träger | Bleibt |
 | Warum jetzt | Säulen | Drei Faktoren | Bleibt, kürzbar. Symbole |
-| Was wir tun | Säulen | Vier Stufen | Bleibt. Symbole, Text halbieren |
+| Worauf das Vorhaben zielt | Säulen | Vier Stufen | Bleibt. Symbole, Text halbieren. 2026-12-04: umbenannt (vorher „Was wir tun“), Stufe 02 bis 04 als Ziele, ohne Train-the-Trainer |
 | Wer dahintersteht | Säulen | Legitimation, Förderhinweis | Bleibt. Pflicht |
 | Angebot Trenner | Trenner | Wechsel zum Angebot | Bleibt |
 | Drei Wege ins Material | Säulen | Die Landkarte der Website | Bleibt. Symbole |

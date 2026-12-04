@@ -98,6 +98,22 @@ def build_data(extra: dict) -> dict:
                 "qr": f"assets/qr/ch-{key}{ch['num']}.svg",
             }
     data["ch"] = chapters
+
+    # Abschluss-Parcours je Workshop: parcours.power.url, .time, .title.
+    # Eine einzelne Station erreicht man mit der Adresse plus #halt=<id>.
+    parcours: dict[str, dict] = {}
+    for key, ws in (extra.get("workshops") or {}).items():
+        ab = ws.get("abschluss") or {}
+        base = (ws.get("base") or "").rstrip("/")
+        if ab.get("file") and base:
+            parcours[key] = {
+                "title": ab.get("title", ""),
+                "time": ab.get("time", ""),
+                "url": f"{base}/{ab['file']}",
+                "workshop": ws.get("title", ""),
+                "qr": f"assets/qr/parcours-{key}.svg",
+            }
+    data["parcours"] = parcours
     return data
 
 
@@ -133,6 +149,10 @@ def collect_targets(extra: dict, data: dict) -> dict[str, str]:
     # Einzelkapitel
     for name, ch in data["ch"].items():
         targets[f"ch-{name}"] = ch["url"]
+
+    # Abschluss-Parcours je Workshop
+    for key, p in data["parcours"].items():
+        targets[f"parcours-{key}"] = p["url"]
 
     # Anker der Fragen-Seite, direkt aus extra.questions abgeleitet
     fragen = (extra.get("links") or {}).get("hub_fragen")
@@ -205,16 +225,24 @@ ohne Konto und ohne Installation.
 :::
 
 ::: notes
-**Typ** Demo · kein eigenes Soll · kürzbar: nein
+**Typ** Demo · **Soll** wie die Übung davor · **Dauer** innerhalb der Übung · kürzbar: nein
 
-**Hier** Live-Demo, Kapitel {num}: {title}. Die Folie ist bedienbar: ein Klick
-landet in der Anwendung, nicht im Vortrag. Zum Weiterblättern den Pfeil rechts
-neben dem Kapitel klicken. Die Pfeiltasten wirken erst wieder nach einem Klick
-neben das Kapitel.
+**Woher** Die Übungsfolie davor hat die Aufgabe gestellt und der App Zeit zum
+Laden gegeben. Der Raum arbeitet am eigenen Gerät, hier läuft dasselbe Kapitel
+für alle sichtbar.
 
-**Wenn** Lädt das Fenster nicht: das Kapitel liegt im zweiten Tab, dorthin
-wechseln. Der QR oben rechts führt zur selben Seite, der Raum kann sofort
-mitmachen. Lädt auch das nicht: weiterblättern und die Aufgabe mündlich auflösen.
+**Hier** „Schauen wir gemeinsam rein: Kapitel {num}, {title}.“
+Die Folie ist bedienbar: ein Klick landet in der Anwendung, nicht im Vortrag.
+Nur die Regler aus der Aufgabe bewegen und die Zahlen laut mitlesen. Zum
+Weiterblättern den Pfeil rechts neben dem Kapitel klicken, die Pfeiltasten wirken
+erst wieder nach einem Klick neben das Kapitel.
+
+**Wohin** Zurück in die Folien: Auflösung im Plenum und die Prüffrage. Übergang:
+„Halten wir fest, was ihr gefunden habt.“
+
+**Wenn** Plan B: lädt das Fenster nicht, liegt das Kapitel im zweiten Tab,
+dorthin wechseln. Der QR oben rechts führt zur selben Seite. Plan C: lädt auch das
+nicht, weiterblättern und die Aufgabe mündlich auflösen.
 :::
 """
 
@@ -246,13 +274,18 @@ Live auf der Website · scrollbar und klickbar
 :::
 
 ::: notes
-**Typ** Demo · kein eigenes Soll · kürzbar: ja
+**Typ** Demo · **Soll** wie die Folie davor · **Dauer** 0:30 · kürzbar: ja
 
-**Hier** Die echte Seite, eingebettet und bedienbar. Wirklich scrollen und
-klicken, nicht nur zeigen. Der Raum soll sehen, dass das kein Screenshot ist.
+**Woher** Die Folie davor hat die Seite angekündigt und ihr Zeit zum Laden
+gegeben.
 
-**Wenn** Lädt die Einbettung nicht: der QR oben rechts führt zur selben Adresse,
-dann im Browser danebenlegen. Zeitdruck: Folie überspringen.
+**Hier** „Das ist die echte Seite, kein Bild davon.“
+Wirklich scrollen und klicken, nicht nur zeigen.
+
+**Wohin** Zurück in die Folien, mit dem Übergangssatz der Folie davor.
+
+**Wenn** Plan B: lädt die Einbettung nicht, führt der QR oben rechts zur selben
+Adresse, dann im Browser danebenlegen. Zeitdruck: Folie überspringen.
 :::
 """
 

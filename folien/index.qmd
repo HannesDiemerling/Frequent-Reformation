@@ -10,8 +10,8 @@ format:
     anchor-sections: false
 ---
 
-Diese Foliensätze sind für geführte Sessions gedacht: als Vortragsmaterial für
-Lehrende und Vortragende. Sie ersetzen die Workshops nicht, sie rahmen sie ein.
+Diese Foliensätze sind das Vortragsmaterial des Projektteams für Vorstellungen
+und geführte Sessions. Sie ersetzen die Workshops nicht, sie rahmen sie ein.
 Die interaktiven Kapitel bleiben der Kern, die Folien führen hin, ordnen ein und
 vertiefen.
 
@@ -37,8 +37,9 @@ Dieselben Inhalte, verdichtet auf das Wesentliche.
 ## Die Workshop-Vorträge
 
 Je ca. 2 Stunden, ausgelegt auf eine geführte Session zum jeweiligen Workshop.
-Sie greifen die interaktiven Kapitel direkt auf und ergänzen sie um Systematik,
-Literatur und die Übersetzung in die eigene Arbeit.
+Sie greifen die interaktiven Kapitel direkt auf, mit zwei Übungen samt
+Prüffrage und dem Abschluss-Parcours am eigenen Gerät, und ergänzen sie um
+Systematik, Literatur und die Übersetzung in die eigene Arbeit.
 
 ::: {.bp-liste}
 
