@@ -215,12 +215,6 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
   </div>
 </div>
 
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Geplant</span>
-  <h3>Weitere Bayes-Demos</h3>
-  <p>Geplant sind kleine Visualisierungen im Browser: wie aus Prior und Likelihood der Posterior entsteht, wie sich Überzeugungen schrittweise aktualisieren und wie man einen Bayes-Faktor liest.</p>
-</div>
-
 ## Schlüsselliteratur
 
 - **McElreath, R. (2020).** *Statistical Rethinking* (2nd ed.). CRC Press.

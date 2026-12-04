@@ -21,7 +21,7 @@ The three interactive workshops live in their own repositories and run in the br
 
 | Path | Contents |
 |---|---|
-| `docs/` | Website pages (MkDocs with the Material theme): workshops, methods, resources, FAQ, blog |
+| `docs/` | Website pages (MkDocs with the Material theme): workshops, methods, resources, FAQ |
 | `folien/` | Slide decks for presenters (Quarto), see `folien/KONZEPT.md` |
 | `folien/_quellen/` | Source documents for the slides (survey and reading list), not published |
 | `mkdocs.yml` | Site configuration, navigation and all shared data (workshops, links, contact) |

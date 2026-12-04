@@ -106,9 +106,3 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
 | **PROBPROG**                                 | Probabilistic Programming                                |
 | **SIPS · Society for the Improvement of Psychological Science** | Open Science und Methodenreform       |
 | **TeaP**                                     | Tagung der experimentellen Psychologie im deutschsprachigen Raum |
-
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Geplant</span>
-  <h3>Eigene Aufzeichnungen</h3>
-  <p>Geplant ist eine Video-Reihe mit Aufzeichnungen aus den Workshops.</p>
-</div>

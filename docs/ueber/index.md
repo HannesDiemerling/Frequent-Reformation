@@ -24,63 +24,15 @@ Bessere Alternativen existieren seit Jahrzehnten. Sie sind technisch ausgereift,
 gut beschrieben und in moderner Software niederschwellig verfügbar. **Was fehlt, ist die
 flächendeckende Anwendung.**
 
-## Was wir tun und vorhaben
+## Was wir tun
 
-<div class="bp-bento">
-
-  <a class="bp-bento__cell x3 tone-teal" href="../workshops/">
-    <span class="icon">▶</span>
-    <h3>Aufklärung & Training</h3>
-    <p>Workshops im eigenen Tempo für Forschende, Lehrende und Anwendende. Geplant sind geführte Workshops, ein Train-the-Trainer-Programm und eine Summer School.</p>
-  </a>
-
-  <a class="bp-bento__cell x3 tone-coral" href="../ressourcen/journals/">
-    <span class="icon">📰</span>
-    <h3>Strukturelle Reform</h3>
-    <p>Geplant sind Kooperationen mit Verlagen und Redaktionen für Richtlinien jenseits des p-Werts.</p>
-  </a>
-
-  <a class="bp-bento__cell x3" href="../ressourcen/">
-    <span class="icon">📚</span>
-    <h3>Öffentlichkeitsarbeit</h3>
-    <p>Geplant sind Fact-Sheets und Aufklärungsmaterialien für Praxis und Gesellschaft.</p>
-  </a>
-
-  <a class="bp-bento__cell x3" href="partner/">
-    <span class="icon">🌐</span>
-    <h3>Netzwerke</h3>
-    <p>Geplant sind Kooperationen mit Hochschulen, Kliniken, Krankenkassen, Verlagen und Fachgesellschaften.</p>
-  </a>
-
-</div>
-
-## Wirkungslogik
-
-Die vier Stufen beschreiben den Plan des Vorhabens. Umgesetzt ist bisher ein Teil der ersten
-Stufe: die Workshops im eigenen Tempo und die offenen Materialien dieser Website.
-
-<div class="bp-timeline">
-  <div class="bp-timeline__item">
-    <div class="bp-timeline__date">Stufe 01</div>
-    <h3 class="bp-timeline__title">Aufklärung & Training</h3>
-    <p>Die Workshops im eigenen Tempo und die offenen Materialien vermitteln konkretes Methodenwissen, kostenfrei. Geplant sind geführte Workshops und ein Train-the-Trainer-Programm.</p>
-  </div>
-  <div class="bp-timeline__item">
-    <div class="bp-timeline__date">Stufe 02</div>
-    <h3 class="bp-timeline__title">Strukturelle Reform</h3>
-    <p>Geplant ist, mit Verlagen, Journals und Fachgesellschaften Richtlinien für Studienberichte ohne p-Werte zu entwickeln, mit transparenter Effekt- und Bayes-Berichterstattung.</p>
-  </div>
-  <div class="bp-timeline__item">
-    <div class="bp-timeline__date">Stufe 03</div>
-    <h3 class="bp-timeline__title">Öffentlichkeitsarbeit</h3>
-    <p>Geplant sind Fact-Sheets nach dem Vorbild der Faktenboxen des Harding-Zentrums, verständlich für Behandelte, Therapierende und Gesundheitsverantwortliche.</p>
-  </div>
-  <div class="bp-timeline__item">
-    <div class="bp-timeline__date">Stufe 04</div>
-    <h3 class="bp-timeline__title">Netzwerk & Verstetigung</h3>
-    <p>Geplant ist ein Kooperationsnetz, das das Vorhaben zusammen mit dieser Website über das Förderende hinaus trägt und auf weitere Disziplinen sowie den englischsprachigen Raum ausweitet.</p>
-  </div>
-</div>
+- **[Workshops](../workshops/index.md):** drei Workshops im eigenen Tempo, vollständig im
+  Browser und ohne Anmeldung. Für Gruppen führen wir sie auf Anfrage auch gemeinsam durch.
+- **[Methoden](../methoden/index.md):** Seiten zu den Problemen des p-Werts, zu Effektgrößen,
+  Stichproben und bayesianischer Datenanalyse.
+- **[Ressourcen](../ressourcen/index.md):** eine kuratierte Auswahl an Software, Literatur,
+  Journals, Videos und Datensätzen.
+- **[Glossar](../glossar.md):** alle Fachbegriffe der Website und der Workshops, kurz erklärt.
 
 ## Warum jetzt?
 
@@ -94,7 +46,7 @@ Drei Faktoren machen den Moment richtig:
 
 Das Vorhaben wird von der **VolkswagenStiftung** im Rahmen der Förderlinie „Pioniervorhaben“
 gefördert. Träger ist die HMU Health and Medical University Erfurt. Details unter
-[Partner & Förderer](partner.md).
+[Träger & Förderer](partner.md).
 
 ## Impressum & Kontakt
 

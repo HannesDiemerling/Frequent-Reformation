@@ -118,33 +118,3 @@ die Methodenreform einen relevanten Beitrag leisten.
 | **Wasserstein, Schirm & Lazar (2019)**                                | „Moving to a world beyond p < 0.05“: konkrete Empfehlungen     |
 | **Benjamin et al. (2018), Nature Human Behaviour**                    | Vorschlag, die Schwelle auf .005 zu senken (kontrovers)         |
 | **McShane et al. (2019), „Abandon Statistical Significance“**         | Vorschlag, die Signifikanzschwelle aufzugeben                   |
-
-<div class="bp-section-head">
-  <div>
-    <span class="bp-section-head__eyebrow">Eigenes Vorhaben</span>
-    <h2>Kooperationen mit deutschsprachigen Verlagen</h2>
-  </div>
-</div>
-
-Geplant ist, die großen deutschsprachigen Verlage zur Zusammenarbeit einzuladen, um
-**Richtlinien für das Publizieren ohne p-Wert** zu entwickeln. Angefragt ist bisher noch
-niemand. Vorgesehen sind zunächst:
-
-<div class="bp-partners">
-  <div class="bp-partner">Hogrefe<small>geplant</small></div>
-  <div class="bp-partner">Springer Nature<small>geplant</small></div>
-  <div class="bp-partner">Beltz<small>geplant</small></div>
-</div>
-
-Geplante Outputs:
-
-- **Worked Examples** für prototypische Studientypen (Mittelwertvergleich, Korrelation, RCT)
-- **Leitfaden** für bayesianische Methodenberichte
-- **Checkliste für Begutachtende** zur Beurteilung bayesianischer Manuskripte
-- **Fortbildungen** für Redaktionen
-
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Geplant</span>
-  <h3>Fortschritt der Verlagskooperationen</h3>
-  <p>Geplant ist, hier den Stand der Kooperationen zu dokumentieren, von Pilotartikeln bis zu angepassten Richtlinien.</p>
-</div>

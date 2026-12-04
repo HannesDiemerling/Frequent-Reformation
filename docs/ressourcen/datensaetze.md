@@ -4,8 +4,8 @@ title: Datensätze für Lehre & Übung
 
 # Datensätze für Lehre & Übung
 
-Gut dokumentierte Datensätze für eigene Analysen, Lehre und Workshops. Vier externe Quellen
-empfehlen wir schon jetzt. Eigene Übungsdatensätze sind geplant.
+Gut dokumentierte Datensätze für eigene Analysen, Lehre und Workshops. Diese vier externen
+Quellen empfehlen wir.
 
 ## Empfohlene externe Quellen
 
@@ -57,31 +57,6 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
   </div>
 </div>
 
-## Geplant · eigene Übungsdatensätze
-
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Geplant</span>
-  <h3>Übungsdatensätze zu den Workshops</h3>
-  <p>Geplant sind Datensätze, die zu unseren Workshops passen, mit Begleitmaterial und Musterlösungen für JASP, jamovi und R/brms.</p>
-</div>
-
-| Geplantes Set                             | Fach                 | Anwendung                             |
-|-------------------------------------------|----------------------|---------------------------------------|
-| Stimmung & Schlafqualität                 | Klinische Psychologie | Bayes-t-Test, Effektgrößen           |
-| Lerneffekt einer Online-Intervention      | Pädagogische Psychologie | Bayes-ANOVA, hierarchisches Modell |
-| Reaktionszeiten Stroop                    | Kognitive Psychologie | Bayes-Regression, Mixed Models       |
-| Patient-Reported Outcomes nach RCT        | Medizin              | Bayes-Meta-Analyse mit `brms`         |
-| Schuldaten auf mehreren Ebenen (Lernende in Klassen) | Bildungs&shy;forschung | Hierarchische Modelle, Pooling |
-
-Die eigenen Datensätze sollen mit **Codebook**, **Datenschutzhinweis** und einem
-durchgerechneten Beispiel erscheinen, unter der Lizenz **CC BY 4.0**.
-
-## Lizenz und Nutzung
-
-Sobald eigene Datensätze erschienen sind, darfst du sie für Lehre, Forschung und Schulung
-nutzen. Zitiere das Projekt dann so:
-
-> Diemerling, H. (Jahr). *Beyond p-values: Übungsdatensatz „[Titel]“*.
-> Verfügbar unter: {{ links.hub_datensaetze }} Lizenz: CC BY 4.0.
+Du kennst eine gute Quelle, die hier fehlt?
 
 [Datensatz vorschlagen](../kontakt.md){ .bp-btn .bp-btn--primary }

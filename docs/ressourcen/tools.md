@@ -244,9 +244,3 @@ empfohlene Software ist **kostenfrei und quelloffen**.
 | Eigenes komplexes Modell                               | **Stan**, **PyMC**        |
 | Python-Stack / GPU                                     | **PyMC** oder **NumPyro** |
 | Reproduzierbares Reporting                             | **Quarto**                |
-
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Geplant</span>
-  <h3>Vergleichende Tutorials</h3>
-  <p>Geplant ist je Tool eine kurze Einführung mit demselben Beispieldatensatz, damit du die Arbeitsweisen direkt vergleichen kannst.</p>
-</div>

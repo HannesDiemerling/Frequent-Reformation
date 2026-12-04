@@ -175,9 +175,3 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
     {% endfor %}
   </div>
 </div>
-
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Geplant</span>
-  <h3>Effektgrößen-Rechner</h3>
-  <p>Geplant ist ein Rechner im Browser, mit dem du Effektgrößen aus üblichen Kennwerten (t, F, χ², r) umrechnen und darstellen kannst.</p>
-</div>

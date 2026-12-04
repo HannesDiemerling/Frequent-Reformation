@@ -147,9 +147,3 @@ nicht auf eine erschöpfende Bibliographie.
 
   </div>
 </div>
-
-<div class="bp-soon">
-  <span class="bp-pill bp-pill--soon">Geplant</span>
-  <h3>Lesepfade je Zielgruppe</h3>
-  <p>Geplant sind Lesepfade für Studierende, Lehrende, Redaktionen und die Praxis, jeweils mit Begründung und Reihenfolge.</p>
-</div>
