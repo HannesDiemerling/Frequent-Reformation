@@ -688,8 +688,12 @@
   display: grid;
   grid-auto-flow: column;
   /* rem statt px: Die Karten wachsen mit der Grundschrift, sonst brechen
-     Wörter mitten im Wort, falls sie sich ändert. */
-  grid-auto-columns: minmax(14rem, 16rem);
+     Wörter mitten im Wort, falls sie sich ändert.
+     Breite: In der vollen Spalte füllen genau vier Karten die Fläche. Vorher
+     waren sie 14rem breit, die fünfte Karte schaute dann nur 4 px herein und
+     sah aus wie ein senkrechter Strich. In schmalen Spalten bleibt es bei
+     14rem, dort ist der Anschnitt der nächsten Karte deutlich breiter. */
+  grid-auto-columns: max(14rem, calc((100% - 3rem) / 4));
   scroll-padding-inline: 0.8rem;
   gap: 1rem;
   overflow-x: auto;
