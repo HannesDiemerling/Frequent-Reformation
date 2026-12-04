@@ -50,85 +50,26 @@ title: Besser forschen
     <span class="bp-section-head__eyebrow">Überblick</span>
     <h2>Drei Wege ins Material</h2>
     <p class="bp-section-head__lead">
-      Strukturiert über Workshops, themenzentriert über Fragen, vertieft über die
-      Methoden-Seiten. Wähle den Einstieg, der zu dir passt.
+      Strukturiert über die Workshops, vertieft über die Methoden-Seiten oder direkt mit
+      deiner Frage. Wähle den Einstieg, der zu dir passt.
     </p>
   </div>
   <a class="bp-section-head__link" href="ueber/">Mehr über das Projekt →</a>
 </div>
 
-<div class="bp-bento">
-
-  <a class="bp-bento__cell x4 y2 tone-navy" href="workshops/">
-    <span class="icon">▶</span>
-    <div>
-      <h3>Workshops, strukturiert lernen</h3>
-      <p>
-        Drei Workshops mit insgesamt {{ workshops.thinking.chapters_count + workshops.power.chapters_count + workshops.reliability.chapters_count }} Kapiteln. Vollständig im Browser, jederzeit
-        im eigenen Tempo. Geführte Workshops sind in Planung.
-      </p>
-    </div>
-  </a>
-
-  <a class="bp-bento__cell x2 tone-coral" href="fragen/">
-    <span class="icon">?</span>
-    <h3>Fragen, themenzentriert</h3>
-    <p>Klick auf deine Frage und springe direkt ins passende Kapitel.</p>
-  </a>
-
-  <a class="bp-bento__cell x2" href="methoden/p-werte/">
-    <span class="icon">⚠</span>
-    <h3>Probleme des p-Werts</h3>
-    <p>Sieben verbreitete Fehlinterpretationen, kompakt erklärt.</p>
-  </a>
-
-  <a class="bp-bento__cell x3 tone-teal" href="ressourcen/tools/">
-    <span class="icon">⚙</span>
-    <h3>Tools & Software</h3>
-    <p>Bayes-Analysen mit JASP, jamovi, brms und PyMC: von Klick-GUI bis Code.</p>
-  </a>
-
-  <a class="bp-bento__cell x3 tone-sand" href="methoden/p-werte/">
-    <span class="icon">✦</span>
-    <div>
-      <span class="quote">„The earth is round (p &lt; .05).“</span>
-      <div class="quote-author">Jacob Cohen, 1994</div>
-    </div>
-  </a>
-
-  <a class="bp-bento__cell x2" href="methoden/effektgroessen/">
-    <span class="icon">d</span>
-    <h3>Effektgrößen</h3>
-    <p>Cohen's d, Hedges' g, η². Verstehen, einordnen, berichten.</p>
-  </a>
-
-  <a class="bp-bento__cell x2" href="methoden/stichproben/">
-    <span class="icon">N</span>
-    <h3>Stichproben & Präzision</h3>
-    <p>Wie viele Teilnehmende brauchst du wirklich? Simulation statt Daumenregel.</p>
-  </a>
-
-  <a class="bp-bento__cell x2" href="ressourcen/literatur/">
-    <span class="icon">📚</span>
-    <h3>Literatur</h3>
-    <p>Kuratierte Bücher, Reviews und Schlüssel-Papers.</p>
-  </a>
-
-</div>
-
-<div class="bp-section-head">
+<div class="bp-section-head bp-section-head--sub">
   <div>
-    <span class="bp-section-head__eyebrow">Workshops</span>
-    <h2>Drei Lernpfade im eigenen Tempo</h2>
+    <span class="bp-section-head__eyebrow">Weg 1 · Workshops</span>
+    <h3>Drei Lernpfade im eigenen Tempo</h3>
     <p class="bp-section-head__lead">
       Jeder Workshop läuft vollständig im Browser (Python via Shinylive, keine Installation).
-      Alles ist kostenfrei zugänglich. Geführte Workshops für Teams sind in Planung.
+      Für Gruppen führen wir die Workshops auf Anfrage auch gemeinsam durch.
     </p>
   </div>
   <a class="bp-section-head__link" href="workshops/">Alle Workshops →</a>
 </div>
 
-<div class="bp-carousel">
+<div class="bp-carousel bp-carousel--fill">
   <div class="bp-carousel__track">
 
     {% for key in ["power", "reliability", "thinking"] %}
@@ -145,25 +86,56 @@ title: Besser forschen
     </a>
     {% endfor %}
 
-    <a class="bp-card" href="ueber/team/">
-      <span class="bp-card__tag">Für Lehrende</span>
-      <h3 class="bp-card__title">Train-the-Trainer-Programm</h3>
-      <p class="bp-card__desc">
-        Geplant ist ein Programm für Lehrende, die die Methodenwende an ihre Hochschule
-        oder Klinik tragen wollen, mit Curriculum und Materialien.
-      </p>
-      <div class="bp-card__meta">
-        <span>👥 Lehrende</span><span class="bp-pill bp-pill--soon">Geplant</span>
-      </div>
-    </a>
-
   </div>
 </div>
 
-<div class="bp-section-head">
+<div class="bp-section-head bp-section-head--sub">
   <div>
-    <span class="bp-section-head__eyebrow">Fragen</span>
-    <h2>Starte mit deiner Frage</h2>
+    <span class="bp-section-head__eyebrow">Weg 2 · Methoden</span>
+    <h3>Die drei methodischen Fragen</h3>
+    <p class="bp-section-head__lead">
+      Drei Fragen, die jede empirische Studie beantworten sollte, und die Werkzeuge,
+      mit denen sie sich tatsächlich beantworten lassen.
+    </p>
+  </div>
+  <a class="bp-section-head__link" href="methoden/">Alle Methoden →</a>
+</div>
+
+<div class="bp-pillars">
+
+  <a class="bp-pillar" href="methoden/effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="bp-pillar__num">FRAGE 01</div>
+    <h3>Gibt es einen Effekt, und wie groß?</h3>
+    <p>
+      Antwort: <strong>Effekte &amp; Effektgrößen.</strong> Cohen's d, Hedges' g oder schlicht
+      Mittelwerts&shy;differenzen liefern die Größe direkt. Der p-Wert kann das prinzipbedingt nicht.
+    </p>
+  </a>
+
+  <a class="bp-pillar" href="methoden/stichproben/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="bp-pillar__num">FRAGE 02</div>
+    <h3>Wie verlässlich ist die Schätzung?</h3>
+    <p>
+      Antwort: <strong>Stichproben &amp; Präzision.</strong> Repräsentativität,
+      Drop-outs und Präzisions-Simulationen sagen mehr aus als jede pauschale Power-Tabelle.
+    </p>
+  </a>
+
+  <a class="bp-pillar" href="methoden/bayesian/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="bp-pillar__num">FRAGE 03</div>
+    <h3>Was sagen die Daten über die Hypothese?</h3>
+    <p>
+      Antwort: <strong>Bayesianische Datenanalyse.</strong> Wahrscheinlich&shy;keiten für Hypothesen,
+      Bayes-Faktoren und schrittweises Lernen aus Daten, statt eines Urteils „signifikant oder nicht“.
+    </p>
+  </a>
+
+</div>
+
+<div class="bp-section-head bp-section-head--sub">
+  <div>
+    <span class="bp-section-head__eyebrow">Weg 3 · Fragen</span>
+    <h3>Starte mit deiner Frage</h3>
     <p class="bp-section-head__lead">
       Statt Methoden-Kapitel zu durchsuchen, wähle eine konkrete Frage und springe direkt
       ins passende Workshop-Kapitel.
@@ -185,49 +157,6 @@ title: Besser forschen
     </a>
     {% endfor %}
   </div>
-</div>
-
-<div class="bp-section-head">
-  <div>
-    <span class="bp-section-head__eyebrow">Methoden</span>
-    <h2>Die drei methodischen Säulen</h2>
-    <p class="bp-section-head__lead">
-      Drei Fragen, die jede empirische Studie beantworten sollte, und die Werkzeuge,
-      mit denen sie sich tatsächlich beantworten lassen.
-    </p>
-  </div>
-  <a class="bp-section-head__link" href="methoden/">Alle Methoden →</a>
-</div>
-
-<div class="bp-pillars">
-
-  <a class="bp-pillar" href="methoden/effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">FRAGE 01</div>
-    <h3>Gibt es einen Effekt, und wie groß?</h3>
-    <p>
-      Antwort: <strong>Effekte und Effektgrößen.</strong> Cohen's d, Hedges' g oder schlicht
-      Mittelwerts&shy;differenzen liefern die Größe direkt. Der p-Wert kann das prinzipbedingt nicht.
-    </p>
-  </a>
-
-  <a class="bp-pillar" href="methoden/stichproben/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">FRAGE 02</div>
-    <h3>Wie verlässlich ist die Schätzung?</h3>
-    <p>
-      Antwort: <strong>Stichproben&shy;qualität und Stichproben&shy;größe.</strong> Repräsentativität,
-      Drop-outs und Präzisions-Simulationen sagen mehr aus als jede pauschale Power-Tabelle.
-    </p>
-  </a>
-
-  <a class="bp-pillar" href="methoden/bayesian/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">FRAGE 03</div>
-    <h3>Was sagen die Daten über die Hypothese?</h3>
-    <p>
-      Antwort: <strong>Bayesianische Datenanalyse.</strong> Wahrscheinlich&shy;keiten für Hypothesen,
-      Bayes-Faktoren und schrittweises Lernen aus Daten, statt eines Urteils „signifikant oder nicht“.
-    </p>
-  </a>
-
 </div>
 
 <div class="bp-section-head">
@@ -310,12 +239,12 @@ title: Besser forschen
 
 <div class="bp-callout">
   <div style="grid-column: 1 / -1; text-align: center;">
-    <h3>Fragen, Anfragen oder Kooperation?</h3>
+    <h2>Fragen, Anfragen oder Kooperation?</h2>
     <p>
       Schreib uns direkt. Wir freuen uns über Nachrichten von Forschenden, Lehrenden und
       Institutionen, die die Methodenwende mittragen wollen.
     </p>
-    <a class="bp-btn bp-btn--primary" href="mailto:{{ contact.email }}">E-Mail an {{ contact.name }} →</a>
+    <a class="bp-btn bp-btn--primary" href="mailto:{{ contact.email }}">E-Mail schreiben →</a>
   </div>
 </div>
 

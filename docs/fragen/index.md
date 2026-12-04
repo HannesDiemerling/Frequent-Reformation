@@ -58,30 +58,5 @@ hide:
 
 </div>
 
-<hr class="bp-sep">
-
-<div class="bp-section-head">
-  <div>
-    <span class="bp-section-head__eyebrow">Weiterführend</span>
-    <h2>Wenn keine Frage passt</h2>
-    <p class="bp-section-head__lead">Drei weitere Wege ins Material: über die Workshops, über die Methoden-Seiten oder mit einer Nachricht an uns.</p>
-  </div>
-</div>
-
-<div class="bp-pillars">
-  <a class="bp-pillar" href="../workshops/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ WORKSHOPS</div>
-    <h3>Strukturiert lernen</h3>
-    <p>Drei Workshops, jeweils im eigenen Tempo. Geführte Workshops sind in Planung.</p>
-  </a>
-  <a class="bp-pillar" href="../methoden/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ METHODEN</div>
-    <h3>Konzepte vertiefen</h3>
-    <p>p-Werte, Effektgrößen, Stichproben und bayesianische Datenanalyse, kompakt erklärt.</p>
-  </a>
-  <a class="bp-pillar" href="../kontakt/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ KONTAKT</div>
-    <h3>Frage fehlt?</h3>
-    <p>Schreib uns. Wir nehmen häufig nachgefragte Themen in diese Sektion auf.</p>
-  </a>
-</div>
+Wenn keine Frage passt, steig über die [Workshops](../workshops/index.md) oder die
+[Methoden](../methoden/index.md) ein oder [schreib uns](../kontakt.md).

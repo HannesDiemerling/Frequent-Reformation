@@ -521,6 +521,16 @@
 }
 .bp-section-head__link:hover { color: var(--bp-coral); }
 
+/* Unterabschnitt unter einem Abschnittskopf (Startseite: Weg 1/2/3 unter
+   „Drei Wege ins Material“). Gleicher Aufbau, eine Stufe kleiner (h3), die
+   Dachzeile in Coral wie die Nummern der Fragen-Kacheln. */
+.bp-section-head--sub { margin-top: 2.6rem; }
+.bp-section-head--sub h3 {
+  margin: 0 !important;
+  font-size: 1.3rem;
+}
+.bp-section-head--sub .bp-section-head__eyebrow { color: var(--bp-coral); }
+
 /* =========================================================
    BENTO GRID
    ========================================================= */
@@ -788,11 +798,14 @@
   color: #fff;
   overflow: hidden;
 }
+.bp-callout h2,
 .bp-callout h3 {
   font-size: 1.6rem;
   margin: 0 0 0.6rem 0;
   color: #fff;
 }
+.md-typeset .bp-callout h2 { padding-left: 0; text-indent: 0; }
+.md-typeset .bp-callout h2::before { display: none; }
 .bp-callout p { color: rgba(255,255,255,0.82); margin: 0 0 1.2rem 0; }
 .bp-callout form {
   display: flex; gap: 0.5rem; flex-wrap: wrap;
@@ -1658,8 +1671,13 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 .bp-404 { text-align: center; padding: 3rem 0 4rem 0; }
 .bp-404 p { max-width: 32rem; margin: 0.8rem auto 1.6rem auto; color: var(--md-default-fg-color--light); }
 .bp-404 .bp-btn { margin: 0.3rem; }
-.bp-404 .bp-btn--ghost { color: var(--bp-navy) !important; border-color: var(--bp-border); background: var(--bp-surface-strong); }
-[data-md-color-scheme="slate"] .bp-404 .bp-btn--ghost { color: #fff !important; }
+/* Zweitknopf auf heller Fläche (404, Block „Geführt“): Navy auf Weiß statt
+   Weiß auf Glas wie im Hero. */
+.bp-404 .bp-btn--ghost,
+.bp-mode .bp-btn--ghost { color: var(--bp-navy) !important; border-color: var(--bp-border); background: var(--bp-surface-strong); }
+[data-md-color-scheme="slate"] .bp-404 .bp-btn--ghost,
+[data-md-color-scheme="slate"] .bp-mode .bp-btn--ghost { color: #fff !important; }
+.bp-mode .bp-btn { white-space: normal; text-align: center; }
 
 /* Dachzeilen bleiben einzeilig, damit kein Mittelpunkt am Zeilenende hängt.
    Die Texte sind dafür kurz gehalten (siehe Vorlagen). */
@@ -1674,3 +1692,9 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 /* Einzelne Karte in einem Karussell: volle Breite statt leerer Fläche daneben */
 .bp-carousel__track:has(> .bp-card:only-child) { grid-auto-columns: minmax(0, 1fr); overflow-x: visible; }
 .bp-carousel__track > .bp-card:only-child { min-height: 0; }
+
+/* Karussell, dessen Karten auf breiten Fenstern die Spalte ganz füllen sollen
+   (Startseite, drei Workshops). Darunter bleibt es ein normales Karussell. */
+@media (min-width: 60em) {
+  .bp-carousel--fill .bp-carousel__track { grid-auto-columns: minmax(0, 1fr); overflow-x: visible; }
+}
