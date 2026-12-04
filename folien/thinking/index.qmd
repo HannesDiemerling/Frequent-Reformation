@@ -8,30 +8,33 @@ title-slide-attributes:
   data-background-color: "#2A3F66"
   data-background-opacity: "0.12"
 #
-# Workshop 03, geführte Session, ca. 2 Stunden.
+# Workshop 03, geführte Session, 120 Minuten.
 #
-# Vollständig: Ablauf, Zeitmarken, Übungen, Demo-Einbettungen, Wegweiser, die
-# Vertiefungsblöcke und die Sprechernotizen. Die Kapitelfolien tragen die echten
-# Zahlen aus den Workshop-Kapiteln.
+# Zeitgerüst (Soll · Block · Minuten), Summe 120:
+#   00:00  Ankommen: Titel, Mitlesen, Wo wir stehen, Ziele, Ablauf      7
+#   00:07  Block A: Kapitel 1, Kapitel 2, Vertiefung A                 18
+#   00:25  Übung 1 (Kapitel 2), Demo, Prüffrage                        17
+#   00:42  Pause                                                       10
+#   00:52  Block B: Kapitel 3 bis 5, Vertiefung B (drei Folien)        25
+#   01:17  Übung 2 (Kapitel 5), Demo, Prüffrage                        15
+#   01:32  Block C: Kapitel 6, Kapitel 7, Vertiefung C, Transfer       13
+#   01:45  Abschluss-Parcours                                          12
+#   01:57  Weiterarbeiten (_shared/_abschluss.qmd) und Schlussfolie     3
 #
-# Die Notizen sind Regie und kein Skript: Roter Faden, Reihenfolge des Aufbaus,
-# Kernsätze zum wörtlichen Sagen, Antworten auf die Einwände, die regelmäßig kommen.
+# Eigene Ablauf-Folie, nicht _shared/_ablauf.qmd: sieben Kapitel, deshalb andere
+# Blocklängen als in power und reliability. Blöcke plus Übungen ergeben wie dort
+# 88 Minuten, nur anders verteilt. Die Blöcke folgen der Dreiteilung auf der
+# Startseite des Workshops: Grundlagen (1 und 2), die Bausteine einzeln (3 bis 5),
+# Anwendung (6 und 7).
 #
-# Der Bayes-Faktor kommt in keinem der sieben Kapitel vor, wird aber sowohl auf der
-# Startfolie als auch im Wegweiser versprochen. Deshalb steht er als erste
-# Vertiefung B direkt hinter Kapitel 5. Seine vier Minuten kommen aus Kapitel 4, das
-# ist das technischste und verträgt es am besten. Der Ablauf bleibt dadurch
-# unverändert.
+# Bayes-Faktor und ROPE kommen in keinem der sieben Kapitel und nicht im Parcours
+# vor (Stand 2026-12-04). Kapitel 5 erwähnt das HDI in einem Satz. Deshalb steht
+# Vertiefung B direkt hinter Kapitel 5. Bayes-Faktor-Stufen nur als sprachliche
+# Konvention (Lee & Wagenmakers 2013). ROPE-Grenze inhaltlich begründet: die
+# Mindestwirkung von 1 Minute aus Workshop 02, Kapitel 5.
 #
-# Sieben Kapitel, deshalb die Blockaufteilung 2 / 3 / 2 nach der Dreiteilung, die der
-# Workshop auf seiner eigenen Startseite vorgibt: Grundlagen, die drei Zutaten,
-# Anwendung. Der Zeitplan ist gegenüber den anderen Decks leicht verschoben, siehe
-# die Ablauf-Folie in diesem Deck.
-#
-# Achtung: das Deck nutzt eine eigene Ablauf-Folie, nicht _shared/_ablauf.qmd, weil
-# die Zeiten hier abweichen.
-#
-# Adressen kommen aus mkdocs.yml, hier steht keine ausgeschriebene Adresse.
+# Notizen im Raster aus folien/KONZEPT.md, Abschnitt 8. Adressen kommen aus
+# mkdocs.yml, hier steht keine ausgeschriebene Adresse.
 ---
 
 {{< include ../_shared/_mitlesen.qmd >}}
@@ -40,7 +43,7 @@ title-slide-attributes:
 
 ::: {.bp-drei}
 
-::: {.bp-pillar}
+::: {.bp-pillar .tone-coral}
 [Workshop 01]{.bp-pillar__num}
 
 ### Beyond Significance
@@ -48,10 +51,10 @@ title-slide-attributes:
 Effekte berichten statt Signifikanz ablesen.
 :::
 
-::: {.bp-pillar}
+::: {.bp-pillar .tone-teal}
 [Workshop 02]{.bp-pillar__num}
 
-### Repräsentativität und Stichprobengröße
+### Repräsentativität & Stichprobengröße
 
 Ob die Zahlen für die Population tragen.
 :::
@@ -73,16 +76,21 @@ wie man es intuitiv liest.
 :::
 
 ::: notes
-Der Anschluss ist inhaltlich, nicht organisatorisch. Zwei konkrete Versprechen aus
-den vorherigen Workshops werden heute erfüllt.
+**Typ** Säulen · **Soll** 00:01 · **Dauer** 2:00 · kürzbar: nein
 
-Erstens: in Workshop 01 blieb Fehlannahme 6 offen, nicht signifikant heißt nicht
-kein Effekt. Der Bayes-Faktor löst das.
+**Woher** Mitlesen ist geklärt. Jetzt der inhaltliche Anschluss an die Reihe, nicht
+der organisatorische.
 
-Zweitens: in Workshop 02 Kapitel 5 blieb offen, dass man ein Konfidenzintervall
-nicht so lesen darf, wie man will. Das Glaubwürdigkeitsintervall löst das.
+**Hier** „Heute lösen wir zwei Versprechen aus den ersten beiden Workshops ein.“
+Erstens Workshop 01, Kapitel 1: nicht signifikant heißt nicht „kein Effekt“
+(Hamburg–Berlin, p = 0.052). Der Bayes-Faktor in Vertiefung B kann Evidenz für die
+Null ausweisen. Zweitens Workshop 02, Kapitel 5: das Konfidenzintervall darf man
+nicht als Wahrscheinlichkeit für den wahren Wert lesen. Das Glaubwürdigkeits-
+intervall in Kapitel 5 darf das.
 
-Falls Leute nur heute dabei sind: kein Problem, es wird nichts vorausgesetzt.
+**Wohin** Die Ziele des Tages. Übergang: „Was heißt das konkret für heute?“
+
+**Wenn** Leute sind nur heute dabei: kein Problem, nichts wird vorausgesetzt.
 :::
 
 ## Was du heute mitnimmst {data-qr="ws-thinking" data-qr-cap="Der Workshop im eigenen Tempo"}
@@ -103,39 +111,74 @@ gar nicht vorkommt. Durch alle Kapitel zieht sich SmartRail, ein fiktives
 Pilot-System der Deutschen Bahn.
 :::
 
-## Der Ablauf heute
+::: notes
+**Typ** Säulen · **Soll** 00:03 · **Dauer** 2:00 · kürzbar: nein
+
+**Woher** Der Anschluss an die Reihe steht. Jetzt, was am Ende des Tages sitzen soll.
+
+**Hier** „Sechs Dinge, eins pro Kapitel, und am Ende ein Satz, den du so
+publizieren kannst.“
+Die Liste zügig lesen, nicht erklären. Auf den Kasten unten zeigen: die
+Vertiefungen gehen über das Material im eigenen Tempo hinaus, der QR oben rechts
+führt zum Workshop selbst. SmartRail kurz einführen: fiktiv, ein Pilot-System
+gegen Verspätungen.
+
+**Wohin** Der Ablauf. Übergang: „Und so verteilen wir das auf zwei Stunden.“
+
+**Wenn** Zeitdruck: nur den Kernsatz und SmartRail.
+:::
+
+## [{{< fa clock >}}]{.bp-icon} Der Ablauf heute
 
 | Zeit | Was | Dauer |
 |---|---|---|
-| `00:00` | Ankommen und Einordnung | 5 min |
-| `00:05` | **Block A** Grundlagen, Kapitel 1 und 2, plus Vertiefung | 22 min |
-| `00:27` | **Übung 1** Basisraten, Kapitel 2 | 20 min |
-| `00:47` | Pause | 10 min |
-| `00:57` | **Block B** Die drei Zutaten, Kapitel 3 bis 5, plus Vertiefungen | 25 min |
-| `01:22` | **Übung 2** Prior gegen Daten, Kapitel 5 | 18 min |
-| `01:40` | **Block C** Anwendung, Kapitel 6 und 7, plus Workflow | 15 min |
-| `01:55` | Abschluss und Wegweiser | 5 min |
+| `00:00` | Ankommen und Einordnung | 7 min |
+| `00:07` | **Block A** Grundlagen, Kapitel 1 und 2 | 18 min |
+| `00:25` | **Übung 1** Kapitel 2, Auflösung, Prüffrage | 17 min |
+| `00:42` | Pause | 10 min |
+| `00:52` | **Block B** Bausteine, Kapitel 3 bis 5 | 25 min |
+| `01:17` | **Übung 2** Kapitel 5, Auflösung, Prüffrage | 15 min |
+| `01:32` | **Block C** Anwendung, Kapitel 6 und 7, Transfer | 13 min |
+| `01:45` | **Abschluss-Parcours** am eigenen Gerät | 12 min |
+| `01:57` | Weiterarbeiten | 3 min |
 
 ::: {.bp-callout}
-Sieben Kapitel in zwei Stunden heißt: zügig durch die Theorie, dafür zwei richtige
-Arbeitsphasen am eigenen Gerät.
+Sieben Kapitel in zwei Stunden: zügig durch die Theorie, dafür zwei Übungen und
+ein Parcours am eigenen Gerät, im Browser, ohne Installation.
 :::
 
 ::: notes
-Der Zeitplan ist enger als in den anderen beiden Workshops, weil es sieben statt
-fünf oder sechs Kapitel sind. Das offen sagen und die Konsequenz benennen: die
-Theorie läuft schneller, die Übungen bleiben unangetastet.
+**Typ** Säulen · **Soll** 00:05 · **Dauer** 2:00 · kürzbar: nein
 
-Die Dreiteilung Grundlagen, Zutaten, Anwendung stammt aus dem Workshop selbst. Sie
-ist eine gute Landkarte, weil man an jedem Punkt weiß, wo man ist.
+**Woher** Die Ziele stehen. Jetzt der Vertrag mit dem Raum: wann zugehört, wann
+gearbeitet, wann Pause gemacht wird.
+
+**Hier** „Zwei Übungen und ein Parcours am eigenen Gerät. Das ist der Teil, der
+hängen bleibt.“
+Offen sagen: sieben Kapitel statt fünf oder sechs, deshalb läuft die Theorie
+schneller, die Übungen bleiben unangetastet. Nach jeder Übung kommt eine Prüffrage
+aus dem Kapitel, still für sich beantwortet. Die Dreiteilung Grundlagen, Bausteine,
+Anwendung stammt von der Startseite des Workshops. Die Pause wird eingehalten.
+
+**Wohin** Block A. Übergang: „Dann fangen wir an.“
+
+**Wenn** Unter zehn Personen: Übungen in Paaren, eine Person bedient, eine
+kommentiert. Niemand hat ein Gerät dabei: die Übung auf dem Beamer gemeinsam steuern.
 :::
 
 # Block A: Grundlagen {.bp-trenner background-color="#2A3F66"}
 
-[00:05 · 22 Minuten]{.bp-eyebrow}
+[00:07 · 18 Minuten]{.bp-eyebrow}
 
 Kapitel 1 und 2: zwei Begriffe von Wahrscheinlichkeit, und die Regel, die sie
 verbindet.
+
+::: notes
+**Typ** Trenner · **Soll** 00:07 · **Dauer** 0:10 · kürzbar: nein
+
+**Hier** „Block A: was Wahrscheinlichkeit heißt, und wie Daten sie verändern.“
+Weiterklicken.
+:::
 
 ## Kapitel 1: Wahrscheinlichkeitsbegriffe {data-qr="ch-thinking1" data-qr-cap="Kapitel 1 öffnen"}
 
@@ -177,38 +220,22 @@ Verfahrens.
 Stichprobe 1: **7 von 10**. Stichprobe 2: **9 von 10**.
 
 ::: notes
-Roter Faden: es sind zwei verschiedene Fragen, nicht eine bessere und eine
-schlechtere Methode.
+**Typ** Säulen · **Soll** 00:07 · **Dauer** 6:00 · kürzbar: nein
 
-Beide Definitionen wörtlich bringen. Sie sind präzise formuliert und verlieren
-beim Paraphrasieren genau das, worauf es ankommt. Der Unterschied steckt darin,
-worüber die Aussage jeweils gilt: links über das Verfahren, rechts über die
-Hypothese.
+**Woher** Der Ablauf steht. Zuerst: was das Wort „Wahrscheinlichkeit“ meint.
 
-Dabei einmal klarstellen, dass beides legitim ist, sonst kippt der Vortrag ins
-Ideologische. Frequentistisch gefragt: wie verhält sich mein Verfahren, wenn ich es
-unendlich oft anwende? Bayesianisch gefragt: was soll ich angesichts dieser Daten
-glauben? Die zweite Frage ist die, die wir eigentlich stellen wollen. Die erste ist
-trotzdem keine falsche Frage.
+**Hier** „Zwei Lesarten, zwei Fragen: wie oft auf lange Sicht, oder wie sicher man
+sich ist.“
+Beide Definitionen wörtlich, links über das Verfahren, rechts über die Hypothese.
+Beides ist legitim, die zweite Frage ist die, die wir meist stellen. Warnkasten mit
+Rückverweis auf Workshop 02, Kapitel 5. SmartRail: wahre Quote 85 %, Stichproben 7
+und 9 von 10. In der App wird die Kurve schmaler: nach 5 Fahrten 22 bis 88 %, nach
+500 nur 82 bis 88 % plausibel (Kapitel 1, Auflösung).
 
-Der Warnkasten ist der wichtigste Satz der Folie. Er knüpft direkt an Workshop 02
-Kapitel 5 an, und wenn Teilnehmende dort waren, hier ausdrücklich zurückverweisen:
-das war die offene Rechnung, und sie wird heute beglichen.
+**Wohin** Kapitel 2. Übergang: „Die Kurve wird schmaler. Nach welcher Regel?“
 
-Das SmartRail-Beispiel macht das Kernproblem konkret. Zehn Fahrten liefern 70 oder
-90 Prozent, der wahre Wert ist 85, und niemand weiß das. Frequentistisch bekomme
-ich einen Punktschätzer und eine Aussage über das Verfahren. Bayesianisch bekomme
-ich eine Verteilung über plausible Werte, und die kann ich direkt lesen.
-
-Die App zeigt beides nebeneinander und aktualisiert mit jedem Klick. Der
-bayesianische Teil ist eine Beta-Verteilung mit flachem Prior. Der Name ist
-unwichtig, wichtig ist, dass die Kurve mit mehr Fahrten schmaler wird und dass man
-ihr ansieht, wie unsicher man noch ist.
-
-Als Aufhänger funktioniert die Pünktlichkeitsangabe der Bahn gut: was für eine
-Aussage ist „80 Prozent pünktlich“ eigentlich? Eine relative Häufigkeit über eine
-vergangene Menge Fahrten, oder eine Überzeugung über die nächste? Darüber lassen
-sich zwei gute Minuten diskutieren, aber nicht mehr, der Block ist eng.
+**Wenn** Zeit ist: „Dieser Zug ist zu 85 % pünktlich“ (Kapitel 1). Häufigkeit oder
+Sicherheit über die Fahrt heute? Höchstens zwei Minuten.
 :::
 
 ## Kapitel 2: Das Bayes-Theorem {data-qr="ch-thinking2" data-qr-cap="Kapitel 2 öffnen"}
@@ -230,36 +257,25 @@ klüger zu werden.
 :::
 
 ::: notes
-Roter Faden: vier Bestandteile, jeder mit einer klaren Rolle. Die Formel ist nur
-die Buchführung.
+**Typ** Aha · **Soll** 00:13 · **Dauer** 5:00 · kürzbar: nein
 
-Die Formel kurz zeigen und dann sofort auf die Tabelle wechseln. Wer hier in die
-Algebra einsteigt, verliert die Hälfte des Raums an einer Stelle, an der es nichts
-zu gewinnen gibt.
+**Woher** Kapitel 1 hat gezeigt, dass sich Wissen mit Daten ändert. Jetzt die Regel.
 
-Die Tabelle Zeile für Zeile, und bei jeder Zeile eine Sekunde Pause. Diese vier
-Begriffe tragen den ganzen Rest des Workshops, Block B besteht aus nichts anderem.
-Kurzform, die hängen bleibt: Prior ist, was ich vorher für plausibel hielt.
-Likelihood ist, wie gut die Daten zu einer Annahme passen. Posterior ist, was
-danach übrig bleibt.
+**Hier** „Posterior gleich Likelihood mal Prior, geteilt durch die Evidenz.“
+(Merksatz Kapitel 2.) Die Formel kurz zeigen, dann auf die Tabelle wechseln, Zeile
+für Zeile mit einer Sekunde Pause. Diese vier Begriffe tragen den Rest, Block B
+besteht aus nichts anderem. Zur Evidenz reicht: sie normiert, damit eine
+Wahrscheinlichkeit herauskommt. Den Nenner ausdrücklich ankündigen: in Kapitel 7 ist
+genau dieses Integral das Problem, das MCMC löst.
 
-Die Evidenz im Nenner ist die Zeile, bei der Leute aussteigen. Kurzform, die
-reicht: sie normiert, damit am Ende eine Wahrscheinlichkeitsverteilung herauskommt
-und keine beliebige Kurve. Mehr braucht es hier nicht.
+**Wohin** Das Diagnosemodul, die Substanz des Kapitels und Grundlage von Übung 1.
+Übergang: „Jetzt mit echten Zahlen.“
 
-Diesen Nenner aber ausdrücklich ankündigen, das ist ein Bogen, der sich lohnt: in
-Kapitel 7 ist genau dieses Integral das Problem, das MCMC löst. Wer es hier hört,
-versteht dort in zehn Sekunden, wozu MCMC überhaupt gut ist.
-
-Den Kasten unten als Zusammenfassung sprechen, nicht vorlesen. Das Theorem ist
-eine Anleitung, aus neuen Informationen klüger zu werden. Das ist keine
-Verniedlichung, das ist tatsächlich alles, was es tut.
-
-Dann direkt in das Diagnosemodul auf der nächsten Folie. Das ist die eigentliche
-Substanz des Kapitels und die Grundlage von Übung 1, also hier nicht überziehen.
+**Wenn** Nachfrage zum senkrechten Strich: „gegeben“. P(nass | Regen) ist fast 100 %,
+P(Regen | nass) kleiner, die Straße kann auch gereinigt worden sein (Kapitel 2).
 :::
 
-## Vertiefung A: das Diagnosemodul {data-qr="ch-thinking2" data-qr-cap="Selbst durchrechnen"}
+## Vertiefung A: in Tagen zählen {data-qr="ch-thinking2" data-qr-cap="Selbst durchrechnen"}
 
 **SmartRail-Diagnose meldet eine Weichenstörung.** Wie wahrscheinlich liegt
 wirklich eine vor?
@@ -269,65 +285,66 @@ wirklich eine vor?
 ::: {}
 | | |
 |---|---|
-| Basisrate einer Störung | **3 %** |
-| Erkennungsrate bei echter Störung | **95 %** |
+| Tage mit Störung | **3 %** |
+| Erkennungsrate bei Störung | **95 %** |
 | Fehlalarmrate ohne Störung | **8 %** |
 :::
 
-::: {.bp-warn}
-Die Intuition sagt: über 90 %.
-
-Die Rechnung sagt: **deutlich unter 30 %.**
+::: {.bp-warn .fragment}
+Nur **26,9 %**. Gut jeder vierte Alarm ist echt.
 :::
 
 :::
 
-::: {.bp-callout}
-Ein System mit vielen Fehlalarmen entwertet jeden einzelnen Alarm.
+::: {.bp-callout .fragment}
+**10.000 Betriebstage:** 300 mit Störung, davon 285 erkannt. 9.700 ohne Störung,
+davon 776 Fehlalarme. **285 echte gegen 776 falsche Alarme.**
 :::
-
-**Warum:** an 300 von 10.000 Betriebstagen gibt es eine Störung, 285 davon werden
-erkannt. An den 9.700 Tagen ohne Störung gibt es 776 Fehlalarme. Also 285 echte
-gegen 776 falsche Alarme.
 
 ::: notes
-Die Basisraten-Vernachlässigung ist der wirksamste Einzeleffekt, den man in einem
-Statistik-Workshop zeigen kann. Deshalb bekommt sie eine eigene Folie und danach
-eine ganze Übung.
+**Typ** Aha · **Soll** 00:18 · **Dauer** 6:50 · kürzbar: nein
 
-Ablauf, der am besten funktioniert: erst die drei Zahlen zeigen, dann den Raum
-schätzen lassen, per Handzeichen in Bändern (über 90, 50 bis 90, unter 50). Die
-Mehrheit landet zu hoch. Erst dann die Auflösung.
+**Woher** Die vier Begriffe stehen. Jetzt der wirksamste Einzeleffekt: die
+vergessene Basisrate.
 
-Die Rechnung mit 10.000 Betriebstagen in absoluten Häufigkeiten ist entscheidend. In
-Prozentangaben versteht sie fast niemand, in absoluten Zahlen fast jeder. Genau das
-ist das Prinzip der Faktenboxen des Harding-Zentrums, das im Projekt in Stufe 03
-aufgegriffen wird. Diesen Bezug kann man hier herstellen.
+**Hier** „Ist das Gesuchte selten, kommen die meisten Alarme von gesunden Tagen.“
+Erst die drei Zahlen. Jede Person schätzt still und notiert eine Zahl, niemand
+fragt nach. Erstes Fragment: 26,9 % (Kapitel 2, Auflösung). Zweites: dieselbe
+Rechnung in Tagen. In Prozent versteht sie kaum jemand, in absoluten Häufigkeiten
+fast jeder (Gigerenzer & Hoffrage, 1995). Das ist die Vertiefung: das Format als
+Werkzeug, wie in den Faktenboxen des Harding-Zentrums für Risikokompetenz.
 
-Übertragung anschließen: Screening-Programme, Dopingtests, KI-Detektoren,
-Sicherheitskontrollen. Überall dasselbe Muster, überall dieselbe Fehlintuition.
+**Wohin** Übung 1: welcher Regler am meisten bewegt. Übergang: „Jetzt dreht ihr.“
+
+**Wenn** Übertragung, falls Zeit: Screening, Dopingtests, KI-Detektoren, überall
+dasselbe Muster. Mammographie-Screening ist der dokumentierte Klassiker.
 :::
 
 # Übung 1 {.bp-trenner background-color="#4FA8A0"}
 
-[00:27 · 20 Minuten]{.bp-eyebrow}
+[00:25 · 17 Minuten]{.bp-eyebrow}
 
-Drei Schieber, eine Intuition, die kippt.
+Drei Regler, eine Intuition, die kippt.
 
-## Übung 1: an der Basisrate drehen
+::: notes
+**Typ** Trenner · **Soll** 00:25 · **Dauer** 0:10 · kürzbar: nein
+
+**Hier** „Jetzt ihr, am eigenen Gerät.“ Weiterklicken, die Aufgabe kommt.
+:::
+
+## Übung 1: an den Reglern drehen {data-qr="aus"}
 
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 2, alle drei Regler.**
 
-1. Stelle die Ausgangswerte ein: **3 %**, **95 %**, **8 %**. Notiere den Posterior.
-2. Verdopple die **Tage mit Störung** (Basisrate) auf 6 %. Wie ändert sich der
-   Posterior?
-3. Setze sie zurück und halbiere stattdessen die **Fehlalarmrate** auf
-   4 %. Was ist stärker?
-4. **Welcher der drei Regler ist der wichtigste?** Und was heißt das für ein
-   Screening auf eine seltene Erkrankung?
+1. Startwerte **3 %**, **95 %**, **8 %**: lies „Störung bei Alarm“ ab.
+2. Stelle die **Erkennungsrate** auf 100 %. Was bringt das?
+3. Zurück auf 95 %. Senke die **Fehlalarmrate**: ab wann ist ein Alarm öfter
+   echt als falsch?
+4. Fehlalarmrate zurück auf 8 %, **Tage mit Störung** auf 50 %. Was folgt für
+   ein Screening auf eine seltene Krankheit?
 :::
 
 ::: {.bp-qr .bp-qr--gross}
@@ -339,41 +356,86 @@ Drei Schieber, eine Intuition, die kippt.
 :::
 
 ::: notes
-Schritt 1: Ausgangswert 26,9 %. Schritt 3 ist der Kern: beide Hebel wirken fast
-gleich stark, Basisrate verdoppeln ergibt 43,1 %, Fehlalarmrate halbieren 42,3 %.
-Bei seltenen Störungen sind die meisten Alarme Fehlalarme. Ob sich die echten
-Alarme verdoppeln oder die falschen halbieren, das Verhältnis echter zu falschen
-Alarmen verdoppelt sich beide Male ungefähr. Die Erkennungsrate kann nach oben
-kaum noch etwas bewegen, sie steht schon bei 95 % (100 % ergäbe 27,9 %). Das ist kontraintuitiv, weil Hersteller mit
-Erkennungsraten werben.
+**Typ** Frage · **Soll** 00:25 · **Dauer** 11:50 · kürzbar: nein
 
-Schritt 4 ist die Übertragung und die eigentliche Pointe. Bei seltenen Ereignissen
-ist die Basisrate der dominierende Faktor, und sie ist genau die Zahl, die im
-Alltag weggelassen wird.
+**Woher** Vertiefung A hat das Ergebnis bei den Startwerten gezeigt. Jetzt findet
+jede Person selbst heraus, welcher Regler es bewegt.
 
-Auflösung im Plenum: nach Beispielen aus dem Raum fragen. Wer im
-Gesundheitsbereich arbeitet, hat sofort eins. Der Fall Mammographie-Screening ist
-ein Klassiker und gut dokumentiert.
+**Hier** „Dreht an den Reglern und findet heraus, welcher am meisten bewegt.“
+Die Schritte vorlesen, mindestens 30 Sekunden hier bleiben: die App lädt beim ersten
+Aufruf bis zu einer Minute. QR scannen, dann rund zehn Minuten Arbeit, allein oder
+in Paaren. Die Demo-Folie läuft mit, nur die Regler aus der Aufgabe bewegen. Zwei
+Minuten vor Ende ankündigen, dann einsammeln. Die Auflösung steht bei der Prüffrage.
 
-Zeitrahmen ernst nehmen, hier läuft es gern über. Nach 15 Minuten Arbeit
-konsequent einsammeln.
+**Wohin** Die Demo-Folie, danach die Prüffrage. Übergang: „Schauen wir gemeinsam rein.“
+
+**Wenn** Schnelle Gruppen: Tage mit Störung auf 6 % verdoppeln oder Fehlalarme auf
+4 % halbieren? (43,1 % gegen 42,3 %, eigene Rechnung nach Kapitel 2.)
 :::
 
 {{< include ../_demo/thinking2.qmd >}}
 
+## Prüffrage: Was fehlt dem Test? {data-qr="ch-thinking2" data-qr-cap="Kapitel 2 · Prüfe dich"}
+
+::: {.bp-aufgabe}
+Ein Schnelltest erkennt **95 %** aller Erkrankten. Er schlägt bei dir an. Was
+brauchst du noch, um zu sagen, wie wahrscheinlich du krank bist?
+
+1. Nichts. Die 95 % sind schon die Antwort.
+2. Häufigkeit der Krankheit und Fehlalarme bei Gesunden.
+3. Nur die Fehlalarme bei Gesunden.
+4. Nur die Häufigkeit der Krankheit.
+:::
+
+::: {.bp-callout .fragment}
+**2.** Die 95 % sind die Likelihood. Für den Posterior fehlen Prior und Fehlalarmrate.
+:::
+
+::: notes
+**Typ** Frage · **Soll** 00:37 · **Dauer** 5:00 · kürzbar: nein
+
+**Woher** Die Arbeitsphase ist vorbei. Erst die Auflösung, dann die Übertragung.
+
+**Hier** „Bei seltenen Störungen entscheidet der Prior, nicht die Erkennungsrate.“
+Auflösung (Kapitel 2): Start 26,9 %. Erkennungsrate 100 % ergibt nur 27,9 % (eigene
+Rechnung). Fehlalarmrate 3 % ergibt 49,5 %, erst ab 2 % ist ein Alarm öfter echt
+(59,5 %). Tage mit Störung 50 % ergibt 92,2 %: dasselbe Modul, nur ein anderer Prior.
+Dann die Frage lesen, 30 Sekunden Stille, jede Person entscheidet für sich. Fragment
+einblenden. Option 1 kommentieren, die häufigste: die 95 % gelten für Erkrankte, du
+willst es umgekehrt wissen (Kapitel 2, Frage 1).
+
+**Wohin** Pause. Übergang: „Zehn Minuten, dann die Bausteine einzeln.“
+
+**Wenn** Nachfrage zu Option 4: die Fehlalarmrate ist eine eigene Zahl.
+:::
+
 # Pause {.bp-trenner background-color="#2A3F66"}
 
-[00:47 · 10 Minuten]{.bp-eyebrow}
+[00:42 · 10 Minuten]{.bp-eyebrow}
 
-Weiter um **00:57**.
+Weiter um **00:52**.
 
 Danach: Prior, Likelihood, Posterior.
 
-# Block B: Die drei Zutaten {.bp-trenner background-color="#2A3F66"}
+::: notes
+**Typ** Trenner · **Soll** 00:42 · **Dauer** 10:00 · kürzbar: nein
 
-[00:57 · 25 Minuten]{.bp-eyebrow}
+**Hier** „Zehn Minuten Pause, weiter um 00:52.“ Die Uhrzeit laut und konkret sagen,
+in echter Uhrzeit umgerechnet, und pünktlich wieder anfangen.
+:::
 
-Kapitel 3, 4 und 5. Drei Bausteine, ein Ergebnis.
+# Block B: Die Bausteine einzeln {.bp-trenner background-color="#2A3F66"}
+
+[00:52 · 25 Minuten]{.bp-eyebrow}
+
+Kapitel 3, 4 und 5: Prior, Likelihood, Posterior. Dazu drei Vertiefungen.
+
+::: notes
+**Typ** Trenner · **Soll** 00:52 · **Dauer** 0:10 · kürzbar: nein
+
+**Hier** „Die Formel aus Kapitel 2, Baustein für Baustein.“ Ab hier geht es nur noch
+um eine Frage: wie viele Minuten Verspätung SmartRail im Schnitt einspart.
+:::
 
 ## Kapitel 3: Der Prior {data-qr="ch-thinking3" data-qr-cap="Kapitel 3 öffnen"}
 
@@ -387,130 +449,101 @@ Beobachtung der neuen Daten für plausibel halten.
 ::: {.bp-pillar .tone-sand}
 [Prior 01]{.bp-pillar__num}
 
-### Uninformativ
+### Flach
 
-Alle Werte gleich plausibel. Klingt neutral, ist es nicht: er erlaubt auch absurde
-Werte, etwa eine Einsparung von **30 Minuten** auf einer Strecke, die keine 30
-Minuten Verspätung hat.
-:::
-
-::: {.bp-pillar .tone-navy}
-[Prior 02]{.bp-pillar__num}
-
-### Informativ
-
-Nutzt Vorwissen aus früheren Studien oder Logik, um Unsinn auszuschließen.
+Alle Werte gleich plausibel. Klingt neutral, ist es nicht: **30 Minuten**
+Einsparung gelten so viel wie 3.
 :::
 
 ::: {.bp-pillar .tone-teal}
-[Prior 03]{.bp-pillar__num}
+[Prior 02]{.bp-pillar__num}
 
 ### Schwach informativ
 
-Der praktische Mittelweg: schließt Unsinn aus, lässt aber den Daten alle Freiheit.
+Schließt nur Unsinn aus und lässt den Daten sonst alle Freiheit.
+:::
+
+::: {.bp-pillar .tone-navy}
+[Prior 03]{.bp-pillar__num}
+
+### Informativ
+
+Nutzt frühere Studien oder Simulationen und legt sich enger fest.
 :::
 
 :::
 
 ::: {.bp-callout}
-Der Prior macht inhärente und ohnehin vorhandene subjektive Annahmen mathematisch
-angreifbar und transparent.
+Der Prior macht Annahmen, die in jeder Auswertung stecken, sichtbar und angreifbar.
 :::
 
 ::: notes
-Roter Faden: uninformativ ist nicht neutral. Das ist die zentrale Einsicht des
-Kapitels.
+**Typ** Säulen · **Soll** 00:52 · **Dauer** 4:50 · kürzbar: nein
 
-Mit der Definition oben anfangen, sie ist kurz und sie genügt: der Prior sagt,
-welche Werte wir vor den neuen Daten für plausibel halten. Nicht mehr, nicht
-weniger, und insbesondere nichts über Wünsche.
+**Woher** Die Formel steht. Erster Baustein: das Vorwissen. θ ist ab jetzt die
+durchschnittliche Einsparung in Minuten (Kapitel 3).
 
-Das 30-Minuten-Argument ist das stärkste Stück dieser Folie, also Zeit dafür
-nehmen. Ein flacher Prior behauptet, eine Einsparung von 30 Minuten sei
-genauso plausibel wie eine von 3 Minuten. Auf einer Strecke, auf der es keine 30
-Minuten Verspätung gibt. Das ist keine Neutralität, das ist eine Behauptung, und
-zwar eine offensichtlich falsche.
+**Hier** „Flach ist nicht neutral. Auch ‚alles gleich plausibel‘ ist eine Behauptung.“
+Ein flacher Prior hält 30 Minuten Einsparung für so plausibel wie 3, und eine
+Verschlechterung für so plausibel wie eine Verbesserung. In der App ist die Fläche
+links von 0 korallrot: beim Start (Mitte 0, SD 10) 50 %, bei Mitte 8 und SD 10 noch
+21,2 %. Der Prior des Workshops ist das Herstellerversprechen mit Skepsis: Mitte 8,
+SD 2, 95 % der Fläche zwischen 4,1 und 11,9 Minuten (Kapitel 3, Auflösung).
 
-Die korallrote Fläche links der Null in der App eignet sich gut zum Zeigen: der Prior
-sagt auch etwas darüber, für wie plausibel wir es halten, dass SmartRail alles
-schlimmer macht. Beim flachen Prior ist das genauso plausibel wie eine
-Verbesserung. Auch das würde niemand unterschreiben, der das System kennt.
+**Wohin** Kapitel 4, die Daten. Übergang: „Jetzt fahren die ersten fünf Züge.“
 
-Daraus die Empfehlung ableiten: schwach informativ ist der praktische Standard.
-Unsinn ausschließen, den Daten sonst alle Freiheit lassen. Das ist weder eine
-Konzession noch ein Trick, es ist die ehrlichere Modellierung.
-
-Der Kernsatz im Kasten ist die Antwort auf den Subjektivitätsvorwurf, und der
-Vorwurf kommt fast immer. Kurzform hier: jede Analyse trifft Annahmen, der Prior
-macht sie sichtbar, und eine unsichtbare Annahme ist nicht objektiver, sie ist nur
-unkritisierbar. Ausführlich kommt das in Vertiefung B, also an dieser Stelle nicht
-in die Debatte einsteigen, sondern darauf verweisen.
-
-Zeit im Auge behalten, dieser Block hat drei Kapitel in 25 Minuten.
+**Wenn** Der Subjektivitätsvorwurf kommt: Kurzform aus dem Kasten, dann auf
+Vertiefung B verweisen (Sensitivität), hier nicht in die Debatte einsteigen.
 :::
 
 ## Kapitel 4: Die Likelihood {data-qr="ch-thinking4" data-qr-cap="Kapitel 4 öffnen"}
 
 [Kapitel 4 · 10 min]{.bp-zeit}
 
-*Wie wahrscheinlich sind genau diese Daten, falls die Hypothese wahr wäre?*
+*Wie gut passen genau diese Daten zu einer angenommenen Einsparung θ?*
 
 **Fünf Testfahrten, gemessene Einsparung:** 3 · 7 · 5 · 9 · 6 Minuten.
 
 ::: {.bp-zwei}
 
 ::: {}
-| Hypothese | Likelihood |
+| Annahme θ | Relative Likelihood |
 |---|---|
-| θ = 0 min | praktisch null |
-| θ = 3 min | gering |
-| θ = 6 min | **Maximum** |
-| θ = 12 min | praktisch null |
+| 3 min | 0,011 |
+| 4 min | 0,135 |
+| 6 min | **1,000** |
+| 8 min | 0,135 |
 :::
 
 ::: {}
-Die Likelihood ist der **Filter**, durch den die Daten auf den Prior wirken. Keine
-Verteilung über θ, sondern eine Bewertung jeder Hypothese.
+Die Likelihood bewertet jede Annahme an festen Daten. Sie ist **keine
+Wahrscheinlichkeit** dafür, dass θ stimmt.
 :::
 
 :::
 
 ::: {.bp-callout}
-Beim Maximum-Likelihood-Verfahren endet man hier: man nimmt den besten Wert.
-Bayesianisch geht es weiter, die Likelihood wird mit dem Prior verrechnet.
+Maximum Likelihood endet beim besten Wert. Bayesianisch geht es weiter: die
+Likelihood wird mit dem Prior verrechnet.
 :::
 
 ::: notes
-Roter Faden: die Likelihood bewertet Hypothesen an festen Daten. Die Daten sind
-fix, die Hypothese wandert. Das ist genau umgekehrt zur Intuition.
+**Typ** Aha · **Soll** 00:57 · **Dauer** 3:00 · kürzbar: nein
 
-Die fünf Zahlen zuerst, ruhig einzeln vorlesen: 3, 7, 5, 9, 6 Minuten. Dazu der
-Satz, auf den es ankommt: diese fünf Zahlen ändern sich ab jetzt nie mehr.
-Beweglich ist nur die Hypothese, die wir an sie anlegen.
+**Woher** Der Prior steht. Zweiter Baustein: was die fünf Testfahrten sagen.
 
-Dann die Tabelle als Bewertung lesen, nicht als Verteilung. Für jede Hypothese
-stellen wir dieselbe Frage: wie gut passen genau diese fünf Zahlen dazu? Bei null
-passt es praktisch nicht, bei 6 Minuten passt es am besten, bei 12 passt es wieder
-schlecht. Dass das Maximum beim Mittelwert der Daten liegt, ist kein Zufall.
+**Hier** „Die Daten stehen fest, die Annahme wandert.“
+Die fünf Zahlen einzeln vorlesen: diese Zahlen ändern sich nie mehr. Dann die
+Tabelle als Bewertung lesen (Kapitel 4, Auflösung): am besten passt 6, der
+Mittelwert. 8 und 4 passen gleich gut, 3 nur ein Zwölftel so gut wie 8. In der App
+wandert die Glockenkurve über die festen Punkte. Abgrenzung zu Maximum Likelihood:
+ML nimmt nur das Maximum, bayesianisch bleibt die ganze Kurve und wird mit dem Prior
+multipliziert.
 
-In der App wandert die Normalkurve über die fünf festen Datenpunkte. Genau dieses
-Bild ist die Likelihood, und es ist besser als jede Formel. Die Kurve bewegt sich,
-die Punkte nicht.
+**Wohin** Kapitel 5. Übergang: „Jetzt kommen Prior und Likelihood zusammen.“
 
-Den Satz aus dem rechten Kasten ernst nehmen: die Likelihood ist keine
-Wahrscheinlichkeitsverteilung über θ. Sie summiert sich nicht zu eins, und genau
-deshalb braucht es den Nenner aus Kapitel 2. Wer das wissen will, bekommt es hier,
-wer nicht, verliert nichts.
-
-Die Abgrenzung zu Maximum Likelihood ist wichtig, weil viele Anwesende ML aus der
-Regression kennen, ohne es so zu nennen. Der Übergang ist dann klein: ML nimmt nur
-das Maximum und wirft den Rest weg. Bayesianisch behält man die ganze Kurve und
-multipliziert sie mit dem Prior. Das ist der einzige Unterschied, und es ist der
-ganze Unterschied.
-
-Wenn die Zeit drängt, dieses Kapitel am kürzesten halten. Es ist das technischste
-und das am wenigsten überraschende, und Kapitel 5 plus die Bayes-Faktor-Vertiefung
-brauchen die Minuten dringender.
+**Wenn** Nachfrage „0,135 heißt 13,5 % Wahrscheinlichkeit für 8?“: nein, nur 0,135-mal
+so gute Passung wie bei 6 (Kapitel 4, Frage 1). Zeitdruck: nur Kernsatz und Tabelle.
 :::
 
 ## Kapitel 5: Der Posterior {data-qr="ch-thinking5" data-qr-cap="Kapitel 5 öffnen"}
@@ -525,29 +558,25 @@ sicher der Prior formuliert war:
 
 - **Breiter Prior** heißt: die Daten dominieren.
 - **Schmaler Prior** heißt: es braucht viele Daten, um ihn zu bewegen.
-- **Viele Daten** heißt: der Prior wird irrelevant.
+- **Viele Daten** heißt: der Prior verliert fast sein ganzes Gewicht.
 
 ::: notes
-**Typ** Aha · **Soll** 01:06 · **Dauer** 3:00 · kürzbar: nein
+**Typ** Aha · **Soll** 01:00 · **Dauer** 3:00 · kürzbar: nein
 
-**Woher** Prior (Kapitel 3) und Likelihood (Kapitel 4) stehen. Jetzt kommen beide
-zusammen. Roter Faden: der Posterior ist ein Kompromiss, dessen Gewichtung sichtbar
-und begründbar ist.
+**Woher** Prior (Kapitel 3) und Likelihood (Kapitel 4) kommen jetzt zusammen.
 
-**Hier** „Die bayesianische Antwort ist nicht, wem ich glaube, sondern wie viel.“
-Ausgangslage nennen: der Hersteller sagt 8 Minuten, die fünf Testfahrten sagen 6.
-Beide Quellen sind legitim, beide unsicher. Der Posterior landet dazwischen, im
-Kapitel bei 6,4 Minuten. In der App liegen drei Kurven übereinander: Prior grau
-gepunktet, Likelihood türkis gestrichelt, Posterior dunkelblau durchgezogen. Hier
-Zeit lassen und nicht weiterklicken, während man redet. Die drei Regeln wörtlich
-sagen. Die letzte überzeugt Skeptiker: mit genug Daten ist es egal, was du vorher
-geglaubt hast.
+**Hier** „Die bayesianische Antwort ist nicht, wem man glaubt, sondern wie viel.“
+Der Hersteller sagt 8, die Testfahrten sagen 6. Der Posterior landet bei 6,4
+(Kapitel 5): die Daten sind doppelt so genau wie der Prior (SD 1 statt 2), und
+Genauigkeit zählt im Quadrat, also vier Fünftel Gewicht für die Daten. In der App:
+Prior grau gepunktet, Likelihood türkis gestrichelt, Posterior dunkelblau. Die drei
+Regeln wörtlich sagen. Die letzte überzeugt Skeptiker.
 
-**Wohin** Die nächste Folie zeigt, was man aus dem Posterior ablesen darf.
-Übergang: „Und aus dieser Kurve lese ich etwas ab, das bisher verboten war.“
+**Wohin** Was man aus dem Posterior ablesen darf. Übergang: „Aus dieser Kurve lest
+ihr etwas ab, das bisher verboten war.“
 
-**Wenn** Zeitdruck: nur die erste und die dritte Regel. Den Prior-Regler nur
-ankündigen, das Kippen des Posteriors stellen die Leute in Übung 2 selbst her.
+**Wenn** Zeitdruck: nur die erste und die dritte Regel. Das Kippen des Posteriors
+stellen die Leute in Übung 2 selbst her.
 :::
 
 ## Kapitel 5: Das Glaubwürdigkeitsintervall {data-qr="ch-thinking5" data-qr-cap="Kapitel 5 öffnen"}
@@ -560,97 +589,81 @@ Menschen intuitiv suchen:
 :::
 
 SmartRail nach fünf Testfahrten: im Schnitt **6,4 Minuten** Einsparung, mit 95 %
-Wahrscheinlichkeit zwischen **4,6 und 8,2 Minuten**.
+Wahrscheinlichkeit zwischen **4,6 und 8,2 Minuten**, wenn Modell und Prior stimmen.
 
 **Damit ist die offene Rechnung aus Workshop 02 beglichen.**
 
 ::: notes
-**Typ** Aha · **Soll** 01:09 · **Dauer** 2:00 · kürzbar: nein
+**Typ** Aha · **Soll** 01:03 · **Dauer** 2:00 · kürzbar: nein
 
 **Woher** Der Posterior steht als Kurve da. Auf diesen Moment laufen beide
 vorherigen Workshops hinaus.
 
 **Hier** „Mit 95 % Wahrscheinlichkeit liegt der wahre Wert in genau diesem Bereich.“
-Den Satz im Kasten langsam vorlesen und danach eine Pause machen. Dann die Zahlen
-aus dem Kapitel: 6,4 Minuten, mit 95 % Wahrscheinlichkeit zwischen 4,6 und 8,2
-Minuten (Prior Mitte 8 mit SD 2, fünf Fahrten mit Mittel 6). Wer Workshop 02
-gemacht hat, bekommt den ausdrücklichen Rückverweis: das ist genau die Lesart, die
-beim Konfidenzintervall verboten war. Dazusagen: sie gilt, wenn Modell und Prior
-stimmen.
+Den Satz langsam vorlesen, dann Pause. Die Zahlen aus Kapitel 5: 6,4 Minuten, 95 %
+zwischen 4,6 und 8,2 (Prior Mitte 8, SD 2, fünf Fahrten mit Mittel 6). Rückverweis
+auf Workshop 02: genau diese Lesart war beim Konfidenzintervall verboten. Die
+Bedingung „wenn Modell und Prior stimmen“ immer mitsagen.
 
-**Wohin** Vertiefung B: was sich aus dem Posterior noch ablesen lässt, zuerst der
-Bayes-Faktor. Danach Übung 2 an genau dieser App.
+**Wohin** Vertiefung B, zuerst der Bayes-Faktor. Danach Übung 2 an genau dieser App.
 
-**Wenn** Nachfrage, ob das ein HDI ist: bei einer symmetrischen Kurve mit einem
-Gipfel wie hier sind HDI und das Intervall mit je 2,5 % an den Rändern derselbe
-Bereich. Die Unterscheidung kommt in Vertiefung B.
+**Wenn** Nachfrage HDI: die App schneidet an beiden Rändern je 2,5 % ab. Bei einer
+symmetrischen Kurve mit einem Gipfel ist das derselbe Bereich wie das HDI (Kapitel 5).
 :::
 
 ## Vertiefung B: Evidenz in beide Richtungen {data-qr="hub_bayesian" data-qr-cap="Bayes-Faktor nachlesen"}
-
-In den Kapiteln kommt er nicht vor. In JASP begegnet er dir zuerst.
 
 ::: {.bp-zwei}
 
 ::: {}
 Ein **Verhältnis**: wie viel besser sagt H₁ die Daten vorher als H₀?
 
-Dieselben Stufen gelten symmetrisch für **BF₀₁**, also Evidenz **für** die
-Nullhypothese. BF₀₁ = 12: Die Daten passen zwölfmal besser zur Null.
+Symmetrisch: **BF₀₁ = 12** heißt, H₀ sagt die Daten zwölfmal besser vorher. Das
+ist Evidenz **für** die Null.
 :::
 
 ::: {}
 | BF₁₀ | Sprechweise |
 |---|---|
-| 1 – 3 | anekdotisch |
-| 3 – 10 | moderat |
-| 10 – 30 | stark |
-| 30 – 100 | sehr stark |
+| 1–3 | anekdotisch |
+| 3–10 | moderat |
+| 10–30 | stark |
+| 30–100 | sehr stark |
 | > 100 | extrem |
 :::
 
 :::
 
 ::: {.bp-callout}
-**Antwort auf Fehlannahme 6 aus Workshop 01:** Der Signifikanztest trennt *keine
-Evidenz* nicht von *Evidenz für die Null*. Der Bayes-Faktor schon.
+**Workshop 01, Kapitel 1:** nicht signifikant heißt nicht „kein Effekt“. Der
+Bayes-Faktor trennt *keine Evidenz* von *Evidenz für die Null*.
 :::
 
 ::: {.bp-quelle}
-Sprachliche Konvention nach Lee & Wagenmakers (2013): keine Schwellen, kein
-Entscheidungsautomat.
+Sprechweise nach Lee & Wagenmakers (2013): eine sprachliche Konvention, keine
+Schwellen, kein Entscheidungsautomat.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel enthalten. Der Bayes-Faktor kommt in
-keinem der sieben Kapitel vor, obwohl er das Werkzeug ist, dem man in JASP zuerst
-begegnet. Deshalb steht er hier.
+**Typ** Aha · **Soll** 01:05 · **Dauer** 4:00 · kürzbar: nein
 
-Vier Minuten, nicht mehr. Sie kommen aus Kapitel 4, das dafür am kürzesten läuft.
+**Woher** Kein Kapitel behandelt den Bayes-Faktor, in JASP begegnet er dir zuerst.
 
-Erst die Idee, dann die Tabelle. Der Bayes-Faktor vergleicht zwei Hypothesen daran,
-wie gut jede die beobachteten Daten vorhergesagt hätte. Das ist ein Verhältnis und
-keine Fehlerrate, und deshalb hat es keine Schwelle.
+**Hier** „Der Signifikanztest kann ‚wir wissen nichts‘ nicht von ‚es gibt nichts‘
+unterscheiden. Der Bayes-Faktor kann es.“
+Erst die Idee: zwei Hypothesen, verglichen daran, wie gut jede die Daten vorhergesagt
+hat. Ein Verhältnis, keine Fehlerrate. Dann die Symmetrie, für sie existiert die
+Folie. Die Stufen nur als Sprechweise: wer BF ≥ 10 zum Ritual macht, hat .05 nur
+umbenannt. Zwischendurch hineinschauen ist erlaubt, der Bayes-Faktor bleibt als
+Evidenzmaß gültig (Rouder, 2014).
 
-Die Symmetrie ist der Punkt, für den diese Folie existiert. Beim Signifikanztest
-heißt nicht signifikant nur: wir wissen nichts. Der Bayes-Faktor unterscheidet
-zwischen keiner Evidenz und Evidenz für die Nullhypothese. Für
-Wirksamkeitsnachweise, Nicht-Unterlegenheitsstudien und jede Frage nach
-Unbedenklichkeit ist das der praktisch wichtigste Unterschied überhaupt.
+**Wohin** Vom Vergleich zweier Hypothesen zurück zur Kurve: HDI und ROPE.
 
-Ein zweiter Vorteil, der in Workshop 02 angekündigt wurde: weil der Bayes-Faktor
-eine Evidenzstärke ist und keine Fehlerrate, darf man zwischendurch hineinschauen.
-Sequenzielles Auswerten erzeugt hier keine Alpha-Inflation. Wer Workshop 02 gemacht
-hat, erkennt das Bayes-Faktor-Design wieder, das dort als dritter Planungsweg
-stand.
-
-Warnung an mich selbst: die Stufentabelle nicht als neue .05-Schwelle verkaufen.
-Sie ist eine Sprachhilfe, kein Entscheidungsautomat. Wer BF ≥ 10 zum Ritual macht,
-hat das Problem nur umbenannt. Derselbe Vorbehalt gilt gleich noch einmal für die
-ROPE-Grenzen.
+**Wenn** Nachfrage Prior: der Bayes-Faktor hängt vom Prior für den Effekt unter H₁
+ab, auch mit vielen Daten. Sensitivität gehört immer dazu (Hub, Häufige Sorgen).
 :::
 
-## Vertiefung B: HDI, ETI und ROPE {data-qr="hub_bayesian" data-qr-cap="HDI und ROPE"}
+## Vertiefung B: HDI, ETI und ROPE {data-qr="hub_bayesian" data-qr-cap="Bayesianische Datenanalyse"}
 
 Aus einer Verteilung eine Entscheidung machen, ohne eine neue Schwelle zu
 ritualisieren.
@@ -662,8 +675,8 @@ ritualisieren.
 
 ### ETI
 
-Equal-Tailed Interval: schneidet unten und oben je 2,5 % ab. Einfach, aber bei
-schiefen Verteilungen unglücklich.
+Equal-Tailed Interval: schneidet unten und oben je 2,5 % ab. So rechnet die App in
+Kapitel 5.
 :::
 
 ::: {.bp-pillar .tone-navy}
@@ -671,8 +684,8 @@ schiefen Verteilungen unglücklich.
 
 ### HDI
 
-Highest Density Interval: der schmalste Bereich, der 95 % enthält. Jeder Wert
-darin ist plausibler als jeder Wert außerhalb.
+Highest Density Interval: der schmalste Bereich mit 95 %. Jeder Wert darin ist
+plausibler als jeder außerhalb.
 :::
 
 ::: {.bp-pillar .tone-coral}
@@ -680,31 +693,34 @@ darin ist plausibler als jeder Wert außerhalb.
 
 ### ROPE
 
-Region of Practical Equivalence: ein Bereich um Null, der als praktisch
-bedeutungslos gilt. Liegt das HDI außerhalb, ist die Sache klar.
+Region of Practical Equivalence: ein Bereich um null, inhaltlich als praktisch
+bedeutungslos begründet.
 :::
 
 :::
 
 ::: {.bp-callout}
-**ROPE ist die Brücke zu Workshop 01.** Die Relevanzschwelle, die dort inhaltlich
-festgelegt wurde, wird hier zum statistischen Kriterium. Nicht *„ist der Effekt
-von null verschieden“*, sondern *„liegt er außerhalb dessen, was mir egal ist“*.
+**Die Brücke zu Workshop 01 und 02.** Die Grenze kommt aus der Sache: bei SmartRail
+1 Minute, ab der spürbar mehr Reisende ihren Anschluss erreichen.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel enthalten. Die Kapitel zeigen ein
-Glaubwürdigkeitsintervall, aber nicht die Unterscheidung und nicht ROPE.
+**Typ** Säulen · **Soll** 01:09 · **Dauer** 4:00 · kürzbar: ja
 
-Der Kasten unten ist der stärkste Punkt der ganzen Session, weil er die drei
-Workshops zusammenbindet: die Relevanzschwelle aus Workshop 01 ist genau die ROPE.
-Das explizit machen, wer alle drei gemacht hat, bekommt hier den Abschluss.
+**Woher** Zurück zur Kurve: wie man an ihr entscheidet. Kapitel 5 erwähnt das HDI in
+einem Satz, ROPE gar nicht.
 
-Bei HDI gegen ETI nicht zu tief einsteigen. Der praktische Merksatz reicht: bei
-symmetrischen Verteilungen fast identisch, bei schiefen HDI nehmen.
+**Hier** „Nicht ‚ist der Effekt von null verschieden‘, sondern ‚liegt er außerhalb
+dessen, was praktisch egal ist‘.“
+ETI und HDI: bei symmetrischen Kurven mit einem Gipfel gleich, sonst angeben, welches
+berichtet wird. ROPE: HDI ganz außerhalb heißt praktisch relevant, ganz innerhalb
+praktisch null, sonst offen (Kruschke & Liddell, 2018). Die Grenze 1 Minute ist die
+Mindestwirkung aus Workshop 02, Kapitel 5. SmartRail: 4,6 bis 8,2 liegt ganz darüber.
 
-Warnung anbringen: ROPE kann selbst zum Ritual werden, wenn die Grenzen nicht
-begründet sind. Die Begründung ist inhaltlich, wie in Workshop 01.
+**Wohin** Übergang: „Und wenn jemand fragt, ob das nur am Prior liegt?“
+
+**Wenn** Zeitdruck: Folie überspringen, nur den Kernsatz. Nachfrage „Gibt es eine
+Standard-ROPE?“: nein, eine übernommene Zahl wäre wieder ein Ritual.
 :::
 
 ## Vertiefung B: Prior-Sensitivität berichten {data-qr="hub_bayesian" data-qr-cap="Bayesianischer Workflow"}
@@ -724,46 +740,52 @@ Offen bleibt, wie man damit in einer Publikation umgeht.
 
 ::: {.bp-callout}
 Damit dreht sich der Subjektivitätsvorwurf. Wer eine Sensitivitätsanalyse
-berichtet, hat seine Annahmen offengelegt und geprüft. Eine frequentistische
-Analyse tut das für ihre Annahmen in der Regel nicht.
+berichtet, hat seine Annahmen offengelegt und geprüft.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel. Sie ist der praktisch wichtigste Teil des
-Workshops für alle, die publizieren.
+**Typ** Säulen · **Soll** 01:13 · **Dauer** 4:00 · kürzbar: nein
 
-Punkt 3 ist der Kern: berichtet wird die Robustheit der Schlussfolgerung, nicht
-eine Tabelle mit Zahlen. Ein Gutachten will wissen, ob das Ergebnis vom Prior
-abhängt.
+**Woher** HDI und ROPE machen aus dem Posterior eine Aussage. Bleibt der Einwand,
+dass der Prior das Ergebnis mitbestimmt.
 
-Punkt 4 als positive Botschaft rahmen. Ein prior-abhängiges Ergebnis ist kein
-Scheitern, sondern eine ehrliche Aussage über die Datenlage. Genau das kann ein
-p-Wert nicht sagen.
+**Hier** „Berichtet wird die Robustheit der Schlussfolgerung, nicht eine Tabelle mit
+Zahlen.“
+Punkt 3 ist der Kern: ein Gutachten will wissen, ob das Ergebnis vom Prior abhängt.
+Punkt 4 positiv rahmen: ein prior-abhängiges Ergebnis ist kein Scheitern, sondern eine
+ehrliche Aussage über die Datenlage. Kam der Subjektivitätseinwand bei Kapitel 3, ihn
+hier abschließen.
 
-Wenn der Subjektivitätseinwand vorher schon kam, hier darauf zurückkommen und ihn
-abschließen.
+**Wohin** Übung 2. Übergang: „Probiert es aus: wann gewinnen die Daten?“
+
+**Wenn** Nachfrage „Welche Priors?“: bei SmartRail etwa Mitte 8 mit SD 1, 2 und 10,
+genau das macht Übung 2.
 :::
 
 # Übung 2 {.bp-trenner background-color="#4FA8A0"}
 
-[01:22 · 18 Minuten]{.bp-eyebrow}
+[01:17 · 15 Minuten]{.bp-eyebrow}
 
 Wann gewinnen die Daten?
 
-## Übung 2: Prior gegen Daten
+::: notes
+**Typ** Trenner · **Soll** 01:17 · **Dauer** 0:10 · kürzbar: nein
+
+**Hier** „Zweite Übung, wieder am eigenen Gerät.“ Weiterklicken.
+:::
+
+## Übung 2: Prior gegen Daten {data-qr="aus"}
 
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe .bp-aufgabe--dicht}
-**Kapitel 5, Regler „Mitte“ und „Unsicherheit (SD)“ des Priors.**
+**Kapitel 5, Regler „Mitte“ und „Unsicherheit (SD)“.**
 
-1. Setze den Prior auf **8 Minuten** mit großer Streuung. Wo liegt der Posterior?
-2. Verkleinere die Streuung schrittweise. Ab wann **zieht der Prior so stark** wie
-   die Daten?
-3. Setze einen bewusst **falschen** Prior, etwa 20 Minuten. Wie schmal muss er
-   sein, damit der Posterior unsinnig wird?
-4. Formuliere einen Ergebnissatz mit **Glaubwürdigkeitsintervall**, so wie du ihn
-   publizieren würdest.
+1. Start: Mitte 8, SD 2. Lies Mitte und 95-%-Intervall des Posteriors ab.
+2. SD auf **10**, dann auf **1**. Wohin rückt der Posterior, und warum?
+3. SD auf 1 lassen, Mitte auf **20**. Vergleiche mit den fünf Messwerten.
+4. Zurück auf 8 und 2: schreib einen Ergebnissatz mit dem
+   **Glaubwürdigkeitsintervall**.
 :::
 
 ::: {.bp-qr .bp-qr--gross}
@@ -775,91 +797,124 @@ Wann gewinnen die Daten?
 :::
 
 ::: notes
-Schritt 3 ist absichtlich destruktiv. Wer selbst gesehen hat, wie ein
-überzeugter falscher Prior das Ergebnis verbiegt, versteht die Notwendigkeit der
-Sensitivitätsanalyse ohne weitere Argumente. Das ist besser als jede Warnung von
-mir.
+**Typ** Frage · **Soll** 01:17 · **Dauer** 9:50 · kürzbar: nein
 
-Schritt 4 einsammeln und laut vergleichen. Häufiger Fehler: die Leute schreiben
-wieder eine Signifikanzaussage. Dann gemeinsam umformulieren. Zielsatz etwa: „Die
-Einsparung beträgt im Schnitt 6,4 Minuten, 95 % HDI [4,6; 8,2]. Mit mehr als 99,9 %
-Wahrscheinlichkeit liegt sie über der Relevanzschwelle von 3 Minuten.“
+**Woher** Die Sensitivitätsanalyse ist angekündigt. Jetzt verbiegt jede Person den
+Prior selbst und sieht, was passiert.
 
-Dieser Satz ist das Endprodukt aller drei Workshops. Ihn ausdrücklich so benennen.
+**Hier** „Verändert den Prior und beobachtet, wann die Daten gewinnen.“
+Die vier Schritte vorlesen, mindestens 30 Sekunden auf dieser Folie bleiben, die App
+lädt. Dann rund acht Minuten Arbeit, allein oder in Paaren. Schritt 3 ist absichtlich
+destruktiv: wer gesehen hat, wie ein sicherer falscher Prior das Ergebnis verbiegt,
+braucht kein weiteres Argument für die Sensitivitätsanalyse. Die Demo-Folie danach
+läuft mit. Eine Minute vor Ende ankündigen, dann einsammeln.
+
+**Wohin** Die Demo-Folie, danach Auflösung und Prüffrage.
+
+**Wenn** Schnelle Gruppen: Mitte 20 lassen und die SD schrittweise erhöhen. Ab wann
+liegt der Posterior wieder bei den Messwerten?
 :::
 
 {{< include ../_demo/thinking5.qmd >}}
 
+## Prüffrage: Warum 6,4 und nicht 7? {data-qr="ch-thinking5" data-qr-cap="Kapitel 5 · Prüfe dich"}
+
+::: {.bp-aufgabe}
+Prior bei **8**, Daten bei **6**. Warum landet der Posterior bei **6,4**?
+
+1. Fünf Messwerte gegen einen Prior: die Daten zählen fünffach.
+2. Die Daten sind genauer als der Prior (SD 1 statt 2).
+3. Daten zählen immer mehr als Vorwissen.
+:::
+
+::: {.bp-callout .fragment}
+**2.** Genauigkeit zählt im Quadrat: die Daten bekommen vier Fünftel des Gewichts,
+also 6 + 0,4 = 6,4.
+:::
+
+::: notes
+**Typ** Frage · **Soll** 01:27 · **Dauer** 5:00 · kürzbar: nein
+
+**Woher** Die Arbeitsphase ist vorbei. Erst die Auflösung, dann die Prüffrage.
+
+**Hier** „Wer genauer ist, zieht stärker. Mit vielen Daten gewinnen die Daten.“
+Auflösung (Kapitel 5): Start 6,4, Intervall 4,6 bis 8,2. SD 10 ergibt 6,0, SD 1 genau
+7,0. Mitte 20 mit SD 1 ergibt 13,0, obwohl keine Fahrt mehr als 9 Minuten sparte.
+Zielsatz: „Nach fünf Testfahrten spart SmartRail im Schnitt etwa 6,4 Minuten. Wenn
+Modell und Prior stimmen, liegt die Einsparung mit 95 % Wahrscheinlichkeit zwischen
+4,6 und 8,2 Minuten.“ Dann die Frage, 30 Sekunden Stille, Fragment. Option 3
+kommentieren, die häufigste: SD 1 ergab 7, Prior 20 ergab 13 (Kapitel 5, Frage 3).
+
+**Wohin** Block C. Übergang: „Der Durchschnitt steht. Und die Fahrt morgen früh?“
+
+**Wenn** Jemand schreibt eine Signifikanzaussage: gemeinsam umformulieren. Option 1:
+fünffaches Gewicht ergäbe etwa 6,3, nicht 6,4.
+:::
+
 # Block C: Anwendung {.bp-trenner background-color="#2A3F66"}
 
-[01:40 · 15 Minuten]{.bp-eyebrow}
+[01:32 · 13 Minuten]{.bp-eyebrow}
 
 Kapitel 6 und 7, dann der Weg in die eigene Analyse.
+
+::: notes
+**Typ** Trenner · **Soll** 01:32 · **Dauer** 0:10 · kürzbar: nein
+
+**Hier** „Block C: was man mit dem Posterior anfängt, und wie der Computer ihn findet.“
+Weiterklicken.
+:::
 
 ## Kapitel 6: Vorhersagen {data-qr="ch-thinking6" data-qr-cap="Kapitel 6 öffnen"}
 
 [Kapitel 6 · 10 min]{.bp-zeit}
 
-**Die Prognose für morgen.** Der Posterior sagt: θ liegt bei etwa **6,4 Minuten**.
-Aber was macht die **nächste einzelne Fahrt**?
+**Und morgen früh, bei der nächsten Fahrt?** Der Durchschnitt liegt bei etwa
+**6,4 Minuten**.
 
 ::: {.bp-zwei}
 
 ::: {.bp-pillar .tone-navy}
 [Unsicherheit 01]{.bp-pillar__num}
 
-### Epistemisch
+### Wissens-Unsicherheit
 
-Wie sicher bin ich mir über den wahren Parameter θ? Diese Unsicherheit schrumpft
-mit mehr Daten.
+Wie genau kennst du den Durchschnitt θ? Sie schrumpft mit mehr Daten. Fachwort:
+epistemisch.
 :::
 
 ::: {.bp-pillar .tone-coral}
 [Unsicherheit 02]{.bp-pillar__num}
 
-### Aleatorisch
+### Zufalls-Schwankung
 
-Das natürliche Rauschen der realen Welt. Diese Unsicherheit **bleibt**, egal wie
-viele Daten du sammelst.
+Einzelne Fahrten weichen ab, wegen Wetter oder Auslastung. Sie **bleibt**.
+Fachwort: aleatorisch.
 :::
 
 :::
 
 ::: {.bp-callout}
-Deshalb ist die **Posterior-Predictive** immer breiter als der Posterior. Wer eine
-Einzelvorhersage mit der Genauigkeit des Mittelwerts angibt, verspricht zu viel.
+Durchschnitt: **4,6 bis 8,2** Minuten. Nächste Fahrt: **1,7 bis 11,1** Minuten.
+Beides mit 95 % Wahrscheinlichkeit.
 :::
 
 ::: notes
-Roter Faden: zwei Arten von Unsicherheit, und nur eine schrumpft mit Daten.
+**Typ** Säulen · **Soll** 01:32 · **Dauer** 3:00 · kürzbar: nein
 
-Die Frage der Folie zuerst scharf stellen. Der Posterior sagt, wo θ liegt. Aber
-niemand fährt mit θ. Die Frage der Praxis lautet, was die nächste einzelne Fahrt
-macht, und das ist eine andere Frage.
+**Woher** Der Posterior sagt, wo der Durchschnitt liegt. Niemand fährt mit ihm.
 
-Die beiden Begriffe an einem Alltagsbeispiel trennen. Lieferzeiten funktionieren
-besser als das Wetter, weil jeder sie kennt: der Versand sagt, im Mittel drei Tage,
-und das kann sehr präzise geschätzt sein. Wann genau dein Paket kommt, weiß er
-trotzdem nicht, weil einzelne Sendungen streuen. Mehr Daten machen die erste
-Aussage besser und die zweite nicht.
+**Hier** „Mehr Daten machen den Posterior schmal, aber nicht die einzelne Fahrt
+berechenbar.“ (Kapitel 6.)
+Die Vorhersage zählt beide Unsicherheiten zusammen: Wurzel aus 0,9² plus 2,2², rund
+2,4 Minuten SD, deshalb 1,7 bis 11,1 Minuten für die nächste Fahrt (Kapitel 6,
+Auflösung). In der App: Posterior dunkelblau mit Fläche, Vorhersage korallrot und
+immer breiter. Zeigen, nicht erklären. Bei Prognosen für Einzelfälle, etwa den
+Behandlungserfolg einer Person, ist die Vorhersage die richtige Größe.
 
-Epistemisch ist die Unsicherheit über den Parameter, sie schrumpft mit jeder
-Beobachtung. Aleatorisch ist das Rauschen der Welt, es bleibt. Wer beides
-zusammenwirft, verspricht zu viel.
+**Wohin** Kapitel 7. Übergang: „Bisher kam jeder Posterior aus einer Formel.“
 
-In der App liegen zwei Kurven übereinander, der Posterior dunkelblau mit gefüllter
-Fläche und die Vorhersage für die einzelne Fahrt korallrot. Die korallrote ist
-immer breiter, und dieses Bild reicht als Begründung. Zeigen, nicht erklären.
-
-Die praktische Konsequenz ausdrücklich nennen, denn hier liegt der Nutzen: bei
-Prognosen für Einzelfälle, etwa dem Behandlungserfolg einer konkreten Person, ist
-die Posterior-Predictive die richtige Größe. Sie wird fast immer weggelassen, weil
-sie unangenehm breit ist. Genau deshalb ist sie ehrlich.
-
-Wenn der Einwand kommt, so breite Intervalle könne man nicht kommunizieren: das ist
-ein Kommunikationsproblem und kein statistisches. Die Alternative ist, eine
-Genauigkeit zu behaupten, die es nicht gibt. Und Behandelten gegenüber ist die
-breite Angabe die fairere.
+**Wenn** Einwand „So breite Intervalle kann man nicht kommunizieren“: ein
+Kommunikationsproblem, kein statistisches. Die Alternative behauptet falsche Genauigkeit.
 :::
 
 ## Kapitel 7: Wenn die Formel nicht mehr reicht {data-qr="ch-thinking7" data-qr-cap="Kapitel 7 öffnen"}
@@ -875,25 +930,22 @@ bayesianische Statistik auf Lehrbuchbeispiele beschränkt geblieben.
 :::
 
 ::: notes
-**Typ** Aha · **Soll** 01:44 · **Dauer** 2:00 · kürzbar: nein
+**Typ** Aha · **Soll** 01:35 · **Dauer** 1:30 · kürzbar: nein
 
-**Woher** Kapitel 6 hat aus dem Posterior eine Vorhersage gemacht. Bisher kam jeder
-Posterior aus einer Formel. Roter Faden: MCMC ist kein Trick, sondern der Grund,
-warum Bayes heute praktikabel ist.
+**Woher** Bisher kam jeder Posterior aus einer Formel (Kapitel 3 bis 6).
 
 **Hier** „Bei realistischen Modellen ist dieses Integral nicht schwierig, sondern
 nicht lösbar.“
-Auf Kapitel 2 zurückverweisen und den Nenner wieder hervorholen: das war die Zeile,
-die später wichtig wird. Realistisch heißt: viele Parameter gleichzeitig. Deshalb
-blieb bayesianische Statistik über Jahrzehnte auf Lehrbuchbeispiele beschränkt,
-obwohl die Theorie aus dem 18. Jahrhundert stammt. Den Kasten als Antwort lesen.
+Den Nenner aus Kapitel 2 wieder hervorholen. Realistisch heißt: viele Parameter
+gleichzeitig, etwa Tageszeit, Wetter, Auslastung. Alles durchprobieren scheitert auch:
+zehn Parameter mit je 100 Werten sind 100 hoch 10 Kombinationen (Kapitel 7). Den
+Kasten als Antwort lesen.
 
-**Wohin** Die nächste Folie zeigt, wie MCMC das Problem umgeht. Übergang: „Wenn
-man die Kurve nicht ausrechnen kann, läuft man sie ab.“
+**Wohin** Wie MCMC das Problem umgeht. Übergang: „Wenn man die Kurve nicht ausrechnen
+kann, läuft man sie ab.“
 
-**Wenn** Nachfrage, warum es bei SmartRail ohne MCMC ging: Prior und Likelihood
-sind dort beide Glockenkurven, dann gibt es eine Formel. Das Kapitel nutzt das, um
-den Spaziergang gegen die exakte Kurve (Mitte 6,4, SD 0,9) zu prüfen.
+**Wenn** Nachfrage, warum es bei SmartRail ohne MCMC ging: Prior und Likelihood sind
+Glockenkurven, dann gibt es eine Formel (Kapitel 7).
 :::
 
 ## Kapitel 7: Spaziergang im Nebel {data-qr="ch-thinking7" data-qr-cap="Kapitel 7 öffnen"}
@@ -910,28 +962,22 @@ statt ihn zu berechnen:
 Approximation getaugt hat.
 
 ::: notes
-**Typ** Aha · **Soll** 01:46 · **Dauer** 3:00 · kürzbar: nein
+**Typ** Aha · **Soll** 01:37 · **Dauer** 2:20 · kürzbar: nein
 
-**Woher** Das Integral ist nicht lösbar. Jetzt der Weg darum herum, mit dem Bild
-aus dem Kapitel.
+**Woher** Das Integral ist nicht lösbar. Jetzt der Weg darum herum (Kapitel 7).
 
-**Hier** „MCMC sucht nicht das Maximum, es bildet die ganze Kurve mit ihrer Breite
-ab.“
-Das Bild ausspielen: jemand läuft im dichten Nebel über einen Hügel und schreibt
-mit, wo er gewesen ist. Wo es hoch ist, hält er sich lange auf, wo es tief ist,
-selten. Nach 5.000 Schritten sind seine Notizen eine Stichprobe aus dem Posterior.
-Das Bergabgehen nicht überspringen: ohne es bliebe der Spaziergang am Gipfel
-stehen, man wüsste den plausibelsten Wert, aber nichts über die Unsicherheit. In
-der App: der Weg der ersten 100 Schritte (Trace-Plot) und das Histogramm der
-besuchten Orte mit der exakten Kurve aus Kapitel 5. Längere waagerechte Stücke im
-Weg sind abgelehnte Vorschläge und normal.
+**Hier** „MCMC sucht nicht das Maximum, es bildet die ganze Kurve mit ihrer Breite ab.“
+Im dichten Nebel über einen Hügel laufen und mitschreiben, wo man war. Wo es hoch ist,
+lange, wo es tief ist, selten. Ohne das Bergabgehen bliebe der Spaziergang am Gipfel
+stehen: plausibelster Wert, aber nichts über die Unsicherheit. App: Weg der ersten
+100 Schritte und Histogramm gegen die exakte Kurve (Mitte 6,4, SD 0,9). Waagerechte
+Stücke sind abgelehnte Vorschläge, etwa jeder zweite (Kapitel 7, Auflösung).
 
-**Wohin** Vertiefung C. Übergang: „Wer approximiert, muss prüfen, ob die
-Approximation getaugt hat. Und die Software prüft das nicht von allein.“
+**Wohin** Vertiefung C. Übergang: „Die Software prüft nicht von allein, ob das geklappt
+hat.“
 
-**Wenn** Zeit ist: am Trace-Plot zeigen, woran man eine gesunde Kette erkennt. Sie
-sieht aus wie Rauschen um einen Wert, eine kranke wie ein Trend oder wie lange
-Stufen. Zeitdruck: nur das Bild und der Kernsatz.
+**Wenn** Zeit: eine gesunde Kette sieht aus wie Rauschen um einen Wert, eine kranke wie
+ein Trend oder lange Stufen. Zeitdruck: nur Bild und Kernsatz.
 :::
 
 ## Vertiefung C: der vollständige Workflow {data-qr="hub_bayesian" data-qr-cap="Workflow im Detail"}
@@ -952,23 +998,23 @@ sie sehen genauso aus wie richtige.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel enthalten. Die Kapitel zeigen die
-Bestandteile, nicht den Prozess.
+**Typ** Säulen · **Soll** 01:39 · **Dauer** 2:00 · kürzbar: ja
 
-Die Schritte 2 und 5 sind die, die am meisten unterschätzt werden. Ein
-Prior-Predictive-Check kostet fünf Minuten und findet die meisten Modellfehler,
-bevor Daten im Spiel sind.
+**Woher** MCMC ist erklärt. Die Kapitel zeigen die Bestandteile, nicht den Prozess.
 
-Der Warnkasten ist wichtig. Software gibt keine Fehlermeldung, wenn die Kette
-nicht konvergiert ist, sie gibt Zahlen. Deshalb ist Diagnostik Pflicht, nicht
-Kür.
+**Hier** „Es gibt einen etablierten Ablauf. Du musst ihn nicht erfinden.“
+Als Landkarte zeigen, nicht als Anleitung (Gelman et al., 2020, Bayesian Workflow;
+im Hub auf der Seite Bayesianische Datenanalyse). Am meisten unterschätzt: Schritt 2
+und 5. Ein Prior-Predictive-Check findet viele Fehler, bevor Daten im Spiel sind.
+Der Warnkasten: Software gibt bei fehlender Konvergenz oft keine Fehlermeldung, sie
+gibt Zahlen.
 
-Wenn der Raum wenig Rechenerfahrung hat, diesen Workflow als Landkarte
-präsentieren, nicht als Anleitung. Die Botschaft ist: es gibt einen etablierten
-Ablauf, du musst ihn nicht erfinden.
+**Wohin** Womit man das rechnet. Übergang: „Und womit fängt man an?“
+
+**Wenn** Zeitdruck: Folie überspringen, nur den Warnkasten sagen.
 :::
 
-## Vertiefung C: dasselbe dreimal {data-qr="hub_tools" data-qr-cap="Tools und Software"}
+## Vertiefung C: dasselbe dreimal {data-qr="hub_tools" data-qr-cap="Tools & Software"}
 
 ::: {.bp-drei}
 
@@ -1006,8 +1052,7 @@ was keine Standardform hat.
 
 ::: {.bp-callout}
 **Empfehlung:** rechne deine letzte Analyse noch einmal in JASP, bayesianisch,
-und vergleiche. Das dauert eine halbe Stunde und ist lehrreicher als jedes weitere
-Kapitel.
+und vergleiche.
 :::
 
 ::: {.bp-quelle}
@@ -1015,47 +1060,109 @@ Alle genannten Werkzeuge sind Open Source und kostenfrei.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel. Das ist die Folie, die den Workshop
-anwendbar macht.
+**Typ** Säulen · **Soll** 01:41 · **Dauer** 2:00 · kürzbar: nein
 
-Die Empfehlung im Kasten wörtlich aussprechen und um eine Zusage bitten. Wer eine
-eigene Analyse einmal bayesianisch nachgerechnet hat, kommt nicht zurück. Das ist
-der wirksamste einzelne Vorsatz, den man aus diesem Workshop mitnehmen kann.
+**Woher** Der Workflow steht. Jetzt die Werkzeuge, mit denen man ihn umsetzt.
 
-Bei JASP betonen, dass die bayesianischen Verfahren dort gleichberechtigt neben den
-klassischen stehen. Man muss nichts installieren, konfigurieren oder
-programmieren.
+**Hier** „Rechne deine letzte Analyse noch einmal in JASP, bayesianisch, und
+vergleiche.“
+Das ist die Folie, die den Workshop anwendbar macht. JASP: die bayesianischen
+Verfahren stehen gleichberechtigt neben den klassischen, nichts zu programmieren. brms
+für R: wer lme4 kennt, kennt brms, nur das Ergebnis ist ein Posterior. Stan und PyMC
+für alles ohne Standardform. Der QR führt zur Hub-Seite Tools & Software.
 
-Bei brms den Satz für R-Nutzende bringen: wenn du lme4 kennst, kennst du brms. Die
-Syntax ist fast identisch, es ändert sich nur, was hinten herauskommt.
+**Wohin** Transfer auf ein eigenes Ergebnis. Übergang: „Und jetzt an deinem eigenen
+Material.“
+
+**Wenn** Nachfrage Jamovi: Bayes-Verfahren über ein Zusatzmodul. Zeitdruck: nur die
+Empfehlung im Kasten.
 :::
 
-## Transfer: dein Satz
+## Transfer: dein eigener Satz {data-qr="hub_bayesian" data-qr-cap="Bayesianische Datenanalyse"}
 
 ::: {.bp-aufgabe}
-**Nimm ein eigenes Ergebnis und formuliere es dreimal:**
+**Nimm ein eigenes Ergebnis und formuliere es zweimal:**
 
-1. Wie du es **bisher** geschrieben hättest. Meist eine Signifikanzaussage.
-2. Mit **Effekt und Intervall**, so wie in Workshop 01 gelernt.
-3. **Bayesianisch:** Punktschätzer, HDI, und eine Aussage über die
-   Wahrscheinlichkeit, dass der Effekt praktisch relevant ist.
+1. Wie du es **bisher** geschrieben hättest, meist als Signifikanzaussage.
+2. **Bayesianisch:** Schätzung, 95-%-Intervall und die Wahrscheinlichkeit, dass
+   der Effekt über deiner Relevanzschwelle liegt.
 :::
 
 ::: {.bp-callout}
-Satz 3 ist der, den du eigentlich immer sagen wolltest. Er war nur nicht erlaubt.
+Satz 2 ist der, den du eigentlich immer sagen wolltest. Im Parcours übt ihn
+gleich die Station „Kurven“.
 :::
 
 ::: notes
-Der Abschluss der ganzen Workshop-Reihe. Drei Versionen desselben Ergebnisses
-nebeneinander machen den Fortschritt sichtbar, und zwar am eigenen Material.
+**Typ** Frage · **Soll** 01:43 · **Dauer** 2:00 · kürzbar: ja
 
-Mindestens zwei Personen alle drei Sätze vorlesen lassen. Der Kontrast zwischen
-Satz 1 und Satz 3 trägt die Botschaft besser als jede Folie.
+**Woher** Werkzeuge stehen. Jetzt der Schritt ans eigene Material.
 
-Falls Zeit fehlt, nur Satz 1 und Satz 3, das genügt für den Effekt.
+**Hier** „Schreib dein eigenes Ergebnis so, wie du es eigentlich sagen willst.“
+Zwei Minuten still für sich, niemand liest vor. In Satz 2 gehört „wenn Modell und
+Prior stimmen“. Die Relevanzschwelle kommt aus der Sache, nicht aus der Statistik
+(Workshop 01, Kapitel 5). Wer nichts zur Hand hat, nimmt den SmartRail-Satz aus
+Übung 2.
 
-Der Schlusssatz im Kasten ist bewusst der letzte inhaltliche Satz des Decks.
-Danach nur noch der Abschluss-Block.
+**Wohin** Der Parcours. Seine letzte Station „Kurven“ endet mit genau so einem Satz für
+eine Pressemitteilung. Übergang: „Jetzt alles noch einmal, am eigenen Gerät.“
+
+**Wenn** Zeitdruck: Folie überspringen, die Station „Kurven“ übernimmt den Transfer.
+:::
+
+# Abschluss-Parcours {.bp-trenner background-color="#4FA8A0"}
+
+[01:45 · 12 Minuten]{.bp-eyebrow}
+
+Der ganze Workshop noch einmal, am eigenen Gerät: ausprobieren statt abfragen.
+
+::: notes
+**Typ** Trenner · **Soll** 01:45 · **Dauer** 0:10 · kürzbar: nein
+
+**Hier** „Zum Schluss der Parcours: der ganze Workshop in sieben Stationen.“
+Weiterklicken, Adresse und QR kommen auf der nächsten Folie.
+:::
+
+## Abschluss-Parcours: Denk wie Bayes {data-qr="parcours-thinking" data-qr-cap="Parcours öffnen"}
+
+[Abschluss-Parcours · Denke Bayesianisch]{.bp-eyebrow}
+
+::: {.bp-zwei .bp-zwei--mitte}
+
+::: {}
+Du bist im Projektteam von SmartRail und bringst in sieben Stationen Vorwissen
+und Testfahrten zusammen.
+
+**Vorwissen · Fahrten · Zwei Köpfe · Alarm · Morgen · Nebel · Kurven**
+
+[**{{< meta parcours.thinking.url >}}**]({{< meta parcours.thinking.url >}}){.bp-url target="_blank" data-preview-link="false"}
+:::
+
+::: {.bp-qr .bp-qr--gross}
+![](../assets/qr/parcours-thinking.svg)
+
+[Parcours öffnen]{.bp-qr__cap}
+:::
+
+:::
+
+::: notes
+**Typ** Wegweiser · **Soll** 01:45 · **Dauer** 11:50 · kürzbar: nein
+
+**Woher** Alle Kapitel sind durch, der Parcours fasst sie neu zusammen.
+
+**Hier** „Ausprobieren statt abfragen: keine Punkte, nichts wird gezählt oder
+gespeichert.“
+QR scannen lassen, zwölf Minuten am eigenen Gerät, bei wenigen Geräten in Paaren. Die
+Stationen greifen die Kapitel auf: Vorwissen Kapitel 3, Fahrten 4 und 5, Zwei Köpfe 5
+(wie Übung 2), Alarm 2 (wie Übung 1), Morgen 6, Nebel 7, Kurven 1, 3, 4 und 5 mit dem
+Satz für die Pressemitteilung zum Schluss. Herumgehen, Fragen einzeln beantworten.
+
+**Wohin** Weiterarbeiten. Übergang: „Wer nicht fertig ist: der Parcours bleibt offen.“
+
+**Wenn** Zeitdruck: direkt springen mit Adresse plus #halt=w03-e, Station Morgen
+(Kapitel 6, heute ohne eigene Übung), danach #halt=w03-f, Nebel. Plan B ohne WLAN:
+QR mitnehmen, zu Hause weitermachen.
 :::
 
 {{< include ../_shared/_abschluss.qmd >}}
@@ -1069,13 +1176,14 @@ Danach nur noch der Abschluss-Block.
 
 ### Bayesianische Datenanalyse
 
-Bayes-Faktor-Stufen, HDI und ROPE, der sechsstufige Workflow, häufige Sorgen.
+Bayes-Faktor-Stufen, Glaubwürdigkeitsintervall, der Workflow in sechs Schritten,
+häufige Sorgen.
 :::
 
 ::: {.bp-pillar .tone-teal}
 [Werkzeuge]{.bp-pillar__num}
 
-### Tools und Software
+### Tools & Software
 
 JASP, Jamovi, brms, Stan, PyMC, mit Einstiegshinweisen.
 :::
@@ -1085,25 +1193,32 @@ JASP, Jamovi, brms, Stan, PyMC, mit Einstiegshinweisen.
 
 ### Literatur
 
-McElreath, Kruschke, Gelman, Lee und Wagenmakers, plus die frei verfügbare
-Vorlesungsreihe.
+McElreath, Kruschke, Gelman, Lee und Wagenmakers. Die Vorlesung zu McElreath
+steht unter Videos & Talks.
 :::
 
 :::
 
 ::: {.bp-callout}
 **Damit ist die Reihe komplett.** Effekte berichten, Stichproben ehrlich planen,
-Hypothesen bewerten. Drei Fragen, drei Antworten.
+Hypothesen bewerten: die drei methodischen Fragen, drei Antworten.
 :::
 
 ::: notes
-Wenn dies die dritte Session mit derselben Gruppe ist, hier den Bogen über alle
-drei schlagen: die drei Fragen von der ersten Folie des Über-Vortrags sind jetzt
-beantwortet.
+**Typ** Wegweiser · **Soll** 01:59 · **Dauer** 1:00 · kürzbar: nein
 
-Die Literaturkarte kurz kommentieren: McElreath ist der Einstieg, den ich am
-häufigsten empfehle, und die Vorlesungsreihe dazu ist frei verfügbar.
+**Woher** Wege ins Material und Lizenz sind genannt. Jetzt, wo die Vertiefungen von
+heute im Hub stehen.
 
-Zum Schluss auf die Fragen-Seite des Hubs verweisen. Sie ist der Weg zurück ins
-Material, wenn in einigen Wochen ein konkretes Problem auftaucht.
+**Hier** „Alles aus den Vertiefungen steht im Hub, der QR oben rechts führt zur Seite
+Bayesianische Datenanalyse.“
+Die drei Karten je in einem Satz. Als Einstieg ins Lesen McElreath nennen, die
+Literatur-Seite des Hubs nennt sein Buch wahrscheinlich das beste Bayes-Lehrbuch.
+Ist es die dritte Session mit derselben Gruppe: den Bogen schlagen, die drei
+methodischen Fragen sind jetzt beantwortet.
+
+**Wohin** Ende. Die Folie stehen lassen, solange Fragen kommen.
+
+**Wenn** Nachfrage ROPE zum Nachlesen: Kruschke & Liddell (2018) auf der
+Literatur-Seite.
 :::

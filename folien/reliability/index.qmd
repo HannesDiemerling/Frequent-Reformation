@@ -8,28 +8,44 @@ title-slide-attributes:
   data-background-color: "#4FA8A0"
   data-background-opacity: "0.12"
 #
-# Workshop 02, geführte Session, ca. 2 Stunden.
+# Workshop 02, geführte Session, 120 Minuten.
 #
-# Vollständig: Ablauf, Zeitmarken, Übungen, Demo-Einbettungen, Wegweiser, die
-# Vertiefungsblöcke und die Sprechernotizen. Die Kapitelfolien tragen die echten
-# Zahlen aus den Workshop-Kapiteln.
+# Vollständig: Ablauf, Zeitmarken, Übungen mit Prüffrage, Demo-Einbettungen,
+# Vertiefungsblöcke, Abschluss-Parcours und Sprechernotizen im Raster aus
+# KONZEPT.md Abschnitt 8. Die Kapitelfolien tragen die Zahlen aus den Kapiteln.
 #
-# Die Notizen sind Regie und kein Skript: Roter Faden, Reihenfolge des Aufbaus,
-# Kernsätze zum wörtlichen Sagen, Antworten auf die Einwände, die regelmäßig kommen.
+# Zeitgerüst (Soll · Dauer), Ablauf-Folie aus _shared/_ablauf.qmd:
+#   00:00 Ankommen 7: Titel 0:30, Mitlesen 0:45, Wo wir stehen 2:00,
+#         Was du heute mitnimmst 1:45, Ablauf 1:30, Puffer 0:30
+#   00:07 Block A 20: Trenner 0:15, Kapitel 1 7:00, Kapitel 2 6:45,
+#         Vertiefung A 6:00
+#   00:27 Übung 1 18: Trenner 0:15, Übung mit Demo 11:45, Prüffrage 6:00
+#   00:45 Pause 10
+#   00:55 Block B 20: Trenner 0:15, Kapitel 3 7:00, Kapitel 4 5:45,
+#         Vertiefung B drei Wege 3:30, Vertiefung B Simulation 3:30
+#   01:15 Übung 2 15: Trenner 0:15, Übung mit Demo 9:45, Prüffrage 5:00
+#   01:30 Block C 15: Trenner 0:15, Vertiefung C 3:45, Kapitel 5 7:00,
+#         Transfer 4:00
+#   01:45 Abschluss-Parcours 12: Trenner 0:15, Wegweiser 11:45
+#   01:57 Weiterarbeiten 3: Trenner 0:10, Wie du weiterkommst 0:50,
+#         Mitnehmen und weitergeben 1:00, Wo du das alles wiederfindest 1:00
 #
-# Kapitel 3 ist das Schwergewicht. Wenn der Zeitplan rutscht, dort nicht kürzen,
-# sondern bei Kapitel 4 einsparen.
+# Kapitel 3 ist das Schwergewicht (Kapitel plus Übung 2). Rutscht der Zeitplan,
+# dort nicht kürzen, sondern die Folien mit „kürzbar: ja“ überspringen:
+# Vertiefung A (WEIRD-Teil), beide Folien Vertiefung B, Vertiefung C, Transfer.
 #
-# Dieser Workshop hat nur fünf Kapitel und dadurch mehr Luft im Transferteil. Das
-# ist Absicht: bei diesem Thema ist die Übertragung auf eigene Studiendesigns der
-# eigentliche Nutzen einer geführten Session.
+# Vertiefung C steht direkt hinter Übung 2, weil die Prüffrage dort auf die
+# Präregistrierung zuläuft. Der Transfer ist knapp gehalten: Der Parcours übt
+# dieselben Fragen am SmartRail-Fall, der Transfer überträgt sie auf die eigene
+# Studie.
 #
-# Adressen kommen aus mkdocs.yml, hier steht keine ausgeschriebene Adresse.
+# Die Notizen sind Regie und kein Skript. Adressen kommen aus mkdocs.yml, hier
+# steht keine ausgeschriebene Adresse.
 ---
 
 {{< include ../_shared/_mitlesen.qmd >}}
 
-## Wo wir stehen
+## Wo wir stehen {data-qr="hub_workshops" data-qr-cap="Die drei Workshops"}
 
 ::: {.bp-drei}
 
@@ -44,7 +60,7 @@ Was wir berichten sollten: Effekte statt Signifikanz.
 ::: {.bp-pillar .tone-teal}
 [Heute · Workshop 02]{.bp-pillar__num}
 
-### Repräsentativität und Stichprobengröße
+### Repräsentativität & Stichprobengröße
 
 Ob die berichteten Zahlen überhaupt für die Population gelten.
 :::
@@ -54,7 +70,7 @@ Ob die berichteten Zahlen überhaupt für die Population gelten.
 
 ### Denke Bayesianisch
 
-Die Alternative: Wahrscheinlichkeiten für Hypothesen.
+Die Alternative: Wahrscheinlichkeiten für Hypothesen und Werte.
 :::
 
 :::
@@ -66,11 +82,21 @@ ist perfekt berichtet und falsch.
 :::
 
 ::: notes
-Der Anschluss an Workshop 01 in einem Satz: dort ging es um Berichtsqualität, hier
-um Datenqualität. Beides zusammen ist die Antwort, einzeln nicht.
+**Typ** Säulen · **Soll** 00:01 · **Dauer** 2:00 · kürzbar: nein
 
-Wer nur heute dabei ist: der Workshop steht für sich, es wird nichts aus 01
-vorausgesetzt außer der Grundidee, dass Effektgrößen wichtiger sind als p-Werte.
+**Woher** Mitlesen ist geklärt. Jetzt die Einordnung: wo dieser Workshop in der
+Reihe steht.
+
+**Hier** „Workshop 01 fragt, was berichtet wird. Heute fragen wir, ob die Zahlen
+überhaupt tragen.“
+Die drei Säulen kurz von links nach rechts: Berichtsqualität, Datenqualität,
+die bayesianische Alternative. Dann den Kasten vorlesen.
+Pointe: „Perfekt berichtet und falsch.“ Danach kurz schweigen.
+
+**Wohin** Die Lernziele. Übergang: „Was heißt das konkret für heute?“
+
+**Wenn** Jemand war nicht in Workshop 01: Der Workshop steht für sich.
+Vorausgesetzt wird nur die Grundidee, dass Effektgrößen mehr sagen als p-Werte.
 :::
 
 ## Was du heute mitnimmst {data-qr="ws-reliability" data-qr-cap="Der Workshop im eigenen Tempo"}
@@ -80,84 +106,99 @@ vorausgesetzt außer der Grundidee, dass Effektgrößen wichtiger sind als p-Wer
 - Drop-outs und Missings als **Auswahlmechanismus** lesen, nicht als Datenverlust.
 - **p-Hacking** erkennen und die Folgen für die Falsch-positiv-Rate einschätzen.
 - Stichprobenpläne über das **Wurzelgesetz** und über Simulation aufstellen.
-- **Unsicherheit ehrlich kommunizieren**, über das binäre signifikant hinaus.
+- Ergebnisse **mit Intervall berichten** und an einer Mindestwirkung messen.
 
 ::: {.bp-quelle}
-Fünf Kapitel, dazu drei Vertiefungsblöcke, die über das Selbstlern-Material
-hinausgehen.
+Fünf Kapitel, drei Vertiefungsblöcke über das Selbstlern-Material hinaus und ein
+Abschluss-Parcours.
+:::
+
+::: notes
+**Typ** Wegweiser · **Soll** 00:03 · **Dauer** 1:45 · kürzbar: nein
+
+**Woher** Die Einordnung steht. Jetzt, was am Ende des Tages sitzen soll.
+
+**Hier** „Fünf Dinge, ein Gedanke: Erst die Stichprobe prüfen, dann den Effekt
+glauben.“
+Die fünf Punkte zügig lesen, je einer gehört zu einem Kapitel. Auf den QR oben
+rechts zeigen: Er führt zum Workshop im eigenen Tempo, dort steht alles noch
+einmal. Die Vertiefungen sind der Grund, live dabei zu sein: Sie stehen nicht in
+den Kapiteln.
+
+**Wohin** Der Ablauf. Übergang: „Und so verteilen sich die zwei Stunden.“
+
+**Wenn** Nachfrage, ob man die Kapitel vorher gelesen haben muss: nein, jedes
+Kapitel wird hier eingeführt.
 :::
 
 {{< include ../_shared/_ablauf.qmd >}}
 
 # Block A {.bp-trenner background-color="#4FA8A0"}
 
-[00:08 · 22 Minuten]{.bp-eyebrow}
+[00:07 · 20 Minuten]{.bp-eyebrow}
 
 Kapitel 1 und 2: von der Stichprobe zur Population, und was auf dem Weg verloren
 geht.
 
+::: notes
+**Typ** Trenner · **Soll** 00:07 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Block A: zwei Kapitel und eine Vertiefung. Von der Stichprobe zur
+Population, und was unterwegs verloren geht.“ Weiterklicken.
+:::
+
 ## Kapitel 1: Vom Teil auf das Ganze {data-qr="ch-reliability1" data-qr-cap="Kapitel 1 öffnen"}
 
-[Kapitel 1 · 15 min]{.bp-zeit}
+[Kapitel 1 · Von der Stichprobe zur Population · 15 min]{.bp-zeit}
 
-**Zwei Teams, zwei Ergebnisse.** SmartRail, ein fiktives Pilot-System der
-Deutschen Bahn, ist das Laufbeispiel aller Kapitel. Sein wahrer netzweiter Effekt
-ist **2,5 Minuten**. Niemand kennt ihn, alle schätzen ihn.
+**Zwei Teams, je 20 Fahrten.** Team A misst **5,1 Minuten**, Team B **0,4**.
+Wahr sind **2,5 Minuten**, und niemand hat sich verrechnet.
 
 ::: {.bp-zwei}
 
 ::: {}
-| Stichprobe | gemessener Effekt |
+| Fahrten je Studie | 100 Studien messen |
 |---|---|
-| n = 20, Team A | **5,1 min** |
-| n = 20, Team B | **0,4 min** |
-| n = 500 | nahe 2,5 min |
-| n = 1.000 | noch näher |
+| 20 | **−2,7 bis 6,7 min** |
+| 500 | **1,3 bis 3,5 min** |
 :::
 
 ::: {.bp-warn}
-Eine systematisch verzerrte Stichprobe liefert immer falsche Ergebnisse, egal wie
-groß sie ist.
+Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.
 :::
 
 :::
 
-**Zwei verschiedene Probleme:** zufällige Streuung schrumpft mit&nbsp;n. Systematische
-Verzerrung nicht.
+**Zwei verschiedene Probleme:** zufällige Streuung schrumpft mit&nbsp;n.
+Systematische Verzerrung nicht.
 
 ::: notes
-Roter Faden: zwei Fehlerquellen unterscheiden, und nur eine davon lässt sich mit
-Fallzahl bekämpfen.
+**Typ** Aha · **Soll** 00:07 · **Dauer** 7:00 · kürzbar: nein
 
-Mit den beiden Teams bei n = 20 anfangen. Team A misst 5,1 Minuten, Team B misst
-0,4 Minuten, und beide haben korrekt gerechnet. Das laut sagen, denn der erste
-Reflex im Raum ist, dass jemand einen Fehler gemacht haben muss. Hat niemand. Das
-ist Streuung, und bei 20 Fahrten ist sie genau so groß.
+**Woher** Workshop 01 hat gefragt, was ein p-Wert sagt. Jetzt die Frage davor:
+Wie gut passt, was wenige zeigen, zu dem, was für alle gilt?
 
-Dann n hochziehen und das Gesetz der großen Zahlen zeigen. Bei 500 und 1.000
-Fahrten laufen die Schätzungen auf die wahren 2,5 Minuten zu. Hier kurz
-innehalten, denn das ist die Hälfte der Botschaft, und es ist die Hälfte, die die
-Intuition schon kennt: mehr Daten, präziser.
+**Hier** „Mehr Daten helfen gegen Zufall, nicht gegen eine einseitige Auswahl.“
+SmartRail ist fiktiv: wahrer Wert 2,5 Minuten, Standardabweichung 8 (Kapitel 1).
+Team A 5,1, Team B 0,4 Minuten, beide haben sauber gerechnet. Das laut sagen.
+Dann die Tabelle (Kapitel 1, Auflösung): bei 20 Fahrten liegen nur 44 der 100
+Studien höchstens 1 Minute daneben, bei 500 sind es 99. 25-mal so viele Fahrten
+machen die Spanne nur gut viermal schmaler. Dann den Warnkasten wörtlich, mit
+dem Bild aus dem Kapitel: die große Kelle aus dem nicht umgerührten Topf.
 
-Die andere Hälfte steht im Warnkasten, und die kennt die Intuition nicht. Eine
-systematische Verzerrung schrumpft nicht mit n. Mehr Fälle heilen keine
-Verzerrung, sie machen den falschen Wert nur präziser. Diesen Satz wörtlich
-bringen, er trägt den ganzen Workshop und kommt in Kapitel 2 sofort zur Anwendung.
+**Wohin** Kapitel 2. Übergang: „Und jetzt fehlen ausgerechnet die schwierigen
+Fahrten.“
 
-Der Bruch kommt mit der App: sie simuliert 100 Studien parallel. Man sieht die
-ganze Verteilung, nicht nur die eine Studie, die man selbst gemacht hat. Genau
-diesen Blick hat man in der Praxis nie.
-
-Merksatz zum Mitnehmen, ruhig zweimal: eine publizierte Studie ist eine Ziehung
-aus dieser Verteilung. Welche, weiß niemand, auch die Autorenschaft nicht.
+**Wenn** Hängen: Merksatz des Kapitels sagen: „Eine einzelne kleine Studie kann
+weit danebenliegen. Mehr Daten helfen nur gegen den Zufall.“
 :::
 
 ## Kapitel 2: Drop-out ist eine Auswahl {data-qr="ch-reliability2" data-qr-cap="Kapitel 2 öffnen"}
 
-[Kapitel 2 · 15 min]{.bp-zeit}
+[Kapitel 2 · Verzerrung durch Dropouts und Missings · 15 min]{.bp-zeit}
 
-**Die verschwundenen Problemfahrten.** 100 Fahrten. Die Sensoren fallen dort aus,
-wo es schwierig wird: Baustellen, Störungen, Unwetter.
+**Die verschwundenen Problemfahrten.** 100 Fahrten. Bei Baustellen, Störungen und
+Unwetter fällt die Messbox aus.
 
 ::: {.bp-zwei}
 
@@ -176,7 +217,7 @@ Kein Rechenfehler ist passiert.
 :::
 
 ::: {.bp-quote .bp-quote--klein}
-Die Daten lügen nicht, aber sie zeigen nur noch die verzerrte halbe Wahrheit.
+Jeder einzelne Messwert stimmt, und trotzdem stimmt der Durchschnitt nicht.
 :::
 
 :::
@@ -187,109 +228,105 @@ nicht zufällig aus, ist die Stichprobe nicht mehr repräsentativ.
 :::
 
 ::: notes
-Roter Faden: fehlende Daten sind eine Information über den Auswahlprozess, nicht
-nur ein Loch in der Tabelle.
+**Typ** Säulen · **Soll** 00:14 · **Dauer** 6:45 · kürzbar: nein
 
-Das SmartRail-Beispiel ist bewusst technisch gewählt, weil es die
-Absichtslosigkeit zeigt. Kein Mensch hat entschieden, welche Fahrten wegfallen,
-ein Sensor hat es getan. Und er hat es genau dort getan, wo es schwierig wird.
+**Woher** Kapitel 1: Mehr Daten helfen gegen Zufall. Jetzt fehlt ein Teil der
+Daten, und zwar nicht zufällig.
 
-Die Kette langsam durchgehen: Ausfall bei Baustellen, Störungen und schlechtem
-Wetter, übrig bleiben die einfachen Strecken, auf einfachen Strecken wirkt
-SmartRail besser, der berichtete Effekt steigt. Kein Rechenfehler, kein Vorsatz,
-und trotzdem ein falsches Ergebnis.
+**Hier** „Fehlende Daten verraten etwas über die Auswahl. Sie sind nicht nur ein
+Loch in der Tabelle.“
+Das Beispiel ist technisch gewählt: Kein Mensch hat entschieden, ein Sensor hat
+es getan, genau dort, wo es schwierig wird. Die Kette langsam durchgehen. Sofort
+übertragen: Wer bricht eine Therapiestudie ab? Oft die, denen sie nicht hilft
+(Beispiel aus Kapitel 2). Wer lässt den Fragebogen zur Arbeitsbelastung liegen?
+Oft die am stärksten Belasteten. Den Kasten als Merksatz: 30 zufällig fehlende Fahrten
+kosten Genauigkeit, schon 10 fehlende schwierige können schaden (Kapitel 2,
+Prüfe dich, Frage 2).
 
-Die Übertragung sofort anschließen und nicht aufsparen. Wer bricht eine
-Therapiestudie ab? Meist die, denen es schlechter geht. Wer beantwortet einen
-Fragebogen zur Arbeitsbelastung nicht? Meist die, die zu belastet sind. Wer
-erscheint nicht zum Nachtermin? Meist die mit den unregelmäßigen Arbeitszeiten.
+**Wohin** Vertiefung A. Übergang: „Dafür gibt es drei Begriffe, und sie
+entscheiden, was noch zu retten ist.“
 
-Und jedes Mal geht der Effekt in dieselbe Richtung: die Intervention sieht besser
-aus, als sie ist. Das ist kein Zufall, das ist der Mechanismus. Wer ausfällt, fällt
-aus einem Grund aus, und der Grund hängt meist mit dem Ergebnis zusammen.
-
-Den Kasten unten als Merksatz setzen. Nicht wie viele ausfallen ist entscheidend,
-sondern wer. 30 Prozent zufälliger Ausfall kostet Präzision. 10 Prozent
-systematischer Ausfall kostet die Aussage.
-
-Das ist die Vorbereitung für Übung 1. Also die App nur andeuten und den Regler
-zeigen, die Verdopplung des Effekts nicht schon vorführen.
+**Wenn** Die App hier nicht vorführen, das ist Übung 1.
 :::
 
-## Vertiefung A: Missing-Mechanismen benennen {data-qr="hub_stichproben" data-qr-cap="Stichproben und Präzision"}
+## Vertiefung A: Missing-Mechanismen benennen {data-qr="hub_stichproben" data-qr-cap="Stichproben & Präzision"}
 
-Das Kapitel zeigt einen Fall. Es gibt drei, und sie haben sehr
-unterschiedliche Konsequenzen.
+Das Kapitel zeigt einen Fall. Es gibt drei, mit sehr unterschiedlichen Folgen.
 
-| | Bedeutung | Was rettbar ist |
+| | fehlt abhängig von | Folge |
 |---|---|---|
-| **MCAR** | völlig zufällig fehlend | unproblematisch, nur Präzisionsverlust |
-| **MAR** | fehlend abhängig von **beobachteten** Variablen | korrigierbar, etwa durch multiple Imputation |
-| **MNAR** | fehlend abhängig von **unbeobachteten** Werten selbst | nicht aus den Daten korrigierbar |
+| **MCAR** | nichts, völlig zufällig | unverzerrt, nur weniger präzise |
+| **MAR** | **beobachteten** Variablen | korrigierbar, etwa durch multiple Imputation |
+| **MNAR** | den **unbeobachteten** Werten selbst | aus den Daten allein nicht korrigierbar |
 
 ::: {.bp-zwei}
 
 ::: {.bp-pillar .tone-coral}
 [Einordnung]{.bp-pillar__num}
 
-### Das SmartRail-Beispiel: MAR oder MNAR?
+### SmartRail: MAR oder MNAR?
 
-Die Ausfälle hängen an der Streckenkomplexität. Ist sie für jede Fahrt erfasst,
-ist das MAR: Man kann sie ins Modell nehmen, solange es zu jeder Komplexität noch
-Messwerte gibt. Geht sie mit der Fahrt verloren, ist es MNAR. Dann bleibt nur,
-den Mechanismus zu benennen.
+Die Komplexität jeder Fahrt ist erfasst, also MAR. Über der Reglergrenze fehlen
+aber alle Messwerte: Dort kann auch ein Modell nur raten.
 :::
 
 ::: {.bp-pillar .tone-teal}
-[Dazu]{.bp-pillar__num}
+[Verallgemeinerung]{.bp-pillar__num}
 
-### Die Frage der Verallgemeinerung
+### Vollständig, aber WEIRD
 
-WEIRD-Stichproben (Western, Educated, Industrialized, Rich, Democratic) dominieren
-die Forschung bis heute. Auch eine perfekt vollständige Stichprobe von
-Psychologie-Studierenden im zweiten Semester verallgemeinert nur auf
-Psychologie-Studierende im zweiten Semester.
+Auch eine lückenlose Stichprobe aus Psychologie-Studierenden verallgemeinert nur
+auf Psychologie-Studierende.
 :::
 
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel enthalten. Die Begriffe MCAR, MAR und MNAR
-kommen dort nicht vor, obwohl das Kapitel genau diese Frage aufwirft. In der App
-ist die Komplexität jeder Fahrt bekannt, streng genommen also MAR. Über dem
-Regler fehlen aber alle Messwerte, dort kann auch ein Modell nur raten.
+**Typ** Säulen · **Soll** 00:21 · **Dauer** 6:00 · kürzbar: ja
 
-Praktisch relevant ist genau diese Einordnung: Imputation ist verbreitet und wird
-oft angewandt, ohne zu prüfen, ob der Mechanismus sie überhaupt zulässt. Bei MNAR
-erzeugt Imputation Scheingenauigkeit.
+**Woher** Kapitel 2 hat einen Ausfallmechanismus gezeigt, ohne ihn zu benennen.
+Die Begriffe kommen im Kapitel nicht vor, die Vertiefung liefert sie.
 
-Die ehrliche Botschaft: MNAR lässt sich nicht reparieren, nur berichten. Ein
-Limitations-Absatz, der den vermuteten Mechanismus benennt, ist mehr wert als jede
-Korrekturrechnung.
+**Hier** „Warum etwas fehlt, entscheidet, was noch zu retten ist.“
+Tabelle zeilenweise (Begriffe nach Rubin 1976). MAR ist korrigierbar, wenn die
+erklärende Variable im Modell steht. MNAR lässt sich nur benennen und mit
+Sensitivitätsanalysen eingrenzen. Imputation bei MNAR erzeugt Scheingenauigkeit.
+Ein Limitations-Absatz, der den vermuteten Mechanismus nennt, ist mehr wert als
+jede Korrekturrechnung. WEIRD (Western, Educated, Industrialized, Rich,
+Democratic; Henrich, Heine & Norenzayan 2010): der Fall, in dem nichts fehlt und
+trotzdem nicht verallgemeinert werden kann.
 
-WEIRD kurz, aber nicht weglassen. Es ist der Fall, in dem die Stichprobe vollständig
-und trotzdem nicht verallgemeinerbar ist.
+**Wohin** Übung 1. Übergang: „Jetzt stellt ihr diese Verzerrung selbst her.“
+
+**Wenn** Zeitdruck: WEIRD-Säule nur zeigen, nicht erklären (spart 2 Minuten).
 :::
 
 # Übung 1 {.bp-trenner background-color="#E27C5C"}
 
-[00:30 · 20 Minuten]{.bp-eyebrow}
+[00:27 · 18 Minuten]{.bp-eyebrow}
 
 Verzerrung selbst herstellen.
 
-## Übung 1: den Effekt künstlich aufblähen
+::: notes
+**Typ** Trenner · **Soll** 00:27 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Jetzt seid ihr dran: Verzerrung selbst herstellen, am eigenen Gerät.“
+Weiterklicken.
+:::
+
+## Übung 1: den Effekt künstlich aufblähen {data-qr="aus"}
 
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 2, Regler „Vollständig bis Komplexität“.**
 
-1. Regler auf 10: **alle** 100 Fahrten zählen. Notiere den mittleren Effekt.
-2. Schiebe den Regler herunter, bis der berichtete Effekt sich **verdoppelt** hat.
-   Wie viele Fahrten bleiben übrig?
-3. Schau auf die Punktwolke: **welche** Fahrten fehlen jetzt? Beschreibe den
-   Mechanismus in einem Satz.
-4. Übertrage: in **deiner** Forschung, wer fällt systematisch aus? Und in welche
+1. Regler auf 10: alle 100 Fahrten zählen. Notiere den Durchschnitt.
+2. Stelle 7 ein, dann 4. Wie viele Fahrten bleiben übrig? Was zeigt der
+   Durchschnitt?
+3. Bei 4: Um wie viele Minuten überschätzt das Team die Wirkung? Wurde dafür ein
+   Messwert verändert?
+4. Übertrage: Wer fällt in **deiner** Forschung systematisch aus? Und in welche
    Richtung verzerrt das?
 :::
 
@@ -302,42 +339,99 @@ Verzerrung selbst herstellen.
 :::
 
 ::: notes
-Schritt 2 ist quantitativ und erzeugt den Aha-Moment: schon wenn nur 10 Fahrten
-fehlen (Regler auf 9), steigt der Durchschnitt von 2,5 auf 2,8 Minuten. Verdoppelt
-ist er erst am unteren Ende des Reglers: bei 2 bleiben 14 Fahrten mit im Schnitt
-5,2 Minuten.
+**Typ** Frage, Übung · **Soll** 00:27 · **Dauer** 11:45 · kürzbar: nein
 
-Schritt 4 ist der wichtigste und sollte eingesammelt werden. Erfahrungsgemäß kommen
-hier die besten Beispiele des ganzen Workshops, weil sie aus echten Projekten
-stammen. Zwei oder drei laut besprechen und jeweils die Richtung der Verzerrung
-gemeinsam bestimmen.
+**Woher** Kapitel 2 hat den Mechanismus gezeigt, Vertiefung A die Begriffe.
+Jetzt stellt der Raum die Verzerrung selbst her.
 
-Wenn die Gruppe aus einem Feld kommt, lohnt es, Schritt 4 als Sammlung an der Tafel
-zu führen. Das Chalkboard ist mit b zu öffnen.
+**Hier** „Ihr verändert keinen einzigen Messwert und bekommt trotzdem ein
+anderes Ergebnis.“
+Aufgabe vorlesen, auf den QR zeigen. Mindestens 30 Sekunden auf dieser Folie
+bleiben, die Demo lädt im Hintergrund. Dann etwa 10 Minuten am eigenen Gerät,
+allein oder in Paaren. Schritt 4 auf Papier notieren lassen, er kommt nach der
+Übung wieder.
+
+**Wohin** Die Demo-Folie zeigt Kapitel 2 für alle. Übergang: „Öffnet Kapitel 2,
+der Regler steht auf 10.“
+
+**Wenn** Jemand ist früh fertig: Regler auf 9 stellen und überlegen, warum schon
+10 fehlende Fahrten den Durchschnitt bewegen. Kein Gerät: Paare bilden.
+Sammlung aus Schritt 4 an der Tafel: Taste b öffnet das Chalkboard.
 :::
 
 {{< include ../_demo/reliability2.qmd >}}
 
+## Warum genügen zehn fehlende Fahrten? {data-qr="ch-reliability2" data-qr-cap="Kapitel 2: Prüfe dich"}
+
+::: {.bp-aufgabe}
+Regler auf 9: Es fehlen nur 10 Fahrten, und der Durchschnitt steigt von 2,5 auf
+2,8 Minuten. Warum?
+
+1. Mit 90 statt 100 Fahrten schwankt er stärker, hier nach oben.
+2. Beim Ausfiltern werden die übrigen Fahrten neu berechnet.
+3. Es fehlen die schwierigsten Fahrten, und dort spart SmartRail kaum.
+:::
+
+::: {.bp-callout .fragment}
+[{{< fa lightbulb >}}]{.bp-icon} **3.** Die zehn fehlenden Fahrten sparen im
+Schnitt nur 0,1 Minuten: Es zählt nicht, wie viele fehlen, sondern welche.
+:::
+
+::: notes
+**Typ** Frage · **Soll** 00:39 · **Dauer** 6:00 · kürzbar: nein
+
+**Woher** Die Arbeitsphase ist vorbei. Erst die Auflösung, dann prüft die Frage
+still, ob der Mechanismus sitzt.
+
+**Hier** „Kein Messwert wurde verändert. Verzerrt ist allein die Auswahl.“
+Auflösung (Kapitel 2): alle 100 Fahrten 2,5 Minuten. Bei 7 bleiben 69 Fahrten
+mit 3,2, bei 4 bleiben 41 mit 4,2 Minuten: 1,7 Minuten zu viel. Zwei, drei
+Freiwillige nennen ihr Beispiel aus Schritt 4, gemeinsam die Richtung bestimmen.
+Dann die Frage: 30 Sekunden still, jede Person entscheidet für sich. Fragment
+einblenden. Häufigste falsche Wahl ist 2: Kein Messwert ändert sich, jeder Punkt
+bleibt, wo er war. Zu 1: Zehn zufällig fehlende hätten den Schnitt kaum bewegt.
+
+**Wohin** Pause. Übergang: „Danach entscheidet das Team selbst, was zählt.“
+
+**Wenn** Nachfrage „Und mit mehr Fahrten?“: Mit 1.000 statt 100 läge der Schnitt
+nur genauer bei rund 4 Minuten (Kapitel 2, Auflösung). Zeitdruck: ohne Beispiele.
+:::
+
 # Pause {.bp-trenner background-color="#2A3F66"}
 
-[00:50 · 10 Minuten]{.bp-eyebrow}
+[00:45 · 10 Minuten]{.bp-eyebrow}
 
-Weiter um **01:00**.
+Weiter um **00:55**.
 
 Danach: der Garten der sich verzweigenden Pfade.
 
+::: notes
+**Typ** Trenner · **Soll** 00:45 · **Dauer** 10:00 · kürzbar: nein
+
+**Hier** „Zehn Minuten Pause. Danach geht es in den Garten der sich
+verzweigenden Pfade.“ Die echte Uhrzeit für das Weitermachen laut sagen und
+pünktlich anfangen. Folie stehen lassen.
+:::
+
 # Block B {.bp-trenner background-color="#4FA8A0"}
 
-[01:00 · 22 Minuten]{.bp-eyebrow}
+[00:55 · 20 Minuten]{.bp-eyebrow}
 
 Kapitel 3 und 4: wie Freiheitsgrade Befunde erzeugen, und wie man Stichproben
 plant.
 
+::: notes
+**Typ** Trenner · **Soll** 00:55 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Block B: erst, wie Befunde ohne Effekt entstehen. Dann, wie Planung
+davor schützt.“ Weiterklicken.
+:::
+
 ## Kapitel 3: Der Streckentest bei Köln {data-qr="ch-reliability3" data-qr-cap="Kapitel 3 öffnen"}
 
-[Kapitel 3 · 15 min]{.bp-zeit}
+[Kapitel 3 · p-Hacking und falsch-positive Ergebnisse · 15 min]{.bp-zeit}
 
-Strecke **Köln–Düsseldorf**, 60 Fahrten pro Bedingung. Der wahre Effekt ist
+Strecke **Köln–Düsseldorf**, 60 Fahrten je Gruppe. Der wahre Effekt ist
 **exakt null**.
 
 ::: {.bp-zwei}
@@ -352,67 +446,49 @@ Strecke **Köln–Düsseldorf**, 60 Fahrten pro Bedingung. Der wahre Effekt ist
 :::
 
 ::: {.bp-warn}
-Der Effekt wurde nicht entdeckt. Er wurde durch selektives Löschen künstlich
-erzeugt.
+Der Effekt wurde nicht entdeckt. Er entstand allein dadurch, welche Fahrten am
+Ende zählten.
 :::
 
 :::
 
 ::: {.bp-callout}
-Simmons, Nelson und Simonsohn (2011): durch übliche fragwürdige
-Forschungspraktiken (QRPs) steigt die Falsch-positiv-Rate **von 5 % auf bis zu
-61 %**.
+Simmons, Nelson & Simonsohn (2011): Gibt es keinen Effekt, treiben vier
+fragwürdige Forschungspraktiken (QRPs) zusammen die Falsch-positiv-Rate von
+**5 % auf rund 61 %**.
 :::
 
 ::: notes
-Das ist das längste und wichtigste Kapitel des Workshops, es trägt den ganzen
-Block.
+**Typ** Aha · **Soll** 00:55 · **Dauer** 7:00 · kürzbar: nein
 
-Roter Faden: jede einzelne Entscheidung ist begründbar, die Kombination ist das
-Problem.
+**Woher** In Kapitel 2 gingen Daten ohne Absicht verloren. Jetzt entscheidet das
+Team selbst, welche Fahrten zählen, nach dem Blick auf das Ergebnis.
 
-Ganz zu Anfang festhalten und stehen lassen: der wahre Effekt ist exakt null.
-Alles, was hier gefunden wird, ist per Konstruktion falsch. Ohne diesen Satz wirkt
-die Folie wie ein Betrugsvorwurf, mit ihm wird sie ein Experiment.
+**Hier** „Jede einzelne Entscheidung ist begründbar. Die Kombination ist das
+Problem.“ Zuerst: Der wahre Effekt ist null, alles Gefundene ist falsch. Ohne
+diesen Satz wirkt die Folie wie ein Betrugsvorwurf. Jeden Schritt ernsthaft
+plausibel machen, jeder käme durch ein Gutachten. Trotzdem 0.041 statt 0.369,
+und von 120 Fahrten sind 21 übrig (Kapitel 3). Bild: Garten der sich
+verzweigenden Pfade (Gelman & Loken 2013). Simmons et al.: vier kombinierte
+Freiheiten, 61 % Fehlalarme unter der Nullhypothese, das Paper ist von 2011.
+Einmal ausdrücklich: Gute Absicht schützt nicht, der Mechanismus wirkt ohne sie.
 
-Jeden Schritt einzeln plausibel machen, und zwar ernsthaft, nicht ironisch.
-Regentage herausnehmen klingt nach sauberer Kontrolle. Nur Werktage betrachten ist
-bei Bahndaten sogar klug. Sich auf den Berufsverkehr zu beschränken lässt sich
-inhaltlich begründen. Jede
-dieser Entscheidungen würde ein Gutachten durchgehen lassen, und zwar zu Recht.
+**Wohin** Kapitel 4. Übergang: „Der beste Schutz ist Planung, auch der Fallzahl.“
 
-Und trotzdem steht am Ende 0.04, wo vorher 0.37 stand. Hier den Begriff einführen:
-verborgene Freiheitsgrade. Nicht die einzelne Entscheidung ist das Problem,
-sondern die Zahl der möglichen Entscheidungen, aus denen erst hinterher ausgewählt
-wird.
-
-Das Bild vom Garten der sich verzweigenden Pfade dazugeben, es stammt von Gelman
-und Loken. Die App zählt alle Kombinationen aus und zeigt, wie viele davon
-signifikant sind. Das ist der Blick, den man beim Analysieren nie hat, weil man
-immer nur einen Pfad geht und die anderen gar nicht sieht.
-
-Die Zahl von Simmons, Nelson und Simonsohn zum Schluss: aus 5 Prozent werden bis
-zu 61 Prozent Falsch-positive. Dazu der Hinweis, dass dieses Paper der Grund ist,
-warum p-Hacking und QRP heute geläufige Begriffe sind. Es ist von 2011, das Problem
-ist also keine neue Mode.
-
-Wichtig für die Stimmung, und mindestens einmal ausdrücklich sagen: das ist kein
-Betrugsvorwurf. Der Punkt ist genau umgekehrt. Gute Absicht schützt nicht, weil
-der Mechanismus unabhängig von der Absicht funktioniert. Wer sich hier angegriffen
-fühlt, hört den Rest des Blocks nicht mehr zu, und der Rest des Blocks ist der
-nützliche Teil.
+**Wenn** „Ist das ein Sonderfall?“: In 4.000 simulierten Datensätzen ohne Effekt
+fand sich in 32 % mindestens ein Pfad unter 0.05 (Kapitel 3, Auflösung).
 :::
 
 ## Kapitel 4: Wie genau willst du schätzen? {data-qr="ch-reliability4" data-qr-cap="Kapitel 4 öffnen"}
 
-[Kapitel 4 · 15 min]{.bp-zeit}
+[Kapitel 4 · Schätzgenauigkeit und tolerierbarer Fehler · 15 min]{.bp-zeit}
 
-**Der Vorstand fordert eine Genauigkeit von ± 1,5 Minuten.** Wie viele Testfahrten
+**Der Vorstand will es auf ± 1,5 Minuten genau wissen.** Wie viele Testfahrten
 braucht es dafür?
 
 ::: {.bp-callout}
-Um den Fehler zu **halbieren**, musst du die Stichprobengröße
-**vervierfachen**.
+± 1,5 Minuten: **110 Fahrten**. ± 0,75 Minuten: **438**. Halber Fehler kostet
+**vierfache** Daten.
 :::
 
 ::: {.bp-drei}
@@ -422,8 +498,7 @@ Um den Fehler zu **halbieren**, musst du die Stichprobengröße
 
 ### Das Wurzelgesetz
 
-Die praktische Ernüchterung jeder Studienplanung: Genauigkeit skaliert nicht
-linear mit Aufwand.
+Genauigkeit wächst nicht linear mit dem Aufwand, sondern mit der Wurzel.
 :::
 
 ::: {.bp-pillar .tone-teal}
@@ -431,8 +506,8 @@ linear mit Aufwand.
 
 ### Der Vorteil dieser Frage
 
-Sie ist inhaltlich beantwortbar. Wie genau du schätzen willst, weißt du. Wie groß
-der Effekt ist, weißt du nicht, das willst du ja erst herausfinden.
+Wie genau du schätzen musst, folgt aus der Sache. Wie groß der Effekt ist,
+willst du erst herausfinden.
 :::
 
 ::: {.bp-pillar .tone-coral}
@@ -440,43 +515,32 @@ der Effekt ist, weißt du nicht, das willst du ja erst herausfinden.
 
 ### Abnehmender Grenznutzen
 
-Irgendwann kostet jede weitere Testfahrt mehr, als sie wert ist. Das ist eine
-legitime Entscheidung, sie muss nur bewusst getroffen werden.
+Irgendwann kostet jede weitere Fahrt mehr, als sie bringt. Das darf man
+entscheiden, aber bewusst.
 :::
 
 :::
 
 ::: notes
-Roter Faden: die Präzisionsfrage ist beantwortbar, die Effektfrage nicht. Deshalb
-planen wir Präzision.
+**Typ** Säulen · **Soll** 01:02 · **Dauer** 5:45 · kürzbar: nein
 
-Mit der Forderung des Vorstands anfangen, weil sie so klingt, wie Forderungen in
-echten Projekten klingen: plus minus 1,5 Minuten, bitte. Das ist eine gute
-Forderung, denn sie ist überprüfbar.
+**Woher** Kapitel 3 endete mit: vorher festlegen. Dazu gehört, wie viele Daten
+nötig sind.
 
-Das Wurzelgesetz an konkreten Zahlen vorführen, nicht als Formel. Von plus minus 3
-auf plus minus 1,5 heißt: vier mal so viele Fahrten. Von plus minus 1,5 auf plus
-minus 0,75 heißt: noch einmal vier mal so viele. Wer das einmal ausgerechnet hat,
-plant anders.
+**Hier** „Die Präzisionsfrage ist beantwortbar, die Effektfrage nicht. Deshalb
+planen wir Präzision.“ Die ± 1,5 Minuten sind begründet: erwartet 2,5 Minuten,
+unter 1 Minute lohnt die Einführung nicht, dazwischen liegen 1,5 (Kapitel 4).
+Wurzelgesetz an Zahlen (Kapitel 4, Auflösung, Standardabweichung 8 Minuten):
+± 3 Minuten 28 Fahrten, ± 1,5 Minuten 110, ± 0,75 Minuten 438. Rückfrage, die
+immer funktioniert: Ab welchem Unterschied würde sich die Praxis ändern?
+Grenznutzen: von 400 auf 1.000 Fahrten sinkt der Fehler nur von 0,8 auf 0,5
+Minuten. Diese Kurve überzeugt Geldgeber und Ethikkommissionen.
 
-Dann den entscheidenden Vorteil hervorheben, und dafür lohnt ein eigener Moment.
-Die klassische Power-Analyse braucht den wahren Effekt als Eingabe. Den kennt
-niemand, deshalb wird eingesetzt, was man sich wünscht. Daraus folgen systematisch
-zu kleine Stichproben, und das ist einer der Hauptgründe dafür, dass so viele
-Befunde nicht replizieren.
+**Wohin** Vertiefung B. Übergang: „Das war ein Weg von drei.“
 
-Die Präzisionsfrage hat dieses Problem nicht. Wie genau du schätzen willst, kannst
-du inhaltlich entscheiden, ohne den Effekt zu kennen. Die Rückfrage, die dabei
-immer funktioniert: ab welchem Unterschied würde sich die Praxis ändern? So genau
-muss die Schätzung sein, nicht genauer.
-
-Die Kurve des abnehmenden Grenznutzens zum Schluss, mit einem praktischen Hinweis:
-genau dieses Bild ist das beste Argument gegenüber Geldgebern und
-Ethikkommissionen. Es zeigt, dass die gewählte Fallzahl eine begründete
-Entscheidung war und keine Verhandlungsmasse.
-
-Übergang zu Vertiefung B: das hier war ein Planungsweg von drei, und der
-verbreitetste ist es nicht.
+**Wenn** „Die Streuung kenne ich vorher auch nicht“: richtig, die Schwachstelle.
+Bei 12 statt 8 Minuten liegt der Fehler mit 110 Fahrten bei 2,2 statt 1,5
+Minuten (Kapitel 4, Frage 2). Deshalb mehrere Werte durchrechnen.
 :::
 
 ## Vertiefung B: drei Wege, systematisch {data-qr="hub_stichproben" data-qr-cap="Die drei Wege im Detail"}
@@ -488,11 +552,11 @@ verbreitetste ist es nicht.
 
 ### Power-Analyse
 
-*Wie viele brauche ich, um mit 80 % Wahrscheinlichkeit einen signifikanten p-Wert
-zu finden, wenn d = 0.5?*
+*Wie viele brauche ich, um mit 80 % Wahrscheinlichkeit p < 0.05 zu erhalten, wenn
+d = 0.5 ist?*
 
-**Annahme:** der wahre Effekt ist bekannt.
-**Grenze:** ist er nicht. Also wird geraten.
+**Annahme:** Der wahre Effekt ist bekannt.
+**Grenze:** Er ist es nicht.
 :::
 
 ::: {.bp-pillar .tone-teal}
@@ -500,10 +564,10 @@ zu finden, wenn d = 0.5?*
 
 ### Präzisionsplanung
 
-*Wie viele brauche ich, damit mein Intervall schmaler wird als ± 0.15?*
+*Wie viele brauche ich, damit mein Intervall höchstens ± 1,5 Minuten breit ist?*
 
 **Annahme:** nur die Streuung.
-**Stärke:** die Frage ist inhaltlich entscheidbar.
+**Stärke:** inhaltlich entscheidbar.
 :::
 
 ::: {.bp-pillar .tone-navy}
@@ -511,9 +575,10 @@ zu finden, wenn d = 0.5?*
 
 ### Bayes-Faktor-Design
 
-*Wie viele brauche ich, damit BF ≥ 10 wird, falls H₁ stimmt?*
+*Wie viele brauche ich, damit der Bayes-Faktor eine vorab gewählte Schwelle
+erreicht?*
 
-**Stärke:** erlaubt sequenzielles Testen ohne Alpha-Inflation.
+**Stärke:** laufend auswerten, mit fester Stopp-Regel.
 :::
 
 :::
@@ -525,16 +590,23 @@ Cumming (2014) zur „new statistics“.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel. Das Kapitel zeigt nur den zweiten Weg.
+**Typ** Säulen · **Soll** 01:08 · **Dauer** 3:30 · kürzbar: ja
 
-Weg 03 verdient einen eigenen Satz, weil er ein praktisches Problem löst, das den
-meisten aus eigener Erfahrung bekannt ist: man würde gern zwischendurch schauen,
-ob die Daten schon reichen. Beim p-Wert ist das Alpha-Inflation und damit verboten.
-Beim Bayes-Faktor ist sequenzielles Auswerten unproblematisch, weil er ein
-Evidenzverhältnis ist und keine Fehlerrate.
+**Woher** Kapitel 4 zeigt nur Weg 02. Hier die drei Wege nebeneinander.
 
-Das verbindet diesen Workshop mit Workshop 03, und man kann es hier als Ausblick
-setzen.
+**Hier** „Die Power-Analyse braucht den Effekt, den du erst finden willst.“
+Weg 01: Oft wird d = 0.5 eingesetzt, weil Cohen es einmal „mittel“ nannte. Das
+ist eine historische Konvention, kein Wissen über den eigenen Effekt. Wer einen
+zu optimistischen Wert einsetzt, etwa aus publizierten, durch Publikationsbias
+aufgeblähten Studien, plant zu kleine Stichproben. Weg 02 braucht nur eine
+Annahme über die Streuung. Weg 03 erlaubt das Zwischenschauen: Beim p-Wert
+erhöht ungeplantes Zwischenschauen die Fehlalarme unter H₀, der Bayes-Faktor
+bleibt als Evidenzmaß lesbar (Rouder 2014). Wie oft ein solcher Plan falsch
+stoppt, rechnet die Design-Analyse vorab aus (Schönbrodt & Wagenmakers 2018).
+
+**Wohin** Simulation. Übergang: „Und wenn keine Formel passt?“
+
+**Wenn** Bayes-Faktor-Fragen: Workshop 03. Zeitdruck: Folie überspringen.
 :::
 
 ## Vertiefung B: Simulation statt Tabelle {data-qr="hub_stichproben" data-qr-cap="Code-Skizze im Hub"}
@@ -546,52 +618,64 @@ setzen.
    Drop-out-Rate.
 2. Eine Studie simulieren, auswerten, Ergebnis speichern.
 3. Das tausendmal wiederholen.
-4. Anschauen, wie oft du bei welcher Fallzahl zu welchem Schluss kommst.
+4. Anschauen, wie genau die Schätzung bei welcher Fallzahl wird.
 :::
 
 ::: {.bp-callout}
-Mit **10 bis 20 Zeilen Code** bekommst du eine ehrlichere Antwort als aus jeder
-Tabelle. Und du kannst Drop-outs, Missings und Messfehler direkt mitmodellieren,
-was keine Formel für dich tut.
+Mit **10 bis 20 Zeilen Code** bekommst du eine Antwort, die zu deiner Studie
+passt. Drop-outs, Missings und Messfehler lassen sich direkt mitmodellieren.
 :::
 
-**Der eigentliche Gewinn:** du musst deine Annahmen explizit hinschreiben. Damit
-sind sie diskutierbar, prüfbar und für die Präregistrierung dokumentiert.
+**Der eigentliche Gewinn:** Du schreibst deine Annahmen hin. Damit sind sie
+diskutierbar, prüfbar und für die Präregistrierung dokumentiert.
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel. Auf der Methoden-Seite im Hub steht eine
-lauffähige R-Skizze mit replicate, die ich hier zeigen kann.
+**Typ** Aha · **Soll** 01:11 · **Dauer** 3:30 · kürzbar: ja
 
-Kernbotschaft: Simulation ist keine Spezialistentechnik. Es ist eine
-Schleife um die eigene Auswertung.
+**Woher** Drei Wege mit Formeln. Jetzt der Weg, der auch funktioniert, wenn
+keine Formel passt.
 
-Der Nebeneffekt ist der wichtigere und wird meist übersehen: um zu simulieren, muss
-man alle Annahmen benennen. Genau daran scheitern Studienplanungen sonst, weil die
-Annahmen implizit bleiben.
+**Hier** „Simulation ist keine Spezialtechnik. Es ist eine Schleife um die eigene
+Auswertung.“
+Die vier Schritte durchgehen. Der Nebeneffekt ist der wichtigere: Um zu
+simulieren, muss man alle Annahmen benennen, und genau daran scheitern Planungen
+sonst. Auf der Seite Stichproben & Präzision steht eine lauffähige R-Skizze mit
+1.000 Wiederholungen: Mit 60 je Gruppe wird der Unterschied auf ± 0.36 genau, für
+± 0.15 braucht es rund 340 je Gruppe (Hub, Stichproben & Präzision).
 
-Wenn Zeit ist und der Raum Code-affin ist, hier die Skizze zeilenweise durchgehen.
-Wenn nicht, nur die vier Schritte und den QR.
+**Wohin** Übung 2. Übergang: „Jetzt sucht ihr selbst den kleinsten p-Wert.“
+
+**Wenn** Code-affiner Raum und Zeit übrig: die Skizze per QR öffnen und
+zeilenweise lesen. Zeitdruck: Folie überspringen, der QR bleibt.
 :::
 
 # Übung 2 {.bp-trenner background-color="#E27C5C"}
 
-[01:22 · 18 Minuten]{.bp-eyebrow}
+[01:15 · 15 Minuten]{.bp-eyebrow}
 
 Im Garten der sich verzweigenden Pfade.
 
-## Übung 2: finde den kleinsten p-Wert
+::: notes
+**Typ** Trenner · **Soll** 01:15 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Zurück zu Kapitel 3: Jetzt geht ihr selbst durch den Garten.“
+Weiterklicken.
+:::
+
+## Übung 2: finde den kleinsten p-Wert {data-qr="aus"}
 
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 3.** Der wahre Effekt ist null. Trotzdem:
 
-1. Notiere den p-Wert **ohne** jede Anpassung.
-2. Probiere Kombinationen aus den drei Schaltern und „Welche Fahrten?“. **Wie
-   klein bekommst du p?**
-3. Lies ab: **wie viele** der möglichen Pfade sind bereits signifikant?
-4. Begründe **jeden** deiner Filter in einem Satz, so wie du es in einem
-   Methodenteil schreiben würdest. Klingt die Begründung unseriös?
+1. Alle Schalter aus: Notiere p und die beiden Mittelwerte.
+2. Geh den Weg des Teams: ohne Regentage, nur Werktage, Berufsverkehr. Gibt es
+   einen zweiten Pfad unter 0.05?
+3. Lies die Zeile „Alle 24 Pfade“. Was stünde im Bericht: alle 24 Auswertungen
+   oder eine?
+4. Begründe **jeden** deiner Filter in einem Satz, wie im Methodenteil. Klingt
+   das unseriös?
 :::
 
 ::: {.bp-qr .bp-qr--gross}
@@ -603,83 +687,78 @@ Im Garten der sich verzweigenden Pfade.
 :::
 
 ::: notes
-Schritt 4 ist die eigentliche Aufgabe, und sie ist unangenehm im richtigen Sinn.
-Die Begründungen klingen nämlich nicht unseriös, sie klingen gut. Genau das ist die
+**Typ** Frage, Übung · **Soll** 01:15 · **Dauer** 9:45 · kürzbar: nein
+
+**Woher** Kapitel 3 hat den Weg des Teams gezeigt. Jetzt geht der Raum selbst
+durch den Garten.
+
+**Hier** „Ihr sucht einen Effekt, den es nicht gibt, und ihr werdet fündig.“
+Aufgabe vorlesen, mindestens 30 Sekunden auf dieser Folie bleiben, die Demo lädt.
+Dann etwa 8 Minuten am eigenen Gerät. Ansporn: das kleinste p finden, nicht
+einsammeln. Schritt 4 ist die eigentliche Aufgabe und unangenehm im richtigen
+Sinn: Die Begründungen klingen nicht unseriös, sie klingen gut. Genau das ist die
 Lektion.
 
-Auflösung im Plenum: zwei Personen lesen ihre Begründungen vor. Dann die Frage
-stellen, die niemand beantworten kann: „Woran hättest du als Gutachten gemerkt,
-dass das nachträglich entschieden wurde?“ Antwort: an nichts. Deshalb braucht es
-Präregistrierung, und das führt direkt in Vertiefung C.
+**Wohin** Die Demo-Folie zeigt Kapitel 3 für alle. Übergang: „Öffnet Kapitel 3,
+alle Schalter stehen auf aus.“
 
-Wettbewerbselement funktioniert hier gut: wer findet das kleinste p? Das lockert
-auf und treibt die Exploration.
+**Wenn** Früh fertig: „Ohne Ausreißer“ dazunehmen und schauen, wie tief p noch
+fällt. Kein Gerät: Paare bilden.
 :::
 
 {{< include ../_demo/reliability3.qmd >}}
 
-# Block C {.bp-trenner background-color="#4FA8A0"}
+## Prüffrage: Was fragst du nach? {data-qr="ch-reliability3" data-qr-cap="Kapitel 3: Prüfe dich"}
 
-[01:40 · 15 Minuten]{.bp-eyebrow}
+::: {.bp-aufgabe}
+„An trockenen Werktagen senkt SmartRail die Verspätung im Berufsverkehr
+signifikant.“ Welche Nachfrage zeigt am ehesten, ob p-Hacking im Spiel sein
+könnte?
 
-Kapitel 5, der strukturelle Gegenzug, und Transfer auf eigene Designs.
-
-## Kapitel 5: Unsicherheit quantifizieren {data-qr="ch-reliability5" data-qr-cap="Kapitel 5 öffnen"}
-
-[Kapitel 5 · 15 min]{.bp-zeit}
-
-**Die gefährliche Illusion der Präzision.** Punktschätzer: **2,5 Minuten**.
-
-::: {.bp-warn}
-Das Intervall reicht von rund **5 Minuten** bis rund **0 Minuten**. Beides ist mit den
-Daten verträglich: ein großer Erfolg und ein Nichts.
+1. Liegt p deutlich oder nur knapp unter 0.05?
+2. Stand diese Auswahl der Fahrten fest, bevor die Daten da waren?
+3. Wurden die Verspätungen mit geeichten Geräten gemessen?
 :::
 
-::: {.bp-callout}
-Nicht fragen: „Ist null enthalten?“ Sondern: **Welche Werte passen zu den Daten,
-und was würde jeder davon praktisch bedeuten?**
+::: {.bp-callout .fragment}
+[{{< fa lightbulb >}}]{.bp-icon} **2.** Fiel die Auswahl erst nach dem Blick in
+die Daten, kann das Ergebnis sie bestimmt haben.
 :::
-
-**Der Punktschätzer ist der beste Einzelwert.** Exakt dort liegt der wahre Wert
-aber praktisch nie. Deshalb gehört das Intervall dazu.
 
 ::: notes
-Roter Faden: das Intervall ist die eigentliche Aussage, der Punktschätzer ist nur
-seine Mitte.
+**Typ** Frage · **Soll** 01:25 · **Dauer** 5:00 · kürzbar: nein
 
-Diese Folie braucht eine Abstimmung, sonst verpufft sie. Zuerst nur die 2,5
-Minuten zeigen, das Intervall verdeckt lassen, und den Raum fragen: soll SmartRail
-netzweit ausgerollt werden? Meist deutliche Zustimmung, ruhig per Handzeichen
-auszählen.
+**Woher** Die Arbeitsphase ist vorbei. Erst die Auflösung, dann die Frage, die
+im Alltag vor p-Hacking schützt.
 
-Dann das Intervall einblenden, rund 0 bis rund 5 Minuten, und dieselbe Frage wortgleich
-wiederholen. Die Antwort ändert sich, und das Umschwenken im Raum ist der
-Lerneffekt. Beides ist mit denselben Daten verträglich: ein großer Erfolg und ein
-teures Nichts.
+**Hier** „Woran hättet ihr beim Begutachten gemerkt, dass das erst hinterher
+entschieden wurde? An nichts.“ Auflösung (Kapitel 3): ohne Schalter p = 0.369,
+12,3 gegen 11,8 Minuten. Weg des Teams p = 0.041 mit 9 und 12 Fahrten, mit
+„Ohne Ausreißer“ p = 0.016 mit 8 und 11. Kein Einzelschalter reicht, der
+kleinste liefert p = 0.127. 2 von 24 Pfaden unter 0.05. Zwei Freiwillige lesen
+eine Begründung aus Schritt 4 vor. Dann die Frage: 30 Sekunden still, jede
+Person für sich. Fragment einblenden. Häufigste falsche Wahl ist 1: Auch
+p = 0.016 ist hier ein Zufallstreffer, SmartRail bringt auf der Strecke nichts.
 
-Den Merksatz danach klar setzen: berichte nie einen Punktschätzer ohne Intervall.
-Der Punktschätzer ist der beste Einzelwert. Aber die Wahrscheinlichkeit, dass der
-wahre Wert exakt dort liegt, ist praktisch null. Deshalb gehört das Intervall dazu.
+**Wohin** Vertiefung C. Übergang: „Also legt man die Auswahl vorher fest.“
 
-Die Frage im Kasten stammt aus dem Kapitel, also vorlesen und nicht
-paraphrasieren: welche Werte passen zu den Daten, und was würde jeder davon
-praktisch bedeuten? „Ist null enthalten?“ wäre wieder das Ja-Nein-Urteil, nur in
-anderer Verpackung. Der Maßstab im Kapitel ist die Mindestwirkung von 1 Minute.
-
-Und dann ehrlich bleiben, auch wenn es die Folie Kraft kostet. Ein
-Konfidenzintervall erlaubt die intuitive Lesart trotzdem nicht. Es heißt nicht,
-dass der wahre Wert mit 95 Prozent Wahrscheinlichkeit zwischen 0 und 5 Minuten liegt.
-Es beschreibt die langfristige Erfolgsquote des Verfahrens.
-
-Diese offene Rechnung nicht wegwischen, sondern ausdrücklich als offene Rechnung
-stehen lassen. Sie ist die Brücke zu Workshop 03 und zum
-Glaubwürdigkeitsintervall, und der Wegweiser am Ende des Decks nimmt sie wieder
-auf. Wenn jemand nachfragt, warum die intuitive Lesart verboten ist: weil die
-frequentistische Wahrscheinlichkeit über Verfahren spricht und nicht über einzelne
-Fälle. Mehr braucht es hier nicht, das ist Kapitel 1 von Workshop 03.
+**Wenn** Zeitdruck: die Begründungen nicht vorlesen lassen.
 :::
 
-## Vertiefung C: der strukturelle Gegenzug {data-qr="hub_journals" data-qr-cap="Registered Reports und Journals"}
+# Block C {.bp-trenner background-color="#4FA8A0"}
+
+[01:30 · 15 Minuten]{.bp-eyebrow}
+
+Der strukturelle Gegenzug, Kapitel 5 und der Transfer auf eigene Designs.
+
+::: notes
+**Typ** Trenner · **Soll** 01:30 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Block C: Wie man sich schützt, wie man ehrlich berichtet, und was das
+für eure eigene Studie heißt.“ Weiterklicken.
+:::
+
+## Vertiefung C: der strukturelle Gegenzug {data-qr="hub_journals" data-qr-cap="Journals"}
 
 Gegen den Garten der Pfade hilft keine Statistik, sondern eine Reihenfolge:
 **erst festlegen, dann schauen.**
@@ -691,8 +770,8 @@ Gegen den Garten der Pfade hilft keine Statistik, sondern eine Reihenfolge:
 
 ### Präregistrierung
 
-Analyseplan vor der Erhebung festschreiben und mit Zeitstempel ablegen. Auf
-AsPredicted in unter zehn Minuten.
+Analyseplan vor der Erhebung festschreiben und mit Zeitstempel ablegen, etwa bei
+AsPredicted mit kurzer Vorlage.
 :::
 
 ::: {.bp-pillar .tone-teal}
@@ -710,102 +789,220 @@ und zitierbar.
 ### Registered Reports
 
 Begutachtung **vor** der Erhebung. Die Zusage hängt am Design, nicht am Ergebnis.
-Damit ist auch ein Nullbefund publizierbar.
 :::
 
 :::
 
 ::: {.bp-callout}
 Präregistrierung verbietet dir nichts. Sie trennt nur, was **geplant** war, von
-dem, was du **entdeckt** hast. Beides ist erlaubt, beides ist wertvoll, es muss
-nur unterscheidbar bleiben.
+dem, was du **entdeckt** hast. Beides ist wertvoll, es muss nur unterscheidbar
+bleiben.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel enthalten.
+**Typ** Säulen · **Soll** 01:30 · **Dauer** 3:45 · kürzbar: ja
 
-Der Kasten unten ist der Satz, der den häufigsten Widerstand auflöst.
-Präregistrierung wird als Fessel wahrgenommen, die exploratives Arbeiten verbietet.
-Sie tut das nicht. Sie zwingt nur zur Kennzeichnung.
+**Woher** Die Prüffrage endete bei: Stand die Auswahl vorher fest? Kapitel 3
+definiert Präregistrierung, OSF und Registered Reports kommen dort nicht vor.
 
-Bei AsPredicted die Niederschwelligkeit betonen: neun Fragen, unter zehn Minuten.
-Der häufigste Grund, es nicht zu tun, ist die Annahme, es sei aufwendig.
+**Hier** „Präregistrierung verbietet nichts. Sie trennt Geplantes von
+Entdecktem.“
+Drei Stufen von leicht bis strukturell. Den Kasten als Antwort auf den häufigsten
+Widerstand: Präregistrierung gilt als Fessel für exploratives Arbeiten, sie
+zwingt aber nur zur Kennzeichnung. Bei AsPredicted die Niederschwelligkeit
+betonen: ein kurzes Formular mit festen Fragen. Registered Reports sind die
+stärkste Stufe, weil auch ein Ergebnis ohne Effekt publiziert wird, hängen aber
+am Journal. Welche Journals sie anbieten, steht auf der Hub-Seite Journals.
 
-Registered Reports sind die stärkste Maßnahme, aber sie hängen am Journal. Wer
-Einfluss auf eine Redaktion hat, kann hier ansetzen. Das ist genau die Stufe 02 der
-Projekt-Wirkungslogik.
+**Wohin** Kapitel 5. Übergang: „Und wenn das Ergebnis da ist: Wie berichtet man
+es ehrlich?“
+
+**Wenn** „Meine Daten gibt es schon“: Auch Sekundäranalysen lassen sich
+präregistrieren, mit Angabe, was schon bekannt ist. Zeitdruck: nur den Kasten.
 :::
 
-## Transfer: dein eigenes Design
+## Kapitel 5: Unsicherheit quantifizieren {data-qr="ch-reliability5" data-qr-cap="Kapitel 5 öffnen"}
+
+[Kapitel 5 · Unsicherheit quantifizieren · 15 min]{.bp-zeit}
+
+**Die ersten 40 Fahrten der Pilotphase.** Punktschätzer: **2,5 Minuten**.
+
+::: {.bp-warn .fragment}
+Das Intervall reicht von rund **0 Minuten** bis rund **5 Minuten**. Beides passt
+zu den Daten: ein Nichts und ein großer Erfolg.
+:::
+
+::: {.bp-callout}
+Nicht fragen: „Ist null enthalten?“ Sondern: **Welche Werte passen zu den Daten,
+und was würde jeder davon praktisch bedeuten?**
+:::
+
+::: notes
+**Typ** Aha · **Soll** 01:34 · **Dauer** 7:00 · kürzbar: nein
+
+**Woher** Die Auswertung ist geplant, das Ergebnis liegt vor. Jetzt: wie man es
+ehrlich berichtet.
+
+**Hier** „Das Intervall ist die eigentliche Aussage, der Punktschätzer nur seine
+Mitte.“ Erst nur die 2,5 Minuten zeigen. Jede Person entscheidet still für sich:
+SmartRail netzweit ausrollen? Dann den Warnkasten einblenden, 0,02 bis 4,98
+Minuten (Kapitel 5, Auflösung), und dieselbe Frage wortgleich wiederholen. Den
+Kasten unten vorlesen, nicht paraphrasieren. Maßstab ist die Mindestwirkung von
+1 Minute: Das Intervall reicht darunter, die Entscheidung ist offen. Ab 110
+Fahrten läge es ganz darüber, 1,00 bis 4,00 (Kapitel 5). Ehrlich bleiben: Die
+95 % beschreiben das Verfahren, nicht dieses eine Intervall. Diese offene
+Rechnung stehen lassen, Workshop 03 löst sie ein.
+
+**Wohin** Transfer. Im Parcours greift die Station Berichtssatz das wieder auf.
+
+**Wenn** „Warum gilt die intuitive Lesart nicht?“: Die frequentistische
+Wahrscheinlichkeit spricht über Verfahren, nicht über den Einzelfall.
+:::
+
+## Transfer: dein eigenes Design {data-qr="hub_stichproben" data-qr-cap="Stichproben & Präzision"}
 
 ::: {.bp-aufgabe}
 **Nimm eine Studie, die du gerade planst oder kürzlich abgeschlossen hast.**
 
-1. **Präzision statt Power:** Wie genau musst du den Effekt schätzen, damit die
-   Antwort für die Praxis brauchbar ist? Nenne eine Zahl mit Einheit.
+1. **Präzision statt Power:** Wie genau musst du schätzen, damit die Antwort
+   brauchbar ist? Eine Zahl mit Einheit.
 2. **Auswahlmechanismus:** Wer fällt bei dir systematisch aus? MCAR, MAR oder
    MNAR?
-3. **Freiheitsgrade:** Zähle die Analyseentscheidungen, die du noch nicht
-   festgelegt hast. Wie groß ist dein Garten?
-4. **Ein konkreter nächster Schritt.** Ein Satz, den du diese Woche umsetzt.
+3. **Freiheitsgrade:** Wie viele Analyseentscheidungen sind noch offen?
+4. **Ein nächster Schritt,** den du diese Woche umsetzt.
 :::
 
 ::: notes
-Das ist der Kern der geführten Session bei diesem Thema, und dieser Workshop hat
-dafür bewusst mehr Zeit als die anderen beiden. Nicht kürzen.
+**Typ** Frage · **Soll** 01:41 · **Dauer** 4:00 · kürzbar: ja
 
-Schritt 1 ist am schwersten und am wertvollsten. Viele haben nie eine Zahl mit
-Einheit genannt. Bei Widerstand hilft die Rückfrage: „Ab welchem Unterschied würde
-sich eure Praxis ändern?“ Das ist beantwortbar.
+**Woher** Fünf Kapitel lang SmartRail. Jetzt die eigene Studie, das kann kein
+Selbstlern-Kapitel leisten.
 
-Schritt 3 überrascht regelmäßig. Wenn jemand zwölf offene Entscheidungen zählt, ist
-das ein Garten mit sehr vielen Pfaden, und das lässt sich ausrechnen.
+**Hier** „Nehmt die drei Fragen von heute mit in eure eigene Studie.“
+Drei Minuten still für sich auf Papier. Schritt 1 ist am schwersten und am
+wertvollsten, viele haben nie eine Zahl mit Einheit genannt. Hilfe: „Ab welchem
+Unterschied würde sich eure Praxis ändern?“ Schritt 3 überrascht oft: Zwölf
+offene Ja-nein-Entscheidungen ergeben schon 2¹² = 4.096 Pfade. Zum Schluss
+nennen ein, zwei Freiwillige ihren nächsten Schritt, niemand wird aufgerufen.
 
-Schritt 4 laut einsammeln, mindestens drei Personen. Ausgesprochene Vorsätze werden
-eher umgesetzt als gedachte.
+**Wohin** Der Parcours übt dieselben Fragen am SmartRail-Fall, die Station
+Einsortieren trennt Zufall, einseitige Auswahl und Wunschauswertung. Übergang:
+„Jetzt noch einmal alles, am eigenen Gerät.“
+
+**Wenn** Zeitdruck: Folie zeigen, nur Schritt 4 notieren lassen, der Rest ist
+Hausaufgabe (1 Minute statt 4).
+:::
+
+# Abschluss-Parcours {.bp-trenner background-color="#E27C5C"}
+
+[01:45 · 12 Minuten]{.bp-eyebrow}
+
+Der ganze Workshop noch einmal, am eigenen Gerät.
+
+::: notes
+**Typ** Trenner · **Soll** 01:45 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Jetzt der ganze Workshop als Parcours: ausprobieren statt abfragen.“
+Weiterklicken.
+:::
+
+## Abschluss-Parcours, live {data-qr="parcours-reliability" data-qr-cap="Parcours öffnen"}
+
+[Repräsentativität & Stichprobengröße · 12 Minuten]{.bp-eyebrow}
+
+::: {.bp-zwei .bp-zwei--mitte}
+
+::: {}
+**Plane die Studie:** welche Fahrten, wie viele, und was am Ende im Bericht
+stehen darf.
+
+Stichprobe · Ausfall · Pfade · Genauigkeit · Einsortieren · Berichtssatz
+
+[**{{< meta parcours.reliability.url >}}**]({{< meta parcours.reliability.url >}}){.bp-url target="_blank" data-preview-link="false"}
+:::
+
+::: {.bp-qr .bp-qr--gross}
+![](../assets/qr/parcours-reliability.svg)
+
+[Parcours öffnen]{.bp-qr__cap}
+:::
+
+:::
+
+::: notes
+**Typ** Wegweiser · **Soll** 01:45 · **Dauer** 11:45 · kürzbar: nein
+
+**Woher** Der Transfer war die eigene Studie. Jetzt der ganze Workshop am
+SmartRail-Fall, einmal im eigenen Tempo.
+
+**Hier** „Ausprobieren statt abfragen: keine Punkte, nichts wird gespeichert.“
+QR zeigen, Adresse einmal lesen. 11 Minuten am eigenen Gerät, Paare, wenn Geräte
+fehlen. Sechs Stationen: Stichprobe (Kapitel 1), Ausfall (Kapitel 2), Pfade
+(Kapitel 3), Genauigkeit (Kapitel 4), Einsortieren (acht Karten aus allen
+Kapiteln), Berichtssatz (Kapitel 5). Ausfall und Pfade wiederholen die Übungen
+in neuer Form. Während der Arbeit herumgehen, nicht vorne warten.
+
+**Wohin** Weiterarbeiten. Übergang: „Wer nicht fertig ist: Der Parcours bleibt
+offen, macht zu Hause weiter.“
+
+**Wenn** Zeitdruck: Adresse plus #halt=alt, Station Einsortieren. Zweite Wahl
+#halt=w02-f, Station Berichtssatz. WLAN fällt aus: Adresse mitgeben, die
+Abschluss-Seite rechnet mit etwa 12 bis 15 Minuten zu Hause.
 :::
 
 {{< include ../_shared/_abschluss.qmd >}}
 
-## Wo du das alles wiederfindest {data-qr="hub_stichproben" data-qr-cap="Stichproben und Präzision"}
+## Wo du das alles wiederfindest {data-qr="hub_stichproben" data-qr-cap="Stichproben & Präzision"}
 
 ::: {.bp-drei}
 
 ::: {.bp-pillar .tone-teal}
 [Vertiefung A und B]{.bp-pillar__num}
 
-### Stichproben und Präzision
+### Stichproben & Präzision
 
 WEIRD, Drop-outs, die drei Planungswege, Simulations-Skizze,
 Schlüsselliteratur.
 :::
 
 ::: {.bp-pillar .tone-coral}
-[Vertiefung A]{.bp-pillar__num}
+[Kapitel 3]{.bp-pillar__num}
 
 ### Probleme des p-Werts
 
-p-Hacking, QRPs, Publikationsbias und die 61-Prozent-Rechnung.
+p-Hacking, Publikationsbias und die 61 % von Simmons et al.
 :::
 
 ::: {.bp-pillar .tone-navy}
 [Vertiefung C]{.bp-pillar__num}
 
-### Journals und Werkzeuge
+### Journals, Tools & Software
 
-Registered Reports, OSF, AsPredicted, die aktuelle Debatte.
+Registered Reports unter Journals, OSF und AsPredicted unter Tools & Software.
 :::
 
 :::
 
 ::: {.bp-callout}
 **Der nächste Schritt:** Workshop 03 löst die offene Rechnung von Kapitel 5 ein.
-Das Glaubwürdigkeitsintervall sagt genau das, was wir vom Konfidenzintervall immer
-erwartet haben.
+Das Glaubwürdigkeitsintervall erlaubt die Lesart, die das Konfidenzintervall
+nicht trägt.
 :::
 
 ::: notes
-Der Verweis auf Workshop 03 ist hier besonders sauber, weil Kapitel 5 tatsächlich
-eine Frage offenlässt, die erst dort beantwortet wird. Das ausdrücklich so sagen,
-es ist ein ehrlicher Cliffhanger und kein Verkaufsargument.
+**Typ** Wegweiser · **Soll** 01:59 · **Dauer** 1:00 · kürzbar: nein
+
+**Woher** Lizenz und Anfrage sind gesagt. Zum Schluss, wo die Vertiefungen von
+heute nachzulesen sind.
+
+**Hier** „Kapitel 5 hat eine Frage offen gelassen. Workshop 03 beantwortet sie.“
+Die drei Säulen in je einem Satz, die Seitennamen wie im Hub-Menü. Dann der
+Kasten: Das Konfidenzintervall gibt keine Wahrscheinlichkeit für den Wert selbst,
+das Glaubwürdigkeitsintervall schon, gegeben Modell und Prior. Als ehrliche
+offene Frage sagen, nicht als Verkaufsargument.
+
+**Wohin** Ende. Folie stehen lassen, solange Fragen kommen.
+
+**Wenn** Nachfrage zum Einstieg in Workshop 03: Kapitel 1
+„Wahrscheinlichkeitsbegriffe“ setzt genau an dieser offenen Frage an.
 :::

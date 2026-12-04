@@ -8,27 +8,45 @@ title-slide-attributes:
   data-background-color: "#E27C5C"
   data-background-opacity: "0.12"
 #
-# Workshop 01, geführte Session, ca. 2 Stunden.
+# Workshop 01, geführte Session, 120 Minuten.
 #
-# Vollständig: Ablauf, Zeitmarken, Übungen, Demo-Einbettungen, Wegweiser, die
-# Vertiefungsblöcke und die Sprechernotizen. Die Kapitelfolien tragen die echten
-# Zahlen aus den Workshop-Kapiteln.
+# Zeitgerüst (Soll · Block · Dauer), Ablauf-Folie aus _shared/_ablauf.qmd:
+#   00:00  Ankommen: Titel 1:00 (Begrüßung, keine Notizen möglich), Mitlesen 0:45,
+#          Wo wir stehen 1:30, Was du mitnimmst 2:15, Ablauf 1:30            7 min
+#   00:07  Block A: Trenner 0:15, Kapitel 1 6:30, Kapitel 2 6:00,
+#          Vertiefung A 7:15                                                20 min
+#   00:27  Übung 1: Trenner 0:15, Aufgabe 2:00, Arbeit an der Demo 11:00,
+#          Auflösung und Prüffrage 4:45                                     18 min
+#   00:45  Pause                                                            10 min
+#   00:55  Block B: Trenner 0:15, Kapitel 3 5:00, Kapitel 4 6:00,
+#          Vertiefung B Maße 3:30 (kürzbar), Vertiefung B Bericht 5:15      20 min
+#   01:15  Übung 2: Trenner 0:15, Aufgabe 1:45, Arbeit an der Demo 9:00,
+#          Auflösung und Prüffrage 4:00                                     15 min
+#   01:30  Block C: Trenner 0:15, Kapitel 5 4:15, Kapitel 6 4:00,
+#          Vertiefung C 3:00 (kürzbar), Transfer 3:30 (kürzbar)             15 min
+#   01:45  Abschluss-Parcours: Trenner 0:15, Wegweiser mit Arbeitsphase 11:45 12 min
+#   01:57  Weiterarbeiten: drei geteilte Folien 2:00, Schlussfolie 1:00      3 min
 #
-# Die Notizen sind Regie und kein Skript: Roter Faden, Reihenfolge des Aufbaus,
-# Kernsätze zum wörtlichen Sagen, Antworten auf die Einwände, die regelmäßig kommen.
-# Wer sie vorliest, klingt vorgelesen. Wer sie vorher einmal durchgeht, braucht sie
-# in der Session nicht.
+# Die Demo-Folien (_demo/power2.qmd, power4.qmd) sind generiert, ihre Notizen
+# nennen keine eigene Zeit: sie stehen während der Arbeitsphase der Übung.
+# Direkt nach jeder Demo folgt die Prüffrage mit der Auflösung.
 #
-# Wichtig: die Vertiefungsblöcke A, B und C sind der Grund, live dabei zu sein. Sie
-# stehen NICHT in den Selbstlern-Kapiteln, sondern kommen von den Methoden-Seiten
-# des Hubs.
+# Die Notizen sind Regie und kein Skript, im Raster aus KONZEPT.md Abschnitt 8.
+# Kernsätze zum Sagen stehen unter „Hier“ in Anführungszeichen.
+#
+# Die Vertiefungen A, B und C stehen nicht in den Selbstlern-Kapiteln. Sie
+# greifen die Methoden-Seiten des Hubs auf (Probleme des p-Werts, Effekte &
+# Effektgrößen, Journals).
+#
+# Zahlen auf Folien und in Notizen stammen aus den Kapiteln des Workshop-Repos
+# (chap1.qmd bis chap6.qmd, abschluss.qmd), Stand 2026-12-04.
 #
 # Adressen kommen aus mkdocs.yml, hier steht keine ausgeschriebene Adresse.
 ---
 
 {{< include ../_shared/_mitlesen.qmd >}}
 
-## Wo wir stehen
+## Wo wir stehen {data-qr="hub_workshops" data-qr-cap="Alle drei Workshops"}
 
 ::: {.bp-drei}
 
@@ -44,7 +62,7 @@ ist.
 ::: {.bp-pillar}
 [Workshop 02]{.bp-pillar__num}
 
-### Repräsentativität und Stichprobengröße
+### Repräsentativität & Stichprobengröße
 
 Wie verlässlich verallgemeinert eine Studie überhaupt?
 :::
@@ -65,85 +83,110 @@ Problem und den ersten, sofort umsetzbaren Teil der Lösung.
 :::
 
 ::: notes
-Einordnung in 60 Sekunden. Wer nur heute dabei ist, verpasst nichts, der Workshop
-steht für sich. Wer alle drei macht, sollte in dieser Reihenfolge gehen.
+**Typ** Säulen · **Soll** 00:01 · **Dauer** 1:30 · kürzbar: nein
 
-Kurz abfragen, wer schon mit dem Material im eigenen Tempo gearbeitet hat. Danach
-richtet sich, wie schnell die Kapitelteile laufen können.
+**Woher** Die Mitlesen-Folie hat den Druck zum Mitschreiben genommen. Jetzt die
+Einordnung: wo dieser Workshop in der Reihe steht.
+
+**Hier** „Heute geht es um das Problem und den ersten Teil der Lösung: Effekte
+berichten statt Signifikanz.“
+Die drei Säulen von links nach rechts, je ein Satz. Wer nur heute dabei ist,
+verpasst nichts, der Workshop steht für sich. Wer alle drei macht, geht in dieser
+Reihenfolge. Wer die Kapitel schon im eigenen Tempo kennt, findet in den drei
+Vertiefungen Neues.
+
+**Wohin** Was heute konkret mitgenommen wird. Übergang: „Was heißt das für heute?“
+
+**Wenn** Nachfrage nach Workshop 02 oder 03: der QR oben rechts führt zur
+Workshop-Übersicht im Hub. Zeitdruck: nur den Kernsatz sagen.
 :::
 
 ## Was du heute mitnimmst {data-qr="ws-power" data-qr-cap="Der Workshop im eigenen Tempo"}
 
-- Den **p-Wert** sauber lesen und die sieben verbreiteten Fehlannahmen vermeiden.
+- Den **p-Wert** sauber lesen und die sieben verbreiteten Fehlinterpretationen
+  erkennen.
 - Erkennen, wann Signifikanz vor allem **Stichprobengröße** widerspiegelt.
 - Effekte **unstandardisiert und standardisiert** berichten, immer mit Intervall.
 - Praktische Bedeutsamkeit von statistischer Signifikanz abgrenzen.
 - **Publikationsbias** verstehen und seine Folgen für Reviews einschätzen.
 
 ::: {.bp-quelle}
-Sechs Kapitel, dazu drei Vertiefungsblöcke, die über das Selbstlern-Material
-hinausgehen.
+Sechs Kapitel, drei Vertiefungen über das Selbstlern-Material hinaus und ein
+Abschluss-Parcours am eigenen Gerät.
+:::
+
+::: notes
+**Typ** Aha · **Soll** 00:03 · **Dauer** 2:15 · kürzbar: nein
+
+**Woher** Die Einordnung steht. Jetzt das Versprechen dieser zwei Stunden.
+
+**Hier** „Am Ende kannst du einen Ergebnissatz schreiben, der ohne das Wort
+signifikant auskommt und trotzdem mehr sagt.“
+Die fünf Punkte in einem Zug vorlesen, nicht einzeln erklären. Jeder Punkt ist
+ein Kapitel oder eine Vertiefung. Den Ergebnissatz betonen: er kommt in
+Vertiefung B, im Transfer und im Parcours wieder.
+
+**Wohin** Der Ablauf. Übergang: „Und so teilen wir die Zeit auf.“
+
+**Wenn** Der QR oben rechts führt zum Workshop im eigenen Tempo, alle sechs
+Kapitel bleiben nach heute offen.
 :::
 
 {{< include ../_shared/_ablauf.qmd >}}
 
 # Block A {.bp-trenner background-color="#E27C5C"}
 
-[00:08 · 22 Minuten]{.bp-eyebrow}
+[00:07 · 20 Minuten]{.bp-eyebrow}
 
 Kapitel 1 und 2: die harte Grenze und was sie wirklich misst.
 
-## Kapitel 1: Die Illusion der harten Grenze {data-qr="ch-power1" data-qr-cap="Kapitel 1 öffnen"}
+::: notes
+**Typ** Trenner · **Soll** 00:07 · **Dauer** 0:15 · kürzbar: nein
 
-[Kapitel 1 · 15 min]{.bp-zeit}
+**Hier** „Zuerst das Problem: was der p-Wert misst und was wir in ihn
+hineinlesen.“ Weiterklicken.
+:::
 
-**SmartRail auf zwei Strecken.** SmartRail ist ein fiktives Pilot-System der
-Deutschen Bahn und das Laufbeispiel aller Kapitel. Je 30 Fahrten, beide Strecken
-sparen rund **2,1 Minuten**.
+## Gleicher Effekt, zwei Urteile {data-qr="ch-power1" data-qr-cap="Kapitel 1 öffnen"}
+
+[Kapitel 1 · Fehlinterpretationen und binäres Denken · 15 min]{.bp-zeit}
+
+**SmartRail auf zwei Strecken**, je 30 Fahrten. Beide sparen **2,1 Minuten**.
 
 | Strecke | Ersparnis | p | Urteil |
 |---|---|---|---|
-| München–Frankfurt | ~ 2,1 min | **0.047** | signifikant, Erfolg |
-| Hamburg–Berlin | ~ 2,1 min | **0.052** | nicht signifikant, Misserfolg |
+| München–Frankfurt | 2,1 min | **0.047** | signifikant, Erfolg |
+| Hamburg–Berlin | 2,1 min | **0.052** | nicht signifikant, Misserfolg |
 
 ::: {.bp-warn}
-Zwei faktisch gleich starke Effekte. Zwei konträre Entscheidungen.
-:::
-
-::: {.bp-quote}
-Die Natur zieht keine magische Grenze zwischen p = 0.049 und p = 0.051.
+Zwei gleich große Effekte. Zwei gegensätzliche Entscheidungen.
 :::
 
 ::: notes
-Roter Faden: die Schwelle ist eine Konvention, die wir zu einer
-Naturgesetzgrenze gemacht haben.
+**Typ** Aha · **Soll** 00:07 · **Dauer** 6:30 · kürzbar: nein
 
-Einstieg mit verdeckter Urteilsspalte. Nur die beiden Strecken und die Ersparnis
-zeigen und fragen, ob das dasselbe Ergebnis ist. Der Raum sagt ja, und er hat
-recht: 2,1 Minuten gegen 2,1 Minuten, bei gleicher Fallzahl.
+**Woher** Der Rahmen steht. Jetzt der Einstieg ins Problem, am Laufbeispiel
+SmartRail: ein fiktives Pilot-System der Deutschen Bahn, alle Zahlen erfunden.
 
-Dann die p-Werte und das Urteil einblenden. Hier laut mitsprechen, was passiert:
-fünf Tausendstel Unterschied, und daraus wird Erfolg gegen Misserfolg, Ausrollen
-gegen Einstellen, Publikation gegen Schublade. Der Bruch steckt nicht in den
-Daten, er entsteht in diesem Moment.
+**Hier** „Die Natur zieht keine Grenze zwischen p = 0.049 und p = 0.051. Wir
+ziehen sie.“
+Zuerst nur auf die Spalte Ersparnis zeigen und fragen, ob das dasselbe Ergebnis
+ist (Zuruf). Dann p und Urteil: fünf Tausendstel Unterschied werden zu Erfolg
+gegen Misserfolg, Ausrollen gegen Einstellen. Was die Strecken trennt, ist die
+Streuung: 4,0 gegen 4,1 Minuten, Regler „Streuung der Verspätung“ im Kapitel.
+Zahlen aus Kapitel 1: 30 Fahrten je Gruppe, 12,5 gegen 10,4 Minuten Verspätung.
 
-Die Anschlussfrage stellen und wirklich beantworten lassen: was unterscheidet die
-beiden Strecken denn tatsächlich? Die Antwort ist die Streuung, nicht der Effekt.
-Auf der unruhigeren Strecke rauscht dasselbe Signal stärker. Genau daran dreht der
-Regler „Streuung der Verspätung“ in der App dieses Kapitels.
+**Wohin** Kapitel 2. Übergang: „Wenn nicht der Effekt über die Signifikanz
+entscheidet, was dann?“
 
-Der Einwand „irgendwo muss man doch eine Grenze ziehen“ kommt oft, und er ist
-berechtigt. Zustimmen und die Frage verschieben: das Problem ist nicht die Zahl
-.05, das Problem ist die binäre Behandlung. Wer .05 durch .005 ersetzt,
-verschiebt die Grenze und behält das Ritual.
-
-Übergang zu Kapitel 2 als Frage formulieren: wenn nicht der Effekt über die
-Signifikanz entscheidet, was dann?
+**Wenn** Einwand „irgendwo muss man eine Grenze ziehen“: zustimmen und
+verschieben. Das Problem ist nicht die Zahl .05, sondern das Ja-Nein. Wer .05
+durch .005 ersetzt, verschiebt die Grenze und behält das Ritual.
 :::
 
-## Kapitel 2: Signifikanz misst vor allem n {data-qr="ch-power2" data-qr-cap="Kapitel 2 öffnen"}
+## Signifikanz misst vor allem n {data-qr="ch-power2" data-qr-cap="Kapitel 2 öffnen"}
 
-[Kapitel 2 · 15 min]{.bp-zeit}
+[Kapitel 2 · p-Wert und Stichprobengröße · 15 min]{.bp-zeit}
 
 **Der irrelevante Rekord.** SmartRail verbessert die Pünktlichkeit um
 **12 Sekunden**. Dieser Effekt bleibt im Folgenden konstant.
@@ -151,57 +194,46 @@ Signifikanz entscheidet, was dann?
 ::: {.bp-zwei}
 
 ::: {}
-| Stichprobe | p-Wert | Urteil |
+| Fahrten je Gruppe | p-Wert | Urteil |
 |---|---|---|
-| n = 20 | deutlich über .05 | nichts gefunden |
-| n = 5.000 | weit unter .05 | hochsignifikant |
+| 20 | deutlich über .05 | nichts gefunden |
+| 5.000 | weit unter .05 | hochsignifikant |
 :::
 
 ::: {.bp-warn}
-Die Signifikanz testet primär deine **Stichprobengröße**, nicht die Größe oder
-Wichtigkeit des Effekts.
-
-Die statistische Signifikanz verdeckt die praktische Irrelevanz.
+Die Signifikanz testet vor allem deine **Stichprobengröße**, nicht die Größe
+oder Wichtigkeit des Effekts.
 :::
 
 :::
 
 ::: notes
-Roter Faden: p ist eine Funktion aus Effekt und Fallzahl, und bei großem n
-dominiert die Fallzahl.
+**Typ** Aha · **Soll** 00:13 · **Dauer** 6:00 · kürzbar: nein
 
-Mit den 12 Sekunden anfangen und den Raum einordnen lassen: ist das viel? Die
-Antwort ist fast immer nein, und sie ist richtig. 12 Sekunden ändern keine
-Anschlussverbindung und keine Reiseentscheidung.
+**Woher** Kapitel 1 hat die Streuung als Stellschraube gezeigt. Jetzt die zweite:
+die Zahl der Messungen.
 
-Dann die Tabelle aufziehen und die Pointe langsam setzen. Derselbe Effekt, 12
-Sekunden, einmal unauffällig und einmal hochsignifikant. Verändert wurde nichts
-außer der Zahl der Testfahrten. Der Satz dazu: der Test hat hier nichts über die
-Bahn gelernt, er hat etwas über unser Messbudget gelernt.
+**Hier** „Mit genug Daten wird jeder noch so kleine Effekt signifikant.“
+Zuerst einordnen lassen: sind 12 Sekunden viel? Nein, sie ändern keinen
+Anschluss. Dann die Tabelle: derselbe Effekt, einmal unauffällig, einmal
+hochsignifikant (Kapitel 2: p = 0.8342 bei 20, p = 0.0009 bei 5.000 Fahrten je
+Gruppe). Pointe: „Der Test hat nichts über die Bahn gelernt. Er hat etwas über
+unser Messbudget gelernt.“ Dann der Umkehrschluss: bei kleinem n bleibt ein
+wichtiger Effekt unentdeckt, und im Bericht steht „kein Unterschied“.
 
-Der Umkehrschluss ist der praktisch wichtigere und wird gern übersehen. Bei
-kleiner Fallzahl bleibt ein großer, wichtiger Effekt unentdeckt, und im Bericht
-steht dann „kein Unterschied“. Das ist Fehlannahme 6 aus der nächsten Folie, und
-sie kostet in der Praxis mehr als alle anderen. Absence of evidence is not
-evidence of absence.
+**Wohin** Vertiefung A, die vollständige Liste der Fehlinterpretationen. Übergang:
+„Das waren zwei. Es gibt sieben.“
 
-Wenn sich das anbietet, hier einmal beide Richtungen zusammen sagen: ein
-signifikantes Ergebnis kann trivial sein, ein nicht signifikantes kann wichtig
-sein. Der p-Wert trennt diese vier Fälle nicht, er trennt zwei.
-
-Diese Folie ist die Vorbereitung für Übung 1. Also nicht schon vorführen, bei
-welchem n die Schwelle fällt, das sollen die Leute selbst finden. Nur so weit
-gehen, dass klar ist, welcher Regler gemeint ist.
+**Wenn** Den Schwellenwert für n nicht verraten, den finden alle in Übung 1
+selbst. Zeitdruck: den Umkehrschluss auf Vertiefung A (Nummer 6) verschieben.
 :::
 
-## Vertiefung A: alle sieben Fehlannahmen {data-qr="hub_pwerte" data-qr-cap="Die sieben Fehlannahmen"}
-
-Das Kapitel behandelt das binäre Denken. Hier die vollständige Liste.
+## Vertiefung A: alle sieben Fehlinterpretationen {data-qr="hub_pwerte" data-qr-cap="Probleme des p-Werts"}
 
 | | Aussage | Status |
 |---|---|---|
 | 1 | p ist die Wahrscheinlichkeit, dass H₀ wahr ist | falsch |
-| 2 | p < .05 heißt, der Effekt ist real | falsch, 5 % Fehlalarme per Konstruktion |
+| 2 | p < .05 heißt, der Effekt ist real | falsch, passiert ohne Effekt in 5 % der Studien |
 | 3 | p < .05 heißt, der Effekt ist groß oder wichtig | falsch, hängt an n |
 | 4 | 1 − p ist die Replikationswahrscheinlichkeit | falsch, und besonders schädlich |
 | 5 | p ist die Wahrscheinlichkeit, dass es Zufall war | falsch |
@@ -209,47 +241,57 @@ Das Kapitel behandelt das binäre Denken. Hier die vollständige Liste.
 | 7 | Konfidenzintervalle sind der bessere p-Wert | **halb richtig** |
 
 ::: {.bp-callout}
-Nummer 7 ist der interessante Fall: das Intervall zeigt wenigstens die
-Effektgröße. Aber die intuitive Lesart, der wahre Wert liege mit 95 %
-Wahrscheinlichkeit darin, ist auch falsch. Diese Lesart erlaubt erst das
-Glaubwürdigkeitsintervall, und das kommt in Workshop 03.
+Nummer 7: Das Intervall zeigt Größe und Genauigkeit. Die Lesart „mit 95 %
+Wahrscheinlichkeit liegt der wahre Wert darin“ erlaubt erst das bayesianische
+Glaubwürdigkeitsintervall, Thema in Workshop 03.
 :::
 
 ::: notes
-Das ist Vertiefung, sie steht nicht im Selbstlern-Kapitel. Genau deshalb lohnt die
-geführte Session.
+**Typ** Aha · **Soll** 00:19 · **Dauer** 7:15 · kürzbar: nein
 
-Die Tabelle nicht durchlesen. Stattdessen zwei Zeilen herausgreifen:
+**Woher** Kapitel 1 und 2 haben zwei Fehlinterpretationen gezeigt: das Ja-Nein und
+„signifikant heißt wichtig“. Vertiefung, steht nicht im Selbstlern-Kapitel.
 
-Nummer 4, weil sie die schädlichste ist. Wer glaubt, ein p von .01 bedeute 99 %
-Replikationschance, wundert sich zu Recht über die Replikationskrise. Die
-Replizierbarkeit hängt an wahrer Effektgröße und Stichprobenqualität, nicht am p
-der Originalstudie.
+**Hier** „Sieben verbreitete Lesarten des p-Werts, und keine davon stimmt ganz.“
+Nicht durchlesen, drei Zeilen herausgreifen. Nummer 2 genau sagen: ohne echten
+Effekt liefern per Konstruktion 5 % der Studien p < .05. Das ist nicht der Anteil
+falscher Befunde unter den signifikanten. Nummer 4, die schädlichste:
+Replizierbarkeit hängt an wahrer Effektgröße und Stichprobe, nicht am p der
+Originalstudie. Nummer 6, die teuerste: „Absence of evidence is not evidence of
+absence.“ Nummer 7 als Ausblick auf Workshop 03 stehen lassen.
 
-Nummer 6, weil sie die häufigste Fehlentscheidung in der Praxis erzeugt. „Absence
-of evidence is not evidence of absence.“
+**Wohin** Übung 1. Übergang: „Genug gehört. Jetzt schiebt ihr selbst.“
 
-Nummer 7 als Cliffhanger für Workshop 03 stehen lassen.
+**Wenn** Nachfrage „Wie viele signifikante Befunde sind dann falsch?“: das hängt
+davon ab, wie oft die getesteten Effekte echt sind und wie groß die Studien sind.
+Eine feste Zahl gibt es nicht. Quelle der Liste: Hub, Probleme des p-Werts.
 :::
 
 # Übung 1 {.bp-trenner background-color="#4FA8A0"}
 
-[00:30 · 20 Minuten]{.bp-eyebrow}
+[00:27 · 18 Minuten]{.bp-eyebrow}
 
 Jetzt du. Am eigenen Gerät, im interaktiven Kapitel 2.
 
-## Übung 1: den Schieber selbst bewegen
+::: notes
+**Typ** Trenner · **Soll** 00:27 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Jetzt seid ihr dran, am eigenen Gerät.“ Weiterklicken, die Aufgabe
+steht auf der nächsten Folie.
+:::
+
+## Übung 1: den Regler selbst bewegen {data-qr="aus"}
 
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe .bp-aufgabe--dicht}
 **Kapitel 2, Regler „Gemessene ICE-Fahrten je Gruppe“.**
 
-1. Stelle **n = 20** ein. Notiere den p-Wert und die Breite des Intervalls.
-2. Schiebe hoch, bis p erstmals unter **.05** fällt. Bei welchem n passiert das?
-3. Gehe auf **n = 5.000**. Was ist mit dem Effekt passiert? Was mit dem Intervall?
-4. Diskutiere mit der Person neben dir: **Ab welcher Ersparnis würdest du
-   SmartRail ausrollen?** Und brauchst du dafür den p-Wert?
+1. Bei **20 Fahrten**: Notiere den p-Wert und das Intervall.
+2. Schiebe hoch, bis p erstmals unter **.05** fällt. Bei wie vielen Fahrten?
+3. Gehe auf **5.000**. Was ist mit dem Effekt passiert? Was mit dem Intervall?
+4. Zu zweit: **Ab welcher Ersparnis würdest du SmartRail ausrollen?** Und
+   brauchst du dafür den p-Wert?
 :::
 
 ::: {.bp-qr .bp-qr--gross}
@@ -261,57 +303,106 @@ Jetzt du. Am eigenen Gerät, im interaktiven Kapitel 2.
 :::
 
 ::: {.bp-quelle}
-15 Minuten Arbeit, dann 5 Minuten Auflösung im Plenum. Der Effekt bleibt die
-ganze Zeit bei 12 Sekunden.
+11 Minuten Arbeit, dann Auflösung und Prüffrage. Der Effekt bleibt die ganze Zeit
+bei 12 Sekunden.
 :::
 
 ::: notes
-Ablauf: QR zeigen, warten bis die Hälfte des Raums die Seite offen hat, erst dann
-die Aufgabe vorlesen. Sonst hören alle nur halb zu.
+**Typ** Frage · **Soll** 00:27 · **Dauer** 2:00 · kürzbar: nein
 
-Die Ladezeit ansprechen, bevor Unruhe entsteht: bis zu einer Minute beim ersten
-Aufruf, das ist normal.
+**Woher** Kapitel 2 hat behauptet: Signifikanz misst vor allem n. Jetzt prüft
+jede Person das selbst.
 
-Herumgehen. Schritt 2 ist die Stelle, an der es klickt, dort gezielt fragen „und
-der Effekt?“.
+**Hier** „Der Effekt bleibt bei 12 Sekunden. Findet heraus, was sich trotzdem
+alles ändert.“
+QR zeigen, warten, bis die Hälfte des Raums die Seite offen hat, erst dann die
+Aufgabe vorlesen. Ladezeit ansagen: bis zu einer Minute beim ersten Aufruf.
+Tipp für Schritt 2: Regler anklicken, mit den Pfeiltasten fein stellen, ein
+Tastendruck sind 20 Fahrten. Mindestens 30 Sekunden auf dieser Folie bleiben,
+die Demo lädt im Hintergrund.
 
-Schritt 4 ist der eigentliche Kern und braucht Zeit. Wenn die Gruppe schnell ist,
-zusätzlich fragen: welche Information bräuchtest du, um das zu entscheiden? Antwort
-ist immer Kosten und Nutzen, also unstandardisierte Effekte. Das ist die Brücke zu
-Block B.
+**Wohin** Die Demo-Folie mit Kapitel 2 bleibt während der Arbeit stehen.
+Übergang: „Los geht's, 11 Minuten.“
 
-Auflösung: zwei oder drei Paare berichten, welches n sie gefunden haben. Alle landen
-bei 1.740 Fahrten je Gruppe, und genau dort erreicht das untere Ende des Intervalls
-die Null. Beides ist dieselbe Aussage in zwei Formen.
+**Wenn** Herumgehen. Bei Schritt 2 fragen: „Und der Effekt?“ Wer schnell ist:
+„Welche Information bräuchtest du für Schritt 4?“ (Kosten und Nutzen in echten
+Einheiten, Brücke zu Block B). Kein Gerät: Paare bilden.
 :::
 
 {{< include ../_demo/power2.qmd >}}
 
+## Prüffrage: Welcher Effekt ist größer? {data-qr="ch-power2" data-qr-cap="Kapitel 2 öffnen"}
+
+::: {.bp-aufgabe}
+Studie A: 40 Fahrten, **1 Minute** Unterschied, p = 0.30.
+Studie B: 40.000 Fahrten, **6 Sekunden** Unterschied, p < 0.001.
+
+1. B, denn ihr p-Wert ist viel kleiner.
+2. A, denn 1 Minute ist mehr als 6 Sekunden.
+3. B, denn „nicht signifikant“ wie bei A zählt als null.
+4. Keine, so verschiedene Stichproben sind nicht vergleichbar.
+:::
+
+::: {.bp-callout .fragment}
+[{{< fa lightbulb >}}]{.bp-icon} **2.** Der Effekt ist der Unterschied selbst,
+den kleinen p-Wert von B liefern die 40.000 Fahrten.
+:::
+
+::: notes
+**Typ** Frage · **Soll** 00:40 · **Dauer** 4:45 · kürzbar: nein
+
+**Woher** Die Arbeitsphase ist vorbei. Erst die Auflösung, dann die Prüffrage.
+
+**Hier** „Der p-Wert hat sich bewegt, der Effekt nie.“
+Auflösung (Kapitel 2): bei 20 Fahrten p = 0.8342, Intervall −103,2 bis 127,2
+Sekunden. Der Wechsel liegt bei 1.740 Fahrten je Gruppe (p = 0.0493), genau dort
+erreicht das untere Ende des Intervalls die Null: dieselbe Aussage in zwei
+Formen. Bei 5.000 Fahrten p = 0.0009, Intervall 4,9 bis 19,1 Sekunden. Dann die
+Frage zeigen, 30 Sekunden still, jede Person entscheidet für sich. Fragment
+einblenden. Häufigste falsche Wahl ist 1: der p-Wert vermischt Effekt und
+Datenmenge, mit 40.000 Fahrten wird auch 6 Sekunden signifikant.
+
+**Wohin** Pause. Übergang: „Zehn Minuten Pause, danach: wie man Effekte berichtet.“
+
+**Wenn** Nachfrage zu Option 3: „nicht signifikant“ heißt nicht „kein Effekt“, A
+kennt ihren Effekt nur ungenau. Zeitdruck: Auflösung nur mit 1.740 und 5.000.
+:::
+
 # Pause {.bp-trenner background-color="#2A3F66"}
 
-[00:50 · 10 Minuten]{.bp-eyebrow}
+[00:45 · 10 Minuten]{.bp-eyebrow}
 
-Weiter um **01:00**.
+Weiter um **00:55**.
 
 Danach: wie man Effekte tatsächlich berichtet.
 
+::: notes
+**Typ** Trenner · **Soll** 00:45 · **Dauer** 10:00 · kürzbar: nein
+
+**Hier** „Zehn Minuten Pause, weiter um 00:55.“ Die Folie stehen lassen. Pünktlich
+wieder anfangen, auch wenn noch nicht alle sitzen.
+:::
+
 # Block B {.bp-trenner background-color="#E27C5C"}
 
-[01:00 · 22 Minuten]{.bp-eyebrow}
+[00:55 · 20 Minuten]{.bp-eyebrow}
 
 Kapitel 3 und 4: von der Statistik zurück in die Realität.
+
+::: notes
+**Typ** Trenner · **Soll** 00:55 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Wenn der p-Wert die Größe nicht verrät, müssen wir sie direkt angeben.“
+Weiterklicken.
+:::
 
 ## Kapitel 3: Unstandardisierte Effekte {data-qr="ch-power3" data-qr-cap="Kapitel 3 öffnen"}
 
 [Kapitel 3 · 15 min]{.bp-zeit}
 
-::: {.bp-quote}
-Ein Effekt ist, je nach Forschungsfrage, der Unterschied in der Ausprägung der
-interessierenden Variable zwischen Gruppen oder Bedingungen oder die Stärke des
-Zusammenhangs zwischen zwei oder mehr Variablen.
+::: {.bp-callout}
+**Der Effekt in Minuten ist die Brücke von der Statistik in den Alltag.**
 :::
-
-**Er ist die Brücke von der Statistik in die Realität.**
 
 ::: {.bp-zwei}
 
@@ -327,12 +418,10 @@ nicht zuverlässig, die Zahl schon.
 ::: {.bp-pillar .tone-teal}
 [Die App]{.bp-pillar__num}
 
-### Zwei Perspektiven, die das Kapitel anbietet
+### Hochrechnung und Direktvergleich
 
-**Hochrechnung:** Minuten pro Fahrt, hochgerechnet auf 230 Arbeitstage. Aus
-Minuten werden Stunden pro Jahr.
-
-**Direktvergleich:** in wie vielen von 100 Fällen ist SmartRail pünktlicher?
+**Pro Jahr:** 2 Minuten mal 230 Fahrten sind 7,7 Stunden.
+**Direktvergleich:** SmartRail in 64 von 100 Fällen pünktlicher.
 :::
 
 :::
@@ -342,39 +431,32 @@ Baguley (2009) zur Bedeutung unstandardisierter Effektmaße.
 :::
 
 ::: notes
-Roter Faden: die unstandardisierte Zahl ist die, mit der Entscheidungen getroffen
-werden. Sie kommt zuerst, das d kommt danach.
+**Typ** Säulen · **Soll** 00:55 · **Dauer** 5:00 · kürzbar: nein
 
-Die Definition wörtlich vorlesen. Sie ist präzise, und sie deckt beide Fälle ab:
-Unterschied zwischen Gruppen und Stärke eines Zusammenhangs. Danach den Satz
-darunter betonen, er ist der Kern der Folie. Alles, was über den Effekt
-hinausgeht, ist Rechnung. Der Effekt selbst ist die Sache.
+**Woher** Block A hat gezeigt, was p nicht verrät: die Größe. Jetzt geben wir sie
+direkt an, in der Einheit der Messung.
 
-Den Kontrast 12 Sekunden gegen 10 Minuten laut ausspielen. Bei zwölf Sekunden
-diskutiert niemand über eine Milliardeninvestition, bei zehn Minuten diskutiert
-niemand mehr darüber, ob man sie macht. Dazwischen liegen die 2 Minuten, die das
-Kapitel als Ergebnis der Bahn nennt. Dieselbe Analyse, dasselbe p, zwei völlig
-verschiedene Welten.
+**Hier** „Mit der Zahl in Minuten werden Entscheidungen getroffen. Sie kommt
+zuerst, das d danach.“
+Kontrast ausspielen: bei 12 Sekunden diskutiert niemand eine Investition, bei 10
+Minuten niemand mehr, ob man sie macht. Dazwischen die 2 Minuten der Bahn
+(Kapitel 3: 12,5 gegen 10,5 Minuten Verspätung). Hochrechnung: 230 Fahrten im
+Jahr, 460 Minuten, 7,7 Stunden. Direktvergleich zweier zufälliger Fahrten: 64 von
+100, viel näher an 50, als der Raum erwartet. Das ist die Zahl für die einzelne
+reisende Person, sie kommt in Vertiefung B als CLES wieder.
 
-Die Hochrechnung aufs Jahr (aus 2 Minuten werden 7,7 Stunden) ist der Moment, in
-dem Anwesende ohne Statistik-Hintergrund andocken. Die Hochrechnung auf 230 Arbeitstage macht aus einer abstrakten Zahl
-eine Größe, über die man entscheiden kann. Wer pendelt, rechnet im Kopf mit.
+**Wohin** Kapitel 4. Übergang: „Wenn die Zahl in Minuten so nützlich ist, wozu
+dann standardisierte Maße?“
 
-Der Direktvergleich zweier Fahrten ist die ehrlichere Variante und die, die am
-meisten überrascht. Nicht „im Mittel besser“, sondern „in wie vielen von 100
-Vergleichen tatsächlich besser“. Dieser Anteil liegt fast immer viel näher an 50,
-als der Raum erwartet: beim Ergebnis der Bahn sind es 64 von 100. Das ist keine Spielerei, es ist die Zahl, die eine einzelne
-reisende Person betrifft. Sie kommt in Vertiefung B als CLES wieder.
-
-Übergang als Frage: wenn die unstandardisierte Zahl so viel nützlicher ist, warum
-gibt es dann überhaupt standardisierte Maße?
+**Wenn** Nachfrage zur Streuung: bei Streuung 2,0 steigt der Direktvergleich auf
+67, bei 8,0 fällt er auf 59 von 100, der Effekt bleibt 2 Minuten (Kapitel 3).
 :::
 
 ## Kapitel 4: Standardisierte Effektgrößen {data-qr="ch-power4" data-qr-cap="Kapitel 4 öffnen"}
 
 [Kapitel 4 · 20 min]{.bp-zeit}
 
-$$d = \frac{|M_1 - M_2|}{SD}$$
+$$d = \frac{M_1 - M_2}{SD}$$
 
 ::: {.bp-zwei}
 
@@ -383,9 +465,8 @@ $$d = \frac{|M_1 - M_2|}{SD}$$
 
 ### Entdeckbarkeit
 
-Eine Ersparnis von 2 Minuten bei **SD = 2** ist ein klares Signal. Dieselben
-2 Minuten bei **SD = 8** gehen im Rauschen fast unter. d ist ein
-Signal-Rausch-Verhältnis.
+2 Minuten bei **SD = 2** heben sich klar ab, bei **SD = 8** gehen sie fast unter.
+d ist ein Signal-Rausch-Verhältnis.
 :::
 
 ::: {.bp-pillar .tone-teal}
@@ -393,64 +474,53 @@ Signal-Rausch-Verhältnis.
 
 ### Vergleichbarkeit
 
-**Team Nord**: Skala von 1 bis 5, **+0,3** Punkte.
-**Team Süd**: Skala von 0 bis 100, **+6** Punkte. Verschiedene Skalen, identisches
-d. Erst das macht sie vergleichbar.
+**Team Nord**: Skala 1 bis 5, **+0,3** Punkte. **Team Süd**: Skala 0 bis 100,
+**+6** Punkte. Verschiedene Skalen, dasselbe d.
 :::
 
 :::
 
 ::: {.bp-warn}
 **Vorbehalt.** Cohens Richtwerte (0.2 · 0.5 · 0.8) sind eine historische
-Konvention, kein Maßstab. Ein d = 0.3 kann hier wichtig und dort trivial sein.
+Konvention, kein Maßstab. Ein d = 0.30 kann in einem Feld viel bedeuten und in
+einem anderen wenig.
 :::
 
 ::: notes
-Roter Faden: d leistet zwei Dinge, und beide sind nützlich. Aber es verliert die
-Einheit, und damit die Entscheidungsgrundlage.
+**Typ** Säulen · **Soll** 01:00 · **Dauer** 6:00 · kürzbar: nein
 
-Zuerst die Formel entschärfen. Sie ist eine Division: Unterschied geteilt durch
-Streuung. Das laut sagen, es nimmt spürbar Druck aus dem Raum, und es ist wahr.
+**Woher** Kapitel 3 hat die Zahl in Minuten stark gemacht. Jetzt das Maß, das die
+Einheit herausrechnet, mit seinem Nutzen und seinem Preis.
 
-Aspekt 1 als Signal-Rausch-Verhältnis erklären, d = 1.00 gegen d = 0.25. Die
-2 Minuten bleiben in beiden Fällen gleich, nur die Umgebung wird unruhiger. Deshalb sinkt d, obwohl der Effekt
-konstant ist. Die Analogie, die gut funktioniert: dieselbe Ansage, einmal im
-leeren Bahnhof und einmal im Feierabendverkehr. Gleich laut gesprochen, nicht
-gleich gut zu hören.
+**Hier** „d macht Effekte vergleichbar. Es ersetzt nicht den Blick auf die
+echten Einheiten.“
+Formel entschärfen: eine Division, Unterschied geteilt durch Streuung. Aspekt 1:
+2 Minuten bei SD = 2 ergibt d = 1.00, bei SD = 8 nur d = 0.25 (Kapitel 4).
+Bild: dieselbe Ansage im leeren Bahnhof und im Feierabendverkehr. Aspekt 2: Nord
+0,3 ÷ 0,6 und Süd 6 ÷ 12, beide d = 0.50. Das ist der Grund, warum es d gibt:
+Metaanalysen brauchen eine gemeinsame Einheit. Dann der Preis: dasselbe d kann
+praktisch Verschiedenes bedeuten, wer nur d berichtet, rechnet die
+Entscheidungsgrundlage weg. Deshalb immer beides.
 
-Aspekt 2 ist der eigentliche Grund, warum d existiert. Meta-Analysen müssen
-Studien mit verschiedenen Skalen zusammenrechnen, und dafür brauchen sie eine
-gemeinsame Einheit. Team Nord und Team Süd haben identisches d und lassen sich
-deshalb überhaupt erst vergleichen.
+**Wohin** Vertiefung B. Übergang: „Und welche Maße gibt es außer d?“
 
-Direkt danach den Preis nennen, sonst bleibt d als Königsweg im Raum stehen. 0,3
-Punkte auf einer 5er-Skala und 6 Punkte auf einer 100er-Skala haben dasselbe d
-und möglicherweise völlig verschiedene praktische Bedeutung. Wer nur d berichtet,
-hat die Entscheidungsgrundlage weggerechnet. Deshalb immer beides.
-
-Der Vorbehalt-Kasten ist die Brücke zu Vertiefung B. Dazu die Einordnung, die den
-meisten neu ist: Cohen hat seine Richtwerte ausdrücklich als Notlösung für Felder
-vorgeschlagen, die keine eigenen Vergleichswerte haben. Als Kriterium waren sie
-nie gedacht. Wer sie wie eine Schwelle benutzt, hat das Ritual nur umbenannt.
+**Wenn** Nachfrage zu Cohens Stufen: Cohen (1988) schlug sie als Notlösung vor,
+wenn ein Feld keine eigenen Vergleichswerte hat. Als Kriterium waren sie nie
+gedacht.
 :::
 
-## Vertiefung B: der Werkzeugkasten hinter d {data-qr="hub_effektgroessen" data-qr-cap="Alle Maße im Vergleich"}
+## Vertiefung B: der Werkzeugkasten hinter d {data-qr="hub_effektgroessen" data-qr-cap="Effekte & Effektgrößen"}
 
 Die Kapitel zeigen d. In Manuskripten begegnen dir mehr Maße.
 
 | Maß | Wofür |
 |---|---|
-| **Cohen's d** | Mittelwertsvergleich zweier Gruppen |
+| **Cohens d** | Mittelwertsvergleich zweier Gruppen |
 | **Hedges' g** | wie d, korrigiert für kleine Stichproben (≈ d ab n > 50) |
 | **η² / ω²** | Varianzaufklärung, ANOVA |
-| **Pearson's r** | Zusammenhang zweier stetiger Variablen |
+| **Pearsons r** | Zusammenhang zweier stetiger Variablen |
 | **CLES** | Wahrscheinlichkeit, dass ein zufälliger Fall besser ist (0.50 = Zufall) |
 | **Odds / Risk Ratio** | binäre Ergebnisse, Medizin und Epidemiologie (1 = kein Unterschied) |
-
-::: {.bp-quelle}
-Bewusst ohne „klein, mittel, groß“. Wie man einordnet, zeigt die nächste Folie:
-im Vergleich mit dem Feld.
-:::
 
 ::: {.bp-callout}
 **CLES ist der Kommunikations-Tipp.** „In 71 % der Vergleiche geht es der
@@ -458,81 +528,91 @@ behandelten Person besser“ versteht jede Person sofort. „d = 0.8“ nicht.
 :::
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel enthalten.
+**Typ** Aha · **Soll** 01:06 · **Dauer** 3:30 · kürzbar: ja
 
-Die Tabelle ordnet die Maße nach Zweck, sie bewertet nichts. Cohens Stufen
-(1988) fehlen mit Absicht. Fragt jemand danach: eine historische Konvention, als
-Notlösung gedacht, kein Maßstab. Warum, zeigt die nächste Folie.
+**Woher** Kapitel 4 hat d erklärt. Vertiefung, steht nicht im Selbstlern-Kapitel.
 
-Nicht die ganze Tabelle durchgehen, das wird zäh. Statt dessen: fragen, welche
-Maße die Anwesenden in ihren Feldern tatsächlich berichten, und nur die
-besprechen. Die übrigen Maße erklärt die Hub-Seite hinter dem QR.
+**Hier** „Die Tabelle ordnet die Maße nach Zweck. Sie bewertet nichts.“
+Nicht durchgehen. Zuruf: welche Maße berichtet ihr in euren Feldern? Nur die
+besprechen, den Rest erklärt die Hub-Seite hinter dem QR. CLES hervorheben: es
+übersetzt d in eine Aussage über Einzelfälle. d = 0.80 entspricht etwa 71 %,
+d = 0.50 den 64 von 100 aus Kapitel 3 (Hub, Effekte & Effektgrößen). Bei Odds
+Ratios warnen: sie werden oft als Risiken gelesen, bei häufigen Ereignissen
+liegen OR und RR weit auseinander.
 
-CLES ist der Punkt, der am meisten mitgenommen wird. Es rechnet ein
-standardisiertes Maß in eine Aussage über Einzelfälle um, und das ist genau, was
-Praxis und Öffentlichkeit hören wollen.
+**Wohin** Wie man berichtet. Übergang: „Wie sieht ein guter Ergebnissatz aus?“
 
-Bei Odds Ratio kurz warnen: sie werden systematisch als Risiken fehlgelesen. Bei
-häufigen Ereignissen liegen OR und RR weit auseinander.
+**Wenn** Frage nach „klein, mittel, groß“: fehlt mit Absicht, historische
+Konvention, kein Maßstab. Zeitdruck: Folie überspringen, nur den CLES-Satz sagen.
 :::
 
-## Vertiefung B: so berichtest du es {data-qr="hub_effektgroessen" data-qr-cap="Reporting und Benchmarks"}
+## Vertiefung B: so berichtest du es {data-qr="hub_effektgroessen" data-qr-cap="Effekte & Effektgrößen"}
 
 ::: {.bp-aufgabe}
 **Der Minimalstandard für jeden Ergebnissatz:**
 
 1. **Unstandardisiert**, in der Einheit der Sache. *4,2 Punkte im BDI-II.*
-2. **Standardisiert**, für die Einordnung. *d = 0.42.*
-3. **Ein Intervall**, immer. *95-%-KI [0.18, 0.66]* oder bayesianisch
-   *HDI [0.20, 0.65]*.
-4. **Ein Vergleich mit dem Feld**, nicht mit Cohens Faustregel.
+2. **Standardisiert**, für den Vergleich. *d = 0.42.*
+3. **Ein Intervall**, immer. *95-%-KI [0.18, 0.66]*.
+4. **Eine Einordnung**: Vergleich mit dem Feld, vorab begründete Schwelle.
 :::
 
 ::: {.bp-warn}
-**Domänenwissen schlägt Faustregel.** Ein d = 0.2 für eine
-Suizidpräventions-Intervention ist riesig. Ein d = 0.5 für ein neues Lernformat
-in einem etablierten Feld ist eher mittelmäßig.
+**Einordnen heißt vergleichen.** Bei Suizidprävention kann d = 0.20 viel
+bedeuten, die Folgen wiegen schwer. Bei einem Lernformat kann d = 0.50 im
+üblichen Bereich des Feldes liegen.
 :::
 
 ::: {.bp-quelle}
-Schäfer & Schwarz (2019). *The meaningfulness of effect sizes in psychological
-research.* Frontiers in Psychology. Liefert empirische Verteilungen von
-Effektgrößen als Vergleichsmaßstab.
+Schäfer & Schwarz (2019), Frontiers in Psychology: empirische Verteilungen als Vergleichsmaßstab.
 :::
 
 ::: notes
-Das ist die praktisch nützlichste Folie des ganzen Workshops. Hier darf man
-langsam werden.
+**Typ** Aha · **Soll** 01:09 · **Dauer** 5:15 · kürzbar: nein
 
-Die vier Punkte als Checkliste vorstellen, die man an ein Manuskript anlegen kann.
-Punkt 4 ist der, der am häufigsten fehlt und am wenigsten Arbeit macht: einmal
-nachschauen, welche Effekte im eigenen Feld publiziert werden.
+**Woher** Die Maße sind bekannt. Jetzt, wie sie in einen Satz gehören. Die
+praktisch nützlichste Folie des Workshops, hier langsam werden.
 
-Warnung wiederholen, die schon im Über-Vortrag steht: wer nur Cohens Faustregel
-benutzt, hat das Ritual ersetzt, nicht überwunden.
+**Hier** „Rohwert, standardisiertes Maß, Intervall, Einordnung. Vier Teile, jeder
+Satz.“
+Die vier Punkte als Checkliste für ein Manuskript vorstellen. Punkt 4 fehlt am
+häufigsten und kostet am wenigsten: einmal nachsehen, welche Effekte im eigenen
+Feld publiziert werden (Schäfer & Schwarz 2019). Den Warnkasten als Vergleich
+lesen, nicht als Urteil: was ein d bedeutet, hängt an Folgen, Kosten und dem,
+was das Feld sonst findet. Die Relevanzschwelle kommt in Kapitel 5 ausführlich.
+
+**Wohin** Übung 2. Übergang: „Jetzt baut ihr so einen Satz selbst.“
+
+**Wenn** Einwand „dann ist alles beliebig“: nein, die Einordnung wird begründet
+und offengelegt. Wer nur Cohens Stufen nimmt, hat das Ritual ersetzt, nicht
+überwunden. Die Zahlen im Beispiel stammen von der Hub-Seite.
 :::
 
 # Übung 2 {.bp-trenner background-color="#4FA8A0"}
 
-[01:22 · 18 Minuten]{.bp-eyebrow}
+[01:15 · 15 Minuten]{.bp-eyebrow}
 
 Zwei Skalen, ein d.
 
-## Übung 2: was d leistet und was es verliert
+::: notes
+**Typ** Trenner · **Soll** 01:15 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Zweite Übung: was d leistet und was es verliert.“ Weiterklicken.
+:::
+
+## Übung 2: was d leistet und was es verliert {data-qr="aus"}
 
 ::: {.bp-zwei}
 
 ::: {.bp-aufgabe .bp-aufgabe--dicht}
-**Kapitel 4, Ansicht „Vergleichbarkeit“.**
+**Kapitel 4, zwei Ansichten.**
 
-1. Stelle ein d ein, das dir plausibel erscheint. Lies ab, welche
-   **Rohwert-Differenz** das bei Team Nord und bei Team Süd bedeutet.
-2. Wechsle auf „Entdeckbarkeit“ und schiebe die **Streuung** hoch. Der Effekt
+1. **Entdeckbarkeit**: Schiebe die Streuung auf 2,0 und auf 8,0. Der Effekt
    bleibt bei 2 Minuten. Was passiert mit d?
-3. **Formuliere zu zweit einen Ergebnissatz** für Team Süd, der beides enthält:
-   Rohwert und d, plus eine Einordnung.
-4. Diskutiert: **Welche der beiden Zahlen würdet ihr dem Vorstand nennen?** Und
-   welche einer Meta-Analyse?
+2. **Vergleichbarkeit**: Stelle ein d ein, das dir plausibel erscheint. Wie viele
+   **Punkte** sind das bei Team Nord, wie viele bei Team Süd?
+3. **Zu zweit:** ein Ergebnissatz für Team Süd mit Rohwert, d und Einordnung.
+4. Welche Zahl nennt ihr dem **Vorstand**, welche einer **Metaanalyse**?
 :::
 
 ::: {.bp-qr .bp-qr--gross}
@@ -544,39 +624,88 @@ Zwei Skalen, ein d.
 :::
 
 ::: notes
-Schritt 3 ist der Kern und wird oft übersprungen, also explizit Zeit dafür
-einräumen und einsammeln. Zwei oder drei Sätze vorlesen lassen. Aus den
-Formulierungen des Raums lässt sich meist gemeinsam ein guter Satz bauen, das ist
-lehrreicher als eine Musterlösung von mir.
+**Typ** Frage · **Soll** 01:15 · **Dauer** 1:45 · kürzbar: nein
 
-Schritt 4 ist die Pointe: die Antwort ist nicht „eine von beiden“, sondern
-„unterschiedliche Zahlen für unterschiedliche Zwecke“. Vorstand bekommt Rohwerte,
-Meta-Analyse bekommt d, Publikation bekommt beides.
+**Woher** Kapitel 4 und Vertiefung B haben d und den Ergebnissatz erklärt. Jetzt
+probiert jede Person beides aus.
 
-Wenn Zeit knapp wird, Schritt 2 streichen, nicht Schritt 3.
+**Hier** „Schritt 3 ist der Kern: ein Satz, der Rohwert und d enthält.“
+QR zeigen, warten, bis die Seite offen ist. Die App startet in der Ansicht
+Entdeckbarkeit, die Ansicht wechselt oben links unter „Ansicht“. Mindestens 30
+Sekunden hier bleiben, die Demo lädt im Hintergrund.
+
+**Wohin** Die Demo-Folie mit Kapitel 4 bleibt während der Arbeit stehen.
+Übergang: „9 Minuten, dann lösen wir auf.“
+
+**Wenn** Zeit knapp: Schritt 1 streichen, nie Schritt 3. Beim Herumgehen zwei
+gelungene Sätze einsammeln und mit Einverständnis in der Auflösung vorlesen. Aus
+den Sätzen des Raums lässt sich gemeinsam ein guter Satz bauen, das ist
+lehrreicher als eine fertige Musterlösung.
 :::
 
 {{< include ../_demo/power4.qmd >}}
 
+## Prüffrage: Gleicher Gewinn, welches d? {data-qr="ch-power4" data-qr-cap="Kapitel 4 öffnen"}
+
+::: {.bp-aufgabe}
+Strecke A: 4 Minuten Unterschied, **8 Minuten** Streuung.
+Strecke B: 4 Minuten Unterschied, **2 Minuten** Streuung.
+
+1. Beide d = 4, der Unterschied ist gleich.
+2. A d = 2.00, B d = 0.50: A hebt sich deutlicher ab.
+3. A d = 0.50, B d = 2.00: B bringt viermal so viel.
+4. A d = 0.50, B d = 2.00: B hebt sich deutlicher ab.
+:::
+
+::: {.bp-callout .fragment}
+[{{< fa lightbulb >}}]{.bp-icon} **4.** 4 ÷ 8 = 0.50, 4 ÷ 2 = 2.00: gleicher
+Zeitgewinn, auf B sticht er nur deutlicher aus den Schwankungen heraus.
+:::
+
+::: notes
+**Typ** Frage · **Soll** 01:26 · **Dauer** 4:00 · kürzbar: nein
+
+**Woher** Die Arbeitsphase ist vorbei. Erst die Auflösung, dann die Prüffrage.
+
+**Hier** „Je größer die Streuung, desto kleiner d, auch wenn der Unterschied
+gleich bleibt.“
+Auflösung (Kapitel 4): Streuung 4,0 ergibt d = 0.50, 2,0 ergibt 1.00, 8,0 nur
+0.25. Direktvergleich 76 gegen 57 von 100. Nord und Süd haben beide d = 0.50, bei
+d = 1.00 misst Nord 0,60 und Süd 12 Punkte, Süd immer 20-mal so viel. Die zwei
+eingesammelten Sätze vorlesen. Schritt 4: Vorstand bekommt Rohwerte, Metaanalyse
+bekommt d, die Publikation beides. Dann die Frage, 30 Sekunden still, Fragment
+einblenden. Verführerisch ist 3: die Zahlen stimmen, aber der Gewinn ist auf
+beiden Strecken 4 Minuten. d zeigt nur, wie deutlich er sich abhebt.
+
+**Wohin** Block C. Übergang: „Ob ein Effekt groß genug ist, sagt auch d nicht.“
+
+**Wenn** Zeitdruck: keine Sätze vorlesen, nur Auflösung und Frage.
+:::
+
 # Block C {.bp-trenner background-color="#E27C5C"}
 
-[01:40 · 15 Minuten]{.bp-eyebrow}
+[01:30 · 15 Minuten]{.bp-eyebrow}
 
 Kapitel 5 und 6, dann Transfer auf die eigene Arbeit.
+
+::: notes
+**Typ** Trenner · **Soll** 01:30 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Zwei Fragen bleiben: Ist der Effekt groß genug? Und warum ist er in der
+Literatur oft zu groß?“ Weiterklicken.
+:::
 
 ## Kapitel 5: Praktische Bedeutsamkeit {data-qr="ch-power5" data-qr-cap="Kapitel 5 öffnen"}
 
 [Kapitel 5 · 15 min]{.bp-zeit}
-
-**Das hochsignifikante Nichts.**
 
 ::: {.bp-zwei}
 
 ::: {}
 | | |
 |---|---|
-| Investition | **180 Mio €** |
-| Fahrten pro Jahr | **500.000** |
+| Investition | **180 Mio. €** |
+| Studie | **200.000 Fahrten** |
 | p-Wert | **< 0.001** |
 | Realer Gewinn | **4 Sekunden** pro Fahrt |
 :::
@@ -588,100 +717,73 @@ Statistisch gesehen ein Triumph. Praktisch gesehen ein teures Nichts.
 :::
 
 ::: {.bp-callout}
-Die Frage ist nicht *„Ist der Effekt von null verschieden?“*, sondern
-*„Ist der Effekt groß genug, um die Kosten zu rechtfertigen?“*
+Die Frage ist nicht *„Ist der Effekt von null verschieden?“*, sondern *„Ist er
+groß genug, um die Kosten zu rechtfertigen?“* Die Schwelle dafür steht vorher fest.
 :::
 
-**Die Relevanzschwelle ist eine inhaltliche Entscheidung, keine statistische.**
-Sie muss vorher festgelegt und begründet werden.
-
 ::: notes
-Roter Faden: Relevanz lässt sich ausschließlich an Effekten beurteilen, und die
-Schwelle kommt von außen, nicht aus den Daten.
+**Typ** Aha · **Soll** 01:30 · **Dauer** 4:15 · kürzbar: nein
 
-Die Tabelle Zeile für Zeile aufbauen und den realen Gewinn zuletzt. Der Kontrast
-wirkt nur in dieser Reihenfolge: 180 Millionen, eine halbe Million Fahrten pro
-Jahr, p unter 0.001, und dann vier Sekunden. Nach der letzten Zeile eine Pause
-machen und nichts sagen. Der Raum macht den Rest.
+**Woher** Übung 2 hat gezeigt: auch d sagt nicht, ob sich ein Effekt lohnt.
 
-Den Kernsatz danach wörtlich bringen: die Relevanz einer Maßnahme kann
-ausschließlich anhand der Effekte oder Effektgrößen beurteilt werden. Wichtig
-dabei, dass es nicht wie ein Vorwurf klingt: der p-Wert unter 0.001 ist hier
-vollkommen korrekt gerechnet. Er ist nur irrelevant für die Frage, die zur Debatte
-steht.
+**Hier** „Ob eine Maßnahme etwas bringt, siehst du am Effekt, nicht am p-Wert.“
+Tabelle von oben lesen, den Gewinn zuletzt: 180 Millionen Euro, 200.000 Fahrten,
+p unter 0.001, und dann 4 Sekunden. Pause, nichts sagen. Der p-Wert ist korrekt
+gerechnet, nur irrelevant für die Frage. Rechnung aus Kapitel 5: 10 Jahre mit
+500.000 Fahrten sind 5 Millionen Fahrten, mal 4 Sekunden sind 5.556 Stunden. Jede
+gesparte Stunde kostet 32.400 Euro. Die Relevanzschwelle ist eine inhaltliche
+Setzung, vorher festgelegt. Wer sie hinterher wählt, legt sie unter das Ergebnis.
 
-Die Frage im Kasten ist die eigentliche Botschaft der Folie, und sie passt auf
-fast jedes Projekt im Raum. Nicht „ist der Effekt von null verschieden“, sondern
-„ist er groß genug, um die Kosten zu rechtfertigen“.
+**Wohin** Kapitel 6. Übergang: „Bisher eine Studie. Jetzt viele.“
 
-Die App hat einen Schieber für die eigene Relevanzschwelle. Das ist didaktisch der
-wichtigste Regler des ganzen Workshops, weil er sichtbar macht, dass diese Zahl
-eine Setzung ist und keine Eigenschaft der Daten. Dabei ausdrücklich sagen: sie
-muss vorher festgelegt werden. Wer sie hinterher festlegt, legt sie so fest, dass
-das eigene Ergebnis darüber liegt.
-
-Anschluss an die eigene Arbeit suchen: wer legt in euren Projekten die
-Relevanzschwelle fest? Meist niemand. Genau das ist der Punkt, und es ist eine
-Lücke, die sich in der nächsten Projektbesprechung schließen lässt. In Workshop 03
-wird aus dieser Schwelle die ROPE, also ein richtiges statistisches Kriterium.
+**Wenn** Anschluss an die eigene Arbeit: wer legt in euren Projekten die Schwelle
+fest? Meist niemand. Die Schwelle setzt gleich jede Person selbst, im Parcours an
+der Station Schwelle, bevor das Ergebnis aufgedeckt wird.
 :::
 
 ## Kapitel 6: Publikationsbias {data-qr="ch-power6" data-qr-cap="Kapitel 6 öffnen"}
 
 [Kapitel 6 · 15 min]{.bp-zeit}
 
-**40 Teams** untersuchen unabhängig dasselbe. Der wahre Effekt ist **2,0 Minuten**.
-Publiziert wird nur, was signifikant wurde.
+**40 Teams** testen SmartRail. Der wahre Effekt ist überall **2 Minuten**.
+Gedruckt wird nur, was signifikant wurde.
 
 ::: {.bp-zwei}
 
 ::: {}
-- Die Literatur zeigt einen **größeren** Effekt als die Realität.
+- Gedruckt sind **23** Studien, ihr Schnitt: **2,53** Minuten.
 - Metaanalysen erben die Verzerrung.
-- Replikationen scheitern, weil sie mit realistischeren Effekten arbeiten.
+- Replikationen planen mit dem überschätzten Effekt und fallen zu klein aus.
 :::
 
 ::: {.bp-quote}
-Kein Betrug, kein Vorsatz. Nur ein System, das die falsche Frage belohnt: Ist es
-signifikant? statt Wie groß ist der Effekt wirklich?
+Kein Betrug, kein Vorsatz. Nur ein System, das die falsche Frage belohnt.
 :::
 
-:::
-
-::: {.bp-callout}
-Niemand hat gelogen, aber das Bild ist verzerrt.
 :::
 
 ::: notes
-Roter Faden: die Verzerrung entsteht durch Selektion beim Publizieren, nicht durch
-Fehlverhalten beim Analysieren.
+**Typ** Aha · **Soll** 01:34 · **Dauer** 4:00 · kürzbar: nein
 
-Die 40 Teams sind der Trick der Darstellung, und er ist es wert, erklärt zu
-werden: man sieht hier alle 40, auch die, die es in der Realität nie in ein
-Journal geschafft hätten. Diesen Blick hat in der echten Literatur niemand.
+**Woher** Kapitel 5 hat eine einzelne Studie bewertet. Jetzt die Auswahl, die
+aus vielen Studien eine Literatur macht.
 
-Den wahren Effekt von 2,0 Minuten vorher gut sichtbar festhalten. Dann den Regler
-„Nicht signifikante Studien in der Schublade“ aufziehen und beobachten, wie der Mittelwert der sichtbaren
-Studien wegwandert. Die Zahl dabei laut mitlesen, dieses Wegwandern ist die ganze
-Aussage der Folie.
+**Hier** „Niemand hat gelogen, und trotzdem ist das Bild verzerrt.“
+Zahlen aus Kapitel 6: alle 40 Studien zusammen 1,93 Minuten, nah an 2. Bleiben
+nur die 23 signifikanten, steigt der Schnitt auf 2,53 Minuten, 26 % zu viel.
+Signifikant wird eine Studie eher, wenn sie zufällig hoch gemessen hat. Den Blick
+auf alle 40 hat in der echten Literatur niemand. Dann die Folgen: die dritte
+erklärt einen Teil der Replikationskrise. Eine Replikation plant ihre Fallzahl auf
+den aufgeblähten Effekt, ist zu klein und scheitert.
 
-Der entscheidende Punkt für die Stimmung im Raum: die einzelnen Studien sind alle
-korrekt gerechnet. Niemand hat geschummelt, niemand hat gelogen. Der Fehler liegt
-in der Auswahl, die wir hinterher Literatur nennen.
+**Wohin** Vertiefung C. Übergang: „Was lässt sich dagegen tun?“
 
-Daraus die drei Folgen ableiten, die links stehen. Besonders die dritte, weil sie
-die Replikationskrise erklärt: eine Replikation plant ihre Fallzahl auf den
-publizierten, aufgeblähten Effekt und ist dadurch systematisch zu klein. Sie
-scheitert, und dann gilt die Replikation als das Problem.
-
-Wenn der Einwand kommt, das sei ein Problem der Journals: zustimmen und
-weiterdrehen. Es ist ein Anreizproblem, und es betrifft alle im Raum, die schon
-einmal einen Nullbefund nicht aufgeschrieben haben. Diese Frage ruhig offen
-stellen, es melden sich mehr Leute als erwartet. Das ist die Überleitung zu
-Vertiefung C: was tun wir dagegen?
+**Wenn** Einwand „das ist ein Problem der Journals“: zustimmen und weiterdrehen,
+es ist ein Anreizproblem. Still für sich: liegt bei dir ein Nullbefund in der
+Schublade? Niemand fragt nach. Selbst ausprobieren: Parcours, Station Schublade.
 :::
 
-## Vertiefung C: Bias erkennen und dagegenhalten {data-qr="hub_journals" data-qr-cap="Journals und Debatte"}
+## Vertiefung C: Bias erkennen und dagegenhalten {data-qr="hub_journals" data-qr-cap="Journals"}
 
 ::: {.bp-drei}
 
@@ -690,8 +792,8 @@ Vertiefung C: was tun wir dagegen?
 
 ### Funnel-Plot
 
-Effekt gegen Präzision auftragen. Symmetrischer Trichter heißt unverzerrt,
-fehlende Ecke heißt Publikationslücke.
+Effekt gegen Präzision. Fehlt eine Ecke des Trichters, deutet das auf eine
+Publikationslücke.
 :::
 
 ::: {.bp-pillar .tone-teal}
@@ -699,8 +801,7 @@ fehlende Ecke heißt Publikationslücke.
 
 ### p-Curve
 
-Die Verteilung der p-Werte knapp unter .05. Häuft sie sich dort, deutet das auf
-selektives Reporting.
+Häufen sich p-Werte knapp unter .05, deutet das auf selektives Berichten.
 :::
 
 ::: {.bp-pillar .tone-coral}
@@ -709,63 +810,129 @@ selektives Reporting.
 ### Registered Reports
 
 Begutachtung **vor** der Datenerhebung. Die Annahme hängt am Design, nicht am
-Ergebnis. Damit verschwindet der Anreiz.
+Ergebnis.
 :::
 
 :::
-
-**Auf Journal-Ebene ist die Debatte längst offen:**
 
 | | |
 |---|---|
-| **BASP, seit 2015** | publiziert vollständig ohne p-Werte und ohne Konfidenzintervalle |
+| **BASP, seit 2015** | publiziert ohne p-Werte und ohne Konfidenzintervalle |
 | **Benjamin et al. (2018)** | Vorschlag, die Schwelle auf .005 zu senken, kontrovers |
-| **McShane et al. (2019)** | Vorschlag, Signifikanztests ganz abzuschaffen |
+| **McShane et al. (2019)** | Vorschlag, die Signifikanzschwelle aufzugeben |
 | **Wasserstein et al. (2019)** | „Moving to a world beyond p < 0.05“ |
 
 ::: notes
-Vertiefung, nicht im Selbstlern-Kapitel enthalten.
+**Typ** Säulen · **Soll** 01:38 · **Dauer** 3:00 · kürzbar: ja
 
-Die drei Karten unterscheiden Diagnose von Struktur. Funnel-Plot und p-Curve
-erkennen das Problem im Nachhinein. Registered Reports verhindern es. Nur das
-Zweite löst es wirklich.
+**Woher** Kapitel 6 hat den Mechanismus gezeigt. Vertiefung, steht nicht im
+Selbstlern-Kapitel.
 
-Bei Registered Reports das entscheidende Detail nennen: die Zusage kommt vor der
-Erhebung, und sie gilt unabhängig vom Ergebnis. Damit ist ein Nullbefund
-publizierbar, und der Anreiz zum p-Hacking fällt weg.
+**Hier** „Diagnose findet das Problem hinterher. Nur die Struktur verhindert es.“
+Funnel-Plot und p-Curve erkennen Lücken im Nachhinein, beide liefern Hinweise,
+keinen Beweis. Registered Reports: die Zusage kommt vor der Erhebung und gilt
+unabhängig vom Ergebnis. Damit ist ein Nullbefund publizierbar, und der Anreiz
+zum Schönrechnen fällt weg. Die Tabelle zeigt: auf Journal-Ebene ist die Debatte
+offen und uneins. .005 statt .05 verschärft dieselbe Logik, statt sie zu
+überwinden.
 
-Die Journal-Tabelle zeigt, dass die Fachgemeinschaft uneins ist, und das ist
-ehrlich so zu sagen. .005 statt .05 ist eine Verschärfung derselben Logik, nicht
-ihre Überwindung. Meine Position dazu offen sagen, aber als Position kennzeichnen.
+**Wohin** Transfer auf die eigene Arbeit. Übergang: „Und was heißt das für deinen
+nächsten Ergebnissatz?“
+
+**Wenn** Frage nach der eigenen Haltung: als Position kennzeichnen, nicht als
+Befund. Zeitdruck: Folie überspringen, der QR führt zur Hub-Seite Journals.
 :::
 
-## Transfer: dein eigener Ergebnissatz
+## Transfer: dein eigener Ergebnissatz {data-qr="ch-power6" data-qr-cap="Mustersatz in Kapitel 6"}
 
 ::: {.bp-aufgabe}
-**Nimm einen Satz aus einem eigenen Manuskript, Abstract oder Bericht.** Falls du
-nichts dabei hast, nimm einen Satz aus einem Paper, das du kennst.
+**Nimm einen Satz aus einem eigenen Manuskript, Abstract oder Bericht.** Oder
+aus einem Paper, das du kennst.
 
 1. Steht dort **nur** ein p-Wert oder eine Signifikanzaussage?
-2. Schreibe ihn um: **Rohwert · standardisiertes Maß · Intervall · Einordnung.**
-3. Was fehlt dir dafür an Information? Notiere es. Genau das ist ab jetzt Teil
-   deiner Auswertungsroutine.
+2. Schreib ihn um: **Rohwert · standardisiertes Maß · Intervall · Einordnung.**
+3. Was fehlt dir dafür an Information? Notiere es.
 :::
 
-**Wer mag, liest vor.** Vorher und nachher.
+**Zu zweit:** Vorher und nachher tauschen.
 
 ::: notes
-Das ist der wichtigste Teil der letzten Viertelstunde. Nicht kürzen, lieber
-Kapitel 6 straffen.
+**Typ** Frage · **Soll** 01:41 · **Dauer** 3:30 · kürzbar: ja
 
-Erfahrungswerte: Schritt 3 ist der produktive Moment. Meist fehlt die
-Standardabweichung der Vergleichsgruppe oder die Fallzahl pro Zelle. Beides steht
-in eigenen Auswertungen fast immer zur Verfügung, es wurde nur nie berichtet.
+**Woher** Vertiefung B hat den Minimalstandard gezeigt. Jetzt wird er auf einen
+eigenen Satz angewendet.
 
-Wenn niemand etwas dabei hat, habe ich zwei anonymisierte Beispielsätze in der
-Tasche. Die vorher vorbereiten.
+**Hier** „Was dir für den neuen Satz fehlt, gehört ab jetzt in deine
+Auswertungsroutine.“
+Aufgabe vorlesen, gut zwei Minuten still schreiben, dann zu zweit tauschen.
+Schritt 3 ist der produktive Moment: meist fehlt die Standardabweichung der
+Vergleichsgruppe oder die Fallzahl je Gruppe. Beides liegt in eigenen
+Auswertungen fast immer vor, es wurde nur nie berichtet. Nichts im Plenum
+korrigieren.
 
-Beim Vorlesen nichts korrigieren, sondern fragen: „Was weiß der Leser jetzt, was
-er vorher nicht wusste?“ Das beantwortet der Raum selbst.
+**Wohin** Der Parcours. Übergang: „Denselben Satz baut ihr gleich für SmartRail,
+im Parcours an der letzten Station.“
+
+**Wenn** Zeitdruck: Folie überspringen, die Station Berichtssatz übt dieselbe
+Struktur, der Transfer wird Hausaufgabe. Niemand hat einen Satz dabei: den
+Satz aus Kapitel 6 nehmen, „SmartRail wirkt signifikant (p = 0.047).“
+:::
+
+# Abschluss-Parcours {.bp-trenner background-color="#4FA8A0"}
+
+[01:45 · 12 Minuten]{.bp-eyebrow}
+
+Der ganze Workshop noch einmal, am eigenen Gerät.
+
+::: notes
+**Typ** Trenner · **Soll** 01:45 · **Dauer** 0:15 · kürzbar: nein
+
+**Hier** „Zum Schluss spielt ihr den ganzen Workshop noch einmal durch.“
+Weiterklicken.
+:::
+
+## Ein Bericht, sechs Stationen {data-qr="parcours-power" data-qr-cap="Parcours öffnen"}
+
+[Abschluss-Parcours · Workshop 01]{.bp-eyebrow}
+
+::: {.bp-zwei .bp-zwei--mitte}
+
+::: {}
+**Der Bericht an den Vorstand.** Wirkt SmartRail, und lohnt es sich?
+
+Schlagzeile · Zwei Welten · Schwelle · Schublade · Gegencheck · Berichtssatz
+
+[**{{< meta parcours.power.url >}}**]({{< meta parcours.power.url >}}){.bp-url target="_blank" data-preview-link="false"}
+:::
+
+::: {.bp-qr .bp-qr--gross}
+![](../assets/qr/parcours-power.svg)
+
+[Parcours öffnen]{.bp-qr__cap}
+:::
+
+:::
+
+::: notes
+**Typ** Wegweiser · **Soll** 01:45 · **Dauer** 11:45 · kürzbar: nein
+
+**Woher** Alle sechs Kapitel und der eigene Ergebnissatz sind durch. Jetzt
+probiert jede Person alles noch einmal aus.
+
+**Hier** „Ausprobieren statt abfragen: keine Punkte, keine Zeit, nichts wird
+gespeichert.“
+QR zeigen, eigenes Gerät, Paare, wo Geräte fehlen. Rund 10 Minuten Arbeit, dann
+weiter. Die Stationen greifen auf: Schlagzeile Kapitel 2, Zwei Welten Kapitel 3
+und 4, Schwelle Kapitel 5, Schublade Kapitel 6, Gegencheck alle Kapitel als
+Kartenstapel, Berichtssatz Kapitel 3 und 5 als Satz für den Vorstand.
+
+**Wohin** Weiterarbeiten. Übergang: „Wer nicht fertig ist: der Parcours bleibt
+offen, macht zu Hause weiter.“
+
+**Wenn** Zeitdruck: direkt zur Station Berichtssatz, Adresse plus #halt=w01-f.
+Seite lädt nicht: Adresse anklicken und gemeinsam auf dem Beamer die Station
+Berichtssatz bauen. Der Parcours nennt eigene Zahlen: 200.000 Fahrten in der
+Studie, 5 Millionen Fahrten in 10 Jahren, 2,53 statt 2 Minuten.
 :::
 
 {{< include ../_shared/_abschluss.qmd >}}
@@ -779,23 +946,24 @@ er vorher nicht wusste?“ Das beantwortet der Raum selbst.
 
 ### Probleme des p-Werts
 
-Die sieben Fehlannahmen, Publikationsbias, QRPs, Schlüsselliteratur.
+Die sieben Fehlinterpretationen, Publikationsbias, fragwürdige
+Forschungspraktiken, Schlüsselliteratur.
 :::
 
 ::: {.bp-pillar .tone-teal}
 [Vertiefung B]{.bp-pillar__num}
 
-### Effekte und Effektgrößen
+### Effekte & Effektgrößen
 
-Alle Maße, Benchmarks im Kontext, Entscheidungstabelle, Reporting-Vorlagen.
+Alle Maße, welches wann, Einordnung durch Vergleich statt Faustregel.
 :::
 
 ::: {.bp-pillar .tone-navy}
 [Vertiefung C]{.bp-pillar__num}
 
-### Journals und Debatte
+### Journals
 
-BASP, Registered Reports, die aktuelle Diskussion um die Schwelle.
+BASP, Registered Reports, die Debatte um die Schwelle.
 :::
 
 :::
@@ -806,10 +974,18 @@ BASP, Registered Reports, die aktuelle Diskussion um die Schwelle.
 :::
 
 ::: notes
-Diese Folie ist der Wegweiser und ersetzt ein Handout. Jede Vertiefung von heute
-hat eine dauerhafte Adresse im Hub.
+**Typ** Säulen · **Soll** 01:59 · **Dauer** 1:00 · kürzbar: nein
 
-Am Ende auf Workshop 02 verweisen und einen Satz sagen, warum er anschließt: heute
-ging es darum, was wir berichten. Beim nächsten Mal geht es darum, ob die Zahlen
-überhaupt für die Population gelten.
+**Woher** Die Wege ins Material und die Lizenz sind genannt. Zum Schluss, wo die
+drei Vertiefungen von heute dauerhaft stehen.
+
+**Hier** „Jede Vertiefung von heute hat eine feste Adresse im Hub.“
+Die drei Säulen je mit ihrem Seitennamen nennen, der QR oben rechts führt zu
+allen Methoden-Seiten. Die Folie ersetzt ein Handout.
+
+**Wohin** Ende. Übergang: „Heute ging es darum, was wir berichten. In Workshop
+02 geht es darum, ob die Zahlen überhaupt für die Population gelten.“
+
+**Wenn** Fragen kommen: Folie stehen lassen, der QR bleibt scanbar. Begriffe
+nachschlagen: Glossar im Hub.
 :::
