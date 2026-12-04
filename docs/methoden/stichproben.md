@@ -106,9 +106,9 @@ mean(replicate(1000, halbbreite(n = 345)))  # etwa 0.149: Ziel erreicht
 
 Für das Ziel ± 0.15 aus Weg 2 reichen 60 Personen je Gruppe also nicht, es braucht rund 345.
 Als Faustformel für diesen einfachen Fall: n je Gruppe ≈ 2 · (1,96 / gewünschte Halbbreite)²,
-hier 2 · (1,96 / 0,15)² ≈ 342. Das t-Intervall ist bei endlicher Fallzahl etwas breiter als
-diese Näherung, deshalb leicht aufrunden: Mit 342 je Gruppe liegt die Halbbreite noch knapp
-über 0.15 (0.1502), mit 345 darunter (0.1495).
+hier 2 · (1,96 / 0,15)² ≈ 342. Das t&#8209;Intervall ist bei endlicher Fallzahl etwas breiter als
+diese Näherung, deshalb leicht aufrunden: Ab 343 je Gruppe liegt die Halbbreite unter 0.15,
+mit 345 bleibt etwas Luft.
 Wie groß der Effekt selbst ist, ändert an der Breite des Intervalls nichts.
 
 Die Skizze nutzt der Einfachheit halber das Konfidenzintervall aus `t.test`. Mit einem

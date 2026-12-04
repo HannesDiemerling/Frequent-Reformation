@@ -64,7 +64,7 @@ plugins:
   # trennt nur, wenn keine Ziffer folgt, damit „.05“ ganz bleibt. Sprache kommt aus
   # theme.language.
   - search:
-      separator: '[\s\-,:!=\[\]()"/]+|\.(?!\d)|&[lg]t;'
+      separator: '[\s\-,:!=\[\]()"/„“”‚‘»«]+|\.(?!\d)|&[lg]t;'
   - macros:
       include_dir: docs/_includes
 

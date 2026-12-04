@@ -473,7 +473,7 @@ KOPF = """<!DOCTYPE html>
 <meta charset="utf-8">
 {extra}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spickzettel {nr_t}: {titel_t} · Beyond p-values</title>
-<meta name="description" content="Druckbarer Spickzettel (A4 quer) von Beyond p-values: {titel_t}. {unter}.">
+<meta name="description" content="Druckbarer Spickzettel (A4 quer) von Beyond p-values: {titel_t}. {unter}">
 <link rel="icon" href="{icon}">
 <link rel="stylesheet" href="spickzettel.css">
 </head>

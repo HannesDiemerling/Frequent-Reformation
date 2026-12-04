@@ -72,7 +72,7 @@ Auch darüber, wie wahrscheinlich eine Replikation gelingt, sagt er nur wenig.
 
   <details>
     <summary>6. „Nicht-signifikant bedeutet kein Effekt.“</summary>
-    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence.“ Nicht-signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Ein nicht signifikanter Test allein ist deshalb kein Beleg für die Nullhypothese. Bayesianische Analysen können Evidenz <em>für</em> die Nullhypothese quantifizieren. Auch ein Intervall, das ganz innerhalb eines begründeten Bereichs praktisch bedeutungsloser Effekte liegt, spricht gegen einen relevanten Effekt.</p>
+    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence.“ Nicht signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Ein nicht signifikanter Test allein ist deshalb kein Beleg für die Nullhypothese. Bayesianische Analysen können Evidenz <em>für</em> die Nullhypothese quantifizieren. Auch ein Intervall, das ganz innerhalb eines begründeten Bereichs praktisch bedeutungsloser Effekte liegt, spricht gegen einen relevanten Effekt.</p>
   </details>
 
   <details>

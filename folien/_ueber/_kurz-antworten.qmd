@@ -6,7 +6,7 @@
 [{{< fa ruler >}}]{.bp-icon}
 [Frage 01]{.bp-pillar__num}
 
-### Wie groß ist der Effekt?
+### Gibt es einen Effekt, und wie groß?
 
 **Effektgrößen berichten.** In der Einheit der Sache und standardisiert, immer
 mit Intervall.

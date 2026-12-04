@@ -8,7 +8,7 @@ title: Bayesianische Datenanalyse
 
 > **Frage 03, beantwortet.** Was sagen die Daten über die Hypothese? Wie stark sprechen sie
 > für oder gegen sie? Bayesianische Methoden geben dir genau diese Antwort, als
-> Wahrscheinlichkeit, nicht als binäres Urteil.
+> Wahrscheinlichkeit oder als Verhältnis der Evidenz, nicht als binäres Urteil.
 
 ## Die Grundidee in einem Satz
 
