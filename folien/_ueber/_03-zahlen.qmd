@@ -18,7 +18,7 @@ ist.]{.bp-stat__label}
 :::
 ::: {.bp-stat}
 [2015]{.bp-stat__num}
-[verzichtet *Basic and Applied Social Psychology* als erstes Journal vollständig
+[verzichtet *Basic and Applied Social Psychology* vollständig
 auf p-Werte.]{.bp-stat__label}
 :::
 :::

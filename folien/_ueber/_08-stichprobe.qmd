@@ -20,7 +20,7 @@ das, und nur eines davon lässt sich mit Fallzahl kaufen.
 Zuerst die Kurve: sie zeigt, was Fallzahl kauft, nämlich Präzision, und zu
 welchem Preis. Von 50 auf 200 Fälle halbiert sich die Breite. Vierfache
 Stichprobe für den halben Fehler, das ist das Wurzelgesetz. Dann der Kasten:
-was Fallzahl nicht kauft. Drop-out ist ein Auswahlmechanismus: wenn 30 Prozent
+was Fallzahl nicht kauft. Dropout ist ein Auswahlmechanismus: wenn 30 Prozent
 abbrechen und das nicht zufällig geschieht, ist die Stichprobe verzerrt, egal
 wie groß.
 

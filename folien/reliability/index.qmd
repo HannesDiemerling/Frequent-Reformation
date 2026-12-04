@@ -103,7 +103,7 @@ Vorausgesetzt wird nur die Grundidee, dass Effektgrößen mehr sagen als p-Werte
 
 - **Repräsentativität** einer Stichprobe bewerten und Grenzen der
   Verallgemeinerung benennen.
-- Drop-outs und Missings als **Auswahlmechanismus** lesen, nicht als Datenverlust.
+- Dropouts und Missings als **Auswahlmechanismus** lesen, nicht als Datenverlust.
 - **p-Hacking** erkennen und die Folgen für die Falsch-positiv-Rate einschätzen.
 - Stichprobenpläne über das **Wurzelgesetz** und über Simulation aufstellen.
 - Ergebnisse **mit Intervall berichten** und an einer Mindestwirkung messen.
@@ -193,7 +193,7 @@ Fahrten.“
 weit danebenliegen. Mehr Daten helfen nur gegen den Zufall.“
 :::
 
-## Kapitel 2: Drop-out ist eine Auswahl {data-qr="ch-reliability2" data-qr-cap="Kapitel 2 öffnen"}
+## Kapitel 2: Dropout ist eine Auswahl {data-qr="ch-reliability2" data-qr-cap="Kapitel 2 öffnen"}
 
 [Kapitel 2 · Verzerrung durch Dropouts und Missings · 15 min]{.bp-zeit}
 
@@ -615,7 +615,7 @@ stoppt, rechnet die Design-Analyse vorab aus (Schönbrodt & Wagenmakers 2018).
 **Der Weg, der immer funktioniert:** simuliere deine eigene Studie, tausendmal.
 
 1. Datengenerierenden Prozess aufschreiben: Effekt, Streuung, Fallzahl,
-   Drop-out-Rate.
+   Dropout-Rate.
 2. Eine Studie simulieren, auswerten, Ergebnis speichern.
 3. Das tausendmal wiederholen.
 4. Anschauen, wie genau die Schätzung bei welcher Fallzahl wird.
@@ -623,7 +623,7 @@ stoppt, rechnet die Design-Analyse vorab aus (Schönbrodt & Wagenmakers 2018).
 
 ::: {.bp-callout}
 Mit **10 bis 20 Zeilen Code** bekommst du eine Antwort, die zu deiner Studie
-passt. Drop-outs, Missings und Messfehler lassen sich direkt mitmodellieren.
+passt. Dropouts, Missings und Messfehler lassen sich direkt mitmodellieren.
 :::
 
 **Der eigentliche Gewinn:** Du schreibst deine Annahmen hin. Damit sind sie
@@ -961,7 +961,7 @@ Abschluss-Seite rechnet mit etwa 12 bis 15 Minuten zu Hause.
 
 ### Stichproben & Präzision
 
-WEIRD, Drop-outs, die drei Planungswege, Simulations-Skizze,
+WEIRD, Dropouts, die drei Planungswege, Simulations-Skizze,
 Schlüsselliteratur.
 :::
 
