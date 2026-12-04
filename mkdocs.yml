@@ -17,8 +17,11 @@ theme:
   # overrides/main.html reicht die Glossar-Daten (extra.glossary) an die Tooltips weiter.
   custom_dir: overrides
   language: de
-  logo: assets/p_icon.png
-  favicon: assets/p_icon.png
+  # Kleine Fassungen von assets/p_icon.png (512 px, 300 KB): Logo in doppelter
+  # Anzeigegröße (84 px), Favicon 32 px. Das Apple-Touch-Icon (180 px) bindet
+  # overrides/main.html ein.
+  logo: assets/p_icon_logo.png
+  favicon: assets/favicon-32.png
   palette:
     - scheme: default
       primary: custom
