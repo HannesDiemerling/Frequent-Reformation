@@ -30,6 +30,7 @@ resources:
   - assets/fonts
   - assets/fig
   - assets/p_icon.png
+  - assets/favicon-32.png
 
 lang: de
 
@@ -48,9 +49,11 @@ format:
     # bp-qr.html tauscht den QR-Code oben rechts je Folie aus und macht ihn
     # klickbar, bp-nav.html baut die kleine Leiste unten links.
     # Reihenfolge zaehlt: die Daten muessen vor den Skripten stehen.
-    # Inter wird lokal eingebunden, siehe theme/bp-fonts.html.
+    # Inter wird lokal eingebunden, siehe theme/bp-fonts.html. Das Favicon
+    # (lokale Datei) setzt theme/bp-favicon.html.
     include-in-header:
       - theme/bp-fonts.html
+      - theme/bp-favicon.html
 
     include-after-body:
       - _daten.html

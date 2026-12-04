@@ -6,6 +6,7 @@ format:
     theme: none
     embed-resources: true
     css: theme/uebersicht.css
+    include-in-header: theme/bp-favicon-uebersicht.html
     toc: false
     anchor-sections: false
 ---
