@@ -676,7 +676,7 @@ extra:
     - id: fehlalarmrate
       term: "Fehlalarmrate"
       auch: ["Falsch-positiv-Rate"]
-      text: "Anteil der Fälle ohne echtes Ereignis, in denen trotzdem Alarm ausgelöst wird, etwa Studien ohne echten Effekt mit signifikantem Ergebnis. Sie ist die Rate der falsch-positiven Meldungen."
+      text: "Anteil der Fälle ohne echtes Ereignis, in denen trotzdem Alarm ausgelöst wird, etwa ein Alarm ohne Störung oder ein signifikantes Ergebnis ohne echten Effekt. Sie ist die Rate der falsch-positiven Meldungen."
 
     - id: frequentismus
       term: "Frequentismus"
