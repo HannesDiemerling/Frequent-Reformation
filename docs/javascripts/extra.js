@@ -58,8 +58,16 @@
   // passende Umschalter ausgelöst: Material setzt wie beim Klick die Attribute am
   // <body>, zeigt den richtigen Knopf und speichert. Hört Material nicht zu,
   // setzt der Rückfall dieselben Attribute und den Knopf selbst.
+  // Nur der eigene Schlüssel zählt, nicht der einer anderen Site derselben
+  // Origin. Der Pfad kommt aus derselben Quelle wie bei Material
+  // (__md_scope im Kopf jeder Seite): im Betrieb „/Frequent-Reformation/“,
+  // lokal bei „mkdocs serve“ „/“.
+  function paletteSchluessel() {
+    var scope = window.__md_scope;
+    return (scope && scope.pathname ? scope.pathname : "/") + ".__palette";
+  }
   function schemaAusAnderemTab(e) {
-    if (!e.key || !/\.__palette$/.test(e.key) || !e.newValue) return;
+    if (e.key !== paletteSchluessel() || !e.newValue) return;
     var p;
     try { p = JSON.parse(e.newValue); } catch (err) { return; }
     var farbe = p && p.color;

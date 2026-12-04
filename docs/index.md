@@ -77,7 +77,7 @@ title: Besser forschen
     <a class="bp-card" href="workshops/{{ w.slug }}/" style="text-decoration:none;color:inherit;">
       <span class="bp-card__num">{{ w.number }}</span>
       <span class="bp-card__tag">{{ w.eyebrow.split(" · ")[1] }}</span>
-      <h3 class="bp-card__title">{{ w.title }}</h3>
+      <h4 class="bp-card__title">{{ w.title }}</h4>
       <p class="bp-card__desc">{{ w.tagline }}</p>
       <div class="bp-card__meta">
         <span>📂 {{ w.chapters_count }} Kapitel</span>
@@ -105,7 +105,7 @@ title: Besser forschen
 
   <a class="bp-pillar" href="methoden/effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">FRAGE 01</div>
-    <h3>Gibt es einen Effekt, und wie groß?</h3>
+    <h4 class="bp-pillar__title">Gibt es einen Effekt, und wie groß?</h4>
     <p>
       Antwort: <strong>Effekte &amp; Effektgrößen.</strong> Cohens d, Hedges' g oder schlicht
       Mittelwerts&shy;differenzen liefern die Größe direkt. Der <span class="bp-nobr">p-Wert</span> kann das prinzipbedingt nicht.
@@ -114,7 +114,7 @@ title: Besser forschen
 
   <a class="bp-pillar" href="methoden/stichproben/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">FRAGE 02</div>
-    <h3>Wie verlässlich ist die Schätzung?</h3>
+    <h4 class="bp-pillar__title">Wie verlässlich ist die Schätzung?</h4>
     <p>
       Antwort: <strong>Stichproben &amp; Präzision.</strong> Repräsentativität,
       Dropouts und Präzisions-Simulationen sagen mehr aus als jede pauschale Power-Tabelle.
@@ -123,7 +123,7 @@ title: Besser forschen
 
   <a class="bp-pillar" href="methoden/bayesian/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">FRAGE 03</div>
-    <h3>Was sagen die Daten über die Hypothese?</h3>
+    <h4 class="bp-pillar__title">Was sagen die Daten über die Hypothese?</h4>
     <p>
       Antwort: <strong>Bayesianische Datenanalyse.</strong> Wahrscheinlich&shy;keiten für Hypothesen,
       Bayes-Faktoren und schrittweises Lernen aus Daten, statt eines Urteils „signifikant oder nicht“.
@@ -149,7 +149,7 @@ title: Besser forschen
     {% for q in questions[:6] %}
     <a class="bp-card" href="fragen/#{{ q.key }}">
       <span class="bp-card__tag"><span style="text-transform:none">{{ q.icon }}</span> &nbsp; Frage</span>
-      <h3 class="bp-card__title">{{ q.title | replace("p-Wert", "p&#8209;Wert") }}</h3>
+      <h4 class="bp-card__title">{{ q.title | replace("p-Wert", "p&#8209;Wert") }}</h4>
       <p class="bp-card__desc">{{ q.lead | replace("Glaubwürdigkeitsintervalle", "Glaubwürdigkeits&shy;intervalle") }}</p>
       <div class="bp-card__meta">
         <span>🔗 {{ q.links | length }} Verweise</span>
