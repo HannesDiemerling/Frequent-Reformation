@@ -44,6 +44,16 @@
   --bp-ink:     #1B2436;
   --bp-h1:      var(--bp-ink);
 
+  /* Schriftfarben für kleine Texte (Dachzeilen, Schilder, Nummern, Daten,
+     Rollen, Pille „Im eigenen Tempo“). Teal und Coral selbst erreichen als
+     Schrift auf Weiß nur 2,8 bis 2,9 : 1. Diese dunkleren Töne derselben
+     Farbfamilie liegen auf Weiß bei 5,7 bzw. 5,2 : 1, auf Creme bei 5,1 bzw.
+     4,7 : 1 (Teal auf der getönten Pille über Creme 4,6 : 1). Nur für diese
+     kleinen Texte; Flächen, Verläufe, Hero und Knöpfe bleiben in den
+     Markenfarben. */
+  --bp-teal-text:  #2A716B;
+  --bp-coral-text: #B04F2E;
+
   /* Material Theme Hooks (palette: custom) */
   --md-primary-fg-color:           var(--bp-navy);
   --md-primary-fg-color--light:    #3a4f7a;
@@ -80,6 +90,10 @@
   --bp-border:                  rgba(255, 255, 255, 0.08);
   --bp-cream:                   #1a2238;
   --bp-h1:                      var(--md-default-fg-color);
+  /* Kleine Texte im dunklen Schema: heller als Teal/Coral, damit auch die
+     getönte Pille auf dunklen Karten über 4,5 : 1 liegt. */
+  --bp-teal-text:               #6BC2BA;
+  --bp-coral-text:              #EE9677;
   /* Links: Material nimmt sonst die Primärfarbe (#1d2c4a), auf dunklem
      Grund unsichtbar (Textlinks, aktiver Menüeintrag, „Alle … →“). */
   --md-typeset-a-color:         var(--bp-teal);
@@ -513,7 +527,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--bp-teal);
+  color: var(--bp-teal-text);
   margin-bottom: 0.4rem;
 }
 .bp-section-head__lead {
@@ -537,7 +551,7 @@
   margin: 0 !important;
   font-size: 1.3rem;
 }
-.bp-section-head--sub .bp-section-head__eyebrow { color: var(--bp-coral); }
+.bp-section-head--sub .bp-section-head__eyebrow { color: var(--bp-coral-text); }
 
 /* =========================================================
    HORIZONTAL SCROLL CAROUSEL
@@ -601,7 +615,7 @@
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: var(--bp-teal);
+  color: var(--bp-teal-text);
 }
 .bp-card__title {
   font-size: 1.15rem;
@@ -723,7 +737,7 @@ a.bp-pillar:hover,
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--bp-coral);
+  color: var(--bp-coral-text);
   margin-bottom: 0.4rem;
 }
 .bp-pillar h3 {
@@ -774,7 +788,7 @@ a.bp-pillar:hover,
   text-transform: uppercase;
 }
 .bp-pill, .bp-btn { white-space: nowrap; }
-.bp-pill--live  { background: rgba(79,168,160,0.12); color: var(--bp-teal); }
+.bp-pill--live  { background: rgba(79,168,160,0.12); color: var(--bp-teal-text); }
 
 /* =========================================================
    TIMELINE (Roadmap)
@@ -803,7 +817,7 @@ a.bp-pillar:hover,
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--bp-coral);
+  color: var(--bp-coral-text);
 }
 .bp-timeline__title {
   font-weight: 700;
@@ -848,7 +862,7 @@ a.bp-pillar:hover,
 .md-typeset .bp-person h2::before { display: none; }
 .bp-person .role {
   font-size: 0.8rem;
-  color: var(--bp-teal);
+  color: var(--bp-teal-text);
   font-weight: 600;
   margin: 0.2rem 0 0.6rem 0;
 }
@@ -934,7 +948,6 @@ a.bp-pillar:hover,
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--md-default-fg-color--light);
-  opacity: 0.75;
 }
 .bp-logobar__card {
   display: flex;
@@ -973,7 +986,6 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   display: block;
   font-size: 0.8rem;
   color: var(--md-default-fg-color--light);
-  opacity: 0.8;
   margin-bottom: 1.4rem;
 }
 .bp-fundstrip .bp-logobar { margin-bottom: 0.5rem; }
@@ -1236,6 +1248,10 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   transition: border-color 0.2s, transform 0.25s var(--bp-ease);
 }
 .bp-mode:hover { transform: translateY(-2px); }
+/* Grauer Nebentext auf Creme: Materials 54 % Schwarz ergibt dort 4,47 : 1,
+   58 % ergeben 5,2 : 1. Gilt auch für die Verweise der Fragen-Seite. */
+[data-md-color-scheme="default"] .bp-mode,
+[data-md-color-scheme="default"] .bp-qlink { --md-default-fg-color--light: rgba(0, 0, 0, 0.58); }
 .bp-mode--self   { border-color: rgba(79,168,160,0.45); }
 .bp-mode--guided { border-color: rgba(226,124,92,0.45); }
 
@@ -1411,9 +1427,9 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--bp-teal);
+  color: var(--bp-teal-text);
 }
-.bp-qlink--method .bp-qlink__tag { color: var(--bp-coral); }
+.bp-qlink--method .bp-qlink__tag { color: var(--bp-coral-text); }
 .bp-qlink__title {
   font-size: 0.95rem;
   font-weight: 600;
