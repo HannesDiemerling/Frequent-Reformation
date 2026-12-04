@@ -6,8 +6,8 @@ title: Effekte & Effektgrößen
 
 # Effekte & Effektgrößen
 
-> **Frage 01, beantwortet.** Wie groß ist der Effekt? Was er für Theorie, Praxis und
-> Forschungsprogramm bedeutet, ergibt sich erst aus dieser Größe, nicht aus einem p-Wert.
+> **Frage 01, beantwortet.** Gibt es einen Effekt, und wie groß? Was er für Theorie, Praxis
+> und Forschungsprogramm bedeutet, ergibt sich erst aus seiner Größe, nicht aus einem p-Wert.
 
 ## Warum Effektgrößen?
 
@@ -52,7 +52,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
       <h3 class="bp-card__title">Cohens d</h3>
       <p class="bp-card__desc">
         Differenz zweier Mittelwerte, geteilt durch die gepoolte Standardabweichung. Klassiker
-        für Vergleich zweier Gruppen.
+        für den Vergleich zweier Gruppen.
       </p>
       <div class="bp-card__meta"><span>zwei Gruppen</span><span>in SD-Einheiten</span></div>
     </div>
@@ -69,17 +69,17 @@ die für Theoriebildung und Praxisentscheidungen zählt.
 
     <div class="bp-card">
       <span class="bp-card__tag">ANOVA</span>
-      <h3 class="bp-card__title">η²&nbsp;·&nbsp;ω²&nbsp;·&nbsp;partial η²</h3>
+      <h3 class="bp-card__title">η²&nbsp;·&nbsp;ω²&nbsp;·&nbsp;partielles&nbsp;η²</h3>
       <p class="bp-card__desc">
-        Anteil aufgeklärter Varianz. ω² ist weniger verzerrt; partial η² wird in mehrfaktoriellen
-        Designs berichtet.
+        Anteil aufgeklärter Varianz. η² und partielles η² sind verbreitet, überschätzen ihn aber;
+        ω² und partielles ω² sind weniger verzerrt.
       </p>
       <div class="bp-card__meta"><span>mehrere Gruppen</span><span>Anteil von 0 bis 1</span></div>
     </div>
 
     <div class="bp-card">
       <span class="bp-card__tag">Korrelation</span>
-      <h3 class="bp-card__title">Pearson's r</h3>
+      <h3 class="bp-card__title">Pearsons r</h3>
       <p class="bp-card__desc">
         Stärke und Richtung eines linearen Zusammenhangs zweier Variablen.
       </p>
@@ -152,9 +152,9 @@ Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 | Design                              | Empfohlene Effektgröße             |
 |-------------------------------------|------------------------------------|
 | Vergleich zweier Mittelwerte        | Cohens d (oder Hedges' g)         |
-| Vergleich mehrerer Mittelwerte (ANOVA) | ω² oder partial η²                 |
-| Linearer Zusammenhang               | Pearson's r                        |
-| Monotoner Zusammenhang, Rangdaten   | Spearman's ρ, Kendall's τ          |
+| Vergleich mehrerer Mittelwerte (ANOVA) | ω² bzw. partielles ω² (das verbreitete partielle η² ist nach oben verzerrt) |
+| Linearer Zusammenhang               | Pearsons r                         |
+| Monotoner Zusammenhang, Rangdaten   | Spearmans ρ, Kendalls τ            |
 | 2×2-Tabelle                         | Odds Ratio, Phi                    |
 | Klinische Risiken                   | Risk Ratio, Number Needed to Treat |
 | Kommunikation für Laien             | Common Language Effect Size        |

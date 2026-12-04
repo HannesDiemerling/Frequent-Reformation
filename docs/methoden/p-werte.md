@@ -41,7 +41,7 @@ Er sagt **nichts** darüber,
 
 Auch darüber, wie wahrscheinlich eine Replikation gelingt, sagt er nur wenig.
 
-## Die sieben verbreitetsten Fehlinterpretationen
+## Sieben verbreitete Fehlinterpretationen
 
 <div class="bp-faq">
 
@@ -62,7 +62,7 @@ Auch darüber, wie wahrscheinlich eine Replikation gelingt, sagt er nur wenig.
 
   <details>
     <summary>4. „1 − p ist die Replikationswahrscheinlichkeit.“</summary>
-    <p><strong>Falsch.</strong> Der p-Wert sagt wenig darüber, wie wahrscheinlich eine Replikation gelingt. Ob sich ein Befund replizieren lässt, hängt vor allem von der wahren Effektgröße, der Größe der neuen Stichprobe und der Qualität beider Studien ab. Diese Fehlinterpretation ist eine der schädlichsten Folgen der Signifikanz-Ritualisierung.</p>
+    <p><strong>Falsch.</strong> Der p-Wert sagt wenig darüber, wie wahrscheinlich eine Replikation gelingt. Ob sich ein Befund replizieren lässt, hängt vor allem von der wahren Effektgröße, der Größe der neuen Stichprobe und der Qualität beider Studien ab.</p>
   </details>
 
   <details>
@@ -72,7 +72,7 @@ Auch darüber, wie wahrscheinlich eine Replikation gelingt, sagt er nur wenig.
 
   <details>
     <summary>6. „Nicht-signifikant bedeutet kein Effekt.“</summary>
-    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence.“ Nicht-signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Bayesianische Analysen können hier Evidenz <em>für</em> die Nullhypothese quantifizieren, der Signifikanztest kann das nicht.</p>
+    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence.“ Nicht-signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Ein nicht signifikanter Test allein ist deshalb kein Beleg für die Nullhypothese. Bayesianische Analysen können Evidenz <em>für</em> die Nullhypothese quantifizieren. Auch ein Intervall, das ganz innerhalb eines begründeten Bereichs praktisch bedeutungsloser Effekte liegt, spricht gegen einen relevanten Effekt.</p>
   </details>
 
   <details>
@@ -168,4 +168,4 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
 → Vollständige Liste unter [Literatur](../ressourcen/literatur.md).
 
 !!! tip "Mehr zum Vorhaben"
-    Hintergrund und Ziele des Projekts stehen unter [Mission](../ueber/index.md). Bei Fragen zum Projektantrag nimm gern [Kontakt](../kontakt.md) auf.
+    Hintergrund und Ziele des Projekts stehen unter [Mission](../ueber/index.md). Bei Fragen nimm gern [Kontakt](../kontakt.md) auf.

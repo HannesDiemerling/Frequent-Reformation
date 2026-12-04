@@ -6,9 +6,9 @@ title: Bayesianische Datenanalyse
 
 # Bayesianische Datenanalyse
 
-> **Frage 03, beantwortet.** Wie stark sprechen die Daten für eine bestimmte Hypothese?
-> Bayesianische Methoden geben dir genau diese Antwort, als Wahrscheinlichkeit, nicht als
-> binäres Urteil.
+> **Frage 03, beantwortet.** Was sagen die Daten über die Hypothese? Wie stark sprechen sie
+> für oder gegen sie? Bayesianische Methoden geben dir genau diese Antwort, als
+> Wahrscheinlichkeit, nicht als binäres Urteil.
 
 ## Die Grundidee in einem Satz
 
@@ -134,7 +134,7 @@ verstehen.
   </div>
 </div>
 
-## Software: mit was anfangen?
+## Software: womit anfangen?
 
 === "Einsteigende: JASP / jamovi"
 

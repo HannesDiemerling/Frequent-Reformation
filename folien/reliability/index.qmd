@@ -641,7 +641,7 @@ Die vier Schritte durchgehen. Der Nebeneffekt ist der wichtigere: Um zu
 simulieren, muss man alle Annahmen benennen, und genau daran scheitern Planungen
 sonst. Auf der Seite Stichproben & Präzision steht eine lauffähige R-Skizze mit
 1.000 Wiederholungen: Mit 60 je Gruppe wird der Unterschied auf ± 0.36 genau, für
-± 0.15 braucht es rund 340 je Gruppe (Hub, Stichproben & Präzision).
+± 0.15 braucht es rund 345 je Gruppe (Hub, Stichproben & Präzision).
 
 **Wohin** Übung 2. Übergang: „Jetzt sucht ihr selbst den kleinsten p-Wert.“
 

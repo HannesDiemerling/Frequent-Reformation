@@ -40,9 +40,9 @@ flächendeckende Anwendung.**
 
 Drei Faktoren machen den Moment richtig:
 
-1. **Reproduzierbarkeitskrise.** Seit den 2000er-Jahren ist die Bereitschaft, methodische Praxis ehrlich zu hinterfragen, so hoch wie nie.
+1. **Reproduzierbarkeitskrise.** Seit den 2010er-Jahren ist die Bereitschaft, methodische Praxis ehrlich zu hinterfragen, so hoch wie nie.
 2. **Software-Reife.** JASP, jamovi, brms und Stan haben bayesianische Analysen massentauglich gemacht.
-3. **Erste Vorreiter.** Journals wie *Basic and Applied Social Psychology* zeigen seit 2015, dass Publizieren ohne p-Werte funktioniert.
+3. **Erste Vorreiter.** Journals wie *Basic and Applied Social Psychology* zeigen seit 2015, dass Publizieren ohne p-Werte möglich ist.
 
 ## Förderung
 

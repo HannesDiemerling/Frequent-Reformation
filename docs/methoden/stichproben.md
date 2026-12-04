@@ -6,9 +6,9 @@ title: Stichproben & Präzision
 
 # Stichproben & Präzision
 
-> **Frage 02, beantwortet.** Wie verlässlich verallgemeinert die Studie auf die Population?
-> Eine ehrliche Antwort beginnt mit der Stichprobe und endet bei einem
-> Glaubwürdigkeitsintervall, dessen Breite du vorab geplant hast.
+> **Frage 02, beantwortet.** Wie verlässlich ist die Schätzung? Und wie gut lässt sie sich
+> auf die Population übertragen? Eine ehrliche Antwort beginnt mit der Stichprobe und endet
+> bei einem Glaubwürdigkeitsintervall, dessen Breite du vorab geplant hast.
 
 ## Was eine Stichprobe wirklich braucht
 
@@ -101,11 +101,14 @@ halbbreite <- function(n) {
   diff(ki) / 2                 # halbe Breite: das "±" hinter der Schätzung
 }
 mean(replicate(1000, halbbreite(n = 60)))   # etwa 0.36: zu ungenau
-mean(replicate(1000, halbbreite(n = 340)))  # etwa 0.15: Ziel erreicht
+mean(replicate(1000, halbbreite(n = 345)))  # etwa 0.149: Ziel erreicht
 ```
 
-Für das Ziel ± 0.15 aus Weg 2 reichen 60 Personen je Gruppe also nicht, es braucht rund 340.
-Als Faustformel für diesen einfachen Fall: n je Gruppe ≈ 2 · (1,96 / gewünschte Halbbreite)².
+Für das Ziel ± 0.15 aus Weg 2 reichen 60 Personen je Gruppe also nicht, es braucht rund 345.
+Als Faustformel für diesen einfachen Fall: n je Gruppe ≈ 2 · (1,96 / gewünschte Halbbreite)²,
+hier 2 · (1,96 / 0,15)² ≈ 342. Das t-Intervall ist bei endlicher Fallzahl etwas breiter als
+diese Näherung, deshalb leicht aufrunden: Mit 342 je Gruppe liegt die Halbbreite noch knapp
+über 0.15 (0.1502), mit 345 darunter (0.1495).
 Wie groß der Effekt selbst ist, ändert an der Breite des Intervalls nichts.
 
 Die Skizze nutzt der Einfachheit halber das Konfidenzintervall aus `t.test`. Mit einem
