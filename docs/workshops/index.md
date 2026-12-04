@@ -4,69 +4,21 @@ hide:
   - toc
 ---
 
+{% from "anfrage.html" import anfrage_link with context %}
+
 <section class="bp-hero" style="padding: 3.5rem 2rem 4rem 2rem;">
   <div class="bp-hero__inner" style="grid-template-columns: 1fr;">
     <div>
       <span class="bp-hero__eyebrow"><span class="dot"></span> Im eigenen Tempo · kostenfrei</span>
       <h1>Drei Workshops, <span class="grad">im eigenen Tempo</span>.</h1>
       <p class="bp-hero__lead">
-        Alle Inhalte laufen vollständig im Browser. Keine Installation, keine Anmeldung.
-        Lerne jetzt <strong>im eigenen Tempo</strong>. Geführte Workshops für Teams sind
-        <strong>in Planung</strong>.
+        Alle Inhalte laufen vollständig im Browser, kostenfrei, ohne Installation und ohne
+        Anmeldung. Lerne <strong>im eigenen Tempo</strong> oder frag für deine Gruppe einen
+        <strong>geführten Workshop</strong> an.
       </p>
     </div>
   </div>
 </section>
-
-## Zwei Wege, drei Workshops
-
-<div class="bp-pillars">
-
-  <a class="bp-pillar" href="#waehle-deinen-workshop" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">WEG 01 · KOSTENFREI</div>
-    <h3>Im eigenen Tempo</h3>
-    <p>
-      Öffne die Workshop-Seite und arbeite Kapitel für Kapitel durch. Jede Lektion verbindet
-      Theorie mit einer interaktiven Browser-App. Jederzeit verfügbar, ohne Anmeldung.
-    </p>
-  </a>
-
-  <div class="bp-pillar" style="display:block;">
-    <div class="bp-pillar__num">WEG 02 · IN PLANUNG</div>
-    <h3>Geführt mit uns</h3>
-    <p>
-      Geplant: Wir kommen zu euch, online oder vor Ort, beantworten Fragen live und übersetzen
-      die Inhalte auf eure Forschung. Dieses Format für Institute, Lehrstühle und Praxispartner
-      ist in Planung.
-    </p>
-  </div>
-
-</div>
-
-## Für Lehrende: die Foliensätze
-
-Du willst die Inhalte selbst vortragen, in einem Seminar, einem Kolloquium oder einer
-internen Schulung? Dafür gibt es fertige Foliensätze: einen Überblicks-Vortrag in zwei
-Längen und je einen Vortrag pro Workshop, ausgelegt auf etwa zwei Stunden mit
-interaktiven Runden.
-
-Die Folien ersetzen die Workshops nicht. Sie rahmen sie ein: die interaktiven Kapitel
-werden live gezeigt und von den Teilnehmenden selbst bedient, dazu kommen Vertiefungen,
-die über das Selbstlern-Material hinausgehen. Texte und Abbildungen der Folien stehen unter
-[Creative Commons CC BY 4.0]({{ links.cc_by }}), nutzbar mit Quellenangabe.
-
-<div class="bp-pillars">
-
-  <a class="bp-pillar" href="{{ links.hub_folien }}" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ FOLIEN</div>
-    <h3>Alle Foliensätze ansehen</h3>
-    <p>
-      Überblicks-Vortrag ({{ folien[0].note }} und {{ folien[1].note }}) sowie drei Workshop-Vorträge mit
-      Ablaufplan, Übungen und Sprechernotizen.
-    </p>
-  </a>
-
-</div>
 
 <div class="bp-section-head">
   <div>
@@ -99,7 +51,7 @@ die über das Selbstlern-Material hinausgehen. Texte und Abbildungen der Folien 
     <div class="bp-workshop__meta">
       <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
       <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-      <span>· Geführt: in Planung</span>
+      <span>· Geführt: auf Anfrage</span>
     </div>
 
     <div class="bp-workshop__modes">
@@ -107,7 +59,7 @@ die über das Selbstlern-Material hinausgehen. Texte und Abbildungen der Folien 
       <div class="bp-mode bp-mode--self">
         <div class="bp-mode__head">
           <span class="bp-pill bp-pill--live">Im eigenen Tempo</span>
-          <strong>kostenfrei</strong>
+          <strong>jederzeit</strong>
         </div>
         <p>{{ w.goal_self }}</p>
         <a class="bp-btn bp-btn--primary" href="{{ w.base }}/" target="_blank" rel="noopener">
@@ -117,10 +69,13 @@ die über das Selbstlern-Material hinausgehen. Texte und Abbildungen der Folien 
 
       <div class="bp-mode bp-mode--guided">
         <div class="bp-mode__head">
-          <span class="bp-pill bp-pill--soon">Geführt</span>
-          <strong>in Planung</strong>
+          <span class="bp-pill bp-pill--live">Geführt</span>
+          <strong>auf Anfrage</strong>
         </div>
         <p>{{ w.goal_guided }}</p>
+        <a class="bp-btn bp-btn--ghost" href="{{ anfrage_link(w.title) }}">
+          Geführten Workshop anfragen →
+        </a>
       </div>
 
     </div>
@@ -153,19 +108,19 @@ die über das Selbstlern-Material hinausgehen. Texte und Abbildungen der Folien 
 <div class="bp-faq">
   <details>
     <summary>Muss ich etwas installieren oder ein Konto anlegen?</summary>
-    <p>Nein. Alle Inhalte laufen direkt im Browser (Python via Shinylive). Keine Installation, kein Konto, keine Kosten.</p>
+    <p>Nein. Alle Inhalte laufen direkt im Browser (Python via Shinylive). Keine Installation, kein Konto.</p>
   </details>
   <details>
     <summary>Gibt es geführte Workshops?</summary>
-    <p>Geführte Workshops sind aktuell in Planung und noch nicht buchbar. Die Inhalte stehen aber jederzeit kostenfrei im eigenen Tempo zur Verfügung.</p>
+    <p>Ja. Wir führen jeden der drei Workshops auf Anfrage für eure Gruppe durch, online oder vor Ort. Der Knopf „Geführten Workshop anfragen“ beim jeweiligen Workshop öffnet eine vorbereitete E-Mail in deinem Mailprogramm.</p>
   </details>
   <details>
     <summary>Erhalte ich ein Zertifikat?</summary>
-    <p>Für die Workshops im eigenen Tempo gibt es kein Zertifikat. Für die geführten Workshops ist eine Teilnahmebescheinigung geplant. Eine ECTS-Anrechnung klärst du mit deiner Hochschule.</p>
+    <p>Für die Workshops im eigenen Tempo gibt es kein Zertifikat. Eine ECTS-Anrechnung klärst du mit deiner Hochschule.</p>
   </details>
   <details>
     <summary>In welcher Sprache sind die Workshops?</summary>
-    <p>Auf Deutsch. Eine englische Version ist geplant.</p>
+    <p>Auf Deutsch.</p>
   </details>
   <details>
     <summary>Kann ich die Inhalte wiederverwenden?</summary>

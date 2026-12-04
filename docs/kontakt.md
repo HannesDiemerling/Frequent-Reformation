@@ -15,7 +15,7 @@ Studien-, Ethik- oder Statistikberatung im Einzelfall bieten wir nicht, siehe
   <div style="grid-column: 1 / -1; text-align: center;">
     <h3>Schreib uns direkt</h3>
     <p>Fragen, Anfragen, Kooperationen, Feedback. Wir antworten in der Regel binnen drei Werktagen.</p>
-    <a class="bp-btn bp-btn--primary" href="mailto:{{ contact.email }}">E-Mail an {{ contact.name }} →</a>
+    <a class="bp-btn bp-btn--primary" href="mailto:{{ contact.email }}">E-Mail schreiben →</a>
     <small>{{ contact.email }}</small>
   </div>
 </div>
@@ -35,11 +35,11 @@ umgehen, steht in der [Datenschutzerklärung](rechtliches/datenschutz.md).
 <div class="bp-faq">
   <details>
     <summary>Bietet ihr geführte oder Inhouse-Workshops an?</summary>
-    <p>Geführte Workshops sind aktuell in Planung und noch nicht buchbar. Die Inhalte stehen jederzeit kostenfrei im eigenen Tempo zur Verfügung. Bei Interesse an späteren Formaten schreib uns gern.</p>
+    <p>Ja. Wir führen jeden der drei Workshops auf Anfrage für eure Gruppe durch, online oder vor Ort. Auf der Seite <a href="../workshops/">Workshops</a> öffnet der Knopf „Geführten Workshop anfragen“ beim jeweiligen Workshop eine vorbereitete E-Mail.</p>
   </details>
   <details>
     <summary>Sind eure Materialien offen verfügbar?</summary>
-    <p>Ja. Texte und Abbildungen der Website, der Workshops und der Foliensätze stehen unter CC BY 4.0, der Quellcode unter der MIT-Lizenz. Er liegt offen auf GitHub. Aufzeichnungen sind geplant.</p>
+    <p>Ja. Texte und Abbildungen der Website und der Workshops stehen unter CC BY 4.0, der Quellcode unter der MIT-Lizenz. Er liegt offen auf GitHub.</p>
   </details>
   <details>
     <summary>Beratung zu eigenen Studien?</summary>

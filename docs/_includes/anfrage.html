@@ -1,0 +1,11 @@
+{#
+  mailto-Adresse für „Geführten Workshop anfragen“. Betreff und Text stehen
+  einmal in mkdocs.yml (extra.contact.guided_subject / guided_body), {titel}
+  wird durch den Workshop-Titel ersetzt. urlencode kodiert Umlaute und
+  Sonderzeichen, Zeilenumbrüche werden zu %0D%0A (so verlangt es RFC 6068).
+  Einbinden: {% from "anfrage.html" import anfrage_link with context %}
+  Verwenden: href="{{ anfrage_link(w.title) }}"
+#}
+{% macro anfrage_link(titel) -%}
+mailto:{{ contact.email }}?subject={{ contact.guided_subject | replace("{titel}", titel) | urlencode }}&amp;body={{ contact.guided_body | replace("{titel}", titel) | urlencode | replace("%0A", "%0D%0A") }}
+{%- endmacro %}

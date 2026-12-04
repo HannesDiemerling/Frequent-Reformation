@@ -12,12 +12,6 @@ exclude_docs: |
   _data/
   folien/**/*.md
 
-# Der Blog hat noch keine Beiträge und steht deshalb nicht in der Navigation.
-# Die Seite bleibt im Repo und unter /blog/ erreichbar. Sobald es Beiträge
-# gibt: Eintrag hier streichen und unter nav wieder aufnehmen.
-not_in_nav: |
-  blog/index.md
-
 theme:
   name: material
   # overrides/main.html reicht die Glossar-Daten (extra.glossary) an die Tooltips weiter.
@@ -117,10 +111,27 @@ extra:
       link: https://github.com/hannesdiemerling/Frequent-Reformation
       name: Beyond p-values auf GitHub
 
+  # Eine Kontaktadresse für alle mailto-Knöpfe. Die Rechtstexte nutzen
+  # getrennt die Adressen der HMU (info@, datenschutz@).
+  # guided_subject / guided_body: Vorlage für „Geführten Workshop anfragen“
+  # (Makro anfrage_link in docs/_includes/anfrage.html). {titel} wird durch
+  # den Workshop-Titel ersetzt, Zeilenumbrüche werden zu %0D%0A.
   contact:
-    email: "Thomas.Schaefer@hmu-erfurt.de"
-    name: "Thomas Schäfer"
+    email: "hannes.diemerling@hmu-erfurt.de"
     subject: "Anfrage Beyond p-values"
+    guided_subject: "Anfrage geführter Workshop: {titel}"
+    guided_body: |-
+      Hallo,
+
+      wir interessieren uns für den geführten Workshop „{titel}“.
+
+      Einrichtung:
+      Gruppengröße (ungefähr):
+      Gewünschter Zeitraum:
+      Online oder vor Ort:
+      Vorkenntnisse der Gruppe:
+
+      Viele Grüße
 
   # ============================================================
   # EXTERNE LINKS: alle ausgehenden URLs zentral hier pflegen.
@@ -243,7 +254,8 @@ extra:
       note: "Workshop 03"
 
   # Drei Workshops als GitHub-Pages-Sites (Quarto), im eigenen Tempo direkt
-  # im Browser. Geführte Workshops sind in Planung, nicht buchbar.
+  # im Browser. Geführt bieten wir sie auf Anfrage an (mailto-Vorlage in
+  # extra.contact, Knopf auf workshops/index.md und den drei Detailseiten).
   # Quelle für Kapiteltitel und Kapitelzeiten sind die Workshop-Repos
   # (Kopfzeile "Zeit: … min" jeder chapN.qmd). duration_self ist die Summe
   # der Kapitelzeiten und wird bei jeder Änderung dort nachgezogen.
@@ -258,14 +270,14 @@ extra:
       tagline: "Von der Frage, was Wahrscheinlichkeit bedeutet, bis zur Posterior-Verteilung. Schritt für Schritt, mit interaktiven Beispielen aus dem SmartRail-Szenario."
       number: "03"
       duration_self: "ca. 70 Minuten"   # Summe der Kapitelzeiten: 7 × 10 min
-      duration_guided: "noch offen"
+      duration_guided: "nach Absprache"
       chapters_count: 7
       eyebrow: "Workshop 03 · Vertiefung"
       tone: "navy"
       repo: "https://github.com/hannesdiemerling/Thinking_Bayesian"
       base: "https://hannesdiemerling.github.io/Thinking_Bayesian"
       goal_self: "Arbeite die sieben Kapitel im eigenen Tempo durch und probiere die interaktiven Browser-Apps direkt aus. Keine Installation nötig."
-      goal_guided: "Geplant ist, dass wir gemeinsam durch die Inhalte führen, Fragen live beantworten und Tempo und Tiefe an deine Gruppe anpassen."
+      goal_guided: "Wir führen gemeinsam durch die Inhalte, beantworten Fragen live und passen Tempo und Tiefe an deine Gruppe an."
       audience: "Forschende, Studierende und alle, die bayesianisch denken lernen wollen."
       chapters:
         - { num: 1, title: "Wahrscheinlichkeitsbegriffe",  time: "10 min", file: "chap1.html" }
@@ -284,14 +296,14 @@ extra:
       tagline: "Warum der p-Wert nichts über Bedeutsamkeit aussagt, und wie du Effektgrößen, Praxisrelevanz und Publikationsbias greifbar machst."
       number: "01"
       duration_self: "ca. 95 Minuten"   # Summe der Kapitelzeiten: 5 × 15 + 20 min
-      duration_guided: "noch offen"
+      duration_guided: "nach Absprache"
       chapters_count: 6
       eyebrow: "Workshop 01 · Grundlagen"
       tone: "coral"
       repo: "https://github.com/hannesdiemerling/Beyond_Significance"
       base: "https://hannesdiemerling.github.io/Beyond_Significance"
       goal_self: "Arbeite die sechs Kapitel im eigenen Tempo durch und erkunde interaktive Beispiele zu Effekten, Signifikanz und Publikationsbias."
-      goal_guided: "Geplant ist, dass wir die Inhalte gemeinsam durchgehen, Beispiele aus eurem Kontext besprechen und die Methoden in eure Berichtspraxis übersetzen."
+      goal_guided: "Wir gehen die Inhalte gemeinsam durch, besprechen Beispiele aus eurem Kontext und übersetzen die Methoden in eure Berichtspraxis."
       audience: "Forschende und Lehrende, die p-Werte kritisch lesen und Effektgrößen souverän berichten wollen."
       chapters:
         - { num: 1, title: "Fehlinterpretationen und binäres Denken", time: "15 min", file: "chap1.html" }
@@ -309,14 +321,14 @@ extra:
       tagline: "Von der Stichprobe zur Population: Verzerrung, p-Hacking, Schätzgenauigkeit und Unsicherheit, anschaulich am SmartRail-Szenario."
       number: "02"
       duration_self: "ca. 75 Minuten"   # Summe der Kapitelzeiten: 5 × 15 min
-      duration_guided: "noch offen"
+      duration_guided: "nach Absprache"
       chapters_count: 5
       eyebrow: "Workshop 02 · Methodik"
       tone: "teal"
       repo: "https://github.com/hannesdiemerling/True_Reliability"
       base: "https://hannesdiemerling.github.io/True_Reliability"
       goal_self: "Arbeite die fünf Kapitel im eigenen Tempo durch und experimentiere mit Stichproben-Simulationen direkt im Browser."
-      goal_guided: "Geplant ist, dass wir euch durch die Inhalte führen und jede Methode auf eure Studiendesigns übertragen."
+      goal_guided: "Wir führen euch durch die Inhalte und übertragen jede Methode auf eure Studiendesigns."
       audience: "Studienplanende, Forschende und alle, die Entscheidungen zur Stichprobengröße fundiert treffen wollen."
       chapters:
         - { num: 1, title: "Von der Stichprobe zur Population",          time: "15 min", file: "chap1.html" }
@@ -1080,10 +1092,6 @@ nav:
       - Beyond Significance: workshops/power.md
       - Repräsentativität & Stichprobengröße: workshops/reliability.md
       - Denke Bayesianisch: workshops/thinking.md
-      # Die Folien sind von Quarto gerendertes HTML, keine MkDocs-Seite.
-      # Der Anker verweist auf extra.links.hub_folien, damit die Adresse auch
-      # hier nur an einer Stelle steht.
-      - Folien für Vortragende: *hub_folien
   - Fragen: fragen/index.md
   - Methoden:
       - Übersicht: methoden/index.md
@@ -1102,7 +1110,7 @@ nav:
   - Über:
       - Mission: ueber/index.md
       - Team: ueber/team.md
-      - Partner & Förderer: ueber/partner.md
+      - Träger & Förderer: ueber/partner.md
       - Methodik & Dokumentation: ueber/methodik.md
   - Kontakt: kontakt.md
   - Rechtliches:

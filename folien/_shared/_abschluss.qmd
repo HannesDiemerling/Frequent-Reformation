@@ -49,7 +49,7 @@ wenn Wochen später ein konkretes Problem auftaucht.
   alles im eigenen Tempo.
 
 ::: {.bp-callout}
-**Fragen, Rückmeldungen, Kooperation:** {{< meta contact.name >}},
+**Fragen, Rückmeldungen, Kooperation:**
 [{{< meta contact.email >}}](mailto:{{< meta contact.email >}})
 
 **Fehler gefunden?** Bitte als Issue melden, das hilft am meisten.

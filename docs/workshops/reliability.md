@@ -3,6 +3,7 @@ title: Repräsentativität & Stichprobengröße
 ---
 
 {% set w = workshops.reliability %}
+{% from "anfrage.html" import anfrage_link with context %}
 
 # {{ w.title }}
 
@@ -11,7 +12,7 @@ title: Repräsentativität & Stichprobengröße
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
   <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
   <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-  <span>· Geführt: in Planung</span>
+  <span>· Geführt: auf Anfrage</span>
 </div>
 
 <div class="bp-workshop__modes" style="margin-bottom: 2rem;">
@@ -19,7 +20,7 @@ title: Repräsentativität & Stichprobengröße
   <div class="bp-mode bp-mode--self">
     <div class="bp-mode__head">
       <span class="bp-pill bp-pill--live">Im eigenen Tempo</span>
-      <strong>kostenfrei</strong>
+      <strong>jederzeit</strong>
     </div>
     <p>{{ w.goal_self }}</p>
     <a class="bp-btn bp-btn--primary" href="{{ w.base }}/" target="_blank" rel="noopener">
@@ -29,10 +30,13 @@ title: Repräsentativität & Stichprobengröße
 
   <div class="bp-mode bp-mode--guided">
     <div class="bp-mode__head">
-      <span class="bp-pill bp-pill--soon">Geführt</span>
-      <strong>in Planung</strong>
+      <span class="bp-pill bp-pill--live">Geführt</span>
+      <strong>auf Anfrage</strong>
     </div>
     <p>{{ w.goal_guided }}</p>
+    <a class="bp-btn bp-btn--ghost" href="{{ anfrage_link(w.title) }}">
+      Geführten Workshop anfragen →
+    </a>
   </div>
 
 </div>
@@ -77,19 +81,18 @@ Unsicherheit, wieder am SmartRail-Szenario.
 
 ## Format
 
-| Aspekt      | Im eigenen Tempo                  | Geführt (in Planung)                   |
+| Aspekt      | Im eigenen Tempo                  | Geführt                                |
 |-------------|-----------------------------------|----------------------------------------|
 | Dauer       | {{ w.duration_self }}             | {{ w.duration_guided }}                |
 | Tempo       | individuell                       | strukturiert, mit Pausen               |
 | Interaktion | Browser-Apps, Fragen via Kontakt  | Live-Diskussion, Q&A, Übungsbetreuung  |
-| Kosten      | kostenfrei                        | noch offen                             |
-| Termin      | jederzeit                         | in Planung                             |
+| Kosten      | kostenfrei                        | momentan kostenfrei                    |
+| Termin      | jederzeit                         | nach Absprache                         |
 
 ## Begleitmaterial
 
 - **Workshop-Seite:** [„{{ w.title }}“ öffnen]({{ w.base }}/)
 - **Quellcode &amp; Issues:** [Repository auf GitHub]({{ w.repo }})
-- **Foliensatz für Vortragende:** [Vortrag zu diesem Workshop]({{ links.hub_folien }}{{ w.key }}/), ca. 2 Stunden, mit Ablaufplan und Sprechernotizen
 
 ### Passendes Werkzeug
 

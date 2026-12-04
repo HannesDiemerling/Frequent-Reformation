@@ -52,8 +52,7 @@ Texte und Abbildungen unter CC BY 4.0, Code unter MIT, nutzbar in eigener Lehre.
 
 Geführte Sessions für Institute und Teams sind **in Planung**.
 
-**Kontakt:** {{< meta contact.name >}}  
-[{{< meta contact.email >}}](mailto:{{< meta contact.email >}})
+**Kontakt:** [{{< meta contact.email >}}](mailto:{{< meta contact.email >}})
 :::
 
 ::: {.bp-qr .bp-qr--gross}
