@@ -265,9 +265,11 @@ figcaption { margin-top: .5mm; font-size: 7.5pt; line-height: 1.25; color: var(-
 /* Wegweiser-Karten (Blatt „Ergebnisse berichten“) */
 .karte { border-radius: 1mm; padding: 1.1mm 1.6mm 1.2mm; margin: 0 0 1.1mm; color: #fff; }
 .karte:last-child { margin-bottom: 0; }
-.karte .lab { color: rgba(255, 255, 255, .88); }
-.karte.c { background: #C9634A; }
-.karte.t { background: #3B8780; }
+/* Flächen = die dunklen Text-Töne aus extra.css (--bp-coral-text, --bp-teal-text):
+   weiße Schrift mindestens 5,2:1, Etikett (95 % Weiß) mindestens 4,9:1. */
+.karte .lab { color: rgba(255, 255, 255, .95); }
+.karte.c { background: #B04F2E; }
+.karte.t { background: #2A716B; }
 .karte.n { background: var(--navy); }
 .karte b.fr-titel { display: block; font-size: 9pt; line-height: 1.2; margin-bottom: .4mm; }
 
