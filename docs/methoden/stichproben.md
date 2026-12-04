@@ -25,7 +25,7 @@ Eine größere Stichprobe ist nicht automatisch eine bessere. Drei Eigenschaften
   <div class="bp-pillar">
     <div class="bp-pillar__num">QUALITÄT 02</div>
     <h3>Daten-Integrität</h3>
-    <p>Drop-outs, fehlende Werte, Antwort&shy;verhalten: alles, was die effektive Stichprobe verzerrt.</p>
+    <p>Dropouts, fehlende Werte, Antwort&shy;verhalten: alles, was die effektive Stichprobe verzerrt.</p>
   </div>
 
   <div class="bp-pillar">
@@ -46,7 +46,7 @@ psychologische Forschung. Bevor du über Stichprobengröße nachdenkst, kläre v
 - Welche **systematischen Ausschlüsse** gibt es?
 - Welche Verzerrungen entstehen durch **Self-Selection**?
 
-!!! warning "Drop-out ist ein Auswahlmechanismus"
+!!! warning "Dropout ist ein Auswahlmechanismus"
     Wenn 30 % deiner Stichprobe abbrechen und das nicht zufällig geschieht, hast du keine
     repräsentative Stichprobe mehr, egal wie sorgfältig du anfangs gezogen hast.
 
@@ -67,7 +67,7 @@ Probleme:
 
 Fragt: *„Wie viele Teilnehmende brauche ich, damit mein Glaubwürdigkeitsintervall für den Effekt
 schmaler wird als z. B. ± 0.15?“* Die 0.15 sind die halbe Breite des Intervalls, gemessen in
-Standardabweichungen, also in derselben Einheit wie Cohen's d.
+Standardabweichungen, also in derselben Einheit wie Cohens d.
 
 - direkt an die Aussagekraft gekoppelt und nicht an Schwellen,
 - funktioniert auch ohne starke Vorannahmen über den Effekt,
@@ -116,7 +116,7 @@ Mit 10–20 Zeilen Code bekommst du eine Antwort, die zu deiner eigenen Studie p
 ## Was du immer berichten solltest
 
 - Geplante und tatsächlich erreichte **Stichprobengröße**
-- **Auswahlmechanismus** und Drop-out-Rate
+- **Auswahlmechanismus** und Dropout-Rate
 - **A-priori-Begründung** für die Größe (Präzision, Bayes-Faktor-Design oder Power)
 - **Sensitivitätsanalysen** für unterschiedliche Annahmen
 

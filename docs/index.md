@@ -41,7 +41,7 @@ title: Besser forschen
   </div>
   <div class="bp-stat">
     <span class="bp-stat__num">2015</span>
-    <span class="bp-stat__label">verzichtet <em>Basic and Applied Social Psychology</em> als erstes Journal vollständig auf p-Werte.</span>
+    <span class="bp-stat__label">verzichtet <em>Basic and Applied Social Psychology</em> vollständig auf p-Werte, auch auf Konfidenzintervalle.</span>
   </div>
 </div>
 
@@ -107,8 +107,8 @@ title: Besser forschen
     <div class="bp-pillar__num">FRAGE 01</div>
     <h3>Gibt es einen Effekt, und wie groß?</h3>
     <p>
-      Antwort: <strong>Effekte &amp; Effektgrößen.</strong> Cohen's d, Hedges' g oder schlicht
-      Mittelwerts&shy;differenzen liefern die Größe direkt. Der p-Wert kann das prinzipbedingt nicht.
+      Antwort: <strong>Effekte &amp; Effektgrößen.</strong> Cohens d, Hedges' g oder schlicht
+      Mittelwerts&shy;differenzen liefern die Größe direkt. Der <span class="bp-nobr">p-Wert</span> kann das prinzipbedingt nicht.
     </p>
   </a>
 
@@ -117,7 +117,7 @@ title: Besser forschen
     <h3>Wie verlässlich ist die Schätzung?</h3>
     <p>
       Antwort: <strong>Stichproben &amp; Präzision.</strong> Repräsentativität,
-      Drop-outs und Präzisions-Simulationen sagen mehr aus als jede pauschale Power-Tabelle.
+      Dropouts und Präzisions-Simulationen sagen mehr aus als jede pauschale Power-Tabelle.
     </p>
   </a>
 
@@ -188,7 +188,7 @@ title: Besser forschen
       <span class="bp-card__tag">Software · Open Source</span>
       <h3 class="bp-card__title">jamovi</h3>
       <p class="bp-card__desc">
-        Modulare Plattform auf R-Basis. Klassische und bayesianische Tests stehen
+        Modulare Plattform auf <span class="bp-nobr">R-Basis</span>. Klassische und bayesianische Tests stehen
         nebeneinander, erweiterbar mit zahlreichen Modulen.
       </p>
       <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span></div>
@@ -206,7 +206,7 @@ title: Besser forschen
 
     <a class="bp-card" href="ressourcen/literatur/">
       <span class="bp-card__tag">Paper</span>
-      <h3 class="bp-card__title">ASA Statement on p-Values</h3>
+      <h3 class="bp-card__title">ASA Statement on <span class="bp-nobr">p-Values</span></h3>
       <p class="bp-card__desc">
         Wasserstein und Lazar (2016): der offizielle Konsens der American Statistical
         Association zur Auslegung des p-Werts.
@@ -226,10 +226,10 @@ title: Besser forschen
 
     <a class="bp-card" href="ressourcen/journals/">
       <span class="bp-card__tag">Journal</span>
-      <h3 class="bp-card__title">BASP: Publizieren ohne p-Werte</h3>
+      <h3 class="bp-card__title">BASP: Publizieren ohne <span class="bp-nobr">p-Werte</span></h3>
       <p class="bp-card__desc">
         <em>Basic and Applied Social Psychology</em> verzichtet seit 2015 vollständig auf
-        p-Werte. Eine Blaupause für eine neue Berichtskultur.
+        <span class="bp-nobr">p-Werte</span> und auch auf Konfidenzintervalle. Wir empfehlen Intervalle ausdrücklich.
       </p>
       <div class="bp-card__meta"><span>📰 Journal</span><span>seit 2015</span></div>
     </a>

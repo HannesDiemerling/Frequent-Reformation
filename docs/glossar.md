@@ -7,7 +7,7 @@ hide:
 # Glossar
 
 Die wichtigsten Begriffe dieser Website und der Workshops, kurz erklärt. Dieselben
-Erklärungen erscheinen im Fließtext, wenn du auf einen gepunktet unterstrichenen Begriff
+Erklärungen erscheinen im Fließtext, wenn du auf einen unterstrichenen Begriff
 zeigst oder tippst: in jedem Abschnitt beim ersten Vorkommen.
 
 Die drei Workshops verwenden dieselben Begriffe und dieselben Erklärungen. Auch dort
@@ -32,7 +32,7 @@ bei jedem Begriff auf seinen Eintrag hier.
 {% endif %}
 <div class="bp-glossary__entry" id="{{ g.id }}">
 <dt>{{ g.term }}{% if g.auch %} <span class="bp-glossary__auch">auch: {{ g.auch | join(", ") }}</span>{% endif %}</dt>
-<dd>{{ g.text }}{% if g.seite %} <a class="bp-glossary__more" href="../{{ g.seite }}">Mehr dazu →</a>{% endif %}</dd>
+<dd>{{ g.text | replace("p-Wert", '<span class="bp-nobr">p-Wert</span>') | replace("R-Basis", '<span class="bp-nobr">R-Basis</span>') }}{% if g.seite %} <a class="bp-glossary__more" href="../{{ g.seite }}">Mehr dazu →</a>{% endif %}</dd>
 </div>
 {% endfor %}
 </dl>

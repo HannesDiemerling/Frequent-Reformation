@@ -12,8 +12,8 @@ title: Repräsentativität & Stichprobengröße
 
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
   <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-  <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-  <span>· Geführt: auf Anfrage</span>
+  <span>Im eigenen Tempo: {{ w.duration_self }}</span>
+  <span>Geführt: auf Anfrage</span>
 </div>
 
 <div class="bp-workshop__modes" style="margin-bottom: 2rem;">

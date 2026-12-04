@@ -26,7 +26,7 @@ hide:
     <summary>
       <span class="bp-question__icon">{{ q.icon }}</span>
       <span class="bp-question__text">
-        <strong>{{ q.title }}</strong>
+        <strong>{{ q.title | replace("p-Wert", '<span class="bp-nobr">p-Wert</span>') }}</strong>
         <span class="bp-question__lead">{{ q.lead }}</span>
       </span>
       <span class="bp-question__chev">+</span>

@@ -13,21 +13,21 @@ getragen.
 
   <div class="bp-person">
     <div class="bp-person__avatar">TS</div>
-    <h3>Prof. Dr. Thomas Schäfer</h3>
+    <h2>Prof. Dr. Thomas Schäfer</h2>
     <p class="role">Projektleitung · Antragstellung</p>
     <p>Initiator des Vorhabens und wissenschaftliche Leitung. Verantwortlich für Konzeption und Antragstellung.</p>
   </div>
 
   <div class="bp-person">
     <div class="bp-person__avatar">HD</div>
-    <h3>Hannes Diemerling</h3>
+    <h2>Hannes Diemerling</h2>
     <p class="role">Wissenschaftlicher Mitarbeiter</p>
     <p>Umsetzung des Projekts: Entwicklung der Workshops und Materialien sowie Aufbau und Pflege der Online-Plattform.</p>
   </div>
 
   <div class="bp-person">
     <div class="bp-person__avatar">NI</div>
-    <h3>Nina Isaac</h3>
+    <h2>Nina Isaac</h2>
     <p class="role">Studentische Hilfskraft</p>
     <p>Bachelor-Studentin an der HMU Erfurt. Unterstützung bei Web, Materialien und Datensätzen.</p>
   </div>

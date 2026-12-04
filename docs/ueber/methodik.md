@@ -74,6 +74,7 @@ Commit-Historie der Repositorys.
 
 | Datum     | Änderung                                                              |
 |-----------|-----------------------------------------------------------------------|
+| 12/2026   | Startseite mit drei Wegen ins Material (Workshops, Methoden, Fragen), geführte Workshops auf Anfrage, Spickzettel zum Ausdrucken, dunkles Schema auch in den Workshops, Abschluss-Parcours in jedem Workshop, neue Bausteine in den Workshop-Kapiteln (Münze oder Würfel per Klick, Knöpfe, die eine App in die Ausgangsstellung einer Aufgabe bringen) |
 | 12/2026   | Glossar ergänzt, Schriften lokal eingebunden, Workshop-Angaben abgeglichen |
 | 09/2026   | Transparenzhinweis zum Einsatz KI-gestützter Werkzeuge ergänzt        |
 | 2026      | Projektstart, Aufbau der Hub-Seite und der drei Workshops             |
@@ -81,6 +82,6 @@ Commit-Historie der Repositorys.
 ## Fehler und Feedback
 
 Hinweise auf inhaltliche oder methodische Fehler sind ausdrücklich erwünscht. Melde sie per
-E-Mail an {{ contact.email }} oder als
+E-Mail an [{{ contact.email }}](mailto:{{ contact.email }}) oder als
 [GitHub Issue]({{ links.repo_issues }}). Siehe auch
 die [Nutzungshinweise](../rechtliches/nutzung.md).

@@ -51,8 +51,8 @@ hide:
 
     <div class="bp-workshop__meta">
       <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-      <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-      <span>· Geführt: auf Anfrage</span>
+      <span>Im eigenen Tempo: {{ w.duration_self }}</span>
+      <span>Geführt: auf Anfrage</span>
     </div>
 
     <div class="bp-workshop__modes">

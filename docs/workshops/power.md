@@ -12,8 +12,8 @@ title: Beyond Significance
 
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
   <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-  <span>· Im eigenen Tempo: {{ w.duration_self }}</span>
-  <span>· Geführt: auf Anfrage</span>
+  <span>Im eigenen Tempo: {{ w.duration_self }}</span>
+  <span>Geführt: auf Anfrage</span>
 </div>
 
 <div class="bp-workshop__modes" style="margin-bottom: 2rem;">
@@ -46,7 +46,7 @@ title: Beyond Significance
 
 „Signifikant“ heißt nicht „bedeutsam“. Dieser Workshop löst die wichtigsten Missverständnisse
 rund um den p-Wert auf und zeigt, wie du Effekte stattdessen sinnvoll **berichten, vergleichen
-und interpretieren** kannst: von Cohen's d bis zur ehrlichen Diskussion praktischer Relevanz.
+und interpretieren** kannst: von Cohens d bis zur ehrlichen Diskussion praktischer Relevanz.
 Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 
 ## Für wen ist der Workshop?
@@ -76,7 +76,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
 - [x] Sagen, was ein **p-Wert** ist und was er nicht ist.
 - [x] Erklären, warum mit genug Daten auch winzige Effekte signifikant werden.
 - [x] Einen Effekt in **echten Einheiten** angeben und in den Alltag übersetzen.
-- [x] **Cohen's d** berechnen und durch Vergleiche einordnen.
+- [x] **Cohens d** berechnen und durch Vergleiche einordnen.
 - [x] „Signifikant“ von „relevant“ unterscheiden und dafür eine begründete Schwelle setzen.
 - [x] Erklären, warum veröffentlichte Effekte oft zu groß ausfallen (**Publikationsbias**).
 

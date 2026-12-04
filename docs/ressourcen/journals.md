@@ -7,7 +7,7 @@ title: Journals
 Zeitschriften, die bayesianisches Publizieren aktiv unterstützen oder für die Diskussion um
 die Methodenreform einen relevanten Beitrag leisten.
 
-## Pionier: komplett ohne p-Werte
+## Pionier: komplett ohne <span class="bp-nobr">p-Werte</span>
 
 <div class="bp-carousel">
   <div class="bp-carousel__track">
@@ -16,8 +16,9 @@ die Methodenreform einen relevanten Beitrag leisten.
       <span class="bp-card__tag">★ Pionier seit 2015</span>
       <h3 class="bp-card__title">Basic and Applied Social Psychology</h3>
       <p class="bp-card__desc">
-        Das Journal akzeptiert seit Februar 2015 keine Beiträge mit Null-Hypothesis-Significance-Testing
-        mehr, keine p-Werte, keine Konfidenzintervalle. Die Editorial-Begründung gilt als Blaupause.
+        Das Journal veröffentlicht seit Februar 2015 keine Signifikanztests mehr: keine <span class="bp-nobr">p-Werte</span> und
+        auch keine Konfidenzintervalle. Beim zweiten Punkt gehen wir einen anderen Weg und
+        empfehlen Intervalle ausdrücklich: Zu jedem Effekt gehört seine Unsicherheit.
       </p>
       <div class="bp-card__meta"><span>📰 Journal</span><span>Trafimow & Marks (2015)</span></div>
     </a>

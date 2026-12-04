@@ -35,7 +35,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
     <div class="bp-pillar__num">FAMILIE 02</div>
     <h3>Standardisierte Effektgrößen</h3>
     <p>
-      Skalenfrei, vergleichbar über Studien hinweg. Cohen's d, Hedges' g, η², r, die
+      Skalenfrei, vergleichbar über Studien hinweg. Cohens d, Hedges' g, η², r, die
       gemeinsame Sprache der Meta-Analyse.
     </p>
   </div>
@@ -49,7 +49,7 @@ die für Theoriebildung und Praxisentscheidungen zählt.
 
     <div class="bp-card">
       <span class="bp-card__tag">Differenz</span>
-      <h3 class="bp-card__title">Cohen's d</h3>
+      <h3 class="bp-card__title">Cohens d</h3>
       <p class="bp-card__desc">
         Differenz zweier Mittelwerte, geteilt durch die gepoolte Standardabweichung. Klassiker
         für Vergleich zweier Gruppen.
@@ -108,22 +108,36 @@ die für Theoriebildung und Praxisentscheidungen zählt.
   </div>
 </div>
 
-## Cohens Klassifikation: mit Vorbehalt
+## Cohens Einteilung: kein Maßstab
 
-Jacob Cohen schlug 1988 die Einteilung klein/mittel/groß vor (für d etwa 0.2, 0.5 und 0.8),
-als grobe Orientierung, **wenn keine fachspezifischen Vergleichswerte vorliegen**. In der
-Praxis wird sie häufig wie ein Naturgesetz behandelt. Wir nennen die Zahlen hier nur, damit du
-sie wiedererkennst. Als Urteil über einen Effekt taugen sie nicht.
+In Lehrbüchern und Artikeln begegnen dir für d die Zahlen 0.20, 0.50 und 0.80 als „klein“,
+„mittel“ und „groß“. Sie stammen von Jacob Cohen (1988). Er selbst bot sie nur als
+Verlegenheitslösung für die Power-Planung an, wenn gar nichts Besseres vorliegt, und warnte
+davor, sie schematisch anzuwenden. In der Praxis werden sie trotzdem oft wie ein Naturgesetz
+behandelt. Wir nennen die Zahlen hier nur, damit du sie wiedererkennst.
 
-!!! warning "Domänenwissen schlägt Faustregel"
-    Was als „klein“ oder „groß“ gilt, hängt vom Forschungsfeld ab. Wo es um Leben und
-    Gesundheit geht, kann schon ein d = 0.2 viel bedeuten. Wo ein Feld üblicherweise größere
-    Effekte findet, ist ein d = 0.5 nichts Besonderes. **Vergleiche immer mit publizierten
-    Effekten in deiner Subdisziplin und frage nach dem praktischen Nutzen.**
-
-Empirische Verteilungen für viele Subdisziplinen findest du in:
+Als Maßstab tragen sie nicht. Forschungsfelder unterscheiden sich darin, wie groß Effekte
+typischerweise ausfallen und ab wann sie praktisch zählen: Wo es um Leben und Gesundheit geht,
+kann schon ein d = 0.20 viel bedeuten; wo Effekte üblicherweise größer sind, ist ein d = 0.50
+nichts Besonderes. Empirische Verteilungen publizierter Effekte zeigen, dass typische Werte je
+nach Teilgebiet und Studienart deutlich voneinander und von Cohens Zahlen abweichen:
 
 - **Schäfer & Schwarz (2019).** *The meaningfulness of effect sizes in psychological research.* Frontiers in Psychology.
+
+!!! tip "Einordnen durch Vergleich"
+    Ob ein Effekt viel oder wenig ist, zeigt der Vergleich. Fehlen publizierte Vergleichswerte
+    aus deinem Feld, ersetzt keine feste Grenze sie. Diese Vergleiche helfen weiter:
+
+    - **Andere Effekte im selben Datensatz:** Wie verhält sich der Effekt zu den anderen
+      Unterschieden und Zusammenhängen, die du gemessen hast?
+    - **Dieselbe Größe unter anderen Bedingungen:** andere Gruppen, Zeitpunkte oder Varianten
+      der Maßnahme.
+    - **Der Effekt in echten Einheiten:** Rechne ihn in Minuten, Punkten oder Euro zurück und
+      halte ihn gegen eine Relevanzschwelle, die du vorher inhaltlich begründet hast.
+    - **Messgenauigkeit:** Wie groß ist der Effekt im Vergleich zur Unsicherheit der Messung
+      und zur Breite des Intervalls?
+
+    Gibt es publizierte Effekte aus deinem Teilgebiet, gehören sie als weiterer Vergleich dazu.
 
 ## Effektgrößen mit Unsicherheit
 
@@ -137,7 +151,7 @@ Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 
 | Design                              | Empfohlene Effektgröße             |
 |-------------------------------------|------------------------------------|
-| Vergleich zweier Mittelwerte        | Cohen's d (oder Hedges' g)         |
+| Vergleich zweier Mittelwerte        | Cohens d (oder Hedges' g)         |
 | Vergleich mehrerer Mittelwerte (ANOVA) | ω² oder partial η²                 |
 | Linearer Zusammenhang               | Pearson's r                        |
 | Monotoner Zusammenhang, Rangdaten   | Spearman's ρ, Kendall's τ          |

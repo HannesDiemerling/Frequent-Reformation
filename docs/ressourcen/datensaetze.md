@@ -48,7 +48,7 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
       <span class="bp-card__tag">R-Pakete</span>
       <h3 class="bp-card__title">Rdatasets</h3>
       <p class="bp-card__desc">
-        Über 1.700 Datensätze aus R-Paketen, direkt durchsuchbar. Ideal für Beispiele in
+        Über 3.600 Datensätze aus R und R-Paketen, direkt durchsuchbar. Ideal für Beispiele in
         Lehre und Tutorials.
       </p>
       <div class="bp-card__meta"><span>R</span><span>CSV</span></div>

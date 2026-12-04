@@ -32,7 +32,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
       <span class="bp-card__tag">★ Empfehlung</span>
       <h3 class="bp-card__title">jamovi</h3>
       <p class="bp-card__desc">
-        Modulare Plattform auf R-Basis. Mit dem Modul <em>jsq</em> kommen Bayes-Tests dazu.
+        Modulare Plattform auf <span class="bp-nobr">R-Basis</span>. Mit dem Modul <em>jsq</em> kommen Bayes-Tests dazu.
         Skalen-Erstellung, Reproduzierbarkeit und Publikations-Output stark.
       </p>
       <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>0 €</span></div>

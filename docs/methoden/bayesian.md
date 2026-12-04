@@ -44,7 +44,7 @@ In Worten: **Posterior = (Likelihood × Prior) / Evidenz**.
   <div class="bp-pillar">
     <div class="bp-pillar__num">BAUSTEIN 02</div>
     <h3>Likelihood</h3>
-    <p>Wie wahrscheinlich sind deine Daten unter verschiedenen möglichen Werten der Hypothese? Genau das, was auch klassische Inferenz nutzt.</p>
+    <p>Wie wahrscheinlich sind deine Daten unter verschiedenen möglichen Parameterwerten? Genau das, was auch klassische Inferenz nutzt.</p>
   </div>
 
   <div class="bp-pillar">
@@ -60,8 +60,10 @@ In Worten: **Posterior = (Likelihood × Prior) / Evidenz**.
 ### 1. Punktschätzer mit echtem Intervall
 
 Statt eines Konfidenzintervalls (das viele falsch interpretieren) erhältst du ein
-**Glaubwürdigkeitsintervall (Credible Interval, HDI)**, und es bedeutet genau das, was die
-Intuition vermutet: *„Mit 95 % Wahrscheinlichkeit liegt der wahre Wert im Intervall.“*
+**Glaubwürdigkeitsintervall (Credible Interval)**, und es bedeutet das, was die Intuition
+vermutet: *„Gegeben Modell und Prior liegt der wahre Wert mit 95 % Wahrscheinlichkeit im
+Intervall.“* Das **HDI** (Highest Density Interval) ist die schmalste Variante davon: der
+kürzeste Bereich, der 95 % der Posterior-Wahrscheinlichkeit enthält.
 
 ### 2. Bayes-Faktor
 
@@ -185,7 +187,7 @@ verstehen.
 
   <details>
     <summary>„Kann ich beides berichten, Bayes und p-Wert?“</summary>
-    <p>Ja, in vielen Journals ist das aktuell der pragmatische Weg. Wenn beide Ergebnisse einander widersprechen, liegt das meist daran, dass der p-Wert die Frage falsch beantwortet, nicht der Bayes-Faktor.</p>
+    <p>Ja, in vielen Journals ist das aktuell der pragmatische Weg. Beide beantworten verschiedene Fragen: Der p-Wert sagt, wie überraschend die Daten wären, wenn die Nullhypothese gilt. Der Bayes-Faktor sagt, wie viel besser die eine Hypothese die Daten vorhersagt als die andere. Deshalb können sie auseinanderfallen, vor allem bei großen Stichproben: Ein kleiner p-Wert kann mit einem Bayes-Faktor zugunsten der Nullhypothese zusammentreffen (Lindley-Paradox). Berichte dann beide und erkläre, welche Frage jede Zahl beantwortet.</p>
   </details>
 
 </div>

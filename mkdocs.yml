@@ -17,9 +17,9 @@ theme:
   # overrides/main.html reicht die Glossar-Daten (extra.glossary) an die Tooltips weiter.
   custom_dir: overrides
   language: de
-  # Kleine Fassungen von assets/p_icon.png (512 px, 300 KB): Logo in doppelter
-  # Anzeigegröße (84 px), Favicon 32 px. Das Apple-Touch-Icon (180 px) bindet
-  # overrides/main.html ein.
+  # Kleine Fassungen von tools/assets-quelle/p_icon.png (512 px, 300 KB, wird
+  # nicht ausgeliefert): Logo in doppelter Anzeigegröße (84 px), Favicon 32 px.
+  # Das Apple-Touch-Icon (180 px) bindet overrides/main.html ein.
   logo: assets/p_icon_logo.png
   favicon: assets/favicon-32.png
   palette:
@@ -28,13 +28,13 @@ theme:
       accent: custom
       toggle:
         icon: material/weather-night
-        name: Dark Mode aktivieren
+        name: Dunkles Schema aktivieren
     - scheme: slate
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-sunny
-        name: Light Mode aktivieren
+        name: Helles Schema aktivieren
   # Schriften kommen NICHT von Google Fonts (Datenschutz, Abschnitt 5).
   # font: false schaltet Materials Schrift-Einbindung ab. Inter liegt unter
   # docs/assets/fonts/ und wird in stylesheets/extra.css per @font-face
@@ -378,7 +378,7 @@ extra:
       title: "Beyond Significance"
       file: "workshop-01-beyond-significance"
       pages: "zwei Seiten"
-      desc: "p-Wert, Stichprobengröße, Konfidenzintervall, Effekt in echten Einheiten, Cohen's d, praktische Bedeutsamkeit und Publikationsbias, mit Rechenweg und Berichtssatz."
+      desc: "p-Wert, Stichprobengröße, Konfidenzintervall, Effekt in echten Einheiten, Cohens d, praktische Bedeutsamkeit und Publikationsbias, mit Rechenweg und Berichtssatz."
     reliability:
       label: "Workshop 02 · Repräsentativität & Stichprobengröße"
       title: "Repräsentativität & Stichprobengröße"
@@ -601,8 +601,8 @@ extra:
       text: "Dokument, das alle Variablen eines Datensatzes mit Bedeutung, Wertebereich und Kodierung beschreibt. Ohne Codebook lassen sich Daten kaum nachvollziehen oder neu auswerten."
 
     - id: cohens-d
-      term: "Cohen's d"
-      auch: ["Cohens d"]
+      term: "Cohens d"
+      auch: ["Cohen's d"]
       seite: "methoden/effektgroessen/"
       text: "Standardisierte Effektgröße für den Unterschied zweier Mittelwerte: Differenz geteilt durch die gepoolte Standardabweichung. Ob ein Wert viel oder wenig ist, zeigt erst der Vergleich mit ähnlichen Effekten im selben Feld."
 
@@ -612,8 +612,8 @@ extra:
       text: "Anfallstichprobe: Teilnehmende werden nach Verfügbarkeit ausgewählt (z. B. Studierende einer Vorlesung). Selten repräsentativ für die Zielpopulation."
 
     - id: drop-out
-      term: "Drop-out"
-      forms: ["Drop-outs", "Dropouts", "Dropout"]
+      term: "Dropout"
+      forms: ["Dropouts", "Drop-out", "Drop-outs"]
       text: "Teilnehmende scheiden vorzeitig aus einer Studie aus. Geschieht das nicht zufällig, verzerrt es die Stichprobe."
 
     - id: dsgvo
@@ -697,7 +697,7 @@ extra:
 
     - id: hedges-g
       term: "Hedges' g"
-      text: "Cohen's d mit einer Korrektur für kleine Stichproben. In Meta-Analysen wird es oft bevorzugt."
+      text: "Cohens d mit einer Korrektur für kleine Stichproben. In Meta-Analysen wird es oft bevorzugt."
 
     - id: hierarchisches-modell
       term: "Hierarchisches Modell"
@@ -1132,10 +1132,6 @@ extra:
       term: "Zufallsfehler"
       text: "Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Er hat keine feste Richtung und wird mit größerer Stichprobe kleiner."
 
-  status:
-    new: Neu hinzugefügt
-    deprecated: In Überarbeitung
-
 copyright: >
   Gefördert durch die VolkswagenStiftung&nbsp;·
   in Trägerschaft der HMU Health and Medical University Erfurt&nbsp;·
@@ -1149,20 +1145,20 @@ copyright: >
 nav:
   - Startseite: index.md
   - Workshops:
-      - Übersicht: workshops/index.md
+      - Alle Workshops: workshops/index.md
       - Beyond Significance: workshops/power.md
       - Repräsentativität & Stichprobengröße: workshops/reliability.md
       - Denke Bayesianisch: workshops/thinking.md
   - Fragen: fragen/index.md
   - Methoden:
-      - Übersicht: methoden/index.md
+      - Alle Methoden: methoden/index.md
       - Probleme des p-Werts: methoden/p-werte.md
       - Effekte & Effektgrößen: methoden/effektgroessen.md
       - Stichproben & Präzision: methoden/stichproben.md
       - Bayesianische Datenanalyse: methoden/bayesian.md
       - Glossar: glossar.md
   - Ressourcen:
-      - Übersicht: ressourcen/index.md
+      - Alle Ressourcen: ressourcen/index.md
       - Tools & Software: ressourcen/tools.md
       - Literatur: ressourcen/literatur.md
       - Journals: ressourcen/journals.md

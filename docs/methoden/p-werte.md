@@ -18,7 +18,7 @@ title: Probleme des p-Werts
   </div>
   <div class="bp-stat">
     <span class="bp-stat__num">~&nbsp;90&nbsp;%</span>
-    <span class="bp-stat__label">der Forschenden interpretieren mindestens eine Aussage zum p-Wert falsch <em>(Haller &amp; Krauss, 2002)</em>.</span>
+    <span class="bp-stat__label">der Befragten aus der Psychologie (Studierende und Lehrende) stimmten mindestens einer Fehldeutung des <span class="bp-nobr">p-Werts</span> zu, unter Methodenlehrenden rund 80&nbsp;% <em>(Haller &amp; Krauss, 2002)</em>.</span>
   </div>
   <div class="bp-stat">
     <span class="bp-stat__num">.05</span>
@@ -37,8 +37,9 @@ Er sagt **nichts** darüber,
 - wie wahrscheinlich deine Alternativhypothese ist,
 - wie groß der gefundene Effekt ist,
 - wie wichtig oder bedeutsam der Effekt ist,
-- wie wahrscheinlich es ist, das Ergebnis zu replizieren,
 - oder ob ein Effekt überhaupt existiert.
+
+Auch darüber, wie wahrscheinlich eine Replikation gelingt, sagt er nur wenig.
 
 ## Die sieben verbreitetsten Fehlinterpretationen
 
@@ -61,7 +62,7 @@ Er sagt **nichts** darüber,
 
   <details>
     <summary>4. „1 − p ist die Replikationswahrscheinlichkeit.“</summary>
-    <p><strong>Falsch.</strong> Ob sich ein Befund replizieren lässt, hängt von der wahren Effektgröße und der Qualität der Stichprobe ab, nicht vom p-Wert der Originalstudie. Diese Fehlinterpretation ist eine der schädlichsten Folgen der Signifikanz-Ritualisierung.</p>
+    <p><strong>Falsch.</strong> Der p-Wert sagt wenig darüber, wie wahrscheinlich eine Replikation gelingt. Ob sich ein Befund replizieren lässt, hängt vor allem von der wahren Effektgröße, der Größe der neuen Stichprobe und der Qualität beider Studien ab. Diese Fehlinterpretation ist eine der schädlichsten Folgen der Signifikanz-Ritualisierung.</p>
   </details>
 
   <details>
@@ -71,7 +72,7 @@ Er sagt **nichts** darüber,
 
   <details>
     <summary>6. „Nicht-signifikant bedeutet kein Effekt.“</summary>
-    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence.“ Nicht-signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Bayesianische Analysen liefern hier echte Evidenz <em>für</em> die Nullhypothese, der Signifikanztest nicht.</p>
+    <p><strong>Falsch.</strong> „Absence of evidence is not evidence of absence.“ Nicht-signifikante Ergebnisse können auch durch zu kleine Stichproben oder zu hohes Rauschen entstehen. Bayesianische Analysen können hier Evidenz <em>für</em> die Nullhypothese quantifizieren, der Signifikanztest kann das nicht.</p>
   </details>
 
   <details>
@@ -92,7 +93,7 @@ kleineren Effekt oft nicht verlässlich: Die Replikation scheitert.
 
 ### Fragwürdige Forschungspraktiken (QRPs)
 
-Die Jagd nach p &lt; .05 fördert p-Hacking, optionale Tests, selektives Reporting und HARKing.
+Die Jagd nach p &lt; .05 fördert p-Hacking, optionales Stoppen, selektives Reporting und HARKing.
 Simmons et al. (2011) zeigen: Durch übliche QRPs steigt die effektive Falsch-positiv-Rate
 **von 5 % auf bis zu 61 %**.
 

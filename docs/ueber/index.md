@@ -30,6 +30,8 @@ flächendeckende Anwendung.**
   Browser und ohne Anmeldung. Für Gruppen führen wir sie auf Anfrage auch gemeinsam durch.
 - **[Methoden](../methoden/index.md):** Seiten zu den Problemen des p-Werts, zu Effektgrößen,
   Stichproben und bayesianischer Datenanalyse.
+- **[Fragen](../fragen/index.md):** der Einstieg über deine konkrete Frage, mit direkten Wegen
+  zu den passenden Workshop-Kapiteln und Methoden-Seiten.
 - **[Ressourcen](../ressourcen/index.md):** eine kuratierte Auswahl an Software, Literatur,
   Journals, Videos und Datensätzen.
 - **[Glossar](../glossar.md):** alle Fachbegriffe der Website und der Workshops, kurz erklärt.

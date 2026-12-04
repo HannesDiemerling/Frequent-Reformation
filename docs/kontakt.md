@@ -13,7 +13,7 @@ Studien-, Ethik- oder Statistikberatung im Einzelfall bieten wir nicht, siehe
 
 <div class="bp-callout">
   <div style="grid-column: 1 / -1; text-align: center;">
-    <h3>Schreib uns direkt</h3>
+    <h2 class="bp-h3-look">Schreib uns direkt</h2>
     <p>Fragen, Anfragen, Kooperationen, Feedback. Wir antworten in der Regel binnen drei Werktagen.</p>
     <a class="bp-btn bp-btn--primary" href="mailto:{{ contact.email }}">E-Mail schreiben →</a>
     <small>{{ contact.email }}</small>
