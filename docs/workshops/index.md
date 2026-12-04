@@ -5,6 +5,7 @@ hide:
 ---
 
 {% from "anfrage.html" import anfrage_link with context %}
+{% from "spickzettel.html" import spick_md, spick_html with context %}
 
 <section class="bp-hero" style="padding: 3.5rem 2rem 4rem 2rem;">
   <div class="bp-hero__inner" style="grid-template-columns: 1fr;">
@@ -84,11 +85,14 @@ hide:
       <a class="bp-section-head__link" href="{{ w.slug }}/">
         Mehr Details &amp; Kapitelübersicht →
       </a>
+      <span class="bp-workshop__spick">{{ spick_html(spickzettel[key], "../") }}</span>
     </div>
   </div>
 </article>
 
 {% endfor %}
+
+**Für alle drei Workshops:** Der Spickzettel „{{ spickzettel.berichten.title }}“ zeigt auf {{ spickzettel.berichten.pages }}, wie du ein Ergebnis mit Effekt, Unsicherheit und Bedeutung berichtest. {{ spick_md(spickzettel.berichten, "../") }}
 
 ## Empfohlener Lernpfad
 

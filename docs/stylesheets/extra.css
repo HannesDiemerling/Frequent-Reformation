@@ -474,8 +474,6 @@
 .bp-card__desc,
 .bp-pillar h3,
 .bp-pillar p,
-.bp-bento__cell h3,
-.bp-bento__cell p,
 .bp-mode p,
 .bp-question__text,
 .bp-qlink__title {
@@ -533,149 +531,6 @@
   font-size: 1.3rem;
 }
 .bp-section-head--sub .bp-section-head__eyebrow { color: var(--bp-coral); }
-
-/* =========================================================
-   BENTO GRID
-   ========================================================= */
-
-.bp-bento {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  grid-auto-rows: minmax(170px, auto);
-  gap: 1rem;
-  margin: 1rem 0 4rem 0;
-}
-
-.bp-bento__cell {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 1.4rem 1.5rem;
-  border-radius: var(--bp-r-md);
-  overflow: hidden;
-  text-decoration: none !important;
-  color: inherit !important;
-  background: var(--bp-surface-strong);
-  border: 1px solid var(--bp-border);
-  box-shadow: var(--bp-shadow-sm);
-  transition: transform 0.35s var(--bp-ease), box-shadow 0.35s var(--bp-ease), border-color 0.25s ease;
-  isolation: isolate;
-}
-.bp-bento__cell:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--bp-shadow-lg);
-  border-color: rgba(79,168,160,0.4);
-}
-.bp-bento__cell::after {
-  content: "→";
-  position: absolute;
-  right: 1.2rem;
-  bottom: 1rem;
-  font-size: 1.4rem;
-  opacity: 0.4;
-  transition: opacity 0.3s, transform 0.3s var(--bp-ease);
-}
-.bp-bento__cell:hover::after {
-  opacity: 1;
-  transform: translateX(4px);
-}
-
-.bp-bento__cell h3 {
-  margin: 0.5rem 0 0.4rem 0 !important;
-  font-size: 1.25rem;
-  font-weight: 700;
-}
-.bp-bento__cell p {
-  margin: 0;
-  padding-right: 2.2rem;   /* Platz für den Pfeil unten rechts */
-  font-size: 0.9rem;
-  color: var(--md-default-fg-color--light);
-  line-height: 1.5;
-}
-.bp-bento__cell .icon {
-  font-size: 1.6rem;
-  width: 2.6rem; height: 2.6rem;
-  display: inline-flex; align-items: center; justify-content: center;
-  border-radius: 12px;
-  background: rgba(79,168,160,0.12);
-  color: var(--bp-teal);
-}
-
-/* Spans */
-.bp-bento__cell.x2 { grid-column: span 2; }
-.bp-bento__cell.x3 { grid-column: span 3; }
-.bp-bento__cell.x4 { grid-column: span 4; }
-.bp-bento__cell.x6 { grid-column: span 6; }
-.bp-bento__cell.y2 { grid-row: span 2; }
-
-/* Variants */
-.bp-bento__cell.tone-navy {
-  background: linear-gradient(135deg, var(--bp-navy), #1d2c4a);
-  color: #fff !important;
-  border-color: transparent;
-}
-.bp-bento__cell.tone-navy h3,
-.bp-bento__cell.tone-navy p,
-.bp-bento__cell.tone-coral h3,
-.bp-bento__cell.tone-coral p,
-.bp-bento__cell.tone-teal h3,
-.bp-bento__cell.tone-teal p { color: rgba(255,255,255,0.92) !important; }
-.bp-bento__cell.tone-navy p,
-.bp-bento__cell.tone-coral p,
-.bp-bento__cell.tone-teal p { color: rgba(255,255,255,0.78) !important; }
-.bp-bento__cell.tone-navy .icon { background: rgba(255,255,255,0.12); color: var(--bp-teal); }
-
-.bp-bento__cell.tone-coral {
-  background: linear-gradient(135deg, var(--bp-coral), #c5573b);
-  color: #fff !important;
-  border-color: transparent;
-}
-.bp-bento__cell.tone-coral .icon { background: rgba(255,255,255,0.18); color: #fff; }
-
-.bp-bento__cell.tone-teal {
-  background: linear-gradient(135deg, var(--bp-teal), #3a8d86);
-  color: #fff !important;
-  border-color: transparent;
-}
-.bp-bento__cell.tone-teal .icon { background: rgba(255,255,255,0.18); color: #fff; }
-
-.bp-bento__cell.tone-sand {
-  background: linear-gradient(135deg, #f1d9b8, #e8c9a4);
-  color: var(--bp-ink) !important;
-  border-color: transparent;
-}
-
-/* Big feature cell with quote */
-.bp-bento__cell .quote {
-  font-size: 1.05rem;
-  line-height: 1.5;
-  font-weight: 500;
-  font-style: italic;
-}
-.bp-bento__cell .quote-author {
-  margin-top: 0.6rem;
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  opacity: 0.8;
-}
-
-@media (max-width: 1000px) {
-  .bp-bento { grid-template-columns: repeat(4, 1fr); }
-  .bp-bento__cell.x4, .bp-bento__cell.x6 { grid-column: span 4; }
-  .bp-bento__cell.x3 { grid-column: span 4; }
-}
-@media (max-width: 640px) {
-  .bp-bento { grid-template-columns: repeat(2, 1fr); }
-  .bp-bento__cell,
-  .bp-bento__cell.x2,
-  .bp-bento__cell.x3,
-  .bp-bento__cell.x4,
-  .bp-bento__cell.x6 { grid-column: span 2; }
-  .bp-bento__cell.y2 { grid-row: span 1; }
-}
 
 /* =========================================================
    HORIZONTAL SCROLL CAROUSEL
@@ -922,7 +777,6 @@ a.bp-pillar:hover,
   text-transform: uppercase;
 }
 .bp-pill, .bp-btn { white-space: nowrap; }
-.bp-pill--soon  { background: rgba(226,124,92,0.12); color: var(--bp-coral); }
 .bp-pill--live  { background: rgba(79,168,160,0.12); color: var(--bp-teal); }
 .bp-pill--draft { background: rgba(120,120,120,0.12); color: #888; }
 
@@ -1157,24 +1011,6 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 .bp-fundstrip .bp-logobar { margin-bottom: 0.5rem; }
 
 /* =========================================================
-   COMING SOON BANNER
-   ========================================================= */
-
-.bp-soon {
-  text-align: center;
-  padding: 3rem 1rem;
-  border: 1px dashed rgba(79,168,160,0.45);
-  border-radius: var(--bp-r-md);
-  background:
-    repeating-linear-gradient(45deg,
-      rgba(79,168,160,0.04) 0 12px,
-      transparent 12px 24px);
-  margin: 2rem 0;
-}
-.bp-soon h3 { margin: 0.3rem 0; font-size: 1.4rem; }
-.bp-soon p { color: var(--md-default-fg-color--light); max-width: 36rem; margin: 0.4rem auto; }
-
-/* =========================================================
    FORMELN
    Reines HTML und CSS, ohne MathJax: keine fremden Server, kein
    Skript. Verwendung in methoden/bayesian.md.
@@ -1320,7 +1156,6 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   .bp-hero__eyebrow .dot {
     animation: none !important;
   }
-  .bp-bento__cell:hover,
   .bp-card:hover,
   .bp-pillar:hover,
   .bp-mode:hover,
@@ -1332,25 +1167,6 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   }
 }
 
-
-/* Bento Image Support */
-.bp-bento__img {
-  width: calc(100% + 3rem); /* Kompensiert Padding der Zelle */
-  margin: -1.4rem -1.5rem 1rem -1.5rem; /* Schließt bündig mit Rand ab */
-  height: 180px;
-  object-fit: cover;
-  display: block;
-  border-bottom: 1px solid var(--bp-border);
-}
-
-/* Wenn das Bild innerhalb des Paddings bleiben soll */
-.bp-bento__cell img.contained {
-  width: 100%;
-  height: 140px;
-  margin: 0 0 1rem 0;
-  border-radius: calc(var(--bp-r-md) - 8px);
-  object-fit: cover;
-}
 
 /* =========================================================
    WORKSHOP CARD (Übersicht & Detail) + MODE-SPLIT
@@ -1486,7 +1302,14 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   border-top: 1px dashed var(--bp-border);
   padding-top: 1rem;
   font-size: 0.9rem;
+  /* Links: Detailseite, rechts: Spickzettel (Ansicht · PDF). Schmal untereinander. */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
 }
+.bp-workshop__spick { color: var(--md-default-fg-color--light); }
 
 /* =========================================================
    FRAGEN — Question Accordion

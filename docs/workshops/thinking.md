@@ -4,6 +4,7 @@ title: Denke Bayesianisch
 
 {% set w = workshops.thinking %}
 {% from "anfrage.html" import anfrage_link with context %}
+{% from "spickzettel.html" import spick_md with context %}
 
 # {{ w.title }}
 
@@ -97,6 +98,15 @@ Glaubwürdigkeitsintervall deutest und wozu MCMC dient, wenn es keine Formel meh
 - **Workshop-Seite:** [„{{ w.title }}“ öffnen]({{ w.base }}/)
 - **Quellcode &amp; Issues:** [Repository auf GitHub]({{ w.repo }})
 
+### Spickzettel
+
+Das Wichtigste aus allen Kapiteln auf {{ spickzettel[w.key].pages }}, zum Nachschlagen und
+Ausdrucken (A4 quer): {{ spick_md(spickzettel[w.key], "../") }}
+
+Für alle drei Workshops zeigt der Spickzettel „{{ spickzettel.berichten.title }}“ auf
+{{ spickzettel.berichten.pages }}, wie du ein Ergebnis mit Effekt, Unsicherheit und Bedeutung
+berichtest: {{ spick_md(spickzettel.berichten, "../") }}
+
 ## Verwandte Themen
 
 <div class="bp-pillars">
@@ -109,8 +119,8 @@ Glaubwürdigkeitsintervall deutest und wozu MCMC dient, wenn es keine Formel meh
   </a>
   {% endfor %}
   <a class="bp-pillar" href="../../fragen/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ FRAGEN</div>
-    <h3>Einstieg über Fragen</h3>
+    <div class="bp-pillar__num">→ Einstieg über Fragen</div>
+    <h3>Fragen</h3>
     <p>Von deiner Frage direkt zum passenden Kapitel.</p>
   </a>
 </div>

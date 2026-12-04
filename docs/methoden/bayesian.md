@@ -2,6 +2,8 @@
 title: Bayesianische Datenanalyse
 ---
 
+{% from "spickzettel.html" import spick_md with context %}
+
 # Bayesianische Datenanalyse
 
 > **Frage 03, beantwortet.** Wie stark sprechen die Daten für eine bestimmte Hypothese?
@@ -178,7 +180,7 @@ verstehen.
 
   <details>
     <summary>„Was sage ich Begutachtenden, die mit Bayes nicht vertraut sind?“</summary>
-    <p>Berichte Effektgröße und HDI immer in der intuitiven Sprache, biete den Bayes-Faktor zusätzlich an und verweise auf das ASA-Statement sowie das Editorial von <em>Basic and Applied Social Psychology</em>. Die <a href="../../ressourcen/literatur/">Literaturseite</a> liefert die Referenzen.</p>
+    <p>Berichte Effektgröße und HDI immer in der intuitiven Sprache, biete den Bayes-Faktor zusätzlich an und verweise auf das ASA-Statement sowie das Editorial von <em>Basic and Applied Social Psychology</em>. Die Seite <a href="../../ressourcen/literatur/">Literatur</a> liefert die Referenzen.</p>
   </details>
 
   <details>
@@ -215,6 +217,8 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
   </div>
 </div>
 
+Zum Nachschlagen fasst der Spickzettel zu {{ spickzettel.thinking.label }} die Kapitel auf {{ spickzettel.thinking.pages }} zusammen: {{ spick_md(spickzettel.thinking, "../") }}
+
 ## Schlüsselliteratur
 
 - **McElreath, R. (2020).** *Statistical Rethinking* (2nd ed.). CRC Press.
@@ -222,4 +226,4 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
 - **Lee, M. D. & Wagenmakers, E.-J. (2013).** *Bayesian Cognitive Modeling.*
 - **Gelman, A. et al. (2013).** *Bayesian Data Analysis* (3rd ed.).
 
-→ Vollständige Liste in den [Ressourcen](../ressourcen/literatur.md).
+→ Vollständige Liste unter [Literatur](../ressourcen/literatur.md).

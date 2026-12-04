@@ -28,7 +28,7 @@ Defekte Links oder inhaltliche Fehler meldest du am besten direkt als
 ## Anschrift & Verantwortliche Stelle
 
 Vollständige Angaben im [Impressum](rechtliches/impressum.md). Wie wir mit deiner E-Mail
-umgehen, steht in der [Datenschutzerklärung](rechtliches/datenschutz.md).
+umgehen, steht unter [Datenschutz](rechtliches/datenschutz.md).
 
 ## Häufige Fragen vor dem Schreiben
 

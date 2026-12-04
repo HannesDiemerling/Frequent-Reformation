@@ -86,8 +86,9 @@ Er sagt **nichts** darüber,
 ### Publikationsbias
 
 Signifikante Ergebnisse werden bevorzugt publiziert, die Literatur verzerrt sich systematisch.
-Effekte werden im Mittel überschätzt; Replikationen scheitern, weil sie mit realistischeren
-(kleineren) Effekten arbeiten.
+Veröffentlichte Effekte sind deshalb im Mittel überschätzt. Wer eine Replikation mit dem
+veröffentlichten Effekt plant, wählt eine zu kleine Stichprobe, und die erfasst den wahren,
+kleineren Effekt oft nicht verlässlich: Die Replikation scheitert.
 
 ### Fragwürdige Forschungspraktiken (QRPs)
 
@@ -110,20 +111,20 @@ klein sind.
 
   <a class="bp-pillar" href="../effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ ALTERNATIVE 01</div>
-    <h3>Effektgrößen berichten</h3>
-    <p>Standardisiert und unstandardisiert, immer mit einem Intervall für die Unsicherheit.</p>
+    <h3>Effekte &amp; Effektgrößen</h3>
+    <p>Effektgrößen berichten: standardisiert und unstandardisiert, immer mit einem Intervall für die Unsicherheit.</p>
   </a>
 
   <a class="bp-pillar" href="../stichproben/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ ALTERNATIVE 02</div>
-    <h3>Präzision planen, nicht Power</h3>
-    <p>Wie schmal soll dein Intervall werden? Direkter, ehrlicher, planbarer.</p>
+    <h3>Stichproben &amp; Präzision</h3>
+    <p>Präzision planen, nicht Power: Wie schmal soll dein Intervall werden? Direkter, ehrlicher, planbarer.</p>
   </a>
 
   <a class="bp-pillar" href="../bayesian/" style="text-decoration:none;color:inherit;display:block;">
     <div class="bp-pillar__num">→ ALTERNATIVE 03</div>
-    <h3>Bayesianisch denken</h3>
-    <p>Wahrscheinlich&shy;keiten für Hypothesen, die Frage, die du eigentlich stellst.</p>
+    <h3>Bayesianische Datenanalyse</h3>
+    <p>Bayesianisch denken: Wahrscheinlich&shy;keiten für Hypothesen, die Frage, die du eigentlich stellst.</p>
   </a>
 
 </div>
@@ -163,7 +164,7 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
 | Haller & Krauss (2002)                              | Empirischer Beleg, dass selbst Methoden-Lehrende falsch interpretieren       |
 | Meehl, P. E. (1978)                                 | „… one of the worst things that ever happened in the history of psychology“ |
 
-→ Vollständige Liste in den [Ressourcen](../ressourcen/literatur.md).
+→ Vollständige Liste unter [Literatur](../ressourcen/literatur.md).
 
 !!! tip "Mehr zum Vorhaben"
     Hintergrund und Ziele des Projekts stehen unter [Mission](../ueber/index.md). Bei Fragen zum Projektantrag nimm gern [Kontakt](../kontakt.md) auf.

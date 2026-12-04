@@ -1,8 +1,8 @@
 ---
-title: Datensätze für Lehre & Übung
+title: Datensätze
 ---
 
-# Datensätze für Lehre & Übung
+# Datensätze
 
 Gut dokumentierte Datensätze für eigene Analysen, Lehre und Workshops. Diese vier externen
 Quellen empfehlen wir.

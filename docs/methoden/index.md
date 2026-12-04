@@ -4,6 +4,8 @@ hide:
   - toc
 ---
 
+{% from "spickzettel.html" import spick_md with context %}
+
 # Methoden
 
 Drei methodische Fragen, die jede empirische Studie beantworten sollte, und eine kritische
@@ -38,6 +40,8 @@ klassische Signifikanztest beantwortet keine davon vollständig.
   </a>
 
 </div>
+
+Wie du die Antworten auf alle drei Fragen in einem Ergebnissatz zusammenbringst, zeigt der Spickzettel „{{ spickzettel.berichten.title }}“ auf {{ spickzettel.berichten.pages }}: {{ spick_md(spickzettel.berichten, "../") }}
 
 Fachbegriffe schlägst du im [Glossar](../glossar.md) nach.
 

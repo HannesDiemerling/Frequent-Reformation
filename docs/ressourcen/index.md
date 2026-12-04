@@ -4,6 +4,8 @@ hide:
   - toc
 ---
 
+{% from "spickzettel.html" import spick_md with context %}
+
 # Ressourcen
 
 Eine kuratierte Sammlung: Software, Bücher, Papers, Talks und Datensätze, alles, was wir
@@ -16,6 +18,16 @@ selbst nutzen oder mit gutem Gewissen weiterempfehlen.
 - **[Videos & Talks](videos.md):** Vorlesungen, Konferenzbeiträge und Podcasts.
 - **[Datensätze](datensaetze.md):** Empfohlene Quellen für offene Datensätze für Lehre und
   Übung.
+
+## Spickzettel
+
+Zu jedem Workshop ein Blatt zum Nachschlagen und Ausdrucken (A4 quer), dazu eines für alle drei
+Workshops. Jedes gibt es als Ansicht im Browser und als PDF.
+
+{% for key in ["power", "reliability", "thinking", "berichten"] -%}
+{% set s = spickzettel[key] -%}
+- **{{ s.label }}:** {{ s.desc }} {{ spick_md(s, "../") }}
+{% endfor %}
 
 <div class="bp-callout">
   <div style="grid-column: 1 / -1; text-align: center;">

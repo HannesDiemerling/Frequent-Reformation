@@ -230,7 +230,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
   </div>
 </div>
 
-## Welches Tool wann? Cheatsheet
+## Welches Tool wann?
 
 | Situation                                              | Empfehlung                |
 |--------------------------------------------------------|---------------------------|

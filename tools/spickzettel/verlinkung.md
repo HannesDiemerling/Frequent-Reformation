@@ -2,7 +2,9 @@
 
 Arbeitsnotiz für die Steuerung, kein Seiteninhalt (liegt deshalb unter `tools/`, nicht unter `docs/`).
 Stand 2026-12-04: Die Blätter sind fachlich gegengelesen und aus `tools/spickzettel/` neu erzeugt.
-**Verlinkt ist noch nichts**, weder im Hub noch in den Workshops.
+**Im Hub verlinkt** (Stand 2026-12-04): `workshops/index.md`, die drei Workshop-Detailseiten, `methoden/index.md`,
+die drei Methoden-Seiten und `ressourcen/index.md`. Daten in `mkdocs.yml` → `extra.spickzettel`, absolute
+Adressen in `extra.links.spick_*` und `spick_*_pdf`. In den Workshops ist noch nichts verlinkt.
 
 Alle Blätter liegen in `docs/cheatsheets/`, im Hub also unter `/cheatsheets/<Datei>`. Die HTML-Datei ist die
 Bildschirmansicht mit den Knöpfen „PDF herunterladen“ und „Zurück zum Workshop“, die PDF-Datei gleichen Namens

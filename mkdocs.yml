@@ -121,7 +121,6 @@ extra:
   # den Workshop-Titel ersetzt, Zeilenumbrüche werden zu %0D%0A.
   contact:
     email: "hannes.diemerling@hmu-erfurt.de"
-    subject: "Anfrage Beyond p-values"
     guided_subject: "Anfrage geführter Workshop: {titel}"
     guided_body: |-
       Hallo,
@@ -227,6 +226,19 @@ extra:
     hub_methodik:        "https://hannesdiemerling.github.io/Frequent-Reformation/ueber/methodik/"
     hub_kontakt:         "https://hannesdiemerling.github.io/Frequent-Reformation/kontakt/"
     hub_nutzung:         "https://hannesdiemerling.github.io/Frequent-Reformation/rechtliches/nutzung/"
+    # Spickzettel (docs/cheatsheets/, erzeugt von tools/spickzettel/): Ansicht
+    # (.html) und Druckfassung (_pdf, A4 quer) als absolute Adressen für Folien,
+    # QR-Codes und die drei Workshops. Der Hub selbst verlinkt relativ über
+    # extra.spickzettel. Eine Datei umbenennen heißt: hier, dort und in
+    # tools/spickzettel/build.py ändern.
+    spick_power:         "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-01-beyond-significance.html"
+    spick_power_pdf:     "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-01-beyond-significance.pdf"
+    spick_reliability:   "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-02-repraesentativitaet-stichprobengroesse.html"
+    spick_reliability_pdf: "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-02-repraesentativitaet-stichprobengroesse.pdf"
+    spick_thinking:      "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-03-denke-bayesianisch.html"
+    spick_thinking_pdf:  "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-03-denke-bayesianisch.pdf"
+    spick_berichten:     "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/ergebnisse-berichten.html"
+    spick_berichten_pdf: "https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/ergebnisse-berichten.pdf"
     stichprobenrechner:  "https://stichprobenrechner.app/"
 
   # ============================================================
@@ -346,6 +358,45 @@ extra:
         - { num: 4, title: "Schätzgenauigkeit und tolerierbarer Fehler", time: "15 min", file: "chap4.html" }
         - { num: 5, title: "Unsicherheit quantifizieren",                time: "15 min", file: "chap5.html" }
       abschluss: { title: "Abschluss-Parcours", time: "12–15 min", file: "abschluss.html" }
+
+  # ============================================================
+  # SPICKZETTEL: druckbare Blätter unter docs/cheatsheets/, erzeugt von
+  # tools/spickzettel/ (LIESMICH.md dort). Je Blatt eine Ansicht (.html) und
+  # eine Druckfassung (.pdf, A4 quer). Die Blätter selbst laufen nicht durch
+  # die Makros; ihre Texte werden in tools/spickzettel/src/ geändert.
+  # Schlüssel wie in extra.workshops, dazu berichten (für alle drei Workshops).
+  #   file   Dateiname ohne Endung, im Hub relativ zur Startseite:
+  #          cheatsheets/<file>.html und cheatsheets/<file>.pdf
+  #   label  Bezeichnung in Listen, title: Titel des Blatts
+  #   pages  Umfang, so wie er nach „auf“ im Satz steht
+  # Absolute Adressen für Folien, QR und Workshops: links.spick_*.
+  # Links baut das Makro in docs/_includes/spickzettel.html.
+  # ============================================================
+  spickzettel:
+    power:
+      label: "Workshop 01 · Beyond Significance"
+      title: "Beyond Significance"
+      file: "workshop-01-beyond-significance"
+      pages: "zwei Seiten"
+      desc: "p-Wert, Stichprobengröße, Konfidenzintervall, Effekt in echten Einheiten, Cohen's d, praktische Bedeutsamkeit und Publikationsbias, mit Rechenweg und Berichtssatz."
+    reliability:
+      label: "Workshop 02 · Repräsentativität & Stichprobengröße"
+      title: "Repräsentativität & Stichprobengröße"
+      file: "workshop-02-repraesentativitaet-stichprobengroesse"
+      pages: "zwei Seiten"
+      desc: "Stichprobe und Population, Zufallsfehler und Verzerrung, Dropouts, p-Hacking, Stichprobenplanung und Konfidenzintervall, mit Planungsliste in sieben Schritten."
+    thinking:
+      label: "Workshop 03 · Denke Bayesianisch"
+      title: "Denke Bayesianisch"
+      file: "workshop-03-denke-bayesianisch"
+      pages: "zwei Seiten"
+      desc: "Zwei Lesarten von Wahrscheinlichkeit, Bayes-Theorem, Prior, Likelihood, Posterior, Vorhersage und MCMC, mit Formeln, Zahlenbeispiel und Berichtssatz."
+    berichten:
+      label: "Alle drei Workshops · Ergebnisse berichten"
+      title: "Ergebnisse berichten"
+      file: "ergebnisse-berichten"
+      pages: "einer Seite"
+      desc: "Die drei methodischen Fragen als Wegweiser, vier Angaben je Ergebnissatz, Satzbausteine, Intervall und Relevanzschwelle, Ersatz für „signifikant“ und eine Prüfliste."
 
   # Themenfeld "Fragen": typische Nutzerfragen, jeweils mit
   # Verweisen auf konkrete Kapitel + Methoden-Seiten.

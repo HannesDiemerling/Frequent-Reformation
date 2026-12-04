@@ -2,6 +2,8 @@
 title: Stichproben & Präzision
 ---
 
+{% from "spickzettel.html" import spick_md with context %}
+
 # Stichproben & Präzision
 
 > **Frage 02, beantwortet.** Wie verlässlich verallgemeinert die Studie auf die Population?
@@ -64,7 +66,8 @@ Probleme:
 ### Weg 2: Präzisionsplanung (empfohlen)
 
 Fragt: *„Wie viele Teilnehmende brauche ich, damit mein Glaubwürdigkeitsintervall für den Effekt
-schmaler wird als z. B. ± 0.15?“*
+schmaler wird als z. B. ± 0.15?“* Die 0.15 sind die halbe Breite des Intervalls, gemessen in
+Standardabweichungen, also in derselben Einheit wie Cohen's d.
 
 - direkt an die Aussagekraft gekoppelt und nicht an Schwellen,
 - funktioniert auch ohne starke Vorannahmen über den Effekt,
@@ -142,6 +145,8 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
   </div>
 </div>
 
+Zum Nachschlagen fasst der Spickzettel zu {{ spickzettel.reliability.label }} die Kapitel auf {{ spickzettel.reliability.pages }} zusammen: {{ spick_md(spickzettel.reliability, "../") }}
+
 ## Werkzeug: Stichprobe über die Präzision planen
 
 Für Weg 2 gibt es einen Rechner, der direkt im Browser läuft:
@@ -166,4 +171,4 @@ Für Weg 2 gibt es einen Rechner, der direkt im Browser läuft:
 - **Schönbrodt & Wagenmakers (2018).** *Bayes Factor Design Analysis.*
 - **Cumming, G. (2014).** *The New Statistics: Why and How.*
 
-→ Vollständige Liste in den [Ressourcen](../ressourcen/literatur.md).
+→ Vollständige Liste unter [Literatur](../ressourcen/literatur.md).

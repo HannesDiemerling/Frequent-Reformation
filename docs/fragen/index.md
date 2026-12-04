@@ -1,5 +1,5 @@
 ---
-title: Fragen · Themenzentrierter Einstieg
+title: Fragen
 hide:
   - toc
 ---

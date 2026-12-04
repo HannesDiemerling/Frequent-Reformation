@@ -24,7 +24,7 @@
     // Wer im System "Bewegung reduzieren" gewählt hat, sieht alles sofort.
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const targets = document.querySelectorAll(
-      ".bp-bento__cell, .bp-card, .bp-pillar, .bp-stat, .bp-person"
+      ".bp-card, .bp-pillar, .bp-stat, .bp-person"
     );
     targets.forEach((el, i) => {
       if (el.dataset.bpReveal === "1") return;

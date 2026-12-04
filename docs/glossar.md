@@ -38,4 +38,4 @@ bei jedem Begriff auf seinen Eintrag hier.
 </dl>
 </div>
 
-Ein Begriff fehlt oder ist unklar erklärt? Schreib uns über die [Kontaktseite](kontakt.md).
+Ein Begriff fehlt oder ist unklar erklärt? Schreib uns über die Seite [Kontakt](kontakt.md).

@@ -2,6 +2,8 @@
 title: Effekte & Effektgrößen
 ---
 
+{% from "spickzettel.html" import spick_md with context %}
+
 # Effekte & Effektgrößen
 
 > **Frage 01, beantwortet.** Wie groß ist der Effekt? Was er für Theorie, Praxis und
@@ -131,7 +133,7 @@ Eine Effektgröße ohne Intervall ist nur die halbe Geschichte. Berichte immer:
 - **Intervall** (z. B. 95-%-KI [0.18, 0.66] oder bayesianisch HDI [0.20, 0.65])
 - **Modellannahmen** und Effektgrößen-Variante (z. B. korrigiert für kleine Stichproben)
 
-## Cheatsheet: welche Effektgröße wann?
+## Welche Effektgröße wann?
 
 | Design                              | Empfohlene Effektgröße             |
 |-------------------------------------|------------------------------------|
@@ -175,3 +177,5 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
     {% endfor %}
   </div>
 </div>
+
+Zum Nachschlagen fasst der Spickzettel zu {{ spickzettel.power.label }} die Kapitel auf {{ spickzettel.power.pages }} zusammen: {{ spick_md(spickzettel.power, "../") }}
