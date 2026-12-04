@@ -138,6 +138,9 @@ DOM = [
      "<span class='screen-reader-only'>Hinweis</span>Begriff: Prior</div></div>"
      "<div class='callout-body'><p>Der Prior ist dein Vorwissen.</p></div></div><p>Der Prior im Text.</p>",
      ["Prior"]),
+    ("in Link-Karte nie, dafür das nächste Vorkommen außerhalb",
+     "<h2>A</h2><a class='bp-card' href='#'><p>Zwei Priors.</p></a><p>Der Prior im Text.</p>",
+     ["Prior"]),
     ("Schritt-Leiste und App",
      "<section id='deine-aufgabe'><h2>Deine Aufgabe</h2><ol><li>Prior</li></ol><div class='ws-schritte'>Prior</div>"
      "<div class='ws-appbox'>Prior</div></section>",
