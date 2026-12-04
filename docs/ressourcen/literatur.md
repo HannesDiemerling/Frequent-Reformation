@@ -65,11 +65,12 @@ nicht auf eine erschöpfende Bibliographie.
 
     <div class="bp-card">
       <span class="bp-card__tag">★ Deutschsprachig</span>
-      <h3 class="bp-card__title">Statistik (Thomas Schäfer)</h3>
+      <h3 class="bp-card__title">Forschungsmethoden, Datenanalyse und Statistik</h3>
       <p class="bp-card__desc">
-        Thomas Schäfer. Modernes deutschsprachiges Lehrbuch der Statistik
-        mit Schwerpunkt auf Effektgrößen, Methodenkritik und reproduzierbarer Forschungspraxis.
-        Hervorragende Brücke zwischen klassischer Statistik-Ausbildung und aktueller Methodenreform.
+        Thomas Schäfer (2026). Moderne Methodenlehre für Psychologie und Sozialwissenschaften.
+        Springer, Berlin. Deutschsprachiges Lehrbuch mit Schwerpunkt auf Effektgrößen,
+        Methodenkritik und reproduzierbarer Forschungspraxis. Eine Brücke zwischen klassischer
+        Statistik-Ausbildung und aktueller Methodenreform. ISBN 978-3-662-73638-8.
       </p>
       <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>Deutsch</span></div>
     </div>
