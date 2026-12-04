@@ -1,7 +1,8 @@
 # Spickzettel: Verlinkung
 
-Arbeitsnotiz für die Steuerung, kein Seiteninhalt. Nach dem Verlinken löschen oder in `mkdocs.yml` unter
-`exclude_docs` eintragen, sonst baut MkDocs daraus eine Seite.
+Arbeitsnotiz für die Steuerung, kein Seiteninhalt (liegt deshalb unter `tools/`, nicht unter `docs/`).
+Stand 2026-12-04: Die Blätter sind fachlich gegengelesen und aus `tools/spickzettel/` neu erzeugt.
+**Verlinkt ist noch nichts**, weder im Hub noch in den Workshops.
 
 Alle Blätter liegen in `docs/cheatsheets/`, im Hub also unter `/cheatsheets/<Datei>`. Die HTML-Datei ist die
 Bildschirmansicht mit den Knöpfen „PDF herunterladen“ und „Zurück zum Workshop“, die PDF-Datei gleichen Namens
@@ -15,8 +16,12 @@ ist die Druckfassung (A4 quer). Empfehlung: Adressen als Einträge in `extra.lin
 | Spickzettel Workshop 03 · Denke Bayesianisch | Zwei Lesarten von Wahrscheinlichkeit, Bayes-Theorem, Prior, Likelihood, Posterior, Vorhersage und MCMC auf zwei Seiten, mit Formeln, Zahlenbeispiel und Berichtssatz. | `workshop-03-denke-bayesianisch.html`, `workshop-03-denke-bayesianisch.pdf` | Workshop 03: Startseite, Abschlussseite, Begriffe-Seite. Hub: Detailseite Workshop 03 und Karte in `docs/workshops/index.md`. Methoden-Seite „Bayesianische Datenanalyse“. |
 | Spickzettel Ergebnisse berichten · Effekt, Unsicherheit, Bedeutung | Eine Seite für alle drei Workshops: die drei methodischen Fragen als Wegweiser, vier Angaben je Ergebnissatz, Satzbausteine, Intervall gegen Relevanzschwelle, Ersatz für „signifikant“ und eine Prüfliste. | `ergebnisse-berichten.html`, `ergebnisse-berichten.pdf` | Hub: `docs/workshops/index.md` (unter den drei Workshops), Methoden-Übersicht bei den drei methodischen Fragen, Ressourcen-Seite, passende Antworten auf der Fragen-Seite. Workshops: jeweils auf der Abschlussseite neben dem eigenen Spickzettel. |
 
-Gemeinsame Datei: `spickzettel.css`. Die Blätter laden Schrift und Logo aus `docs/assets/` (`../assets/fonts/`,
-`../assets/p_icon.png`), es wird kein fremder Server kontaktiert.
+Gemeinsame Datei: `spickzettel.css`. Die Blätter laden Schrift, Logo und Favicon aus `docs/assets/`
+(`../assets/fonts/`, `../assets/apple-touch-icon.png`, `../assets/favicon-32.png`), es wird kein fremder Server
+kontaktiert. Wer die Blätter an einen anderen Ort legt, nimmt diese Dateien mit oder passt die Pfade an
+(`LOGO`, `ICON` in `build.py`, `@font-face` in `spickzettel.css`).
 
 Der Knopf „Zurück zum Workshop“ zeigt auf die Startseite des jeweiligen Workshops, beim vierten Blatt auf die
-Workshops-Seite des Hubs. Diese vier Adressen stehen fest in den HTML-Dateien.
+Workshops-Seite des Hubs. Diese vier Adressen stehen in `build.py` (`BLAETTER`, Feld `adr`), nicht in `mkdocs.yml`: Die Blätter sind
+eigenständige HTML-Dateien und laufen nicht durch die Makros. Ändert sich eine Adresse in `extra.links`, hier
+nachziehen und neu bauen. Dieselbe Adresse steht ausgeschrieben in der Fußzeile jedes Blatts.

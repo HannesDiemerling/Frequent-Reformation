@@ -1,0 +1,198 @@
+<div class="sp">
+  <section class="block">
+    <h2>Der p-Wert <span class="kap">Kapitel 1</span></h2>
+    <p><span class="lab">Was er ist</span> Die Wahrscheinlichkeit, einen mindestens so großen Unterschied wie den beobachteten zu finden, <b>wenn es in Wahrheit keinen Unterschied gibt</b> (und die übrigen Annahmen des Tests stimmen, etwa zufällig ausgewählte Fälle).</p>
+    <p><span class="lab">So liest du ihn</span> p&nbsp;=&nbsp;0.03: Ohne echten Unterschied käme ein mindestens so großer nur in etwa 3 von 100 Studien durch Zufall zustande.</p>
+    <p><span class="lab">Das sagt er nicht</span></p>
+    <ul>
+      <li>wie groß oder wie wichtig der Unterschied ist,</li>
+      <li>wie wahrscheinlich es ihn wirklich gibt,</li>
+      <li>ob eine Wiederholung dasselbe Ergebnis liefert.</li>
+    </ul>
+    <p><span class="lab">Was ihn bewegt</span> Bei gleichem Effekt: Mehr Streuung macht p größer, mehr Daten machen p kleiner.</p>
+    <p><span class="lab">„Signifikant“</span> heißt nur: p liegt unter der vorab gesetzten Grenze, meist 0.05. Über Größe oder Nutzen sagt das Wort nichts.</p>
+  </section>
+  <section class="block">
+    <h2>Die harte Grenze 0.05 <span class="kap">Kapitel 1</span></h2>
+    <p>Zwischen p&nbsp;=&nbsp;0.049 und p&nbsp;=&nbsp;0.051 liegt in den Daten kein Sprung. Die Grenze macht aus einem fließenden Maß ein Ja oder Nein.</p>
+    <figure>{{fig:grenze}}
+      <figcaption>SmartRail auf zwei Strecken, je 30 Fahrten mit und ohne System, Zeitgewinn beide Male 2,1 Minuten. Die Streuung beträgt 4,0 und 4,1 Minuten. Bei Streuung 2,0 wäre p&nbsp;&lt;&nbsp;0.001, bei 5,0 wäre p&nbsp;=&nbsp;0.109.</figcaption>
+    </figure>
+    <p class="merk"><span class="lab">Merke</span> Gleicher Effekt, gegensätzliche Urteile. Ein p über 0.05 heißt nicht „kein Effekt“.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>p-Wert und Stichprobengröße <span class="kap">Kapitel 2</span></h2>
+    <p><b>Standardabweichung (SD):</b> Wie stark schwanken die einzelnen Werte? Sie beschreibt die Daten. Mehr Fälle machen sie nicht kleiner.</p>
+    <p><b>Standardfehler (SE):</b> Wie genau kennst du den Mittelwert? Er beschreibt die Schätzung.</p>
+    <div class="formel">
+      <div class="gl"><span class="m">SE</span> = <span class="fr m"><span>SD</span><span>√<span class="wz"><span>n</span></span></span></span></div>
+      <div class="leg"><span class="m">n</span>&nbsp;Stichprobengröße. Viermal so viele Fälle halbieren den SE. Bei SD&nbsp;=&nbsp;3&nbsp;Minuten: 9&nbsp;Fahrten SE&nbsp;=&nbsp;1&nbsp;Minute, 900&nbsp;Fahrten SE&nbsp;=&nbsp;0,1.</div>
+    </div>
+    <p><span class="lab">Regel</span> Bei festem Effekt und fester Streuung entscheidet allein die Stichprobengröße, ob das Ergebnis signifikant wird.</p>
+    <figure>{{fig:n}}
+      <figcaption>Gedankenexperiment: SmartRail bringt nur 12 Sekunden (Streuung 3 Minuten, Fahrten je Gruppe). Ab 1.740 Fahrten gilt das als „signifikant“, obwohl sich am Effekt nichts geändert hat.</figcaption>
+    </figure>
+    <p class="merk"><span class="lab">Merke</span> Mit genug Daten wird jeder noch so kleine Effekt signifikant. Wie groß er ist, sagt das nicht.</p>
+  </section>
+  <section class="block">
+    <h2>Konfidenzintervall <span class="kap">Kapitel 2</span></h2>
+    <p><span class="lab">Was es ist</span> Ein Bereich um den gemessenen Effekt. Das Verfahren ist so gebaut, dass in 95 von 100 Studien das berechnete 95-%-KI den wahren Wert enthält.</p>
+    <p><span class="lab">So liest du es</span> Welche Werte sind mit den Daten gut vereinbar? Breit: Die Daten lassen viel offen. Schmal um einen winzigen Wert: Du weißt sehr genau, dass der Effekt winzig ist.</p>
+    <p><span class="lab">Null im Intervall</span> Auch „kein Unterschied“ ist mit den Daten vereinbar. Das entspricht p über 0.05.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Effekt in echten Einheiten <span class="kap">Kapitel 3</span></h2>
+    <p><span class="lab">Was es ist</span> Der unstandardisierte Effekt ist ein Unterschied in der Einheit der Messung: Minuten, Euro, Punkte. Er nennt Richtung und Größe. Aus „p&nbsp;=&nbsp;0.01“ liest du beides nicht ab.</p>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Verspätung ohne System 12,5 Minuten, mit System 10,5: <b>2 Minuten je Fahrt</b>. Bei 230 Fahrten im Jahr sind das 460 Minuten, also 7,7 Stunden.</p>
+    </div>
+    <p><span class="lab">Das sagt er nicht</span> Wie verlässlich der einzelne Fall profitiert. Das hängt auch von der Streuung ab.</p>
+  </section>
+  <section class="block">
+    <h2>Cohens d <span class="kap">Kapitel 4</span></h2>
+    <div class="formel">
+      <div class="gl"><span class="m">d</span> = <span class="fr m"><span>M<sub>1</sub> − M<sub>2</sub></span><span>SD</span></span></div>
+      <div class="leg"><span class="m">M<sub>1</sub></span>, <span class="m">M<sub>2</sub></span>&nbsp;Mittelwerte der beiden Gruppen · <span class="m">SD</span>&nbsp;Standardabweichung der einzelnen Messwerte</div>
+    </div>
+    <figure>{{fig:d}}</figure>
+    <p><span class="lab">Streuung zählt</span> Dieselben 2 Minuten ergeben bei Streuung 2,0 d&nbsp;=&nbsp;1.00, bei 4,0 d&nbsp;=&nbsp;0.50, bei 8,0 d&nbsp;=&nbsp;0.25.</p>
+    <p><span class="lab">Wozu</span> d misst in Streuungen statt in Minuten oder Punkten. So vergleichst du Studien, die verschieden messen: 0,3 Punkte bei Streuung 0,6 und 6 Punkte bei Streuung 12 sind beide d&nbsp;=&nbsp;0.50.</p>
+    <p><span class="lab">Das sagt d nicht</span> Wie viele Minuten es sind und ob sich der Effekt lohnt.</p>
+    <p><span class="lab">Einordnen</span> Es gibt keine feste Grenze, ab der ein d viel oder wenig ist. Die Richtwerte 0.20, 0.50, 0.80 („klein“, „mittel“, „groß“) haben keine inhaltliche Begründung. Vergleiche mit anderen Effekten im selben Feld, mit den echten Einheiten und mit dem Nutzen.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Praktische Bedeutsamkeit <span class="kap">Kapitel 5</span></h2>
+    <p><b>Signifikanz fragt:</b> Wären solche Daten selten, wenn es keinen Effekt gäbe? <b>Bedeutsamkeit fragt:</b> Ist der Effekt groß genug, um etwas zu ändern? Das zeigt der Effekt, nicht der p-Wert.</p>
+    <p><span class="lab">Relevanzschwelle</span> Der kleinste Effekt, der für eine Entscheidung noch zählt. Du begründest sie inhaltlich (Was kostet die Maßnahme? Ab wann merkt jemand den Unterschied?) und legst sie fest, <b>bevor du die Daten siehst</b>.</p>
+    <figure>{{fig:relevanz}}</figure>
+    <div class="bsp">
+      <p><span class="lab">Gedankenexperiment</span> 200.000 Fahrten, p&nbsp;&lt;&nbsp;0.001, Zeitgewinn 4 Sekunden. 5 Millionen Fahrten in 10 Jahren sparen so 5.556 Stunden. Bei 180 Millionen Euro kostet jede davon <b>32.400 Euro</b>, an der Schwelle wären es 1.080 Euro.</p>
+    </div>
+    <p class="merk"><span class="lab">Merke</span> Signifikant heißt nicht relevant. Mehr Daten machen den Effekt nicht größer.</p>
+  </section>
+  <section class="block">
+    <h2>Publikationsbias <span class="kap">Kapitel 6</span></h2>
+    <p>Signifikantes wird eher veröffentlicht, der Rest bleibt oft in der Schublade. Signifikant wird eine Studie eher, wenn sie zufällig hoch gemessen hat. So überschätzt das Gedruckte den Effekt, ganz ohne Betrug.</p>
+    <figure>{{fig:bias}}
+      <figcaption>40 Teams testen SmartRail. Durchschnitt aller 40 Studien: 1,93 Minuten.</figcaption>
+    </figure>
+    <p><span class="lab">Warnzeichen</span> Alle Studien einer Übersicht sind signifikant. Auch bei echtem Effekt verfehlen meist einige die Grenze.</p>
+  </section>
+</div>
+
+<!--SEITE-->
+
+<div class="sp">
+  <section class="block">
+    <h2>So berichtest du ein Ergebnis</h2>
+    <p>Der p-Wert beantwortet nur eine enge Frage. In den Bericht gehören drei Angaben:</p>
+    <ol>
+      <li><b>Wie groß ist der Effekt?</b> In echten Einheiten, zum Vergleichen zusätzlich als Cohens d.</li>
+      <li><b>Wie genau ist die Schätzung?</b> Ein Konfidenzintervall statt eines Ja oder Nein.</li>
+      <li><b>Ist der Effekt groß genug?</b> Gemessen an einer Schwelle, die du vorher inhaltlich begründest.</li>
+    </ol>
+    <div class="statt"><span class="lab">Statt</span> „SmartRail wirkt signifikant (p&nbsp;=&nbsp;0.047).“</div>
+    <div class="besser"><span class="lab">Besser</span> „SmartRail verringert die Verspätung im Mittel um 2,1 Minuten (95-%-KI von 0,0 bis 4,2 Minuten, d&nbsp;=&nbsp;0.53). Als relevant hatten wir vorab 2 Minuten festgelegt.“</div>
+    <p>Der zweite Satz sagt, wie viel SmartRail bringt und woran du es misst. Und er bleibt ehrlich: Das Intervall reicht von fast nichts bis gut 4 Minuten. Ob es reicht, ist nach 30 Fahrten je Gruppe noch offen.</p>
+    <p>Der p-Wert darf dabeistehen. Die Entscheidung stützen aber Effekt, Intervall und Schwelle. Das Wort „signifikant“ braucht der Satz nicht.</p>
+  </section>
+  <section class="block">
+    <h2>Rechenweg für zwei Gruppen</h2>
+    <p>Strecke München–Frankfurt, je 30 Fahrten: ohne SmartRail <span class="m">M<sub>1</sub></span>&nbsp;=&nbsp;12,5, mit SmartRail <span class="m">M<sub>2</sub></span>&nbsp;=&nbsp;10,4, <span class="m">SD</span>&nbsp;=&nbsp;4,0 Minuten.</p>
+    <table class="t">
+      <tr><th>Schritt</th><th>Rechnung</th><th class="z">Ergebnis</th></tr>
+      <tr><td>Effekt</td><td>12,5 − 10,4</td><td class="z">2,1 Minuten</td></tr>
+      <tr><td>Cohens d</td><td>2,1 ÷ 4,0</td><td class="z">0.53</td></tr>
+      <tr><td>SE des Unterschieds</td><td class="nw">4,0 · √(2 ÷ 30)</td><td class="z">1,03</td></tr>
+      <tr><td>95-%-KI</td><td class="nw">2,1 ± 2,00 · 1,03</td><td class="z">0,0 bis 4,2</td></tr>
+    </table>
+    <p>SE des Unterschieds: <span class="m">SD</span>&nbsp;·&nbsp;√(2&nbsp;÷&nbsp;<span class="m">n</span>), für zwei gleich große Gruppen mit je <span class="m">n</span> Fällen und gemeinsamer Streuung. Der Faktor davor ist bei großen Stichproben 1,96, bei 30 Fällen je Gruppe 2,00.</p>
+  </section>
+</div>
+
+<div class="sp sp-2">
+  <section class="block">
+    <h2>Welche Zahl beantwortet welche Frage?</h2>
+    <table class="t">
+      <colgroup><col style="width:15%"><col style="width:29%"><col style="width:30%"><col style="width:26%"></colgroup>
+      <tr><th>Angabe</th><th>Das beantwortet sie</th><th>Das beantwortet sie nicht</th><th>Beispiel SmartRail</th></tr>
+      <tr><td class="k">p-Wert</td><td>Wie selten wären mindestens so große Unterschiede, wenn es keinen Effekt gäbe?</td><td>Größe und Wichtigkeit, Wahrscheinlichkeit des Effekts, Ausgang einer Wiederholung</td><td>p = 0.047 und p = 0.052 bei gleichem Zeitgewinn</td></tr>
+      <tr><td class="k">Effekt in<br>echten Einheiten</td><td>Wie viel bringt es, und in welche Richtung?</td><td>Wie genau die Zahl ist, wie stark einzelne Fälle schwanken</td><td>2 Minuten je Fahrt, 7,7 Stunden im Jahr</td></tr>
+      <tr><td class="k">95-%-KI</td><td>Welche Werte passen gut zu den Daten? Wie genau ist die Schätzung?</td><td>Ob der Effekt zählt. Die 95 % beschreiben das Verfahren, nicht dieses eine Intervall.</td><td>2,1 Minuten, 95-%-KI von 0,0 bis 4,2 Minuten</td></tr>
+      <tr><td class="k">Cohens d</td><td>Wie groß ist der Unterschied im Verhältnis zur Streuung? Vergleich über Skalen hinweg</td><td>Wie viele Minuten oder Punkte es sind, ob es sich lohnt</td><td>2 Minuten ÷ 4 Minuten: d = 0.50</td></tr>
+      <tr><td class="k">Relevanzschwelle</td><td>Ab welcher Größe zählt ein Effekt für die Entscheidung?</td><td>Sie kommt aus der Sache, nicht aus den Daten und nicht aus der Statistik.</td><td>vorab festgelegt: 2 Minuten</td></tr>
+    </table>
+  </section>
+  <div class="reihe">
+    <div class="sp">
+      <section class="block">
+        <h2>Stimmt das so? p-Wert und Intervall</h2>
+        <ul class="fd">
+          <li><span class="nein">„p = 0.01, also ist der Unterschied mit 99 % Wahrscheinlichkeit echt.“</span>
+            <span class="ja">Der p-Wert rechnet unter der Annahme „kein Unterschied“. Wie wahrscheinlich der Unterschied ist, kann er deshalb nicht sagen.</span></li>
+          <li><span class="nein">„Studie A hat p = 0.049, Studie B p = 0.051. A hat einen Effekt gefunden, B nicht.“</span>
+            <span class="ja">Die p-Werte sind fast gleich. Ob die Studien Ähnliches fanden, zeigen die Effekte.</span></li>
+          <li><span class="nein">„Der kleinere p-Wert zeigt den größeren Effekt.“</span>
+            <span class="ja">40 Fahrten, 1 Minute, p = 0.30 gegen 40.000 Fahrten, 6 Sekunden, p &lt; 0.001: Der größere Effekt ist die 1 Minute.</span></li>
+          <li><span class="nein">„Der wahre Wert liegt mit 95 % Wahrscheinlichkeit in meinem Konfidenzintervall.“</span>
+            <span class="ja">Die 95 % beschreiben das Verfahren über viele Studien, nicht dieses eine Intervall.</span></li>
+        </ul>
+      </section>
+    </div>
+    <div class="sp">
+      <section class="block">
+        <h2>Stimmt das so? Größe und Bedeutung</h2>
+        <ul class="fd">
+          <li><span class="nein">„p &lt; 0.001 bei 200.000 Fahrten, also lohnt sich das System.“</span>
+            <span class="ja">Den winzigen p-Wert liefert die Datenmenge. Ob es sich lohnt, zeigt der Effekt in echten Einheiten, verglichen mit einer begründeten Schwelle.</span></li>
+          <li><span class="nein">„d = 0.50 heißt: 50 Prozent besser.“</span>
+            <span class="ja">Die Gruppen liegen um halb so viel auseinander, wie einzelne Werte üblicherweise schwanken.</span></li>
+          <li><span class="nein">„d = 0.20 gilt als klein, also ist der Effekt unwichtig.“</span>
+            <span class="ja">Das Etikett ist eine Faustregel ohne inhaltliche Begründung. Ob 0.20 wichtig ist, zeigt erst der Vergleich mit anderen Effekten und dem Nutzen.</span></li>
+          <li><span class="nein">„Alle 15 veröffentlichten Studien sind signifikant, also wirkt es stark.“</span>
+            <span class="ja">Das macht eher skeptisch. Vermutlich liegen weitere Studien in Schubladen, und der wahre Effekt ist kleiner als der Durchschnitt der 15.</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Formeln und Zeichen</h2>
+    <table class="t">
+      <tr><th>Zeichen</th><th>Bedeutung</th></tr>
+      <tr><td class="k"><span class="m">p</span></td><td>p-Wert</td></tr>
+      <tr><td class="k">0.05</td><td>übliche Signifikanzschwelle</td></tr>
+      <tr><td class="k"><span class="m">n</span></td><td>Stichprobengröße: Anzahl der untersuchten Fälle</td></tr>
+      <tr><td class="k"><span class="m">M<sub>1</sub></span>, <span class="m">M<sub>2</sub></span></td><td>Mittelwerte zweier Gruppen</td></tr>
+      <tr><td class="k"><span class="m">SD</span></td><td>Standardabweichung: Streuung der einzelnen Werte</td></tr>
+      <tr><td class="k"><span class="m">SE</span></td><td>Standardfehler, <span class="m">SD</span> ÷ √<span class="m">n</span>: Genauigkeit des Mittelwerts</td></tr>
+      <tr><td class="k">95-%-KI</td><td>Konfidenzintervall um den gemessenen Effekt</td></tr>
+      <tr><td class="k"><span class="m">d</span></td><td>Cohens d, (<span class="m">M<sub>1</sub></span> − <span class="m">M<sub>2</sub></span>) ÷ <span class="m">SD</span></td></tr>
+    </table>
+    <p><span class="lab">Schreibweise</span> Zahlen im Text mit Dezimalkomma (2,1 Minuten). Statistische Kennwerte nach der Konvention des Fachs mit Punkt (p&nbsp;=&nbsp;0.047, d&nbsp;=&nbsp;0.50).</p>
+  </section>
+  <section class="block">
+    <h2>SmartRail in Zahlen</h2>
+    <table class="t">
+      <tr><th>Kapitel</th><th>Zahlen</th></tr>
+      <tr><td class="k">1</td><td>zwei Strecken, 30 Fahrten je Gruppe, Zeitgewinn 2,1 Minuten, p = 0.047 und 0.052</td></tr>
+      <tr><td class="k">2</td><td>Gedankenexperiment: 12 Sekunden, Streuung 3 Minuten, 20 bis 5.000 Fahrten je Gruppe</td></tr>
+      <tr><td class="k">3, 4</td><td>12,5 gegen 10,5 Minuten Verspätung, Streuung 4 Minuten, d = 0.50</td></tr>
+      <tr><td class="k">5</td><td>Gedankenexperiment: 4 Sekunden, 180 Millionen Euro, 200.000 Fahrten</td></tr>
+      <tr><td class="k">6</td><td>40 Studien, wahrer Effekt 2 Minuten, 23 signifikant, ihr Durchschnitt 2,53 Minuten</td></tr>
+    </table>
+    <p>SmartRail ist ein fiktives Pilot-System der Deutschen Bahn. Alle Zahlen sind erfunden.</p>
+    <p><span class="lab">Weiter</span> Workshop 02: von der Stichprobe verlässlich auf alle schließen. Workshop 03: direkt ausrechnen, wie wahrscheinlich ein relevanter Effekt ist.</p>
+  </section>
+</div>

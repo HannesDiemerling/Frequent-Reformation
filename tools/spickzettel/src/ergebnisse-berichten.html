@@ -1,0 +1,117 @@
+<div class="sp">
+  <section class="block">
+    <h2>Die drei methodischen Fragen</h2>
+    <p>Drei Fragen an jedes Ergebnis. Der p-Wert allein beantwortet keine ganz.</p>
+    <div class="karte c">
+      <b class="fr-titel">1 · Gibt es einen Effekt, und wie groß?</b>
+      Effekt in echten Einheiten (Minuten, Punkte, Euro), dazu standardisiert (z. B. Cohens d) für den Vergleich mit anderen Studien.
+      <br><span class="lab">Mehr dazu</span> Workshop 01 · Beyond Significance
+    </div>
+    <div class="karte t">
+      <b class="fr-titel">2 · Wie verlässlich ist die Schätzung?</b>
+      Intervall um den Effekt, Zahl der Fälle, Art der Auswahl: Wer wurde gemessen, wer fehlt?
+      <br><span class="lab">Mehr dazu</span> Workshop 02 · Repräsentativität &amp; Stichprobengröße
+    </div>
+    <div class="karte n">
+      <b class="fr-titel">3 · Was sagen die Daten über die Hypothese?</b>
+      Posterior: wie wahrscheinlich welche Effektgrößen sind, nach Vorwissen und Daten.
+      <br><span class="lab">Mehr dazu</span> Workshop 03 · Denke Bayesianisch
+    </div>
+    <p class="merk"><span class="lab">Merke</span> Erst der Effekt, dann die Unsicherheit, dann die Bedeutung. Ein p-Wert ersetzt keine dieser Angaben.</p>
+  </section>
+  <section class="block">
+    <h2>Vor der Erhebung festlegen</h2>
+    <ul class="check">
+      <li><b>Frage und Hauptgröße:</b> Was genau wird gemessen, in welcher Einheit?</li>
+      <li><b>Relevanzschwelle (Mindestwirkung):</b> Ab welcher Größe zählt der Effekt? Begründet aus der Sache (Kosten, Nutzen, spürbarer Unterschied).</li>
+      <li><b>Genauigkeit:</b> Wie weit darf die Schätzung danebenliegen? Daraus folgt die Zahl der Messungen.</li>
+      <li><b>Auswahl:</b> Wie kommen die Fälle in die Stichprobe? Was passiert mit Dropouts?</li>
+      <li><b>Auswertung:</b> ein Pfad, Ausschlussregeln, bei Bayes der Prior.</li>
+      <li><b>Präregistrierung:</b> Plan öffentlich hinterlegen, bevor Daten da sind.</li>
+    </ul>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Vier Angaben in jedem Ergebnissatz</h2>
+    <table class="t">
+      <tr><th>Angabe</th><th>Beantwortet</th></tr>
+      <tr><td class="k">Effekt in<br>echten Einheiten</td><td>Wie viel ist es? Das versteht auch, wer keine Statistik kann.</td></tr>
+      <tr><td class="k">Intervall</td><td>Welche Werte sind mit den Daten gut vereinbar? Wie genau ist die Schätzung?</td></tr>
+      <tr><td class="k">standardisierter<br>Effekt</td><td>Wie groß ist er im Verhältnis zur Streuung? Vergleichbar über Skalen hinweg.</td></tr>
+      <tr><td class="k">Einordnung</td><td>Liegt er über der Relevanzschwelle? Wie groß sind ähnliche Effekte im Feld?</td></tr>
+    </table>
+    <p>Dazu immer: Zahl der Fälle, Auswahl, Ausfälle.</p>
+  </section>
+  <section class="block">
+    <h2>Satzbausteine</h2>
+    <div class="statt"><span class="lab">Statt</span> „SmartRail verringert die Verspätung signifikant (p&nbsp;=&nbsp;0.047).“</div>
+    <div class="besser"><span class="lab">Besser</span> „SmartRail verringert die Verspätung im Mittel um 2,1 Minuten (95-%-KI von 0,0 bis 4,2 Minuten, d&nbsp;=&nbsp;0.53, je 30 Fahrten). Als relevant hatten wir vorab 2 Minuten festgelegt.“</div>
+    <div class="statt"><span class="lab">Statt</span> „Hoch signifikant (p&nbsp;&lt;&nbsp;0.001), das System wirkt.“</div>
+    <div class="besser"><span class="lab">Besser</span> „Bei je 5.000 Fahrten sparen wir 12 Sekunden pro Fahrt (95-%-KI von 5 bis 19 Sekunden). Der Effekt ist genau geschätzt und liegt weit unter der Relevanzschwelle.“</div>
+    <div class="statt"><span class="lab">Statt</span> „Die Analyse beweist, dass SmartRail wirkt.“</div>
+    <div class="besser"><span class="lab">Besser, bayesianisch</span> „Nach fünf Testfahrten spart SmartRail im Schnitt etwa 6,4 Minuten. Mit 95 % Wahrscheinlichkeit liegt die durchschnittliche Einsparung zwischen 4,6 und 8,2 Minuten (Prior: Mitte 8, SD 2). Mit breitem Prior (SD 10): 6,0 Minuten, 4,1 bis 8,0.“</div>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Intervall und Schwelle: vier Fälle</h2>
+    <figure>{{fig:faelle}}</figure>
+    <table class="t">
+      <tr><th></th><th>So formulierst du</th></tr>
+      <tr><td class="k">A</td><td>„Alle mit den Daten gut vereinbaren Werte liegen über der Schwelle.“ Das spricht für einen relevanten Effekt.</td></tr>
+      <tr><td class="k">B</td><td>„Kein Effekt passt schlecht zu den Daten. Ob die Schwelle erreicht ist, bleibt offen.“ Mehr Messungen können das klären.</td></tr>
+      <tr><td class="k">C</td><td>„Der Effekt ist genau geschätzt und kleiner als das, was zählt.“ So sieht ein winziger p-Wert bei sehr vielen Fällen oft aus.</td></tr>
+      <tr><td class="k">D</td><td>„Die Daten lassen alles offen, von einem Nachteil bis zu einem großen Vorteil.“ Kein Beleg dafür, dass es keinen Effekt gibt.</td></tr>
+    </table>
+    <p><span class="lab">SmartRail</span> 2,1 Minuten, 95-%-KI 0,0 bis 4,2, Schwelle 2: Fall B, an der Grenze zu D.</p>
+  </section>
+  <section class="block">
+    <h2>Das Intervall richtig benennen</h2>
+    <p><b>95-%-Konfidenzintervall:</b> „Werte in diesem Bereich sind mit den Daten gut vereinbar.“ Die 95 % beschreiben das Verfahren: Es trifft den wahren Wert in 95 von 100 Wiederholungen.</p>
+    <p><b>95-%-Glaubwürdigkeitsintervall:</b> „Mit 95 % Wahrscheinlichkeit liegt der Wert in diesem Bereich.“ Das gilt für den genannten Prior und das Modell.</p>
+    <p><span class="lab">Nur mit Posterior</span> „Mit 94 % Wahrscheinlichkeit liegt die durchschnittliche Einsparung über 5 Minuten.“</p>
+    <p class="merk"><span class="lab">Merke</span> „Mit 95 % Wahrscheinlichkeit“ gilt nur beim Glaubwürdigkeitsintervall. Nenne immer, welches Intervall du berichtest.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Wörter, die du ersetzen kannst</h2>
+    <table class="t">
+      <tr><th>Statt</th><th>Besser</th></tr>
+      <tr><td>„signifikant“</td><td>Effekt und Intervall nennen</td></tr>
+      <tr><td>„nicht signifikant“, „kein Effekt“</td><td>„mit den Daten vereinbar sind Werte von … bis …“</td></tr>
+      <tr><td>„hoch signifikant“</td><td>„genau geschätzt“, wenn das Intervall schmal ist</td></tr>
+      <tr><td>„Trend zur Signifikanz“</td><td>streichen, Intervall nennen</td></tr>
+      <tr><td>„kleiner“, „mittlerer“, „großer“ Effekt</td><td>mit ähnlichen Effekten im Feld und mit der Relevanzschwelle vergleichen</td></tr>
+      <tr><td>„repräsentative Stichprobe“</td><td>sagen, wie ausgewählt wurde und wer fehlt</td></tr>
+      <tr><td>„beweist“</td><td>„spricht für“, mit Angabe der Unsicherheit</td></tr>
+    </table>
+  </section>
+  <section class="block">
+    <h2>Prüfliste vor dem Abgeben</h2>
+    <ul class="check">
+      <li>Effekt in echten Einheiten, auch standardisiert?</li>
+      <li>Intervall angegeben und richtig benannt?</li>
+      <li>Relevanzschwelle genannt, vorab festgelegt?</li>
+      <li>Zahl der Fälle, Auswahl, Ausfälle berichtet?</li>
+      <li>Alle Auswertungen genannt, nicht nur die schönste?</li>
+      <li>Bei Bayes: Prior begründet und mit einem zweiten Prior gegengerechnet?</li>
+      <li>Durchschnitt und Einzelfall auseinandergehalten?</li>
+      <li>Steht irgendwo „signifikant“ als Urteil? Dann ersetzen.</li>
+    </ul>
+  </section>
+  <section class="block">
+    <h2>Fragen an fremde Studien</h2>
+    <ul>
+      <li>Wie groß ist der Effekt in echten Einheiten?</li>
+      <li>Wie breit ist das Intervall?</li>
+      <li>Wer wurde gemessen, wer fehlt?</li>
+      <li>Stand die Auswertung vorher fest?</li>
+      <li>Wo sind die Studien ohne Effekt?</li>
+    </ul>
+  </section>
+</div>

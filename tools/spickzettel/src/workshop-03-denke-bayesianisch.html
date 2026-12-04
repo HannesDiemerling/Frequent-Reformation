@@ -1,0 +1,196 @@
+<div class="sp">
+  <section class="block">
+    <h2>Zwei Lesarten von Wahrscheinlichkeit <span class="kap">Kapitel 1</span></h2>
+    <table class="t">
+      <colgroup><col style="width:19%"><col style="width:40%"><col style="width:41%"></colgroup>
+      <tr><th></th><th>Frequentistisch</th><th>Bayesianisch</th></tr>
+      <tr><td class="k">Bedeutung</td><td>Anteil bei sehr vielen Wiederholungen</td><td>wie sicher du dir bist, mit allem, was du gerade weißt</td></tr>
+      <tr><td class="k">„Zu 85 %<br>pünktlich“</td><td>In 85 von 100 Fahrten unter gleichen Bedingungen wäre der Zug pünktlich.</td><td>„Ich bin mir zu 85 % sicher, dass mein Zug heute pünktlich kommt.“</td></tr>
+      <tr><td class="k">Einzelfall</td><td>streng genommen keine Aussage</td><td>Aussage möglich</td></tr>
+      <tr><td class="k">Unsicher ist</td><td>die Stichprobe: Eine andere hätte eine andere Quote geliefert.</td><td>dein Wissen über die wahre Quote, beschrieben als Kurve</td></tr>
+    </table>
+    <figure>{{fig:kurven_quote}}
+      <figcaption>Wissen über die Pünktlichkeitsquote als Kurve, ohne Vorwissen. Nach 5 Fahrten (3 pünktlich) ist fast alles denkbar.</figcaption>
+    </figure>
+    <p><span class="lab">Was daraus folgt</span> Bayesianisch darfst du Wahrscheinlichkeiten für das angeben, was dich interessiert: „Mit 94 % Wahrscheinlichkeit spart SmartRail im Schnitt mehr als 5 Minuten“ (gerechnet auf Seite 2). Der p-Wert kann das nicht. Er sagt nur, wie wahrscheinlich mindestens so große Unterschiede wären, wenn es in Wahrheit keinen Effekt gäbe.</p>
+    <p class="merk"><span class="lab">Merke</span> Eine breite Kurve heißt: Du weißt wenig. Eine schmale Kurve heißt: Du weißt viel.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Das Bayes-Theorem <span class="kap">Kapitel 2</span></h2>
+    <div class="formel">
+      <div class="gl"><span class="m">P</span>(<span class="m">θ</span> | <span class="m">D</span>) = <span class="fr"><span><span class="m">P</span>(<span class="m">D</span> | <span class="m">θ</span>) · <span class="m">P</span>(<span class="m">θ</span>)</span><span><span class="m">P</span>(<span class="m">D</span>)</span></span></div>
+      <div class="leg"><span class="m">θ</span>&nbsp;(Theta): was du herausfinden willst · <span class="m">D</span>:&nbsp;die Daten · senkrechter Strich: „gegeben“</div>
+    </div>
+    <table class="t">
+      <colgroup><col style="width:40%"><col></colgroup>
+      <tr><td class="k">Prior <span class="m">P</span>(<span class="m">θ</span>)</td><td>dein Wissen über <span class="m">θ</span> vor den Daten</td></tr>
+      <tr><td class="k">Likelihood <span class="m">P</span>(<span class="m">D</span> | <span class="m">θ</span>)</td><td>wie gut die Daten zu einem Wert von <span class="m">θ</span> passen</td></tr>
+      <tr><td class="k">Evidenz <span class="m">P</span>(<span class="m">D</span>)</td><td>wie wahrscheinlich die Daten insgesamt sind</td></tr>
+      <tr><td class="k">Posterior <span class="m">P</span>(<span class="m">θ</span> | <span class="m">D</span>)</td><td>dein Wissen über <span class="m">θ</span> nach den Daten</td></tr>
+    </table>
+    <p><span class="lab">Die Reihenfolge zählt</span> <span class="m">P</span>(nass | Regen) ist fast 100 %. <span class="m">P</span>(Regen | nass) ist viel kleiner: Die Straße kann auch nass sein, weil jemand sie gereinigt hat.</p>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Das Diagnosemodul schlägt Alarm. Störungen gibt es an 3 % der Tage (Prior). Das Modul erkennt 95 % der Störungen (Likelihood) und gibt an 8 % der störungsfreien Tage Fehlalarm.</p>
+    </div>
+    <figure>{{fig:baum}}</figure>
+    <p><span class="lab">Als Formel</span> Evidenz: 0,95 · 0,03 + 0,08 · 0,97 = 0,1061. Posterior: 0,95 · 0,03 ÷ 0,1061 ≈ 0,269.</p>
+    <p><span class="lab">Anderer Prior</span> Bei Störungen an 50 % der Tage wären 92,2 % der Alarme echt, mit demselben Modul.</p>
+    <p class="merk"><span class="lab">Merke</span> Ein Alarm sagt wenig, wenn das Gesuchte selten ist und Fehlalarme häufig sind.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Der Prior <span class="kap">Kapitel 3</span></h2>
+    <p><span class="lab">Was er ist</span> Dein Wissen über <span class="m">θ</span>, bevor du die neuen Daten kennst, aufgeschrieben als Kurve. Eine Glockenkurve (Normalverteilung) legen zwei Zahlen fest: die <b>Mitte</b> (welchen Wert erwartest du?) und die <b>SD</b> (wie unsicher bist du?). Rund 95 % der Fläche liegen zwischen Mitte minus 2 SD und Mitte plus 2 SD.</p>
+    <p><span class="lab">Dichte</span> Die Höhe der Kurve. Wahrscheinlichkeiten sind Flächen unter der Kurve, die ganze Fläche ist 100 %.</p>
+    <table class="t">
+      <tr><th>Art</th><th>Was der Prior behauptet</th></tr>
+      <tr><td class="k">flach</td><td>Alle Werte sind gleich plausibel. Das ist nicht neutral: 30 Minuten wären so plausibel wie 3.</td></tr>
+      <tr><td class="k">schwach<br>informativ</td><td>schließt nur unsinnige Werte aus und lässt den Rest offen</td></tr>
+      <tr><td class="k">informativ</td><td>nutzt Wissen aus früheren Studien und legt sich auf einen engeren Bereich fest</td></tr>
+    </table>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Der Hersteller verspricht 8 Minuten Einsparung je Fahrt. Du lässt Luft nach beiden Seiten: <b>Mitte 8, SD 2</b>. Damit liegen 95 % der Fläche zwischen 4,1 und 11,9 Minuten. Mit SD 10 lägen 21,2 % der Fläche unter 0. Mit SD 1 legst du dich auf 6,0 bis 10,0 fest, bevor ein Zug gefahren ist.</p>
+    </div>
+    <p><span class="lab">Subjektiv?</span> Ja, und das ist gewollt. Annahmen stecken in jeder Auswertung. Der Prior schreibt sie offen hin, sodass andere sie prüfen können.</p>
+    <p><span class="lab">Wie stark wirkt er?</span> Mit wenigen Daten prägt der Prior das Ergebnis. Mit vielen Daten verliert er an Einfluss.</p>
+    <h3>So setzt du einen Prior für eigene Daten</h3>
+    <ol>
+      <li>Welche Werte sind unmöglich oder unsinnig?</li>
+      <li>Was sagen frühere Studien oder Fachleute?</li>
+      <li>Mitte und SD wählen, dann prüfen: Passt der Bereich Mitte ± 2 SD zu dem, was du weißt?</li>
+      <li>Den Prior aufschreiben, bevor du die Daten siehst, und mit einem zweiten gegenrechnen, etwa einem breiteren.</li>
+    </ol>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Die Likelihood <span class="kap">Kapitel 4</span></h2>
+    <p><span class="lab">Was sie ist</span> Wie gut passen die beobachteten Daten zu einem angenommenen Wert von <span class="m">θ</span>? Du hältst die Daten fest und probierst Annahmen durch.</p>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Fünf Testfahrten sparen 3, 7, 5, 9 und 6 Minuten: Mittelwert 6, SD der Fahrten rund 2,2. Likelihood relativ zum besten Wert:</p>
+    </div>
+    <table class="t eng">
+      <tr><th><span class="m">θ</span></th><th class="z">3</th><th class="z">4</th><th class="z">5</th><th class="z">6</th><th class="z">7</th><th class="z">8</th></tr>
+      <tr><td class="k">relativ</td><td class="z">0,011</td><td class="z">0,135</td><td class="z">0,607</td><td class="z"><b>1,000</b></td><td class="z">0,607</td><td class="z">0,135</td></tr>
+    </table>
+    <p><span class="lab">So liest du sie</span> 1,000 heißt nur: Zu diesem Wert passen die Daten am besten (Maximum-Likelihood-Schätzer, hier der Mittelwert). Mehr Daten machen die Likelihood wählerischer.</p>
+    <p><span class="lab">Das ist sie nicht</span> Keine Wahrscheinlichkeit dafür, dass die Annahme stimmt. Dafür fehlt noch der Prior.</p>
+  </section>
+  <section class="block">
+    <h2>Zwei Intervalle, zwei Aussagen <span class="kap">Kapitel 1, 5</span></h2>
+    <p><b>95-%-Konfidenzintervall</b> (frequentistisch): „Das Verfahren liefert in 95 von 100 Wiederholungen einen Bereich, der den wahren Wert enthält.“ Es heißt nicht: „Der wahre Wert liegt mit 95 % Wahrscheinlichkeit in diesem Bereich.“</p>
+    <p><b>95-%-Glaubwürdigkeitsintervall</b> (bayesianisch): der Bereich, in dem <span class="m">θ</span> mit 95 % Wahrscheinlichkeit liegt, wenn Modell und Prior stimmen. Unter der Posterior-Kurve liegen dort 95 % der Fläche.</p>
+    <p><span class="lab">HDI</span> Der schmalste Bereich mit 95 % der Fläche. Bei einer symmetrischen Kurve mit einem Gipfel ist das derselbe Bereich.</p>
+  </section>
+  <section class="block">
+    <h2>Zeichen</h2>
+    <p><span class="m">P</span>(<span class="m">A</span> | <span class="m">B</span>): Wahrscheinlichkeit von <span class="m">A</span>, wenn du schon weißt, dass <span class="m">B</span> gilt · <span class="m">θ</span>&nbsp;(Theta): der Parameter, also die Größe, die du schätzen willst · <span class="m">ỹ</span>&nbsp;(„y&nbsp;Schlange“): eine neue, noch nicht beobachtete Messung</p>
+  </section>
+</div>
+
+<!--SEITE-->
+
+<div class="sp">
+  <section class="block">
+    <h2>Der Posterior <span class="kap">Kapitel 5</span></h2>
+    <p><span class="lab">Was er ist</span> Dein Wissen nach den Daten. Für jeden Wert von <span class="m">θ</span> wird multipliziert: Prior (wie plausibel vorher?) mal Likelihood (wie gut passen die Daten?). Die Evidenz bringt die Fläche auf 100 %.</p>
+    <figure>{{fig:posterior}}</figure>
+    <p><span class="lab">Wer zieht stärker?</span> Wer genauer ist: Gewicht = 1 ÷ SD².</p>
+    <div class="formel">
+      <table class="fo kl2">
+        <tr><td class="name">Mitte</td><td><span class="fr"><span><span class="m">g</span><sub>P</sub> · Mitte<sub>P</sub> + <span class="m">g</span><sub>D</sub> · Mitte<sub>D</sub></span><span><span class="m">g</span><sub>P</sub> + <span class="m">g</span><sub>D</sub></span></span></td></tr>
+        <tr><td class="name">SD</td><td>1 ÷ √(<span class="m">g</span><sub>P</sub> + <span class="m">g</span><sub>D</sub>)</td></tr>
+      </table>
+      <div class="leg">Für Glockenkurven. <span class="m">g</span>&nbsp;=&nbsp;1&nbsp;÷&nbsp;SD² · P:&nbsp;Prior · D:&nbsp;Daten, mit SD<sub>D</sub>&nbsp;=&nbsp;SD der Fahrten&nbsp;÷&nbsp;√<span class="m">n</span>. SmartRail: 2,2&nbsp;÷&nbsp;√5&nbsp;≈&nbsp;1, also <span class="m">g</span><sub>D</sub>&nbsp;=&nbsp;1 und <span class="m">g</span><sub>P</sub>&nbsp;=&nbsp;¼. Die Daten bekommen vier Fünftel des Gewichts: Mitte&nbsp;6,4, SD&nbsp;0,9.</div>
+    </div>
+    <table class="t">
+      <colgroup><col style="width:33%"><col style="width:39%"><col></colgroup>
+      <tr><th>Prior</th><th>Posterior</th><th>95 %</th></tr>
+      <tr class="hl"><td>Mitte 8, SD 2</td><td>Mitte 6,4, SD 0,9</td><td>4,6 bis 8,2</td></tr>
+      <tr><td>Mitte 8, SD 10</td><td>Mitte 6,0, SD 1,0</td><td>4,1 bis 8,0</td></tr>
+      <tr><td>Mitte 8, SD 1</td><td>Mitte 7,0, SD 0,7</td><td>5,6 bis 8,4</td></tr>
+      <tr><td>Mitte 20, SD 1</td><td>Mitte 13,0, SD 0,7</td><td>11,6 bis 14,4</td></tr>
+    </table>
+    <p><span class="lab">So liest du es</span> Ein breiter Prior überlässt den Daten das Wort. Ein enger, falscher Prior verbiegt das Ergebnis: 13 Minuten, obwohl keine Fahrt mehr als 9 gespart hat. Der Posterior ist schmaler als beide Zutaten.</p>
+    <p class="merk"><span class="lab">Merke</span> Der Posterior ist der Kompromiss aus Vorwissen und Daten. Wer sicherer ist, zieht stärker, und mit vielen Daten gewinnen die Daten.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Vorhersage für den Einzelfall <span class="kap">Kapitel 6</span></h2>
+    <p><span class="lab">Was sie ist</span> Die posterior-prädiktive Verteilung <span class="m">P</span>(<span class="m">ỹ</span> | <span class="m">D</span>) sagt, welche Werte du für eine neue, noch nicht beobachtete Messung <span class="m">ỹ</span> erwartest. Der Posterior beschreibt dagegen den Durchschnitt <span class="m">θ</span>.</p>
+    <table class="t">
+      <tr><th>Zwei Unsicherheiten</th><th>Mehr Daten</th></tr>
+      <tr><td><b>Wissens-Unsicherheit</b> (epistemisch): Du kennst den Durchschnitt nicht genau. Das ist die Breite des Posteriors.</td><td>machen sie kleiner</td></tr>
+      <tr><td><b>Zufalls-Schwankung</b> (aleatorisch): Einzelne Fälle weichen vom Durchschnitt ab.</td><td>ändern sie nicht</td></tr>
+    </table>
+    <div class="formel">
+      <div class="gl">SD<sub>neu</sub> = √(&#8239;SD<sub>Post</sub>² + SD<sub>Fahrt</sub>²&#8239;)</div>
+      <div class="leg">SD<sub>neu</sub>: Breite der Vorhersage · SD<sub>Post</sub>: Breite des Posteriors · SD<sub>Fahrt</sub>: Schwankung der einzelnen Fahrten. Gilt für Glockenkurven. SmartRail: √(0,9² + 2,2²) = √(0,81 + 4,84) ≈ 2,4. Der größere Teil kommt von der Schwankung der einzelnen Fahrten.</div>
+    </div>
+    <figure>{{fig:vorhersage}}
+      <figcaption>Gleiche Mitte 6,4 Minuten, verschiedene Breite: jeweils der Bereich mit 95 % Wahrscheinlichkeit.</figcaption>
+    </figure>
+    <table class="t">
+      <tr><th>Unsicherheit über <span class="m">θ</span></th><th>Schwankung je Fahrt</th><th>nächste Fahrt, 95 %</th></tr>
+      <tr class="hl"><td>0,9</td><td>2,2</td><td>1,7 bis 11,1</td></tr>
+      <tr><td>0,5</td><td>2,2</td><td>2,0 bis 10,8</td></tr>
+      <tr><td>0,9</td><td>4,0</td><td>−1,6 bis 14,4</td></tr>
+    </table>
+    <p class="merk"><span class="lab">Merke</span> Mehr Daten machen den Posterior schmal, aber nicht die einzelne Fahrt berechenbar.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>MCMC: wenn es keine Formel gibt <span class="kap">Kapitel 7</span></h2>
+    <p><span class="lab">Wozu</span> Für die Evidenz muss man Prior mal Likelihood über alle Werte von <span class="m">θ</span> aufsummieren (ein Integral). Bei Modellen mit vielen Parametern lässt sich das nicht mehr als Formel hinschreiben.</p>
+    <p><span class="lab">Idee</span> MCMC (Markov Chain Monte Carlo) rechnet den Posterior nicht aus, sondern zieht Stichproben aus ihm: plausible Werte häufig, unplausible selten. Dafür genügt der Vergleich zweier Werte über Prior mal Likelihood. Die Evidenz kürzt sich weg.</p>
+    <h3>Zufallsspaziergang (Metropolis-Algorithmus)</h3>
+    <ol>
+      <li>Du stehst auf einem Wert von <span class="m">θ</span>.</li>
+      <li>Du wählst zufällig eine Stelle in der Nähe.</li>
+      <li>Liegt sie höher (Prior mal Likelihood), gehst du hin. Liegt sie tiefer, nur manchmal: bei halber Höhe in der Hälfte der Fälle. Sonst bleibst du stehen.</li>
+      <li>Du notierst, wo du stehst, auch wenn du stehen geblieben bist. Weiter bei 2.</li>
+    </ol>
+    <figure>{{fig:mcmc}}
+      <figcaption>SmartRail: Start bei 0, Ziel ist der Posterior mit Mitte 6,4 und SD 0,9. Längere waagerechte Stücke sind abgelehnte Vorschläge.</figcaption>
+    </figure>
+    <p><span class="lab">So prüfst du</span> Länger laufen lassen und schauen, ob sich Mitte und Breite beruhigen. Mit 200 Schritten ist das Bild grob und bei jedem Lauf anders, mit 5.000 liegt es eng an der Kurve. Den Anlauf vom Startpunkt wirft man in der Praxis weg.</p>
+    <p><span class="lab">Das ist es nicht</span> Keine Suche nach dem wahrscheinlichsten Wert. Die Schritte bergab sorgen dafür, dass auch die Hänge im richtigen Verhältnis vorkommen. Nur so erfährst du, wie breit der Posterior ist.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Bayesianisch berichten</h2>
+    <div class="besser"><span class="lab">Satz</span> „Nach fünf Testfahrten spart SmartRail im Schnitt etwa 6,4 Minuten. Mit 95 % Wahrscheinlichkeit liegt die durchschnittliche Einsparung zwischen 4,6 und 8,2 Minuten.“</div>
+    <p>Dazu gehört in jeden Bericht:</p>
+    <ul class="check">
+      <li><b>Der Prior</b> und seine Begründung: „Glockenkurve mit Mitte 8 und SD 2 (Herstellerangabe, mit Skepsis)“.</li>
+      <li><b>Was sich mit einem anderen Prior ändert:</b> „Mit breitem Prior (SD 10): 6,0 Minuten, 4,1 bis 8,0.“</li>
+      <li><b>Daten und Modell:</b> fünf Fahrten, Streuung der Fahrten als bekannt behandelt.</li>
+      <li><b>Durchschnitt und Einzelfall getrennt:</b> „Einzelne Fahrten sparen meist zwischen knapp 2 und 11 Minuten.“</li>
+    </ul>
+    <p><span class="lab">Flächen als Antworten</span> Jede Fläche unter dem Posterior ist eine Wahrscheinlichkeit. Die Fläche über 5 Minuten ist 94 %: SmartRail spart im Schnitt mit 94 % Wahrscheinlichkeit mehr als 5 Minuten.</p>
+    <p><span class="lab">Vereinfachung</span> Die SD der Fahrten ist aus fünf Messwerten geschätzt und hier als bekannt behandelt. Eine vollständige Auswertung schätzt sie mit, die Intervalle werden dann etwas breiter.</p>
+  </section>
+  <section class="block">
+    <h2>Stimmt das so?</h2>
+    <ul class="fd">
+      <li><span class="nein">„Das Modul erkennt 95 % aller Störungen. Also ist bei Alarm zu 95 % etwas kaputt.“</span>
+        <span class="ja">Die 95 % sind <span class="m">P</span>(Alarm | Störung). Gefragt ist <span class="m">P</span>(Störung | Alarm), und das sind 26,9 %.</span></li>
+      <li><span class="nein">„Im 95-%-Konfidenzintervall liegt der wahre Wert mit 95 % Wahrscheinlichkeit.“</span>
+        <span class="ja">Das sagt das Glaubwürdigkeitsintervall. Das Konfidenzintervall sagt, wie oft das Verfahren trifft.</span></li>
+      <li><span class="nein">„SmartRail spart 6,4 Minuten pro Fahrt.“</span>
+        <span class="ja">6,4 Minuten sind ein Durchschnitt. Wer das bei jeder Fahrt erwartet, wird oft enttäuscht.</span></li>
+    </ul>
+  </section>
+</div>

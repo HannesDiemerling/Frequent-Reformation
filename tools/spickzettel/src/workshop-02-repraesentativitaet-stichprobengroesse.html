@@ -1,0 +1,195 @@
+<div class="sp">
+  <section class="block">
+    <h2>Stichprobe und Population <span class="kap">Kapitel 1</span></h2>
+    <p><span class="lab">Was es ist</span> Die <b>Population</b> sind alle, über die du etwas wissen willst. Die <b>Stichprobe</b> ist der Teil davon, den du wirklich misst. Ob der Schluss vom Teil auf das Ganze gelingt, hängt an zwei Dingen: wie die Stichprobe zusammengesetzt ist und wie groß sie ist.</p>
+    <p><span class="lab">Repräsentativ</span> ist eine Stichprobe, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Das leistet die <b>Zufallsauswahl</b>: Jeder Fall hat die gleiche Chance, in die Stichprobe zu kommen.</p>
+    <p><span class="lab">Bild</span> Ein Löffel Suppe genügt, wenn vorher umgerührt wurde. Sonst hilft auch die größte Kelle nicht.</p>
+  </section>
+  <section class="block">
+    <h2>Zufall oder Verzerrung? <span class="kap">Kapitel 1, 2</span></h2>
+    <figure>{{fig:fehler}}
+      <figcaption>Schema: Ergebnisse vieler gleich großer Studien, Kurven auf gleiche Höhe gebracht. Gepunktet: wahrer Wert.</figcaption>
+    </figure>
+    <table class="t">
+      <colgroup><col style="width:21%"><col style="width:37%"><col style="width:42%"></colgroup>
+      <tr><th></th><th>Zufallsfehler</th><th>Verzerrung</th></tr>
+      <tr><td class="k">Ursache</td><td>Jede Stichprobe fällt etwas anders aus.</td><td>Die Auswahl weicht in eine Richtung von der Population ab.</td></tr>
+      <tr><td class="k">Richtung</td><td>keine: mal zu hoch, mal zu niedrig</td><td>immer dieselbe, kein Zufall</td></tr>
+      <tr><td class="k">Mehr Daten</td><td>helfen: Das Schwanken wird kleiner.</td><td>helfen nicht: dasselbe schiefe Ergebnis, nur genauer</td></tr>
+      <tr><td class="k">Schutz</td><td>genug Messungen einplanen</td><td>Zufallsauswahl, und fragen: Wer fehlt?</td></tr>
+    </table>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Kleine Studien schwanken <span class="kap">Kapitel 1</span></h2>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Über alle Fahrten spart das System im Schnitt <b>2,5 Minuten</b> je Fahrt (Standardabweichung 8 Minuten). 100 Studien ziehen je gleich viele Fahrten zufällig:</p>
+    </div>
+    <table class="t">
+      <colgroup><col style="width:20%"><col style="width:42%"><col style="width:38%"></colgroup>
+      <tr><th>Fahrten</th><th>Ergebnisse von … bis</th><th>bis 1 Minute daneben</th></tr>
+      <tr><td>20</td><td>−2,7 bis 6,7 Minuten</td><td>44 von 100 Studien</td></tr>
+      <tr><td>500</td><td>1,3 bis 3,5 Minuten</td><td>99 von 100 Studien</td></tr>
+    </table>
+    <p><span class="lab">So liest du es</span> Eine einzelne kleine Studie kann weit danebenliegen, sogar mit falschem Vorzeichen. 25-mal so viele Fahrten machen die Spanne nur gut viermal schmaler.</p>
+    <p class="merk"><span class="lab">Merke</span> Mehr Daten helfen gegen den Zufall, nicht gegen eine einseitige Auswahl.</p>
+  </section>
+  <section class="block">
+    <h2>Dropouts und Missings <span class="kap">Kapitel 2</span></h2>
+    <p><b>Dropout:</b> ein Fall, der im Lauf der Studie ganz ausscheidet. <b>Missings:</b> einzelne fehlende Werte.</p>
+    <p><span class="lab">Regel</span> Fehlen Daten rein zufällig, wird die Stichprobe nur kleiner. Kritisch wird es, wenn das Fehlen mit dem Ergebnis zusammenhängt: Dann ist die ausgewertete Gruppe anders zusammengesetzt als die Population (<b>Auswahlverzerrung</b>).</p>
+    <figure>{{fig:dropout}}
+      <figcaption>Bei schwierigen Fahrten bricht die Messbox ab. Verzerrt ist die Auswahl, kein einzelner Messwert.</figcaption>
+    </figure>
+    <p class="merk"><span class="lab">Merke</span> Frag bei jeder Studie: Wer oder was fehlt, und warum?</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>p-Hacking <span class="kap">Kapitel 3</span></h2>
+    <p><span class="lab">Was es ist</span> So lange an der Auswertung drehen, bis das Ergebnis signifikant ist, und dann nur diesen einen Pfad berichten. p-Hacking gehört zu den fragwürdigen Forschungspraktiken (QRPs): kein offener Betrug, aber die Ergebnisse sehen besser aus, als die Daten hergeben.</p>
+    <p><span class="lab">Warum es täuscht</span> Die Schwelle 0.05 soll dafür sorgen, dass nur etwa 5 von 100 Studien ohne echten Effekt einen Erfolg melden (falsch-positives Ergebnis, Alpha-Fehler). Das gilt nur für <b>eine einzige, vorher festgelegte Auswertung</b>. Mit jedem weiteren Pfad wächst die Chance auf einen Zufallstreffer.</p>
+    <figure>{{fig:phack}}</figure>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Strecke Köln–Düsseldorf, wahrer Effekt null, 60 Fahrten je Gruppe. Alle Fahrten: p&nbsp;=&nbsp;0.369. Ohne Regentage, nur Werktage, nur Berufsverkehr: p&nbsp;=&nbsp;0.041. Übrig sind 21 von 120 Fahrten. Keine Zahl wurde gefälscht.</p>
+    </div>
+    <p><span class="lab">Schutz</span> <b>Präregistrierung:</b> Du legst die Auswertung fest, bevor die Daten da sind, und hinterlegst den Plan öffentlich.</p>
+    <p><span class="lab">Nachfragen</span></p>
+    <ul>
+      <li>Stand die Auswahl der Fälle fest, bevor die Daten da waren?</li>
+      <li>Was kam bei allen Fällen heraus?</li>
+      <li>Wie viele andere Auswertungen wurden probiert?</li>
+      <li>Wie viele Fälle blieben am Ende übrig?</li>
+    </ul>
+    <p class="merk"><span class="lab">Merke</span> Wer viele Auswertungen durchprobiert, findet irgendwann einen Zufallstreffer. Glaubwürdig ist, was vor dem Blick in die Daten festgelegt war.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Wie viele Messungen? <span class="kap">Kapitel 4</span></h2>
+    <p><span class="lab">Planungsfrage</span> Wie weit darf meine Schätzung danebenliegen, damit sie noch brauchbar ist? Diese Grenze ist der <b>tolerierbare Fehler</b> <span class="m">E</span>. Er ergibt sich aus der Sache, nicht aus der Statistik.</p>
+    <div class="formel">
+      <table class="fo">
+        <tr><td class="name">Standardfehler</td><td><span class="m">SE</span> = <span class="fr m"><span>s</span><span>√<span class="wz"><span>n</span></span></span></span></td></tr>
+        <tr><td class="name">Schätzfehler<br>(95-%-Grenze)</td><td>1,96 · <span class="fr m"><span>s</span><span>√<span class="wz"><span>n</span></span></span></span></td></tr>
+        <tr><td class="name">Nötige<br>Messungen</td><td><span class="m">n</span> = <span class="kl">(</span><span class="fr"><span>1,96 · <span class="m">s</span></span><span class="m">E</span></span><span class="kl">)</span><sup>2</sup></td></tr>
+      </table>
+      <div class="leg"><span class="m">s</span>&nbsp;Standardabweichung · <span class="m">n</span>&nbsp;Zahl der Messungen · <span class="m">E</span>&nbsp;tolerierbarer Fehler. <span class="m">n</span> wird aufgerundet. In etwa 95 von 100 Studien liegt der Durchschnitt höchstens um den Schätzfehler neben dem wahren Wert, in etwa 5 von 100 weiter.</div>
+    </div>
+    <figure>{{fig:kurve}}
+      <figcaption>Erst steil, dann flach: Von 10 auf 40 Fahrten sinkt der Schätzfehler von 5,0 auf 2,5 Minuten, von 400 auf 1.000 nur noch von 0,8 auf 0,5.</figcaption>
+    </figure>
+    <div class="bsp">
+      <p><span class="lab">SmartRail</span> Erwartet werden 2,5 Minuten, unter 1 Minute lohnt sich die Einführung nicht. Die Schätzung soll beides auseinanderhalten: <span class="m">E</span>&nbsp;=&nbsp;1,5 Minuten, also 110 Fahrten.</p>
+    </div>
+    <p><span class="lab">Regel</span> Doppelte Genauigkeit kostet vierfache Daten: 0,75 Minuten brauchen 438 Fahrten.</p>
+    <p><span class="lab">Schwachstelle</span> Die Standardabweichung kennst du vorher nur ungefähr. Ist sie 12 statt 8 Minuten, liegt der Schätzfehler bei 110 Fahrten bei 2,2 statt 1,5 Minuten. Nötig wären 246 Fahrten.</p>
+  </section>
+</div>
+
+<!--SEITE-->
+
+<div class="sp">
+  <section class="block">
+    <h2>Unsicherheit berichten <span class="kap">Kapitel 5</span></h2>
+    <p><span class="lab">Punktschätzer</span> Die eine Zahl, die eine Studie als beste Schätzung liefert, etwa ein Mittelwert. Wie sicher sie ist, sagt sie allein nicht. Ehrlicher ist eine Zahl mit Spanne.</p>
+    <div class="formel">
+      <table class="fo">
+        <tr><td class="name">95-%-Konfidenz-<br>intervall</td><td><span class="m">x̄</span> ± 1,96 · <span class="fr m"><span>s</span><span>√<span class="wz"><span>n</span></span></span></span></td></tr>
+      </table>
+      <div class="leg"><span class="m">x̄</span>&nbsp;Mittelwert der Messungen. Die Spanne ist der Schätzfehler aus Kapitel 4, einmal nach unten und einmal nach oben abgetragen. Bei wenigen Messungen ist der genaue Faktor etwas größer (bei 10 Messungen 2,26) und das Intervall etwas breiter.</div>
+    </div>
+    <p><span class="lab">Die 95 %</span> gehören zum Verfahren: Bei vielen Wiederholungen der Studie enthalten etwa 95 von 100 so berechneten Intervallen den wahren Wert. Ob dieses eine dazugehört, weißt du nicht.</p>
+    <p><span class="lab">So liest du es</span> Nicht mit der Frage „Ist null enthalten?“. Das wäre wieder ein Ja-Nein-Urteil. Frag: <b>Welche Werte passen zu den Daten, und was würde jeder davon praktisch bedeuten?</b></p>
+    <p><span class="lab">Mindestwirkung</span> Die kleinste Wirkung, die praktisch noch etwas bringt. Sie wird inhaltlich begründet und vor der Auswertung festgelegt, nicht aus den Daten abgelesen.</p>
+    <figure>{{fig:ki_mind}}
+      <figcaption>SmartRail: Messwert 2,5 Minuten, Standardabweichung 8 Minuten. Getönt: unter der Mindestwirkung von 1 Minute.</figcaption>
+    </figure>
+    <p><span class="lab">Vorsicht</span> Der Messwert steht hier fest bei 2,5 Minuten. In einer echten Studie wandert auch er, und das Intervall kann wieder unter die Mindestwirkung reichen.</p>
+    <p class="merk"><span class="lab">Merke</span> Eine Zahl ohne Spanne ist eine halbe Auskunft.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Drei Arten, dasselbe zu berichten</h2>
+    <p>Die ersten 40 Fahrten der Pilotphase sind ausgewertet.</p>
+    <div class="statt"><span class="lab">Ja oder Nein</span> „SmartRail wirkt, das Ergebnis ist signifikant.“ Wie stark es wirkt, bleibt offen.</div>
+    <div class="statt"><span class="lab">Eine Zahl</span> „SmartRail spart im Schnitt 2,5 Minuten je Fahrt.“ Das klingt genau, verschweigt aber, wie unsicher die Zahl ist.</div>
+    <div class="besser"><span class="lab">Zahl mit Spanne</span> „SmartRail spart im Schnitt 2,5 Minuten. Zu unseren Daten passen Werte von rund 0 bis rund 5 Minuten.“</div>
+    <p>Erst die dritte Aussage zeigt, woran man ist: Nach 40 Fahrten ist von „bringt nichts“ bis „bringt doppelt so viel wie gedacht“ alles möglich. Mit Maßstab wird daraus eine Entscheidungsgrundlage: Das Intervall reicht unter die vorab festgelegte Mindestwirkung von 1 Minute, die Frage ist also noch offen.</p>
+  </section>
+  <section class="block">
+    <h2>Intervall am Maßstab messen</h2>
+    <table class="t">
+      <tr><th>Das Intervall …</th><th>So liest du es</th></tr>
+      <tr><td>liegt ganz über der Mindestwirkung<br>(2,0 bis 3,0 Minuten)</td><td>Alle Werte, die zu den Daten passen, lohnen sich. Darauf kannst du eine Entscheidung stützen.</td></tr>
+      <tr><td>schließt null aus, reicht aber unter die Mindestwirkung<br>(0,2 bis 4,8 Minuten)</td><td>„Gar keine Wirkung“ passt schlecht zu den Daten. Ob es sich lohnt, ist offen.</td></tr>
+      <tr><td>ist sehr breit<br>(−1,0 bis 9,0 Minuten)</td><td>Die Daten lassen fast alles offen, von „schadet“ bis „spart 9 Minuten“. Breit heißt „noch unsicher“, nicht „keine Wirkung“.</td></tr>
+    </table>
+    <p>Ein größerer Messwert ist nicht die bessere Grundlage: 4,0 Minuten mit dem Intervall von −1,0 bis 9,0 sagen weniger als 2,5 Minuten mit 2,0 bis 3,0.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Planen vor der Erhebung</h2>
+    <ol>
+      <li><b>Population benennen.</b> Über wen oder was willst du etwas sagen?</li>
+      <li><b>Zufallsauswahl sichern.</b> Jeder Fall der Population braucht die gleiche Chance.</li>
+      <li><b>Mindestwirkung begründen.</b> Ab welcher Größe bringt die Wirkung praktisch etwas? SmartRail: 1 Minute.</li>
+      <li><b>Tolerierbaren Fehler ableiten.</b> Wie genau muss die Schätzung dafür sein? SmartRail: 2,5 − 1 = 1,5 Minuten.</li>
+      <li><b>Zahl der Messungen berechnen.</b> Standardabweichung aus früheren Messungen ansetzen, <span class="m">n</span> ausrechnen, aufrunden. Was, wenn die Daten stärker streuen?</li>
+      <li><b>Auswertung festlegen.</b> Welche Fälle zählen, was wird verglichen? Plan vor den Daten hinterlegen.</li>
+      <li><b>Ausfälle mitschreiben.</b> Wer oder was fehlt am Ende, und warum?</li>
+    </ol>
+  </section>
+  <section class="block">
+    <h2>Wenn Daten fehlen</h2>
+    <p>Fehlen Werte rein zufällig, wird die Schätzung nur etwas ungenauer. Hängt das Fehlen mit dem Ergebnis zusammen, ist es geschönt, egal wie viele Fälle übrig bleiben.</p>
+    <p><span class="lab">Beispiel</span> Von 200 Personen im Test einer Schlaf-App füllen 90 den Abschlussfragebogen aus. Sie stehen nur dann für alle 200, wenn das Aussteigen nichts mit dem Schlaf zu tun hat.</p>
+  </section>
+  <section class="block">
+    <h2>Drei Prüffragen an jedes Ergebnis</h2>
+    <table class="t">
+      <tr><th>Frage</th><th>Darauf achtest du</th></tr>
+      <tr><td class="k">Zufall?</td><td>Zahl der Messungen und Breite des Intervalls</td></tr>
+      <tr><td class="k">Einseitige<br>Auswahl?</td><td>Wie kamen die Fälle in die Stichprobe? Wer fehlt, und hängt das Fehlen mit dem Ergebnis zusammen?</td></tr>
+      <tr><td class="k">Wunsch-<br>auswertung?</td><td>Stand die Auswertung vor dem Blick in die Daten fest? Wie viele andere wurden probiert?</td></tr>
+    </table>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Stimmt das so?</h2>
+    <ul class="fd">
+      <li><span class="nein">„Uns fehlen 30 von 100 Fahrten. Aber 70 sind immer noch viele.“</span>
+        <span class="ja">Die Menge ist nicht das Problem. Entscheidend ist, warum die 30 fehlen.</span></li>
+      <li><span class="nein">„Wir messen einfach so viele Fahrten wie möglich.“</span>
+        <span class="ja">Ab einigen hundert Fahrten sinkt der Schätzfehler nur noch wenig (von 400 auf 1.000 Fahrten von 0,8 auf 0,5 Minuten). Gegen eine einseitige Auswahl hilft Menge gar nicht.</span></li>
+      <li><span class="nein">„Null ist nicht im Intervall, also lohnt es sich.“</span>
+        <span class="ja">Zu den Daten können auch Werte unter der Mindestwirkung passen.</span></li>
+      <li><span class="nein">„Der wahre Wert liegt mit 95 % Wahrscheinlichkeit im Intervall.“</span>
+        <span class="ja">Die 95 % sind eine Eigenschaft des Verfahrens. Eine Wahrscheinlichkeit für den wahren Wert liefert erst die bayesianische Statistik (Workshop 03).</span></li>
+    </ul>
+  </section>
+  <section class="block">
+    <h2>Formeln und Zeichen</h2>
+    <table class="t">
+      <tr><th>Zeichen</th><th>Bedeutung</th></tr>
+      <tr><td class="k"><span class="m">n</span></td><td>Stichprobengröße: Zahl der Messungen</td></tr>
+      <tr><td class="k"><span class="m">x̄</span></td><td>Mittelwert der gemessenen Werte</td></tr>
+      <tr><td class="k"><span class="m">s</span></td><td>Standardabweichung: wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen</td></tr>
+      <tr><td class="k"><span class="m">SE</span></td><td>Standardfehler, <span class="m">s</span> ÷ √<span class="m">n</span>: wie stark ein Durchschnitt von Studie zu Studie schwankt</td></tr>
+      <tr><td class="k"><span class="m">E</span></td><td>tolerierbarer Fehler</td></tr>
+      <tr><td class="k"><span class="m">p</span></td><td>p-Wert (Workshop 01)</td></tr>
+    </table>
+    <p><span class="lab">Schreibweise</span> p-Werte mit Punkt (p&nbsp;=&nbsp;0.041), alle anderen Zahlen mit Komma (2,5 Minuten).</p>
+    <p><span class="lab">SmartRail</span> ist ein fiktives Pilot-System der Deutschen Bahn, alle Zahlen sind erfunden: wahre Ersparnis 2,5 Minuten je Fahrt, Standardabweichung 8 Minuten, Mindestwirkung 1 Minute.</p>
+  </section>
+</div>

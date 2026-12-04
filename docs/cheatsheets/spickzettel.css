@@ -259,7 +259,6 @@ figure svg { display: block; width: 100%; height: auto; background: #fff; border
 figure svg text { font-family: "Inter", "Segoe UI", Arial, sans-serif; font-size: 7.7px; fill: #1B2436; }
 figure svg text.f { font-weight: 700; }
 figure svg text.g { fill: #5A6475; }
-figure svg text.h { paint-order: stroke; stroke: #fff; stroke-width: 2.4px; stroke-linejoin: round; }
 figure svg text.mi { font-family: Cambria, "Times New Roman", Georgia, serif; font-style: italic; font-size: 8.4px; }
 figcaption { margin-top: .5mm; font-size: 7.5pt; line-height: 1.25; color: var(--grau); }
 
