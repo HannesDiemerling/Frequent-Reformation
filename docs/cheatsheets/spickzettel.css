@@ -294,6 +294,9 @@ figcaption { margin-top: .5mm; font-size: 7.5pt; line-height: 1.25; color: var(-
   .bsp, .statt, .besser, .formel, .merk, .karte { padding: 8px 10px; margin: 8px 0; }
   .formel .gl { font-size: 18px; } .formel .gl .m { font-size: 19px; } .formel .leg { font-size: 13px; }
   table.t { font-size: 13.5px; } table.t th { font-size: 12px; } table.t th, table.t td { padding: 4px 6px; }
+  /* Breite Tabellen (vier Spalten) laufen im schmalen Fenster nicht über den
+     Rand, sie lassen sich im Rahmen seitlich schieben. */
+  .t-rahmen { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .fd .nein, .fd .ja, .check li { padding-left: 22px; }
   .fd .nein::before, .fd .ja::before { width: 14px; height: 14px; top: 4px; }
   .check li::before { width: 13px; height: 13px; top: 4px; }
