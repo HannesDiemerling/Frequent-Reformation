@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spickzettel Alle drei Workshops: Ergebnisse berichten · Beyond p-values</title>
+<meta name="description" content="Druckbarer Spickzettel (A4 quer) von Beyond p-values: Ergebnisse berichten. Effekt, Unsicherheit, Bedeutung">
+<link rel="icon" href="../assets/favicon-32.png">
+<link rel="stylesheet" href="spickzettel.css">
+</head>
+<body class="quer">
+<nav class="leiste" aria-label="Spickzettel">
+  <img src="../assets/apple-touch-icon.png" alt="">
+  <span class="wo">Spickzettel <span>· Alle drei Workshops · Ergebnisse berichten</span></span>
+  <a class="haupt" href="ergebnisse-berichten.pdf" download>PDF herunterladen</a>
+  <a href="https://hannesdiemerling.github.io/Frequent-Reformation/workshops/">Zu den Workshops</a>
+</nav>
+<main>
+<section class="blatt" aria-label="Seite 1 von 1">
+<header class="kopf">
+  <img src="../assets/apple-touch-icon.png" alt="Beyond p-values">
+  <div class="titel">
+    <div class="eyebrow">Beyond p-values · Spickzettel · Alle drei Workshops</div>
+    <h1>Ergebnisse berichten <small>· Effekt, Unsicherheit, Bedeutung</small></h1>
+  </div>
+  <div class="seite"><b>Satzbausteine und Checkliste</b>eine Seite</div>
+</header>
+<div class="spalten">
+<div class="sp">
+  <section class="block">
+    <h2>Die drei methodischen Fragen</h2>
+    <p>Drei Fragen an jedes Ergebnis. Der <span class="nw">p-Wert</span> allein beantwortet keine ganz.</p>
+    <div class="karte c">
+      <b class="fr-titel">1 · Gibt es einen Effekt, und wie groß?</b>
+      Effekt in echten Einheiten (Minuten, Punkte, Euro), dazu standardisiert (z. B. Cohens d) für den Vergleich mit anderen Studien.
+      <br><span class="lab">Mehr dazu</span> Workshop 01 · Beyond Significance
+    </div>
+    <div class="karte t">
+      <b class="fr-titel">2 · Wie verlässlich ist die Schätzung?</b>
+      Intervall um den Effekt, Zahl der Fälle, Art der Auswahl: Wer wurde gemessen, wer fehlt?
+      <br><span class="lab">Mehr dazu</span> Workshop 02 · Repräsentativität &amp; Stichprobengröße
+    </div>
+    <div class="karte n">
+      <b class="fr-titel">3 · Was sagen die Daten über die Hypothese?</b>
+      Posterior: wie wahrscheinlich welche Effektgrößen sind, nach Vorwissen und Daten.
+      <br><span class="lab">Mehr dazu</span> Workshop 03 · Denke Bayesianisch
+    </div>
+    <p class="merk"><span class="lab">Merke</span> Erst der Effekt, dann die Unsicherheit, dann die Bedeutung. Ein <span class="nw">p-Wert</span> ersetzt keine dieser Angaben.</p>
+  </section>
+  <section class="block">
+    <h2>Vor der Erhebung festlegen</h2>
+    <ul class="check">
+      <li><b>Frage und Hauptgröße:</b> Was genau wird gemessen, in welcher Einheit?</li>
+      <li><b>Relevanzschwelle (Mindestwirkung):</b> Ab welcher Größe zählt der Effekt? Begründet aus der Sache (Kosten, Nutzen, spürbarer Unterschied).</li>
+      <li><b>Genauigkeit:</b> Wie weit darf die Schätzung danebenliegen? Daraus folgt die Zahl der Messungen.</li>
+      <li><b>Auswahl:</b> Wie kommen die Fälle in die Stichprobe? Was passiert mit Dropouts?</li>
+      <li><b>Auswertung:</b> ein Pfad, Ausschlussregeln, bei Bayes der Prior.</li>
+      <li><b>Präregistrierung:</b> Plan öffentlich hinterlegen, bevor Daten da sind.</li>
+    </ul>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Vier Angaben in jedem Ergebnissatz</h2>
+    <table class="t">
+      <tr><th>Angabe</th><th>Beantwortet</th></tr>
+      <tr><td class="k">Effekt in<br>echten Einheiten</td><td>Wie viel ist es? Das versteht auch, wer keine Statistik kann.</td></tr>
+      <tr><td class="k">Intervall</td><td>Welche Werte sind mit den Daten gut vereinbar? Wie genau ist die Schätzung?</td></tr>
+      <tr><td class="k">standardisierter<br>Effekt</td><td>Wie groß ist er im Verhältnis zur Streuung? Vergleichbar über Skalen hinweg.</td></tr>
+      <tr><td class="k">Einordnung</td><td>Liegt er über der Relevanzschwelle? Wie groß sind ähnliche Effekte im Feld?</td></tr>
+    </table>
+    <p>Dazu immer: Zahl der Fälle, Auswahl, Ausfälle.</p>
+  </section>
+  <section class="block">
+    <h2>Satzbausteine</h2>
+    <div class="statt"><span class="lab">Statt</span> „SmartRail verringert die Verspätung signifikant (p&nbsp;=&nbsp;0.047).“</div>
+    <div class="besser"><span class="lab">Besser</span> „SmartRail verringert die Verspätung im Mittel um 2,1 Minuten (<span class="nw">95-%-KI</span> von 0,03 bis 4,17 Minuten, d&nbsp;=&nbsp;0.53, je 30 Fahrten). Als relevant hatten wir vorab 2 Minuten festgelegt.“</div>
+    <div class="statt"><span class="lab">Statt</span> „Hoch signifikant (p&nbsp;&lt;&nbsp;0.001), das System wirkt.“</div>
+    <div class="besser"><span class="lab">Besser</span> „Bei je 5.000 Fahrten sparen wir 12 Sekunden pro Fahrt (<span class="nw">95-%-KI</span> von 5 bis 19 Sekunden). Der Effekt ist genau geschätzt und liegt weit unter der Relevanzschwelle.“</div>
+    <div class="statt"><span class="lab">Statt</span> „Die Analyse beweist, dass SmartRail wirkt.“</div>
+    <div class="besser"><span class="lab">Besser, bayesianisch</span> „Nach fünf Testfahrten spart SmartRail im Schnitt etwa 6,4 Minuten. Mit 95&nbsp;% Wahrscheinlichkeit liegt die durchschnittliche Einsparung zwischen 4,6 und 8,2 Minuten (Prior: Mitte 8, SD 2). Mit breitem Prior (SD 10): 6,0 Minuten, 4,1 bis 8,0.“</div>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Intervall und Schwelle: vier Fälle</h2>
+    <figure><svg viewBox="0 0 180 112" role="img" aria-label="Vier Fälle, wie ein Intervall zur Null und zur Relevanzschwelle liegen kann: ganz über der Schwelle, über die Schwelle reichend, ganz zwischen Null und Schwelle, sehr breit."><text x="63.76" y="8.50" text-anchor="end" class="g">kein Effekt: 0</text><text x="172.00" y="8.50" text-anchor="end" class="g">Schema: Effekt mit Intervall</text><rect x="30.00" y="26.00" width="63.11" height="9.00" rx="0" fill="#F6E9D6"/><line x1="61.56" y1="26.00" x2="61.56" y2="35.00" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><line x1="93.11" y1="26.00" x2="93.11" y2="35.00" stroke="#8A6A3A" stroke-width="0.8" stroke-linecap="butt"/><circle cx="13.00" cy="27.50" r="5" fill="#2A3F66"/><text x="13.00" y="30.30" text-anchor="middle" class="f" style="fill:#fff">A</text><text x="24.00" y="23.00" text-anchor="start" class="f">ganz über der Schwelle</text><line x1="102.58" y1="30.50" x2="149.91" y2="30.50" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="126.24" cy="30.50" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><rect x="30.00" y="45.50" width="63.11" height="9.00" rx="0" fill="#F6E9D6"/><line x1="61.56" y1="45.50" x2="61.56" y2="54.50" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><line x1="93.11" y1="45.50" x2="93.11" y2="54.50" stroke="#8A6A3A" stroke-width="0.8" stroke-linecap="butt"/><circle cx="13.00" cy="47.00" r="5" fill="#2A3F66"/><text x="13.00" y="49.80" text-anchor="middle" class="f" style="fill:#fff">B</text><text x="24.00" y="42.50" text-anchor="start" class="f">reicht unter die Schwelle</text><line x1="66.29" y1="50.00" x2="142.02" y2="50.00" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="104.16" cy="50.00" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><rect x="30.00" y="65.00" width="63.11" height="9.00" rx="0" fill="#F6E9D6"/><line x1="61.56" y1="65.00" x2="61.56" y2="74.00" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><line x1="93.11" y1="65.00" x2="93.11" y2="74.00" stroke="#8A6A3A" stroke-width="0.8" stroke-linecap="butt"/><circle cx="13.00" cy="66.50" r="5" fill="#2A3F66"/><text x="13.00" y="69.30" text-anchor="middle" class="f" style="fill:#fff">C</text><text x="24.00" y="62.00" text-anchor="start" class="f">über 0, ganz unter der Schwelle</text><line x1="65.50" y1="69.50" x2="78.12" y2="69.50" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="71.81" cy="69.50" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><rect x="30.00" y="84.50" width="63.11" height="9.00" rx="0" fill="#F6E9D6"/><line x1="61.56" y1="84.50" x2="61.56" y2="93.50" stroke="#1B2436" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="1.5 1.5"/><line x1="93.11" y1="84.50" x2="93.11" y2="93.50" stroke="#8A6A3A" stroke-width="0.8" stroke-linecap="butt"/><circle cx="13.00" cy="86.00" r="5" fill="#2A3F66"/><text x="13.00" y="88.80" text-anchor="middle" class="f" style="fill:#fff">D</text><text x="24.00" y="81.50" text-anchor="start" class="f">sehr breit, schließt 0 ein</text><line x1="36.31" y1="89.00" x2="162.53" y2="89.00" stroke="#2A3F66" stroke-width="2.2" stroke-linecap="round"/><circle cx="99.42" cy="89.00" r="2.3" fill="#fff" stroke="#2A3F66" stroke-width="1.3"/><line x1="30.00" y1="92.00" x2="172.00" y2="92.00" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><line x1="61.56" y1="92.00" x2="61.56" y2="94.00" stroke="#8C95A6" stroke-width="0.5" stroke-linecap="butt"/><line x1="93.11" y1="92.00" x2="93.11" y2="94.00" stroke="#8A6A3A" stroke-width="0.8" stroke-linecap="butt"/><text x="93.11" y="101.00" text-anchor="middle" class="f" style="fill:#8A6A3A">Relevanzschwelle:</text><text x="93.11" y="109.50" text-anchor="middle" class="g">kleinster Effekt, der zählt</text><text x="172.00" y="101.00" text-anchor="end" class="g">Effekt</text></svg></figure>
+    <table class="t">
+      <tr><th></th><th>So formulierst du</th></tr>
+      <tr><td class="k">A</td><td>„Alle mit den Daten gut vereinbaren Werte liegen über der Schwelle.“ Das spricht für einen relevanten Effekt.</td></tr>
+      <tr><td class="k">B</td><td>„Kein Effekt passt schlecht zu den Daten. Ob die Schwelle erreicht ist, bleibt offen.“ Mehr Messungen können das klären.</td></tr>
+      <tr><td class="k">C</td><td>„Der Effekt ist genau geschätzt und kleiner als das, was zählt.“ So sieht ein winziger <span class="nw">p-Wert</span> bei sehr vielen Fällen oft aus.</td></tr>
+      <tr><td class="k">D</td><td>„Die Daten lassen alles offen, von einem Nachteil bis zu einem großen Vorteil.“ Kein Beleg dafür, dass es keinen Effekt gibt.</td></tr>
+    </table>
+    <p><span class="lab">SmartRail</span> 2,1 Minuten, <span class="nw">95-%-KI</span> 0,03 bis 4,17, Schwelle 2: Fall B, an der Grenze zu D.</p>
+  </section>
+  <section class="block">
+    <h2>Das Intervall richtig benennen</h2>
+    <p><b>95-%-Konfidenzintervall:</b> „Werte in diesem Bereich sind mit den Daten gut vereinbar.“ Die 95&nbsp;% beschreiben das Verfahren: Es trifft den wahren Wert in 95 von 100 Wiederholungen.</p>
+    <p><b>95-%-Glaubwürdigkeitsintervall:</b> „Mit 95&nbsp;% Wahrscheinlichkeit liegt der Wert in diesem Bereich.“ Das gilt für den genannten Prior und das Modell.</p>
+    <p><span class="lab">Nur mit Posterior</span> „Mit 94&nbsp;% Wahrscheinlichkeit liegt die durchschnittliche Einsparung über 5 Minuten.“</p>
+    <p class="merk"><span class="lab">Merke</span> „Mit 95&nbsp;% Wahrscheinlichkeit“ gilt nur beim Glaubwürdigkeitsintervall. Nenne immer, welches Intervall du berichtest.</p>
+  </section>
+</div>
+
+<div class="sp">
+  <section class="block">
+    <h2>Wörter, die du ersetzen kannst</h2>
+    <table class="t">
+      <tr><th>Statt</th><th>Besser</th></tr>
+      <tr><td>„signifikant“</td><td>Effekt und Intervall nennen</td></tr>
+      <tr><td>„nicht signifikant“, „kein Effekt“</td><td>„mit den Daten vereinbar sind Werte von … bis …“</td></tr>
+      <tr><td>„hoch signifikant“</td><td>„genau geschätzt“, wenn das Intervall schmal ist</td></tr>
+      <tr><td>„Trend zur Signifikanz“</td><td>streichen, Intervall nennen</td></tr>
+      <tr><td>„kleiner“, „mittlerer“, „großer“ Effekt</td><td>mit ähnlichen Effekten im Feld und mit der Relevanzschwelle vergleichen</td></tr>
+      <tr><td>„repräsentative Stichprobe“</td><td>sagen, wie ausgewählt wurde und wer fehlt</td></tr>
+      <tr><td>„beweist“</td><td>„spricht für“, mit Angabe der Unsicherheit</td></tr>
+    </table>
+  </section>
+  <section class="block">
+    <h2>Prüfliste vor dem Abgeben</h2>
+    <ul class="check">
+      <li>Effekt in echten Einheiten, auch standardisiert?</li>
+      <li>Intervall angegeben und richtig benannt?</li>
+      <li>Relevanzschwelle genannt, vorab festgelegt?</li>
+      <li>Zahl der Fälle, Auswahl, Ausfälle berichtet?</li>
+      <li>Alle Auswertungen genannt, nicht nur die schönste?</li>
+      <li>Bei Bayes: Prior begründet und mit einem zweiten Prior gegengerechnet?</li>
+      <li>Durchschnitt und Einzelfall auseinandergehalten?</li>
+      <li>Steht irgendwo „signifikant“ als Urteil? Dann ersetzen.</li>
+    </ul>
+  </section>
+  <section class="block">
+    <h2>Fragen an fremde Studien</h2>
+    <ul>
+      <li>Wie groß ist der Effekt in echten Einheiten?</li>
+      <li>Wie breit ist das Intervall?</li>
+      <li>Wer wurde gemessen, wer fehlt?</li>
+      <li>Stand die Auswertung vorher fest?</li>
+      <li>Wo sind die Studien ohne Effekt?</li>
+    </ul>
+  </section>
+</div>
+</div>
+<footer class="fuss"><span>Beyond p-values · HMU Erfurt · gefördert durch die VolkswagenStiftung · Texte und Abbildungen CC BY 4.0 · Stand Dezember 2026</span><span class="adr">hannesdiemerling.github.io/Frequent-Reformation/workshops/</span></footer>
+</section>
+</main>
+</body>
+</html>
