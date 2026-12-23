@@ -4,6 +4,8 @@ hide:
   - toc
 ---
 
+{% from "icons.html" import icon %}
+
 {% from "anfrage.html" import anfrage_link with context %}
 {% from "spickzettel.html" import spick_md, spick_html with context %}
 
@@ -38,7 +40,7 @@ hide:
 
 <article class="bp-workshop">
   <header class="bp-workshop__head bp-tone-{{ w.tone }}">
-    <div class="bp-workshop__num">{{ w.number }}</div>
+    <div class="bp-workshop__motiv">{{ icon(w.icon) }}</div>
     <div>
       <span class="bp-workshop__eyebrow">{{ w.eyebrow.split(" · ")[0] }}<span class="bp-eyebrow-extra"> · {{ w.eyebrow.split(" · ")[1] }}</span></span>
       <h3 class="bp-workshop__title">{{ w.title }}</h3>
@@ -50,9 +52,9 @@ hide:
     <p class="bp-workshop__tagline">{{ w.tagline }}</p>
 
     <div class="bp-workshop__meta">
-      <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-      <span>Im eigenen Tempo: {{ w.duration_self }}</span>
-      <span>Geführt: auf Anfrage</span>
+      <span>{{ icon("kapitel") }} <strong>{{ w.chapters_count }}</strong> Kapitel</span>
+      <span>{{ icon("zeit") }} Im eigenen Tempo: {{ w.duration_self }}</span>
+      <span>{{ icon("gruppe") }} Geführt: auf Anfrage</span>
     </div>
 
     <div class="bp-workshop__modes">
@@ -64,7 +66,7 @@ hide:
         </div>
         <p>{{ w.goal_self }}</p>
         <a class="bp-btn bp-btn--primary" href="{{ w.base }}/" target="_blank" rel="noopener">
-          Workshop starten →
+          {{ icon("start") }} Workshop starten
         </a>
       </div>
 
@@ -75,7 +77,7 @@ hide:
         </div>
         <p>{{ w.goal_guided }}</p>
         <a class="bp-btn bp-btn--ghost" href="{{ anfrage_link(w.title) }}">
-          Geführten Workshop anfragen →
+          {{ icon("post") }} Geführten Workshop anfragen
         </a>
       </div>
 

@@ -2,6 +2,8 @@
 title: Tools & Software
 ---
 
+{% from "icons.html" import icon %}
+
 # Tools & Software
 
 Praktische Werkzeuge für bayesianische Analysen, nach Einstiegshürde sortiert. Alle
@@ -19,23 +21,23 @@ empfohlene Software ist **kostenfrei und quelloffen**.
   <div class="bp-carousel__track">
 
     <a class="bp-card" href="{{ links.jasp }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Empfehlung</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Empfehlung</span>
       <h3 class="bp-card__title">JASP</h3>
       <p class="bp-card__desc">
         Statistik-GUI mit erstklassiger Bayes-Implementierung. Klassische und bayesianische
         Tests stehen direkt nebeneinander. Wird an der Uni Amsterdam aktiv weiterentwickelt.
       </p>
-      <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>0 €</span></div>
+      <div class="bp-card__meta"><span>{{ icon("software") }} Windows · macOS · Linux</span><span>0 €</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.jamovi }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Empfehlung</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Empfehlung</span>
       <h3 class="bp-card__title">jamovi</h3>
       <p class="bp-card__desc">
         Modulare Plattform auf <span class="bp-nobr">R-Basis</span>. Mit dem Modul <em>jsq</em> kommen Bayes-Tests dazu.
         Skalen-Erstellung, Reproduzierbarkeit und Publikations-Output stark.
       </p>
-      <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>0 €</span></div>
+      <div class="bp-card__meta"><span>{{ icon("software") }} Windows · macOS · Linux</span><span>0 €</span></div>
     </a>
 
   </div>
@@ -59,11 +61,11 @@ empfohlene Software ist **kostenfrei und quelloffen**.
         Die Programmiersprache R mit der Oberfläche RStudio. Kostenfrei und Grundlage für die
         folgenden Pakete.
       </p>
-      <div class="bp-card__meta"><span>🪟 Win</span><span>🍎 Mac</span><span>🐧 Linux</span><span>Open Source</span></div>
+      <div class="bp-card__meta"><span>{{ icon("software") }} Windows · macOS · Linux</span><span>Open Source</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.brms }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Empfehlung</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Empfehlung</span>
       <h3 class="bp-card__title">brms</h3>
       <p class="bp-card__desc">
         R-Wrapper für Stan. Formel-Syntax wie bei <code>lme4</code>, aber bayesianisch, von
@@ -117,7 +119,7 @@ empfohlene Software ist **kostenfrei und quelloffen**.
   <div class="bp-carousel__track">
 
     <a class="bp-card" href="{{ links.stan }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Goldstandard</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Goldstandard</span>
       <h3 class="bp-card__title">Stan</h3>
       <p class="bp-card__desc">
         Probabilistische Programmiersprache mit Anbindungen für R, Python, Julia und mehr.
@@ -219,13 +221,13 @@ empfohlene Software ist **kostenfrei und quelloffen**.
 <div class="bp-carousel">
   <div class="bp-carousel__track">
     <a class="bp-card" href="{{ links.stichprobenrechner }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Werkzeug · im Browser</span>
+      <span class="bp-card__tag">{{ icon("rechner") }} Werkzeug · im Browser</span>
       <h3 class="bp-card__title">Mindeststichproben-Rechner</h3>
       <p class="bp-card__desc">
         Wie groß muss deine Stichprobe sein, damit du einen Kennwert so genau schätzt, wie du
         es brauchst? Der Rechner plant die Stichprobengröße über die gewünschte Präzision.
       </p>
-      <div class="bp-card__meta"><span>kostenfrei</span><span>↗ extern</span></div>
+      <div class="bp-card__meta"><span>kostenfrei</span><span>{{ icon("extern") }} extern</span></div>
     </a>
   </div>
 </div>

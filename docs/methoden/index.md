@@ -4,6 +4,8 @@ hide:
   - toc
 ---
 
+{% from "icons.html" import icon %}
+
 {% from "spickzettel.html" import spick_md with context %}
 
 # Methoden
@@ -22,19 +24,19 @@ klassische Signifikanztest beantwortet keine davon vollständig.
 <div class="bp-pillars">
 
   <a class="bp-pillar" href="effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">FRAGE 01</div>
+    <div class="bp-pillar__num">{{ icon(workshops.power.icon) }} FRAGE 01</div>
     <h3>Gibt es einen Effekt, und wie groß?</h3>
     <p>Antwort: <strong>Effekte &amp; Effektgrößen.</strong> →&nbsp;Mehr&nbsp;lesen</p>
   </a>
 
   <a class="bp-pillar" href="stichproben/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">FRAGE 02</div>
+    <div class="bp-pillar__num">{{ icon(workshops.reliability.icon) }} FRAGE 02</div>
     <h3>Wie verlässlich ist die Schätzung?</h3>
     <p>Antwort: <strong>Stichproben &amp; Präzision.</strong> →&nbsp;Mehr&nbsp;lesen</p>
   </a>
 
   <a class="bp-pillar" href="bayesian/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">FRAGE 03</div>
+    <div class="bp-pillar__num">{{ icon(workshops.thinking.icon) }} FRAGE 03</div>
     <h3>Was sagen die Daten über die Hypothese?</h3>
     <p>Antwort: <strong>Bayesianische Datenanalyse.</strong> →&nbsp;Mehr&nbsp;lesen</p>
   </a>

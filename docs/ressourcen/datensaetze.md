@@ -2,6 +2,8 @@
 title: Datensätze
 ---
 
+{% from "icons.html" import icon %}
+
 # Datensätze
 
 Gut dokumentierte Datensätze für eigene Analysen, Lehre und Workshops. Diese vier externen
@@ -15,7 +17,7 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
   <div class="bp-carousel__track">
 
     <a class="bp-card" href="{{ links.psycharchives }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Repository</span>
+      <span class="bp-card__tag">{{ icon("daten") }} Repository</span>
       <h3 class="bp-card__title">PsychArchives</h3>
       <p class="bp-card__desc">
         Daten- und Materialarchiv des Leibniz-Instituts für Psychologie. Tausende
@@ -25,7 +27,7 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
     </a>
 
     <a class="bp-card" href="{{ links.osf }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Repository</span>
+      <span class="bp-card__tag">{{ icon("daten") }} Repository</span>
       <h3 class="bp-card__title">Open Science Framework</h3>
       <p class="bp-card__desc">
         Riesige Sammlung an Studien-Materialien und Daten, durchsuchbar nach Disziplin und
@@ -35,7 +37,7 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
     </a>
 
     <a class="bp-card" href="{{ links.uci_ml }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">Klassiker</span>
+      <span class="bp-card__tag">{{ icon("daten") }} Klassiker</span>
       <h3 class="bp-card__title">UCI Machine Learning Repository</h3>
       <p class="bp-card__desc">
         Klassische Übungs-Datensätze. Viele eignen sich auch für statistische Lehre außerhalb
@@ -45,7 +47,7 @@ Für die Nutzung gelten die Lizenzen der jeweiligen Anbieter.
     </a>
 
     <a class="bp-card" href="{{ links.rdatasets }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">R-Pakete</span>
+      <span class="bp-card__tag">{{ icon("daten") }} R-Pakete</span>
       <h3 class="bp-card__title">Rdatasets</h3>
       <p class="bp-card__desc">
         Über 3.600 Datensätze aus R und R-Paketen, direkt durchsuchbar. Ideal für Beispiele in

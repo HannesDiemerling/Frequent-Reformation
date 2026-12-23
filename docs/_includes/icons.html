@@ -1,0 +1,48 @@
+{#
+  Eigene Linienicons. Themen im 32er-Raster, kleine Angaben im 24er-Raster.
+  Immer neben einer Textbeschriftung verwenden. Keine IDs, externen Dateien
+  oder Skripte nötig, auch nach einem Seitenwechsel mit navigation.instant.
+#}
+{% set themen = {
+  'effekt': '<path d="M5 26V16h7v10m8 0V5h7v21M3 26h26"/><path class="bp-icon__accent" d="M8.5 12V5m-3 3 3-3 3 3M14 5h2"/>',
+  'stichprobe': '<g fill="currentColor" stroke="none"><circle cx="6" cy="6" r="2.3"/><circle cx="26" cy="6" r="2.3"/><circle cx="16" cy="16" r="2.3"/><circle cx="26" cy="16" r="2.3"/><circle cx="6" cy="26" r="2.3"/><circle cx="16" cy="26" r="2.3"/></g><g class="bp-icon__accent"><circle cx="16" cy="6" r="3.5"/><circle cx="6" cy="16" r="3.5"/><circle cx="26" cy="26" r="3.5"/></g>',
+  'bayes': '<path d="M2 26h28M3 23c6 0 6-14 13-14s7 14 13 14"/><path class="bp-icon__accent" d="M10 23c8 0 6-19 11-19s3 19 9 19"/>',
+  'pwert': '<path d="M2 26h28M3 23c7 0 6-18 13-18s6 18 13 18"/><path class="bp-icon__accent" d="M22 11v15m3-7v7m3-3v3"/>',
+  'prior': '<path d="M2 26h28M3 23c6 0 6-16 13-16s7 16 13 16"/><path class="bp-icon__accent" stroke-dasharray="2 4" d="M16 7v17"/>',
+  'update': '<path d="M4 13a12 12 0 0 1 21-5l2 3m0-7v7h-7"/><path class="bp-icon__accent" d="M28 19A12 12 0 0 1 7 24l-2-3m0 7v-7h7"/>',
+  'intervall': '<path d="M4 6v7m0-3.5h24M28 6v7"/><circle cx="15" cy="9.5" r="2.5" fill="currentColor"/><g class="bp-icon__accent"><path d="M8 19v7m0-3.5h16M24 19v7"/><circle cx="17" cy="22.5" r="2.5"/></g>',
+  'pfade': '<path d="M5 27v-6c0-6 11-2 11-10V5M5 21V5m-3 3 3-3 3 3m5 0 3-3 3 3"/><path class="bp-icon__accent" d="M5 27v-4c0-8 22 1 22-13V5m-3 3 3-3 3 3"/>',
+  'bias': '<circle cx="15" cy="17" r="12"/><circle cx="15" cy="17" r="6"/><path d="M15 17h.1"/><g class="bp-icon__accent"><circle cx="22" cy="5" r="1.4"/><circle cx="23" cy="11" r="1.4"/><circle cx="28" cy="7" r="1.4"/></g>',
+  'vorhersage': '<path d="M3 25l6-8 5 3 5-9"/><path class="bp-icon__accent" d="m19 11 10-7m-10 7 10 5m-10-5h10" stroke-dasharray="2 3"/><circle cx="19" cy="11" r="2.2" fill="currentColor"/>',
+  'mcmc': '<path d="m5 24 6-11 7 9 8-15"/><g class="bp-icon__accent"><circle cx="5" cy="24" r="2.3"/><circle cx="11" cy="13" r="2.3"/><circle cx="18" cy="22" r="2.3"/><circle cx="26" cy="7" r="2.3"/></g>'
+} %}
+
+{% set symbole = {
+  'zeit': '<circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l4 2.5"/>',
+  'buch': '<path d="M12 6c-3-2-6-2-10-2v14c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v14"/>',
+  'kapitel': '<path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/>',
+  'video': '<rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 8.5 5 3.5-5 3.5z" fill="currentColor"/>',
+  'post': '<rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>',
+  'link': '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/>',
+  'dokument': '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm0 0v6h6M8 12h8m-8 5h5"/>',
+  'journal': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h10M7 11h4v6H7zm8 0h2m-2 3h2m-2 3h2"/>',
+  'labor': '<path d="M9 3h6m-5 0v6l-7 10q-1 2 2 2h14q3 0 2-2L14 9V3M7 14h10"/>',
+  'kurs': '<path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7"/>',
+  'podcast': '<path d="M3 16v-4a9 9 0 1 1 18 0v4"/><rect x="3" y="13" width="5" height="8" rx="2"/><rect x="16" y="13" width="5" height="8" rx="2"/>',
+  'blog': '<path d="m3 21 5-1 13-13-4-4L4 16zM14 6l4 4"/>',
+  'stern': '<path d="m12 2 3 6.4 7 1-5 5 1.2 7L12 18l-6.2 3.4 1.2-7-5-5 7-1z"/>',
+  'rechner': '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 12h.1m3.9 0h.1m3.9 0h.1M8 17h.1m3.9 0h.1m3.9 0h.1"/>',
+  'software': '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/>',
+  'daten': '<ellipse cx="12" cy="6" rx="8" ry="3.5"/><path d="M4 6v12a8 3.5 0 0 0 16 0V6M4 12a8 3.5 0 0 0 16 0"/>',
+  'extern': '<path d="M13 4h7v7m0-7L9 15M9 5H5q-2 0-2 2v12q0 2 2 2h12q2 0 2-2v-4"/>',
+  'gruppe': '<circle cx="9" cy="8" r="4"/><path d="M2 20a7 6 0 0 1 14 0M16 4a4 4 0 0 1 0 8m2 3q4 1 4 5"/>',
+  'start': '<circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor"/>'
+} %}
+
+{% macro icon(name) -%}
+  {%- if name in themen -%}
+    <svg class="bp-icon bp-icon--thema bp-icon--{{ name }}" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">{{ themen[name] }}</svg>
+  {%- else -%}
+    <svg class="bp-icon bp-icon--{{ name }}" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">{{ symbole[name] }}</svg>
+  {%- endif -%}
+{%- endmacro %}

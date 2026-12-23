@@ -9,9 +9,10 @@
   spick_html(s, pfad)  HTML-Links für HTML-Blöcke, pfad relativ zur gebauten
                        Adresse (/workshops/: "../"). Hier prüft MkDocs nichts.
 #}
+{% from "icons.html" import icon %}
 {% macro spick_md(s, pfad) -%}
-[Spickzettel ansehen]({{ pfad }}cheatsheets/{{ s.file }}.html){target="_blank" rel="noopener"} · [PDF]({{ pfad }}cheatsheets/{{ s.file }}.pdf){target="_blank" rel="noopener"}
+{{ icon("dokument") }}&nbsp;[Spickzettel ansehen]({{ pfad }}cheatsheets/{{ s.file }}.html){target="_blank" rel="noopener"} · [PDF]({{ pfad }}cheatsheets/{{ s.file }}.pdf){target="_blank" rel="noopener"}
 {%- endmacro %}
 {% macro spick_html(s, pfad) -%}
-<a class="bp-section-head__link" href="{{ pfad }}cheatsheets/{{ s.file }}.html" target="_blank" rel="noopener">Spickzettel ansehen</a> · <a class="bp-section-head__link" href="{{ pfad }}cheatsheets/{{ s.file }}.pdf" target="_blank" rel="noopener">PDF</a>
+<a class="bp-section-head__link" href="{{ pfad }}cheatsheets/{{ s.file }}.html" target="_blank" rel="noopener">{{ icon("dokument") }}&nbsp;Spickzettel ansehen</a> · <a class="bp-section-head__link" href="{{ pfad }}cheatsheets/{{ s.file }}.pdf" target="_blank" rel="noopener">PDF</a>
 {%- endmacro %}

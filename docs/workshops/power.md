@@ -2,6 +2,8 @@
 title: Beyond Significance
 ---
 
+{% from "icons.html" import icon %}
+
 {% set w = workshops.power %}
 {% from "anfrage.html" import anfrage_link with context %}
 {% from "spickzettel.html" import spick_md with context %}
@@ -11,9 +13,9 @@ title: Beyond Significance
 > **{{ w.eyebrow }}.** {{ w.tagline }}
 
 <div class="bp-workshop__meta" style="margin: 1rem 0 1.5rem 0;">
-  <span><strong>{{ w.chapters_count }}</strong> Kapitel</span>
-  <span>Im eigenen Tempo: {{ w.duration_self }}</span>
-  <span>Geführt: auf Anfrage</span>
+  <span>{{ icon("kapitel") }} <strong>{{ w.chapters_count }}</strong> Kapitel</span>
+  <span>{{ icon("zeit") }} Im eigenen Tempo: {{ w.duration_self }}</span>
+  <span>{{ icon("gruppe") }} Geführt: auf Anfrage</span>
 </div>
 
 <div class="bp-workshop__modes" style="margin-bottom: 2rem;">
@@ -25,7 +27,7 @@ title: Beyond Significance
     </div>
     <p>{{ w.goal_self }}</p>
     <a class="bp-btn bp-btn--primary" href="{{ w.base }}/" target="_blank" rel="noopener">
-      Workshop starten →
+      {{ icon("start") }} Workshop starten
     </a>
   </div>
 
@@ -36,7 +38,7 @@ title: Beyond Significance
     </div>
     <p>{{ w.goal_guided }}</p>
     <a class="bp-btn bp-btn--ghost" href="{{ anfrage_link(w.title) }}">
-      Geführten Workshop anfragen →
+      {{ icon("post") }} Geführten Workshop anfragen
     </a>
   </div>
 
@@ -64,7 +66,7 @@ Das durchgängige SmartRail-Szenario macht abstrakte Konzepte greifbar.
       <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
       <p class="bp-card__desc">Theorie + interaktives Beispiel im Browser.</p>
       <div class="bp-card__meta">
-        <span>⏱ {{ ch.time }}</span>
+        <span>{{ icon("zeit") }} {{ ch.time }}</span>
       </div>
     </a>
     {% endfor %}

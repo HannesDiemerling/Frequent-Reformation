@@ -2,6 +2,8 @@
 title: Journals
 ---
 
+{% from "icons.html" import icon %}
+
 # Journals
 
 Zeitschriften, die bayesianisches Publizieren aktiv unterstützen oder für die Diskussion um
@@ -13,14 +15,14 @@ die Methodenreform einen relevanten Beitrag leisten.
   <div class="bp-carousel__track">
 
     <a class="bp-card" href="{{ links.basp }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Pionier seit 2015</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Pionier seit 2015</span>
       <h3 class="bp-card__title">Basic and Applied Social Psychology</h3>
       <p class="bp-card__desc">
         Das Journal veröffentlicht seit Februar 2015 keine Signifikanztests mehr: keine <span class="bp-nobr">p-Werte</span> und
         auch keine Konfidenzintervalle. Beim zweiten Punkt gehen wir einen anderen Weg und
         empfehlen Intervalle ausdrücklich: Zu jedem Effekt gehört seine Unsicherheit.
       </p>
-      <div class="bp-card__meta"><span>📰 Journal</span><span>Trafimow & Marks (2015)</span></div>
+      <div class="bp-card__meta"><span>{{ icon("journal") }} Journal</span><span>Trafimow & Marks (2015)</span></div>
     </a>
 
   </div>

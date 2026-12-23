@@ -99,6 +99,48 @@
   --md-typeset-a-color:         var(--bp-teal);
 }
 
+/* Lokale SVGs aus _includes/icons.html. Die kleinen Symbole folgen
+   der Schriftgröße. Themenmotive behalten ihre zweite Farbe. */
+.bp-icon {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.18em;
+  flex: none;
+  color: var(--bp-teal-text);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.bp-btn .bp-icon { color: inherit; }
+.bp-icon--thema {
+  width: 1.7rem;
+  height: 1.7rem;
+  color: var(--bp-navy);
+  stroke-width: 2.2;
+  --bp-icon-accent: var(--bp-teal-text);
+}
+.bp-icon--effekt, .bp-icon--pwert, .bp-icon--pfade, .bp-icon--bias {
+  --bp-icon-accent: var(--bp-coral-text);
+}
+.bp-icon__accent { stroke: var(--bp-icon-accent); }
+[data-md-color-scheme="slate"] .bp-icon--thema { color: #dbe5f6; }
+.bp-card__tag:has(.bp-icon),
+.bp-pillar__num:has(.bp-icon) {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+/* In der Ressourcenliste übernimmt das Symbol den Platz des Listenpunkts. */
+.md-typeset ul li:has(> .bp-icon:first-child + strong) {
+  list-style: none;
+  padding-left: 0.3em;
+}
+.md-typeset li:has(> .bp-icon:first-child + strong) > .bp-icon { margin-left: -1.5em; }
+
 /* =========================================================
    Globale Verbesserungen
    ========================================================= */
@@ -749,11 +791,16 @@ a.bp-pillar:hover,
    h4 (Gliederung h2 -> h3 -> h4). Sie sehen aus wie die h3-Titel sonst, also wie
    .md-typeset h3 plus die Werte der Komponente. Klasse statt Tag-Selektor. */
 .md-typeset h4.bp-card__title {
-  margin: 1.6em 0 0.8em;
   font-size: 1.25em;
   font-weight: 700;
   line-height: 1.5;
   letter-spacing: -0.015em;
+}
+/* Der Abstand im Kartenraster kommt bereits aus gap. Die normalen
+   Überschriftenränder würden die Symbole weit vom Titel trennen. */
+.md-typeset .bp-card .bp-card__title,
+.md-typeset .bp-card .bp-card__desc {
+  margin: 0;
 }
 .md-typeset .bp-pillar__title {
   margin: 0 0 0.6rem 0;
@@ -1188,14 +1235,16 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   background: linear-gradient(135deg, var(--bp-navy), #1d2c4a);
 }
 
-.bp-workshop__num {
-  font-size: 3rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1;
-  opacity: 0.55;
-  flex-shrink: 0;
+.bp-workshop__motiv {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--bp-r-md);
+  background: var(--bp-cream);
 }
+.bp-workshop__motiv .bp-icon { width: 2rem; height: 2rem; }
 .bp-workshop__eyebrow {
   display: inline-block;
   font-size: 0.72rem;
@@ -1227,25 +1276,40 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
   color: var(--md-default-fg-color);
   margin: 0 0 1rem 0;
 }
-/* Trennpunkte per CSS: Jeder Teil ab dem zweiten bekommt seinen Punkt in die
-   Lücke davor. Bricht die Zeile um, liegt der Punkt des ersten Teils der neuen
-   Zeile links außerhalb der Fläche und wird abgeschnitten (overflow: hidden).
-   So beginnt keine Zeile mit „·“. Jeder Teil bricht nicht in sich um. */
+/* Das Symbol trennt die Angaben. Bei sehr schmalen Karten bleibt die
+   zweite Zeile am Text ausgerichtet. */
 .bp-workshop__meta {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1.1em;
-  overflow: hidden;
   font-size: 0.85rem;
   color: var(--md-default-fg-color--light);
   margin-bottom: 1.2rem;
 }
-.bp-workshop__meta > span { position: relative; white-space: nowrap; max-width: 100%; }
-.bp-workshop__meta > span + span::before {
-  content: "·";
-  content: "·" / "";
-  position: absolute;
-  left: -0.7em;
+.bp-workshop__meta > span {
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+  text-wrap: balance;
+}
+@media (max-width: 600px) {
+  .bp-workshop__head { padding: 1.2rem; gap: 0.8rem; flex-wrap: wrap; }
+  .bp-workshop__head > div:last-child { min-width: 0; flex: 1 1 12rem; }
+  .bp-workshop__title { font-size: 1.35rem; hyphens: auto; overflow-wrap: anywhere; }
+  .bp-workshop__body { padding: 1.2rem; }
+  .bp-workshop__meta { font-size: 0.78rem; }
+}
+@media (max-width: 480px) {
+  .bp-workshop__head {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.5rem 0.7rem;
+  }
+  .bp-workshop__head > div:last-child { display: contents; }
+  .bp-workshop__motiv { width: 2.2rem; height: 2.2rem; border-radius: var(--bp-r-sm); }
+  .bp-workshop__motiv .bp-icon { width: 1.5rem; height: 1.5rem; }
+  .bp-workshop__eyebrow { margin: 0; opacity: 1; }
+  .bp-workshop__title, .bp-workshop__subtitle { grid-column: 1 / -1; }
+  .bp-workshop__subtitle { margin: 0; }
 }
 
 .bp-workshop__modes {
@@ -1379,6 +1443,7 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 
 .bp-question__text {
   flex: 1 1 auto;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 0.18rem;
@@ -1410,6 +1475,21 @@ a.bp-logobar__card:hover { border-color: var(--bp-teal); }
 }
 @media (max-width: 480px) {
   .md-typeset details.bp-question > summary { padding: 1rem; gap: 0.7rem; }
+}
+@media (max-width: 400px) {
+  .md-typeset details.bp-question > summary { padding: 0.8rem; gap: 0.5rem; }
+  .bp-question__icon { width: 2rem; height: 2rem; }
+  .bp-question__icon .bp-icon { width: 1.45rem; height: 1.45rem; }
+  .bp-question__text strong { font-size: 0.92rem; }
+}
+/* Lange Fragen brauchen auf kleinen Handys die ganze Zeile. */
+@media (max-width: 380px) {
+  .md-typeset details.bp-question > summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .bp-question__chev { grid-area: 1 / 2; }
+  .bp-question__text { grid-column: 1 / -1; }
 }
 .bp-question__hint {
   margin: 1rem 0 0.8rem 0;

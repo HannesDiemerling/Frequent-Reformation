@@ -2,6 +2,8 @@
 title: Videos & Talks
 ---
 
+{% from "icons.html" import icon %}
+
 # Videos & Talks
 
 Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
@@ -12,13 +14,13 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
   <div class="bp-carousel__track">
 
     <a class="bp-card" href="{{ links.mcelreath_yt }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Top-Empfehlung</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Top-Empfehlung</span>
       <h3 class="bp-card__title">Statistical Rethinking&nbsp;·&nbsp;Vorlesung</h3>
       <p class="bp-card__desc">
         Richard McElreath. Die Vorlesung zum gleichnamigen Buch als Playlist, frei
         auf YouTube.
       </p>
-      <div class="bp-card__meta"><span>🎥 Playlist</span><span>EN</span><span>2023</span></div>
+      <div class="bp-card__meta"><span>{{ icon("video") }} Playlist</span><span>EN</span><span>2023</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.jasp_yt }}" target="_blank" rel="noopener">
@@ -28,7 +30,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
         Der offizielle Kanal des JASP-Teams. Kurze Anleitungen zu den Analysen in JASP,
         ideal als Begleitung zu eigenen Auswertungen.
       </p>
-      <div class="bp-card__meta"><span>🎥 Kanal</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>{{ icon("video") }} Kanal</span><span>EN</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.coursera_bayes }}" target="_blank" rel="noopener">
@@ -37,7 +39,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
       <p class="bp-card__desc">
         Online-Kurs der UC Santa Cruz auf Coursera.
       </p>
-      <div class="bp-card__meta"><span>🎓 Online-Kurs</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>{{ icon("kurs") }} Online-Kurs</span><span>EN</span></div>
     </a>
 
   </div>
@@ -55,7 +57,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
         Online-Kurs der TU Eindhoven auf Coursera: p-Werte, Effektgrößen, Bayes und
         Open Science. Klar, pragmatisch und für ein breites Publikum verständlich.
       </p>
-      <div class="bp-card__meta"><span>🎓 Online-Kurs</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>{{ icon("kurs") }} Online-Kurs</span><span>EN</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.gelman_videos }}" target="_blank" rel="noopener">
@@ -65,7 +67,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
         Gelmans eigene Liste seiner aufgezeichneten Vorträge, unter anderem zu
         hierarchischen Modellen, Replikation und dem „Garden of Forking Paths“.
       </p>
-      <div class="bp-card__meta"><span>🎥 Liste</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>{{ icon("video") }} Liste</span><span>EN</span></div>
     </a>
 
   </div>
@@ -77,13 +79,13 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
   <div class="bp-carousel__track">
 
     <a class="bp-card" href="{{ links.learnbayes }}" target="_blank" rel="noopener">
-      <span class="bp-card__tag">★ Empfehlung</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Empfehlung</span>
       <h3 class="bp-card__title">Learning Bayesian Statistics</h3>
       <p class="bp-card__desc">
         Alexandre Andorra interviewt Anwendende und Forschende aus dem
         Bayes-Universum. Sehr zugänglich, sehr breit aufgestellt.
       </p>
-      <div class="bp-card__meta"><span>🎧 Podcast</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>{{ icon("podcast") }} Podcast</span><span>EN</span></div>
     </a>
 
     <a class="bp-card" href="{{ links.nicebread }}" target="_blank" rel="noopener">
@@ -92,7 +94,7 @@ Vorlesungen, Kurse, Talks und Podcasts. Du brauchst dafür kein Lehrbuch.
       <p class="bp-card__desc">
         Methodenreform und Open Science aus deutscher Perspektive. Empfehlenswert für den DACH-Kontext.
       </p>
-      <div class="bp-card__meta"><span>✍ Blog</span><span>EN</span></div>
+      <div class="bp-card__meta"><span>{{ icon("blog") }} Blog</span><span>EN</span></div>
     </a>
 
   </div>

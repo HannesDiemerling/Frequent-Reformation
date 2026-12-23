@@ -4,6 +4,8 @@ hide:
   - toc
 ---
 
+{% from "icons.html" import icon %}
+
 {% from "spickzettel.html" import spick_md with context %}
 
 # Ressourcen
@@ -11,12 +13,12 @@ hide:
 Eine kuratierte Sammlung: Software, Bücher, Papers, Talks und Datensätze, alles, was wir
 selbst nutzen oder mit gutem Gewissen weiterempfehlen.
 
-- **[Tools & Software](tools.md):** JASP, jamovi, brms, PyMC, Stan und mehr, mit Empfehlung,
+- {{ icon("software") }} **[Tools & Software](tools.md):** JASP, jamovi, brms, PyMC, Stan und mehr, mit Empfehlung,
   wann man was wählt.
-- **[Literatur](literatur.md):** Bücher, Papers und Lehrbücher, kommentiert.
-- **[Journals](journals.md):** Wo du bayesianisch oder ohne p-Werte veröffentlichen kannst.
-- **[Videos & Talks](videos.md):** Vorlesungen, Konferenzbeiträge und Podcasts.
-- **[Datensätze](datensaetze.md):** Empfohlene Quellen für offene Datensätze für Lehre und
+- {{ icon("buch") }} **[Literatur](literatur.md):** Bücher, Papers und Lehrbücher, kommentiert.
+- {{ icon("journal") }} **[Journals](journals.md):** Wo du bayesianisch oder ohne p-Werte veröffentlichen kannst.
+- {{ icon("video") }} **[Videos & Talks](videos.md):** Vorlesungen, Konferenzbeiträge und Podcasts.
+- {{ icon("daten") }} **[Datensätze](datensaetze.md):** Empfohlene Quellen für offene Datensätze für Lehre und
   Übung.
 
 ## Spickzettel

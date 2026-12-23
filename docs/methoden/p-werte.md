@@ -2,6 +2,8 @@
 title: Probleme des p-Werts
 ---
 
+{% from "icons.html" import icon %}
+
 # Probleme des p-Werts
 
 > Eine kompakte Diagnose: was der p-Wert ist, was er **nicht** ist, und welche Konsequenzen
@@ -111,19 +113,19 @@ klein sind.
 <div class="bp-pillars">
 
   <a class="bp-pillar" href="../effektgroessen/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ ALTERNATIVE 01</div>
+    <div class="bp-pillar__num">{{ icon(workshops.power.icon) }} ALTERNATIVE 01</div>
     <h3>Effekte &amp; Effektgrößen</h3>
     <p>Effektgrößen berichten: standardisiert und unstandardisiert, immer mit einem Intervall für die Unsicherheit.</p>
   </a>
 
   <a class="bp-pillar" href="../stichproben/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ ALTERNATIVE 02</div>
+    <div class="bp-pillar__num">{{ icon(workshops.reliability.icon) }} ALTERNATIVE 02</div>
     <h3>Stichproben &amp; Präzision</h3>
     <p>Präzision planen, nicht Power: Wie schmal soll dein Intervall werden? Direkter, ehrlicher, planbarer.</p>
   </a>
 
   <a class="bp-pillar" href="../bayesian/" style="text-decoration:none;color:inherit;display:block;">
-    <div class="bp-pillar__num">→ ALTERNATIVE 03</div>
+    <div class="bp-pillar__num">{{ icon(workshops.thinking.icon) }} ALTERNATIVE 03</div>
     <h3>Bayesianische Datenanalyse</h3>
     <p>Bayesianisch denken: Wahrscheinlich&shy;keiten für Hypothesen, die Frage, die du eigentlich stellst.</p>
   </a>
@@ -146,10 +148,10 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">Workshop {{ ws.number }}</span>
+        <span class="bp-card__tag">{{ icon(ws.icon) }} Workshop {{ ws.number }}</span>
         <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
-        <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
-        <div class="bp-card__meta"><span>Kapitel {{ ch.num }}</span><span>⏱ {{ ch.time }}</span></div>
+        <p class="bp-card__desc">Theorie + interaktive Browser-App. {{ icon("extern") }} extern.</p>
+        <div class="bp-card__meta"><span>{{ icon("kapitel") }} Kapitel {{ ch.num }}</span><span>{{ icon("zeit") }} {{ ch.time }}</span></div>
       </a>
     {% endfor %}
   </div>

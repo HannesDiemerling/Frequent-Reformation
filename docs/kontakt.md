@@ -4,6 +4,8 @@ hide:
   - toc
 ---
 
+{% from "icons.html" import icon %}
+
 # Kontakt
 
 Für Fragen, Anfragen und Kooperationen schreib uns einfach direkt per E-Mail. Diese Website
@@ -15,7 +17,7 @@ Studien-, Ethik- oder Statistikberatung im Einzelfall bieten wir nicht, siehe
   <div style="grid-column: 1 / -1; text-align: center;">
     <h2 class="bp-h3-look">Schreib uns direkt</h2>
     <p>Fragen, Anfragen, Kooperationen, Feedback. Wir antworten in der Regel binnen drei Werktagen.</p>
-    <a class="bp-btn bp-btn--primary" href="mailto:{{ contact.email }}">E-Mail schreiben →</a>
+    <a class="bp-btn bp-btn--primary" href="mailto:{{ contact.email }}">{{ icon("post") }} E-Mail schreiben</a>
     <small>{{ contact.email }}</small>
   </div>
 </div>

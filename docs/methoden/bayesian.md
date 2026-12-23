@@ -2,6 +2,8 @@
 title: Bayesianische Datenanalyse
 ---
 
+{% from "icons.html" import icon %}
+
 {% from "spickzettel.html" import spick_md with context %}
 
 # Bayesianische Datenanalyse
@@ -210,10 +212,10 @@ Diese Workshop-Kapitel vertiefen das Thema mit interaktiven Beispielen im Browse
       {% set ch = ws.chapters[ref.chapter - 1] %}
       <a class="bp-card" href="{{ ws.base }}/{{ ch.file }}" target="_blank" rel="noopener">
         <span class="bp-card__num">{{ "%02d" | format(ch.num) }}</span>
-        <span class="bp-card__tag">Workshop {{ ws.number }}</span>
+        <span class="bp-card__tag">{{ icon(ws.icon) }} Workshop {{ ws.number }}</span>
         <h3 class="bp-card__title">{{ ch.title | replace("Wahrscheinlichkeitsbegriffe", "Wahrschein&shy;lichkeits&shy;begriffe") | replace("Stichprobengröße", "Stichproben&shy;größe") | replace("Schätzgenauigkeit", "Schätz&shy;genauigkeit") | replace("Fehlinterpretationen", "Fehl&shy;interpretationen") | replace("Standardisierte", "Standardi&shy;sierte") | replace("Unstandardisierte", "Unstandardi&shy;sierte") }}</h3>
-        <p class="bp-card__desc">Theorie + interaktive Browser-App. ↗ extern.</p>
-        <div class="bp-card__meta"><span>Kapitel {{ ch.num }}</span><span>⏱ {{ ch.time }}</span></div>
+        <p class="bp-card__desc">Theorie + interaktive Browser-App. {{ icon("extern") }} extern.</p>
+        <div class="bp-card__meta"><span>{{ icon("kapitel") }} Kapitel {{ ch.num }}</span><span>{{ icon("zeit") }} {{ ch.time }}</span></div>
       </a>
     {% endfor %}
   </div>

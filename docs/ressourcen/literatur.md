@@ -2,6 +2,8 @@
 title: Literatur
 ---
 
+{% from "icons.html" import icon %}
+
 # Literatur
 
 Eine kommentierte Auswahl. Wir konzentrieren uns auf Quellen, die wir selbst empfehlen können,
@@ -13,14 +15,14 @@ nicht auf eine erschöpfende Bibliographie.
   <div class="bp-carousel__track">
 
     <div class="bp-card">
-      <span class="bp-card__tag">★ Top-Empfehlung</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Top-Empfehlung</span>
       <h3 class="bp-card__title">Statistical Rethinking</h3>
       <p class="bp-card__desc">
         Richard McElreath. CRC Press, 2nd ed. 2020. Wahrscheinlich das beste Bayes-Lehrbuch
         überhaupt, konzeptuell tief, didaktisch brillant. Mit kostenfreier Vorlesungsreihe
         auf YouTube.
       </p>
-      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>R · Stan · brms</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Lehrbuch</span><span>R · Stan · brms</span></div>
     </div>
 
     <div class="bp-card">
@@ -30,7 +32,7 @@ nicht auf eine erschöpfende Bibliographie.
         John Kruschke. Academic Press, 2nd ed. 2014. Sehr ausführlich, didaktisch
         zugänglich. Enthält viele praktische R/JAGS/Stan-Beispiele.
       </p>
-      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>R · JAGS · Stan</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Lehrbuch</span><span>R · JAGS · Stan</span></div>
     </div>
 
     <div class="bp-card">
@@ -40,7 +42,7 @@ nicht auf eine erschöpfende Bibliographie.
         Andrew Gelman et al., 3rd ed. 2013. Das Standardwerk, anspruchsvoller, aber
         umfassend. Kostenfrei als PDF auf Gelmans Website.
       </p>
-      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>frei verfügbar</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Lehrbuch</span><span>frei verfügbar</span></div>
     </div>
 
     <div class="bp-card">
@@ -50,7 +52,7 @@ nicht auf eine erschöpfende Bibliographie.
         Lee & Wagenmakers, 2013. Bayes für die Psychologie, viele Beispiele aus der
         kognitiven Modellierung.
       </p>
-      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>JAGS</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Lehrbuch</span><span>JAGS</span></div>
     </div>
 
     <div class="bp-card">
@@ -60,11 +62,11 @@ nicht auf eine erschöpfende Bibliographie.
         Gelman, Hill, Vehtari (2020). Sehr praxisnah, Regression bayesianisch und
         frequentistisch. Erstklassig für angewandte Forschung.
       </p>
-      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>R · stan_glm</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Lehrbuch</span><span>R · stan_glm</span></div>
     </div>
 
     <div class="bp-card">
-      <span class="bp-card__tag">★ Deutschsprachig</span>
+      <span class="bp-card__tag">{{ icon("stern") }} Deutschsprachig</span>
       <h3 class="bp-card__title">Forschungsmethoden, Datenanalyse und Statistik</h3>
       <p class="bp-card__desc">
         Thomas Schäfer (2026). Moderne Methodenlehre für Psychologie und Sozialwissenschaften.
@@ -72,7 +74,7 @@ nicht auf eine erschöpfende Bibliographie.
         Methodenkritik und reproduzierbarer Forschungspraxis. Eine Brücke zwischen klassischer
         Statistik-Ausbildung und aktueller Methodenreform. ISBN 978-3-662-73638-8.
       </p>
-      <div class="bp-card__meta"><span>📘 Lehrbuch</span><span>Deutsch</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Lehrbuch</span><span>Deutsch</span></div>
     </div>
 
     <div class="bp-card">
@@ -84,7 +86,7 @@ nicht auf eine erschöpfende Bibliographie.
         und replikationsfreundliche Auswertungsstrategien. Eine der zentralen
         deutschsprachigen Stimmen für angewandte Bayes-Methodik.
       </p>
-      <div class="bp-card__meta"><span>🔬 Methodenforschung</span><span>Bayes · SEM · Power</span></div>
+      <div class="bp-card__meta"><span>{{ icon("labor") }} Methodenforschung</span><span>Bayes · SEM · Power</span></div>
     </div>
 
   </div>
@@ -123,7 +125,7 @@ nicht auf eine erschöpfende Bibliographie.
         Ziliak & McCloskey, 2008. Polemisch und brillant. Untertitel: <em>How the
         Standard Error Costs Us Jobs, Justice, and Lives.</em>
       </p>
-      <div class="bp-card__meta"><span>📘 Buch</span><span>U Michigan Press</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Buch</span><span>U Michigan Press</span></div>
     </div>
 
     <div class="bp-card">
@@ -133,7 +135,7 @@ nicht auf eine erschöpfende Bibliographie.
         Stuart Ritchie, 2020. Bestandsaufnahme der Reproduzierbarkeitskrise, zugänglich
         geschrieben, auch ohne Statistik-Vorwissen gut lesbar.
       </p>
-      <div class="bp-card__meta"><span>📘 Buch</span><span>Penguin</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Buch</span><span>Penguin</span></div>
     </div>
 
     <div class="bp-card">
@@ -143,7 +145,7 @@ nicht auf eine erschöpfende Bibliographie.
         Rex Kline, 2nd ed. 2013. Detaillierte Analyse plus Empfehlungen für eine andere
         Berichts-Praxis.
       </p>
-      <div class="bp-card__meta"><span>📘 Buch</span><span>APA Press</span></div>
+      <div class="bp-card__meta"><span>{{ icon("buch") }} Buch</span><span>APA Press</span></div>
     </div>
 
   </div>
